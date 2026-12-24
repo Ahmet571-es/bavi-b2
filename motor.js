@@ -1,0 +1,126 @@
+'use strict';
+/* Çekirdek: kayıt, hatırlama takvimi, içerik ve ses yükleme, akış, küçük efektler */
+const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [...e.querySelectorAll(s)];
+const RM = matchMedia('(prefers-reduced-motion:reduce)').matches, BOT = /bot/.test(location.hash);
+const kar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const sec1 = a => a[Math.random() * a.length | 0], kac = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+const NS = SEHIR.length, LV = ['A1', 'A2', 'B1', 'B2'], BOL = LV.map(l => SEHIR.map((x, i) => [x, i]).filter(([x]) => x.lv === l).map(([, i]) => i));
+const bol = i => LV.indexOf(SEHIR[i].lv), SONU = BOL.map(b => b[b.length - 1]);
+const BAD = ['Keten Kıyısı', 'Pamuk Ovası', 'Yün Yaylası', 'İpek Yolu'];
+const bugun = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); };
+
+/* ===== kayıt ===== */
+const KEY = 'bavi-b2-1';
+const BOS = { v: 1, w: {}, g: {}, s: {}, kp: {}, atla: 0, para: 0, sapka: '', gozluk: '', renk: '', mal: [], gun: 0, seri: 0, enseri: 0, ses: true, sure: true, mikrofon: true, yazi: 1, hik: 0, ad: '', gv: null, ktr: 0, not: {}, rek: { kosu: 0, ucan: 0, bagla: 0 }, say: { dogru: 0, soru: 0, dk: 0 }, son: 0, konus: 0, gorulen: 0 };
+let S = JSON.parse(JSON.stringify(BOS)), kayitVar = true;
+const birlesik = x => { const r = { ...JSON.parse(JSON.stringify(BOS)), ...x }; r.rek = { ...BOS.rek, ...x.rek }; r.say = { ...BOS.say, ...x.say }; return r; };
+try { const x = JSON.parse(localStorage.getItem(KEY) || 'null'); if (x && x.v) S = birlesik(x); } catch (e) { kayitVar = false; }
+const kaydet = () => { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch (e) { kayitVar = false; } };
+
+/* ===== hatırlama takvimi =====
+   S.w["31.5"] = [basamak, gün]  kelime;  S.g["31.0"] = [basamak, gün, doğru, soru]  düğüm */
+const ARA = [0, 1, 3, 7, 16, 35, 80];
+function hatirla(tab, id, ok) { const k = tab[id] || (tab[id] = tab === S.g ? [0, 0, 0, 0] : [0, 0]); k[0] = ok ? Math.min(6, k[0] + 1) : Math.max(1, k[0] - 2); k[1] = bugun() + (ok ? ARA[k[0]] : 1); }
+/* aynı gün içinde defalarca bilmek basamağı şişirmesin: yalnız günü gelen ya da yeni olan yükselir */
+function kelimeSonuc(id, ok) { const k = S.w[id]; if (!k) { S.w[id] = ok ? [1, bugun() + 1] : [0, bugun() + 1]; return; } if (!ok) hatirla(S.w, id, false); else if (k[1] <= bugun()) hatirla(S.w, id, true); }
+function dugumSonuc(id, ok) { const k = S.g[id] || (S.g[id] = [0, 0, 0, 0]); k[3]++; if (ok) k[2]++; }
+function dugumKapat(id, oran) { const k = S.g[id] || (S.g[id] = [0, 0, 0, 0]); if (k[0] && k[1] > bugun() && oran >= .8) return; const x = [k[2], k[3]]; hatirla(S.g, id, oran >= .8); S.g[id][2] = x[0]; S.g[id][3] = x[1]; }
+const vakti = tab => Object.keys(tab).filter(k => tab[k][1] <= bugun() && tab[k][0] < 7).sort((a, b) => tab[a][1] - tab[b][1] || tab[a][0] - tab[b][0]);
+const ogrenilen = () => Object.keys(S.w).length;
+const TOPK = NS * 40, TOPD = NS * 2;
+function gunIsle() { const b = bugun(); if (S.gun === b) return; S.seri = S.gun === b - 1 ? S.seri + 1 : 1; S.enseri = Math.max(S.enseri, S.seri); S.gun = b; }
+/* şehir durakları */
+const DURAK = ['k1', 'd1', 'k2', 'd2', 'k3', 's', 'k4', 'o', 'y', 'p'];
+const DAD = { k1: 'İlk on kelime', k2: 'İkinci on kelime', k3: 'Üçüncü on kelime', k4: 'Son on kelime', d1: 'Birinci düğüm', d2: 'İkinci düğüm', s: 'Konuşma', o: 'Okuma', y: 'Bavi\'nin günlüğü', p: 'Halat çekme' };
+const DIK = { k: 'kelime', d: 'dugum', s: 'konusma', o: 'okuma', y: 'yazma', p: 'duello' };
+const sd = i => S.s[i] || {}, bitti = i => !!sd(i).p, siradaki = i => DURAK.find(d => !sd(i)[d]);
+const kapiVar = b => !!S.kp[b] || (b < 3 && S.atla > SONU[b]);
+/* açık olan en ileri şehir: öncekiler bitmiş (ya da seviye testiyle atlanmış) ve bölge kapıları geçilmiş olmalı */
+function konum() { for (let i = 0; i < NS; i++) { if (i >= S.atla && !bitti(i)) return { sehir: i }; const b = bol(i); if (i === SONU[b] && !kapiVar(b)) return { kapi: b }; } return { son: 1 }; }
+const acik = i => { if (i <= S.atla || bitti(i)) return true; const k = konum(); return k.son || (k.sehir !== undefined ? i <= k.sehir : i <= SONU[k.kapi]); };
+
+/* ===== içerik ===== */
+const IC = {}, IC_ = {}; let SOZ = null;
+const al = u => fetch(u).then(r => { if (!r.ok) throw { ag: 1, u }; return r; }, () => { throw { ag: 1, u }; });
+function sehir(i) { return IC[i] || (IC[i] = al(`v/c${i}.json?${SURUM}`).then(r => r.json()).then(c => { c.no = i; c.kel = c.k.map((k, j) => ({ id: i + '.' + j, sh: i, j, en: k[0], tr: k[1], tip: k[2], em: k[3], ok: k[4], c: k[5], ct: k[6], y: k[7], x: k[8] || [] })); return IC_[i] = c; }).catch(e => { delete IC[i]; throw e; })); }
+const sozluk = () => SOZ ? Promise.resolve(SOZ) : al(`v/sozluk.json?${SURUM}`).then(r => r.json()).then(x => SOZ = x);
+const kelime = async id => { const [a, b] = id.split('.'); return (await sehir(+a)).kel[+b]; };
+/* metindeki bir kelimenin Türkçesi: önce parçanın kendi sözlüğü, sonra oyunun bütün kelimeleri; çekim ekleri soyulur */
+function anlam(w, ek = {}) {
+  w = w.toLowerCase().replace(/’/g, "'").replace(/'s$|'$/, ''); const E = {}; for (const k in ek) E[k.toLowerCase()] = ek[k];
+  const d = [w]; const ekle = (r, y) => { if (r.test(w)) d.push(w.replace(r, y)); };
+  ekle(/ies$/, 'y'); ekle(/es$/, ''); ekle(/s$/, ''); ekle(/ied$/, 'y'); ekle(/ed$/, ''); ekle(/ed$/, 'e'); ekle(/(.)\1ed$/, '$1'); ekle(/ing$/, ''); ekle(/ing$/, 'e'); ekle(/(.)\1ing$/, '$1'); ekle(/ily$/, 'y'); ekle(/ly$/, ''); ekle(/er$/, ''); ekle(/r$/, ''); ekle(/est$/, ''); ekle(/iest$/, 'y'); ekle(/ier$/, 'y');
+  for (const k of d) if (E[k]) return [k, E[k]];
+  if (SOZ) for (const k of d) { if (SOZ.k[k]) return [k, SOZ.k[k]]; if (SOZ.b[k]) return [SOZ.b[k], SOZ.k[SOZ.b[k]] || '']; }
+  return null;
+}
+
+/* ===== ses =====
+   s/kN.bin: 40 kelime + 40 cümle; s/dN.bin: düğüm örnekleri, maddeler, konuşma, okuma. Uzunluklar şehir dosyasındaki ix içinde. */
+let AC = null, calan = null; const BUF = new Map(), PK = {};
+function ac() { if (!AC) { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (AC.state !== 'running') AC.resume().catch(() => {}); return AC; }
+addEventListener('pointerdown', ac, true); addEventListener('keydown', ac, true);
+const paket = (t, i) => PK[t + i] || (PK[t + i] = Promise.all([sehir(i), al(`s/${t}${i}.bin?${SESV[t + i] || ''}`).then(r => r.arrayBuffer())]).then(([c, b]) => { const o = [0]; c.ix[t].forEach(x => o.push(o[o.length - 1] + x)); return { b, o }; }).catch(e => { delete PK[t + i]; throw e; }));
+/* ses adı: "31.w5" kelime, "31.c5" cümle, "31.m0.4" düğüm maddesi, "31.x0.2" kart örneği, "31.t0.1" dönüştürme, "31.s3" konuşma satırı, "31.o1" paragraf */
+function yer(c, a) {
+  const m = /^([a-z])(\d+)(?:\.(\d+))?$/.exec(a), x = +m[2], y = +(m[3] || 0); if (m[1] === 'w') return ['k', x]; if (m[1] === 'c') return ['k', 40 + x];
+  let n = 0; for (let k = 0; k < 2; k++) { const d = c.d[k], ko = d.c.reduce((s, q) => s + q.o.length, 0); if (m[1] === 'x' && k === x) return ['d', n + y]; n += ko; if (m[1] === 'm' && k === x) return ['d', n + y]; n += d.m.length; if (m[1] === 't' && k === x) return ['d', n + y]; n += d.x.length; }
+  if (m[1] === 's') return ['d', n + x]; n += c.s.s.length; return ['d', n + x];
+}
+async function sesHam(ad) { const k = ad.indexOf('.'), i = +ad.slice(0, k), c = await sehir(i), [t, n] = yer(c, ad.slice(k + 1)), p = await paket(t, i); return p.b.slice(p.o[n], p.o[n + 1]); }
+async function sesAl(ad) { if (BUF.has(ad)) return BUF.get(ad); const a = ac(); if (!a) throw 0; const h = await sesHam(ad), b = await new Promise((t, x) => a.decodeAudioData(h, t, x)); BUF.set(ad, b); if (BUF.size > 60) BUF.delete(BUF.keys().next().value); return b; }
+const sus = () => { if (calan) { const c = calan; calan = null; try { c.stop ? c.stop() : (c.pause(), c.bitir && c.bitir()); } catch (e) {} } };
+async function soyle(ad, yavas) {
+  if (!S.ses || BOT) return; const isa = $$(`[data-ses="${ad}"]`);
+  try {
+    if (yavas) { const u = URL.createObjectURL(new Blob([await sesHam(ad)], { type: 'audio/mpeg' })); sus(); const e = calan = new Audio(u); e.preservesPitch = true; e.playbackRate = .72; await e.play(); await new Promise(t => { e.onended = t; e.bitir = t; }); URL.revokeObjectURL(u); return; }
+    const b = await sesAl(ad); sus(); const n = calan = AC.createBufferSource(), g = AC.createGain(); g.gain.value = 1.2; n.buffer = b; n.connect(g).connect(AC.destination); n.start(); isa.forEach(x => x.classList.add('cal'));
+    await Promise.race([new Promise(t => n.onended = t), new Promise(t => setTimeout(t, b.duration * 1000 + 250))]);
+  } catch (e) {} finally { isa.forEach(x => x.classList.remove('cal')); }
+}
+const sesD = (ad, s = '') => `<button class="ses ${s}" data-ses="${ad}" aria-label="Dinle">${IK.ses}</button>`, yavasD = ad => `<button class="ses ikinci" data-yavas="${ad}" aria-label="Yavaş dinle">${IK.yavas}</button>`;
+document.addEventListener('click', e => { const b = e.target.closest('[data-ses],[data-yavas]'); if (b) { e.stopPropagation(); soyle(b.dataset.ses || b.dataset.yavas, !b.dataset.ses); } });
+function ton(f, t = 0, d = .12, tip = 'triangle', v = .13, f2 = 0) { if (!S.ses || !AC || AC.state !== 'running') return; const z = AC.currentTime + t, o = AC.createOscillator(), g = AC.createGain(); o.type = tip; o.frequency.setValueAtTime(f, z); if (f2) o.frequency.exponentialRampToValueAtTime(f2, z + d); g.gain.setValueAtTime(.0001, z); g.gain.exponentialRampToValueAtTime(v, z + .012); g.gain.exponentialRampToValueAtTime(.0001, z + d); o.connect(g).connect(AC.destination); o.start(z); o.stop(z + d + .02); }
+const NOTA = [523, 587, 659, 784, 880, 1047, 1175, 1319];
+const fxs = {
+  dogru: k => { const n = NOTA[Math.min(k, 7)]; ton(n, 0, .11); ton(n * 1.5, .08, .2); }, yanlis: () => { ton(230, 0, .16, 'sawtooth', .05, 150); ton(170, .13, .22, 'sawtooth', .045, 110); },
+  tik: i => ton(420 + (i || 0) * 45, 0, .07, 'triangle', .11), geri: () => ton(380, 0, .07, 'triangle', .09, 260), kes: () => { ton(1700, 0, .08, 'square', .045, 500); ton(300, .05, .12, 'sine', .15, 90); }, gec: () => ton(520, 0, .14, 'sine', .1, 900),
+  cek: () => { ton(150, 0, .2, 'sine', .22, 70); ton(620, .02, .12, 'square', .03, 300); }, bayram: () => [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => ton(f, i * .11, .22, 'triangle', .13)), gul: () => [300, 260, 300, 260, 220].forEach((f, i) => ton(f, i * .1, .09, 'square', .035)), para: () => { ton(988, 0, .07, 'square', .045); ton(1319, .07, .2, 'square', .045); },
+};
+
+/* ===== akış: ekrandan çıkınca bekleyen her şey durur ===== */
+let NO = 0; const iptal = new Set(), IPTAL = { iptal: 1 };
+const bekle = f => new Promise((t, x) => { const n = NO; iptal.add(x); f(v => { iptal.delete(x); if (n === NO) t(v); }); });
+const dur = ms => bekle(t => setTimeout(t, BOT ? Math.min(ms, 30) : ms));
+const durdur = () => { NO++; sus(); const a = [...iptal]; iptal.clear(); a.forEach(x => x(IPTAL)); };
+function dongu(f) { const n = NO; let bit = false, o = performance.now(); const g = t => { if (bit || n !== NO) return; f(Math.min(.05, (t - o) / 1000)); o = t; requestAnimationFrame(g); }; requestAnimationFrame(g); return () => { bit = true; }; }
+const oyna = (e, k, o) => e.animate(k, { easing: 'ease-out', ...o, duration: RM ? 1 : o.duration });
+
+/* ===== parçacıklar (iplik kırpıntıları) ===== */
+const fx = $('#fx'), cx = fx.getContext('2d'); let P = [], fxA = false;
+function boyFx() { const d = Math.min(2, devicePixelRatio || 1); fx.width = innerWidth * d; fx.height = innerHeight * d; cx.setTransform(d, 0, 0, d, 0, 0); }
+function sac(x, y, n = 14, h = 260, c = YUN) { if (RM) return; for (let i = 0; i < n; i++) { const a = Math.random() * 6.28, v = h * (.35 + Math.random() * .8); P.push({ x, y, u: Math.cos(a) * v, v: Math.sin(a) * v - h * .4, r: 6 + Math.random() * 9, c: sec1(c), o: 1, k: Math.random() * 6 }); } fxBas(); }
+function konfeti() { if (RM) return; for (let i = 0; i < 90; i++) P.push({ x: Math.random() * innerWidth, y: -20 - Math.random() * innerHeight * .5, u: (Math.random() - .5) * 60, v: 120 + Math.random() * 160, r: 8 + Math.random() * 9, c: YUN[i % 5], o: 2.4, k: Math.random() * 6, hafif: 1 }); fxBas(); }
+function fxBas() { if (fxA) return; fxA = true; let o = performance.now(); const g = t => { const d = Math.min(.04, (t - o) / 1000); o = t; cx.clearRect(0, 0, innerWidth, innerHeight); P = P.filter(p => (p.o -= d * 1.25) > 0 && p.y < innerHeight + 30); cx.lineCap = 'round'; cx.lineWidth = 3.5;
+  for (const p of P) { p.x += p.u * d; p.y += p.v * d; if (!p.hafif) p.v += 620 * d; p.k += d * 6; cx.save(); cx.globalAlpha = Math.min(1, p.o); cx.translate(p.x, p.y); cx.rotate(p.k); cx.strokeStyle = p.c; cx.beginPath(); cx.arc(0, 0, p.r, 0, 2.3); cx.stroke(); cx.restore(); }
+  if (P.length) requestAnimationFrame(g); else { fxA = false; cx.clearRect(0, 0, innerWidth, innerHeight); } }; requestAnimationFrame(g); }
+const orta = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
+let tostZ; function tost(m) { const t = $('#tost'); t.textContent = m; t.hidden = false; clearTimeout(tostZ); tostZ = setTimeout(() => t.hidden = true, 2800); }
+
+/* ===== İngilizce cevap karşılaştırma ===== */
+const duz = s => s.toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?;:"“”…]/g, ' ').replace(/\s+-\s+/g, ' ').replace(/\s+/g, ' ').trim();
+const ACIK = [[/\bcan't\b/g, 'can not'], [/\bcannot\b/g, 'can not'], [/\bwon't\b/g, 'will not'], [/\bshan't\b/g, 'shall not'], [/n't\b/g, ' not'], [/\bi'm\b/g, 'i am'], [/'re\b/g, ' are'], [/'ve\b/g, ' have'], [/'ll\b/g, ' will'], [/\blet's\b/g, 'let us'], [/\b(it|he|she|that|there|here|what|where|who|how|when)'s\b/g, '$1 is'], [/\bgonna\b/g, 'going to']];
+const ac1 = s => { s = duz(s); for (const [a, b] of ACIK) s = s.replace(a, b); return s; };
+/* 's is/has, 'd would/had olabilir: iki açılım da denenir; soru devrikliği (isn't she = is she not) kısaltılmış haliyle zaten eşleşir */
+const cok = s => { const a = ac1(s); return new Set([duz(s), a, a.replace(/\b(it|he|she|that|there|who|what|where) is (been|got|\w+ed|gone|done|had|made|taken|written|seen|become|begun|come|given|known|left|lost|met|paid|put|read|run|said|sent|set|sold|told|thought|won)\b/g, '$1 has $2'), a.replace(/'d\b/g, ' would'), a.replace(/'d\b/g, ' had')]); };
+const ayni = (a, b) => { const x = cok(a); for (const y of cok(b)) if (x.has(y)) return true; return false; };
+/* zaman, yer ya da yan cümle parçasının başa (sondan) alınması da doğru sayılır: "I went home at six" = "At six I went home" */
+const TASI = new Set('in on at by from after before during since for until every last next this yesterday today tomorrow tonight now when while whenever if unless because although though even as once with without despite sometimes usually near behind under'.split(' '));
+function dondur(a, b) { const x = duz(a).split(' '), y = duz(b).split(' '), n = x.length; if (n !== y.length || n < 4) return false; for (let k = 1; k < n; k++) { if ([...x.slice(k), ...x.slice(0, k)].join(' ') !== y.join(' ')) continue; if ((k >= 2 && n - k <= 7 && TASI.has(x[k])) || (n - k >= 2 && TASI.has(x[0]))) return true; } return false; }
+function uzak(a, b) { const d = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) d[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) d[i][j] = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return d[a.length][b.length]; }
+
+/* ===== yedek ===== */
+async function sikistir(s) { const b = new TextEncoder().encode(s); if (!window.CompressionStream) return 'D' + btoa(String.fromCharCode(...b)); const r = new Uint8Array(await new Response(new Blob([b]).stream().pipeThrough(new CompressionStream('deflate-raw'))).arrayBuffer()); let o = ''; for (let i = 0; i < r.length; i += 8192) o += String.fromCharCode(...r.subarray(i, i + 8192)); return 'Z' + btoa(o); }
+async function ac2(k) { const h = Uint8Array.from(atob(k.slice(1)), c => c.charCodeAt(0)); if (k[0] === 'D') return new TextDecoder().decode(h); return new Response(new Blob([h]).stream().pipeThrough(new DecompressionStream('deflate-raw'))).text(); }
+const yedekAl = async () => { const y = { ...S }; return 'BB2-' + await sikistir(JSON.stringify(y)); };
+async function yedekVer(k) { k = k.replace(/\s+/g, ''); if (!k.startsWith('BB2-')) throw 0; const x = JSON.parse(await ac2(k.slice(4))); if (!x || x.v !== 1 || typeof x.w !== 'object') throw 0; S = birlesik(x); kaydet(); }
