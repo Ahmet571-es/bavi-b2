@@ -27,16 +27,28 @@ def uz(a,b):
         o,d[0]=d[0],i
         for j,y in enumerate(b,1): o,d[j]=d[j],min(d[j]+1,d[j-1]+1,o+(x!=y))
     return d[-1]
+import cmudict; CD=cmudict.dict()
+ps=lambda w:{re.sub(r'\d','',' '.join(p)) for p in CD.get(w,[])}
+def tekuz(a,t):
+    """tek kelime: eş sesli ve başa eklenen a/the sayılmaz"""
+    a=re.sub(r"[^a-z' ]",'',a.lower()).strip(); t=t.lower(); A=[a]+[re.sub(r'^(a|an|the) ','',a)]
+    for x in A:
+        if x.replace(' ','')==t.replace(' ',''): return 0
+        if ' ' not in x and ' ' not in t and ps(x)&ps(t): return 0
+    return uz(nz(a),nz(t)) or 1
 R=open(f'cikti/rapor_{p}.jsonl','w'); t0=time.time(); sn=0
 for n,c in enumerate(L):
     en=None
-    for hiz in (c['h'],c['h']*.94,c['h']*1.05):
-        x,sr=k.create(c['f'],voice=c['v'],speed=hiz,is_phonemes=True); x=trim(np.asarray(x,dtype=np.float32),sr); x*=.89/(np.max(np.abs(x)) or 1)
+    DN=[(c['v'],c['h']),(c['v'],c['h']*.94),(c['v'],c['h']*1.05)]
+    if c['w']: DN=[(c['v'],c['h']),(c['v'],.8),(c['v'],.96),(c['v'],1.04),('af_bella',.88),('af_bella',.98),('am_michael',.88)]
+    for ses,hiz in DN:
+        x,sr=k.create(c['f'],voice=ses,speed=hiz,is_phonemes=True); x=trim(np.asarray(x,dtype=np.float32),sr); x*=.89/(np.max(np.abs(x)) or 1)
         h=nz(c['t']); a=asr(PK,x,sr); u=uz(nz(a),h); b=''
-        if u>0: b=asr(WH,x,sr) if len(x)/sr<28 else ''; u2=uz(nz(b),h) if b else 99; u=min(u,u2)
-        if en is None or u<en[0]: en=(u,x,a,b,hiz)
+        if c['w']: u=tekuz(a,c['t'])
+        if u>(0 if c['w'] else len(h)*.04): b=asr(WH,x,sr) if len(x)/sr<28 else ''; u2=(tekuz(b,c['t']) if c['w'] else uz(nz(b),h)) if b else 99; u=min(u,u2)
+        if en is None or u<en[0]: en=(u,x,a,b,hiz,ses)
         if u<=len(h)*.04: break
-    u,x,a,b,hiz=en; sn+=len(x)/sr
+    u,x,a,b,hiz,ses=en; sn+=len(x)/sr
     q=subprocess.run(['ffmpeg','-v','error','-y','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-ac','1','-c:a','libmp3lame','-b:a','32k','-write_xing','0','-id3v2_version','0',f"cikti/{c['id']}.mp3"],input=x.astype(np.float32).tobytes()); assert q.returncode==0
-    R.write(json.dumps({'id':c['id'],'t':c['t'],'u':u,'n':len(nz(c['t'])),'a':a,'b':b,'s':round(len(x)/sr,2),'h':round(hiz,3)},ensure_ascii=False)+'\n'); R.flush()
+    R.write(json.dumps({'id':c['id'],'t':c['t'],'u':u,'n':len(nz(c['t'])),'a':a,'b':b,'s':round(len(x)/sr,2),'h':round(hiz,3),'v':ses},ensure_ascii=False)+'\n'); R.flush()
     if n%50==0: print(n,len(L),round(time.time()-t0),'sn, ses',round(sn),flush=True)
