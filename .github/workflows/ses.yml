@@ -1,0 +1,42 @@
+name: Ses üretimi
+on:
+  push:
+    branches: [ses-uretim]
+permissions:
+  contents: write
+concurrency: { group: ses, cancel-in-progress: true }
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: |
+          sudo apt-get install -y -q ffmpeg >/dev/null 2>&1 || true
+          pip install -q kokoro-onnx sherpa-onnx num2words
+          B=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
+          S=https://github.com/k2-fsa/sherpa-onnx/releases/download/asr-models
+          curl -sSLO --retry 5 $B/kokoro-v1.0.onnx; curl -sSLO --retry 5 $B/voices-v1.0.bin
+          curl -sSL --retry 5 $S/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj
+          curl -sSL --retry 5 $S/sherpa-onnx-whisper-small.en.tar.bz2 | tar xj
+      - run: python uret.py ${{ matrix.p }} 20
+      - uses: actions/upload-artifact@v4
+        with: { name: 'ses-${{ matrix.p }}', path: cikti, retention-days: 1, compression-level: 0 }
+  topla:
+    needs: uret
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { path: ses, merge-multiple: true, pattern: 'ses-*' }
+      - run: |
+          ls ses | wc -l; cat ses/rapor_*.jsonl > rapor.jsonl; rm ses/rapor_*.jsonl; du -sh ses
+          mkdir -p dal && cd dal && git init -q -b ses-cikti && mv ../ses . && mv ../rapor.jsonl .
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add -A && git commit -q -m "Üretilen sesler" 
+          git push -q -f https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} ses-cikti
