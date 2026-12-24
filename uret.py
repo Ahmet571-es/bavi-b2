@@ -10,10 +10,12 @@ k=Kokoro.from_session(ort.InferenceSession('kokoro-v1.0.onnx',so,providers=['CPU
 D=glob.glob('sherpa-onnx-nemo-parakeet*')[0]+'/'; W=glob.glob('sherpa-onnx-whisper*')[0]+'/'
 PK=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=D+'encoder.int8.onnx',decoder=D+'decoder.int8.onnx',joiner=D+'joiner.int8.onnx',tokens=D+'tokens.txt',num_threads=os.cpu_count(),model_type='nemo_transducer')
 WH=sherpa_onnx.OfflineRecognizer.from_whisper(encoder=W+'small.en-encoder.int8.onnx',decoder=W+'small.en-decoder.int8.onnx',tokens=W+'small.en-tokens.txt',num_threads=os.cpu_count(),language='en',task='transcribe')
-def trim(x,sr,thr=.012):
-    a=np.abs(x); i=np.where(a>thr)[0]
+def trim(x,sr):
+    """baştaki zayıf f/h/s ve sondaki ç/c/ş kesilmesin diye iki eşikli kırpma"""
+    a=np.abs(x); i=np.where(a>.012)[0]
     if not len(i): return x
-    y=x[max(0,i[0]-int(.025*sr)):min(len(x),i[-1]+int(.09*sr))].copy(); f=int(.008*sr); y[:f]*=np.linspace(0,1,f); g=int(.04*sr); y[-g:]*=np.linspace(1,0,g); return y
+    j=np.where(a>.004)[0]; e=np.where(a>.006)[0]; b=max(j[0],i[0]-int(.14*sr)); s=min(e[-1],i[-1]+int(.12*sr))
+    y=x[max(0,b-int(.03*sr)):min(len(x),s+int(.09*sr))].copy(); f=int(.006*sr); y[:f]*=np.linspace(0,1,f); g=int(.04*sr); y[-g:]*=np.linspace(1,0,g); return y
 def asr(r,x,sr):
     z=np.zeros(int(.35*sr),np.float32); x=np.concatenate([z,x,z]).astype(np.float32); s=r.create_stream(); s.accept_waveform(sr,x); r.decode_stream(s); return s.result.text
 KIS=[("can't",'can not'),('cannot','can not'),("won't",'will not'),("n't",' not'),("'re",' are'),("'ve",' have'),("'ll",' will'),("'m",' am')]
@@ -31,18 +33,20 @@ import cmudict; CD=cmudict.dict()
 ps=lambda w:{re.sub(r'\d','',' '.join(p)) for p in CD.get(w,[])}
 def tekuz(a,t):
     """tek kelime: eş sesli ve başa eklenen a/the sayılmaz"""
-    a=re.sub(r"[^a-z' ]",'',a.lower()).strip(); t=t.lower(); A=[a]+[re.sub(r'^(a|an|the) ','',a)]
-    for x in A:
-        if x.replace(' ','')==t.replace(' ',''): return 0
-        if ' ' not in x and ' ' not in t and ps(x)&ps(t): return 0
+    t=t.lower()
+    if nz(a)==nz(t): return 0
+    a=re.sub(r"[^a-z' ]",'',a.lower()).strip()
+    for x,c in ((a,0),(re.sub(r'^(a|an|the) ','',a),.5)):
+        if x.replace(' ','')==t.replace(' ',''): return c
+        if ' ' not in x and ' ' not in t and ps(x)&ps(t): return c
     return uz(nz(a),nz(t)) or 1
 R=open(f'cikti/rapor_{p}.jsonl','w'); t0=time.time(); sn=0
 for n,c in enumerate(L):
     en=None
-    DN=[(c['v'],c['h']),(c['v'],c['h']*.94),(c['v'],c['h']*1.05)]
-    if c['w']: DN=[(c['v'],c['h']),(c['v'],.8),(c['v'],.96),(c['v'],1.04),('af_bella',.88),('af_bella',.98),('am_michael',.88)]
-    for ses,hiz in DN:
-        x,sr=k.create(c['f'],voice=ses,speed=hiz,is_phonemes=True); x=trim(np.asarray(x,dtype=np.float32),sr); x*=.89/(np.max(np.abs(x)) or 1)
+    F=c['f']; DN=[(c['v'],c['h'],F),(c['v'],c['h']*.94,F),(c['v'],c['h']*1.05,F)]
+    if c['w']: Z=F[:-1]; DN=[(c['v'],c['h'],F),(c['v'],.8,F),(c['v'],.88,f'“{Z}.”'),(c['v'],.88,f'—{Z}.'),(c['v'],.96,F),(c['v'],.88,Z+'!'),(c['v'],.8,f', {Z}.'),('af_bella',.88,F),('af_bella',.8,f'“{Z}.”'),('af_sarah',.88,F),('af_sarah',.8,Z+'!'),('am_michael',.88,F),('am_michael',.96,f'“{Z}.”')]
+    for ses,hiz,fo in DN:
+        x,sr=k.create(fo,voice=ses,speed=hiz,is_phonemes=True); x=trim(np.asarray(x,dtype=np.float32),sr); x*=.89/(np.max(np.abs(x)) or 1)
         h=nz(c['t']); a=asr(PK,x,sr); u=uz(nz(a),h); b=''
         if c['w']: u=tekuz(a,c['t'])
         if u>(0 if c['w'] else len(h)*.04): b=asr(WH,x,sr) if len(x)/sr<28 else ''; u2=(tekuz(b,c['t']) if c['w'] else uz(nz(b),h)) if b else 99; u=min(u,u2)
