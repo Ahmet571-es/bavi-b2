@@ -1,7 +1,7 @@
 """Eş yazımlı kelimelerin geçtiği cümleleri ve ses motorunun seçtiği okunuşu listeler."""
 import json,re,sys,glob; sys.path.insert(0,'/home/claude/b2/arac')
 import fonem as F
-L=[json.loads(l) for l in open('/home/claude/b2/uretim/liste.jsonl',encoding='utf8')]
+L=[json.loads(l) for l in open('/home/claude/b2/uretim/tum.jsonl',encoding='utf8')]
 KEL=set(F.KEL)|set('lives reads bows rows tears winds wound does learned used second sewer invalid'.split())-{'does','second','used','learned'}
 sade=lambda p:re.sub(r"[ˈˌ.,!?;:\"]",'',p)
 gr={}

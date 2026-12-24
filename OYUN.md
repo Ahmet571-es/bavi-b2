@@ -23,3 +23,10 @@ Betiklerde yollar `/home/claude/b2` olarak yazılıdır; `kaynak/` oraya kopyala
 
 ## Kaynaklar
 CEFR-J Wordlist Version 1.5 (Yukio Tono, Tokyo University of Foreign Studies; http://www.cefr-j.org), wordfreq (Robyn Speer), Microsoft Fluent Emoji (MIT), Baloo 2 ve Andika yazı tipleri (OFL), sesler Kokoro-82M (Apache 2.0).
+
+## Sesle ilgili öğrenilenler
+- Kokoro'ya espeak yazımı olduğu gibi verilirse "oy" sesi "ay" çıkar (boy → bye). `fonem.py` içindeki `misaki()` çevirisi şarttır.
+- "I" vurgusuz verilirse cümle başında duyulmaz; `incele()` onu `ˌI`, "a" sözcüğünü `ɐ` yazar ve bitişen küçük sözcükleri (in the, of the) ayırır.
+- Tek kelimeler noktayla biter, sondaki ʤ `dʒ` yazılır (yoksa cage → "K"). Kırpma iki eşiklidir.
+- Son durum (24 Aralık 2026): 12.122 klip; konuşma tanımayla 3.335 kelimenin 1'i, 8.787 cümlenin yaklaşık 50'si farklı yazıldı, onlar da özel adlar ve eş seslilerdir.
+

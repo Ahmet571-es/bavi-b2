@@ -2,7 +2,7 @@
 import json,re,hashlib,sys,os
 B='/home/claude/b2/'; sys.path.insert(0,B+'arac')
 from mufredat import hepsi
-from fonem import fonem
+from fonem import kfonem as fonem
 H=hepsi(); os.makedirs(B+'ses',exist_ok=True)
 HZ={'A1':.86,'A2':.91,'B1':.96,'B2':1.0}
 KL={}; SY={}
@@ -25,4 +25,6 @@ if os.path.isdir(B+'ses/mp3'): var={f[:-4] for f in os.listdir(B+'ses/mp3')}
 Y=[v for i,v in KL.items() if i not in var]; Y.sort(key=lambda c:len(c['f']))
 with open(B+'uretim/liste.jsonl','w',encoding='utf8') as f:
     for v in Y: f.write(json.dumps(v,ensure_ascii=False)+'\n')
+with open(B+'uretim/tum.jsonl','w',encoding='utf8') as f:
+    for v in KL.values(): f.write(json.dumps(v,ensure_ascii=False)+'\n')
 print('klip',len(KL),'yeni',len(Y),'harf',sum(len(v['t']) for v in Y))

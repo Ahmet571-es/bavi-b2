@@ -63,7 +63,7 @@ async function sonuc(i, d, y, r, od) {
 }
 async function sehirBitti(c) {
   const i = c.no, H = c.h; fxs.bayram(); konfeti(); const b = bol(i), son = i === SONU[b];
-  kap(`<h2>${kac(SEHIR[i].ad)} çözüldü</h2><img src="h/${SEHIR[i].r}.webp" alt="" style="width:132px"><p><b>${kac(H.a)}</b> bavuluna girdi.</p><div class="bilgi"><p>${kac(H.b)}</p></div><div class="ozet"><div><b>+40</b>yeni kelime</div><div><b>+2</b>çözülen düğüm</div></div>${dgmI(son ? 'Kapıya git' : 'Yola devam')}`, 'sonuc'); await ileri(); sahne.dataset.yol = ''; harita();
+  kap(`<h2>${i === NS - 1 ? 'Eve döndün' : kac(SEHIR[i].ad) + ' çözüldü'}</h2><img src="h/${SEHIR[i].r}.webp" alt="" style="width:132px"><p><b>${kac(H.a)}</b> bavuluna girdi.</p><div class="bilgi"><p>${kac(H.b)}</p></div><div class="ozet"><div><b>+40</b>yeni kelime</div><div><b>+2</b>çözülen düğüm</div></div>${dgmI(son ? 'Kapıya git' : 'Yola devam')}`, 'sonuc'); await ileri(); sahne.dataset.yol = ''; harita();
 }
 
 /* --- kelime durağı --- */

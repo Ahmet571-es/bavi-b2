@@ -26,6 +26,22 @@ A={'record.i':'ɹˈɛkɚd','record.f':'ɹᵻkˈɔːɹd','present.i':'pɹˈɛzən
 'uses.i':'jˈuːsᵻz','uses.f':'jˈuːzᵻz','closer.s':'klˈoʊsɚ','closest.s':'klˈoʊsəst','closed.f':'klˈoʊzd','closes.f':'klˈoʊzᵻz','records.i':'ɹˈɛkɚdz','records.f':'ɹᵻkˈɔːɹdz','presents.i':'pɹˈɛzənts','projects.i':'pɹˈɑːdʒɛkts','estimates.i':'ˈɛstɪməts','graduates.i':'ɡɹˈædʒuːəts','graduates.f':'ɡɹˈædʒuːˌeɪts','excuses.i':'ɛkskjˈuːsᵻz','objects.i':'ˈɑːbdʒɛkts','houses.i':'hˈaʊzᵻz','increases.f':'ɪŋkɹˈiːsᵻz','increased.f':'ɪŋkɹˈiːst','contracts.i':'kˈɑːntɹækts','living.f':'lˈɪvɪŋ','leads.f':'lˈiːdz'}
 KEL=sorted({k.split('.')[0] for k in A})
 DUZ=json.load(open(B+'arac/duzelt.json')) if os.path.exists(B+'arac/duzelt.json') else {}
+def misaki(f,dil):
+    """espeak yazımını Kokoro'nun eğitildiği fonem yazımına çevirir (yoksa boy → "bay", lawyer → "liar" gibi duyuluyor)"""
+    for a,b in (('ɚɹ','ɚ'),('aɪ','I'),('aʊ','W'),('dʒ','ʤ'),('eɪ','A'),('tʃ','ʧ'),('ɔɪ','Y'),('əl','ᵊl'),('ɐ','ə')): f=f.replace(a,b)
+    if dil=='en-us':
+        for a,b in (('oʊ','O'),('ɚ','əɹ'),('ɜːɹ','ɜɹ'),('ɜː','ɜɹ'),('ɪə','iə'),('ː',''),('ɾ','T'),('o','ɔ'),('ɹɹ','ɹ')): f=f.replace(a,b)
+    else:
+        for a,b in (('eə','ɛː'),('iə','ɪə'),('əʊ','Q'),('ɚ','ə')): f=f.replace(a,b)
+    return f
+_K=r'(?<![^\s"“(—])'
+def incele(f,tek):
+    """espeak'in birleştirdiği küçük sözcükleri ayırır; I ve a, Kokoro'nun eğitildiği vurguyla yazılır (yoksa cümle başındaki "I" duyulmuyor)"""
+    f=f.replace('ʔn̩','tᵊn').replace('ʔn','tᵊn')
+    if tek: return re.sub('ʤ$','dʒ',f)+('' if f[-1:] in '.!?' else '.')
+    f=re.sub(_K+r'(ɪn|ʌv|ɔn|fɹʌm|wɪð|ðæt|wʌz)(ðə|ðɪ|ði|ə)(?=\s)',r'\1 \2',f); f=re.sub(_K+r'I(ˈæm|ˈam|əm)(?=[\s,.!?;:]|$)',lambda m:'ˌI '+(m[1] if 'ˈ' in m[1] else 'ɐm'),f)
+    f=re.sub(_K+r"I(?=(m|d|v|l|ᵊl)?(?:[\s,.!?;:—…]|$))",'ˌI',f); return re.sub(_K+r'ə(n?)(?=\s)',r'ɐ\1',f)
+def kfonem(t,tip='',tek=0,dil='en-us'): return incele(misaki(fonem(t,tip,tek,dil),dil),tek)
 def fonem(t,tip='',tek=0,dil='en-us'):
     f=ham(t,dil)
     if tek and t.lower() in KALIP: a,b=KALIP[t.lower()]; return f.replace(a,b)

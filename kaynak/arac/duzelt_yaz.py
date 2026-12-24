@@ -3,7 +3,7 @@ import json,re,sys; sys.path.insert(0,'/home/claude/b2/arac')
 import fonem as F
 ELLE=json.load(open('/home/claude/b2/arac/elle.json')) if __import__('os').path.exists('/home/claude/b2/arac/elle.json') else {}
 L={}
-for l in open('/home/claude/b2/uretim/liste.jsonl',encoding='utf8'):
+for l in open('/home/claude/b2/uretim/tum.jsonl',encoding='utf8'):
     c=json.loads(l)
     if not c['w']: L[c['t']]=c
 NB=r"(?:a|an|the|this|that|my|your|his|her|its|our|their|no|any|some|every|each|new|old|big|first|last|good|bad|great|of|in|for|with|full|special|more|many|two|three|whole|own|same|public|local|heavy|careful|clear|sharp|sudden|steady|slight|small|large|huge|strange|birthday|current|world|school|science|group|environmental|conservation|online|game|singing|video|social|quiet|peaceful|year|home|email)"
