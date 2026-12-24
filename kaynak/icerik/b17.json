@@ -1,0 +1,23 @@
+{"n":17,
+ "dinleme":{"tur":"Radyoda yol durumu","ad":"Oranges on the Bridge","adtr":"Köprüdeki Portakallar","kim":[["Jonas","e"]],
+  "s":[
+   [0,"Good morning, Berlin! It's eight o'clock, and this is Jonas with the traffic news.","Günaydın Berlin! Saat sekiz, ben Jonas; yol durumuyla karşınızdayım."],
+   [0,"There is a big problem on the north bridge. The back door of a truck opened, and now there are ten thousand oranges on the road.","Kuzey köprüsünde büyük bir sorun var. Bir kamyonun arka kapısı açıldı ve şu anda yolda on bin portakal var."],
+   [0,"Nobody is hurt, but drivers mustn't use the bridge this morning. You have to go along the river and past the old hospital.","Yaralanan yok ama sürücüler bu sabah köprüyü kullanamaz. Nehir boyunca gidip eski hastanenin önünden geçmeniz gerekiyor."],
+   [0,"Are you walking? Then be careful. The road is full of juice, and you can fall.","Yürüyor musunuz? O zaman dikkatli olun. Yol portakal suyuyla dolu, düşebilirsiniz."],
+   [0,"Now the good news! The driver can't sell the oranges, so you don't have to pay for them. Bring a bag to the south side and take some home.","Şimdi iyi haber! Şoför portakalları satamıyor, o yüzden para ödemeniz gerekmiyor. Köprünün güney tarafına bir çantayla gelin, eve biraz portakal götürün."],
+   [0,"Drive slowly, everybody, and enjoy your breakfast!","Herkes yavaş sürsün; hepinize afiyet olsun!"]],
+  "soru":[
+   ["What happened on the bridge?",["A truck lost its oranges.","A truck hit another car.","A driver fell into the river."],"Kamyonun arka kapısı açılmış ve portakallar yola dökülmüş. Kimseye bir şey olmamış."],
+   ["What do drivers have to do this morning?",["Take a different road","Wait next to the truck","Help the truck driver"],"“You have to go along the river…” Köprü kapalı; başka yoldan gitmek zorundalar."],
+   ["Why is it difficult to walk there?",["People can fall because of the juice.","The cars are going very fast there.","There are a lot of people on the road."],"“The road is full of juice, and you can fall.” Köprü kapalı, araba zaten yok."],
+   ["What is the good news?",["People can have free fruit.","The bridge is open again.","Oranges are cheaper this week."],"“You don't have to pay for them.” Ucuz değil, tamamen bedava!"]],
+  "not":[["The problem is on the ____ bridge.","north"],["Drivers have to go past the old ____.","hospital"],["You can bring a ____ to the south side and take oranges home.","bag"]]},
+ "rol":{"ad":"Kamyondaki arkadaş","yer":"Berlin'de yaşıyorsun ve köprünün yanında yürüyorsun. Büyük bir kamyon yanında duruyor. Şoför Otto yolu bilmiyor; yolu ona sen anlatacaksın.","kim":["Otto","e"],
+  "s":[
+   ["Excuse me! I'm looking for the zoo. Which way is it?","Affedersiniz! Hayvanat bahçesini arıyorum. Ne tarafta?","Köprüden karşıya geçip sola dönmesini söyle.","Go across the bridge and turn left.","Köprüden karşıya geçin ve sola dönün.",["bridge","left"]],
+   ["Thank you. Can I drive through the park?","Teşekkürler. Parkın içinden geçebilir miyim?","Hayır de; parkın içinden araba sürmenin yasak olduğunu söyle.","No, you mustn't drive through the park.","Hayır, parkın içinden araba süremezsiniz.",["no","park"]],
+   ["All right. Do I have to pay at the zoo gate?","Peki. Hayvanat bahçesinin kapısında para ödemem gerekiyor mu?","Ödemesi gerekmediğini ama beklemesi gerektiğini söyle.","You don't have to pay, but you have to wait.","Ödemeniz gerekmiyor ama beklemeniz gerekiyor.",["pay","wait"]],
+   ["Wait? But my friend in the back is very hungry!","Beklemek mi? Ama arkadaki arkadaşım çok aç!","İleride bir restoran olduğunu söyle ve arkadaşının ne yemek istediğini sor.","There's a restaurant ahead. What does he want to eat?","İleride bir restoran var. Ne yemek istiyor?",["restaurant","eat"]],
+   ["Two hundred bananas. He is an elephant!","İki yüz tane muz. Kendisi bir fil!","Şaşır: Bu durumda pazara gitmesi gerektiğini söyle.","Oh! Then you have to go to the market!","Ah! O zaman pazara gitmeniz gerekiyor!",["go","market"]]]},
+ "kalip":[["In our building we have to …","Bizim apartmanda … zorundayız."],["We mustn't … after ten at night.","Gece ondan sonra … yasak."],["We don't have to …, because …","… gerekmiyor, çünkü …"],["The most important rule is …","En önemli kural …"],["Everybody has to follow this rule.","Herkes bu kurala uymak zorunda."]]}

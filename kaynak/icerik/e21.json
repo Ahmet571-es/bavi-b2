@@ -1,0 +1,17 @@
+{"n":21,
+ "gloss":{
+  "o":{"have": "have heard: duymuş olmak (yardımcı)", "has": "has helped: yardım etmiş olmak (yardımcı)", "hundreds": "hundreds of: yüzlerce", "of": "hundreds of: yüzlerce", "when": "-diği zaman, -ince", "last": "last night: dün gece; son", "ran": "run off: koşarak kaçmak", "off": "run off: koşarak kaçmak", "answered": "cevap vermek", "warm": "sıcacık, ılık"},
+  "s":{"has": "has arrived: gelmiş olmak (yardımcı)", "have": "have seen: görmüş olmak; have: sahip olmak", "arrived": "gelmek, varmak", "left": "sol", "of": "of course: tabii ki", "course": "of course: tabii ki", "just": "sadece; az önce", "go": "Go, go!: Hadi, hadi!"},
+  "n":{"good": "good evening: iyi akşamlar", "evening": "good evening: iyi akşamlar", "have": "have: sahip olmak; have played: çalmış olmak", "has": "has stopped: durmuş olmak (yardımcı)", "piano": "piano player: piyanist; piyano", "player": "piano player: piyanist", "going": "be going to: -ecek, -acak", "so": "peki, öyleyse", "front": "in front of: -in önünde", "of": "in front of: -in önünde", "how": "how old: kaç yaşında", "old": "how old: kaç yaşında", "well": "eh, peki", "fine": "that's fine: sorun değil", "times": "kez, kere (six times: altı kez)", "turn": "turn off: kapatmak", "off": "turn off: kapatmak", "show": "gösteri"},
+  "r":{"have": "have played: çalmış olmak (yardımcı)", "has": "has heard: duymuş olmak (yardımcı)", "well": "eh, doğrusu", "yet": "(soruda) şimdiye kadar; henüz", "one": "which one: hangisi", "which": "which one: hangisi"}},
+ "rolalt":[
+  ["I can sing and play the guitar."],
+  [],
+  ["Yes, I have listened to all your songs already."],
+  ["The song about the rain is my favorite."],
+  ["I have just heard it through the door. Sorry!"]],
+ "rolyan":{
+  "3":["Yes, I have seen it. It's next to the door.", "No, she hasn't. She has only one word: moo."],
+  "5":["Yes, I am. The stage is big, but I'm very small.", "Never. I have been on every big stage in Vienna."],
+  "7":["To the right? The director has just told me: to the left!", "To the left? But the audience hasn't arrived yet!"]},
+ "donalt":{}}

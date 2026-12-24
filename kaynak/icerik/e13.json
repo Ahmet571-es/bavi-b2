@@ -1,0 +1,22 @@
+{"n":13,
+"gloss":{
+ "o":{"moved": "yerinden oynatmak, çekmek", "there": "there was: vardı", "said": "(kartta) yazmak, demek"},
+ "s":{"lost": "kaybetmek", "oh": "oh no: eyvah; oh: aa", "no": "oh no: eyvah", "tried": "try on: (giysi) denemek", "on": "try on: (giysi) denemek", "one": "bir tane", "again": "again and again: tekrar tekrar", "think": "I think: galiba, sanırım"},
+ "n":{"looked": "look for: aramak; look in: içeri bakmak", "for": "look for: aramak", "again": "again and again: tekrar tekrar", "there": "there was: vardı"},
+ "r":{"that's": "that is: bu, o", "then": "o zaman, öyleyse", "oh": "oh no: eyvah, olamaz", "no": "oh no: eyvah, olamaz"}},
+"rolalt":[
+ ["At the market, I met a man."],
+ ["I forgot the bread, I'm sorry."],
+ [],
+ ["It gave us an egg! Look!"]],
+"rolyan":{
+ "3":["I go to the market every Friday. I always buy two or three hats.", "My glasses are small and black. They are very old."],
+ "5":["My bag is big and brown. I bought it last week.", "Yes, they are in my bag now. I can see them."],
+ "7":["Your hat? It's under the table, I think.", "It's a nice hat, and it was very cheap."]},
+"donalt":{
+ "0.0":["Last Saturday, I worked."],
+ "0.2":["An hour ago, the bus stopped."],
+ "0.4":["Last Friday, we stopped at the market."],
+ "0.5":["Two days ago, I called him."],
+ "1.0":["Yesterday, I went to the market."],
+ "1.4":["Last Monday, we took a taxi."]}}

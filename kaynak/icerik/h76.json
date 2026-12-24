@@ -1,0 +1,33 @@
+{
+ "n": 76,
+ "ayir": [
+  [
+   "happens bir olayı anlatır: “ne olursa olsun”",
+   "evde oturan bir kişi: “kim oturuyorsa”",
+   "hemen ardında small var, sıfat: “ne kadar küçük”",
+   "costs bir tutarı anlatır: “kaça mal olursa olsun”",
+   "söyleyen bir kişi: “kim söylediyse”",
+   "hemen ardında hard var, zarf: “ne kadar uğraşsak”",
+   "the answer bir şey: “cevap ne olursa olsun”",
+   "şarkıyı söyleyen bir kişi: “kim söylüyorsa”",
+   "hemen ardında old var, sıfat: “kaç yaşında olsa da”",
+   "your job bir şey: “işin ne olursa olsun”",
+   "geç kalan bir kişi: “kim gecikirse”",
+   "hemen ardında slowly var, zarf: “ne kadar yavaş”"
+  ],
+  [
+   "fiilin yanında Ella var, tek kişi: is",
+   "both iki kişiyi toplar, Tom ve Ella: are",
+   "fiilin yanında they var, çoğul: are",
+   "fiilin yanında he var, tek kişi: is",
+   "fiilin yanında Dad var, tek kişi: is",
+   "both iki şeyi toplar, ekmek ve süt: are",
+   "or'dan sonra they var, çoğul: are",
+   "or'dan sonra she var, tek kişi: is",
+   "fiilin yanında eggs var, çoğul: are",
+   "fiilin yanında bread var, sayılmaz: is",
+   "both iki kişiyi toplar, anne ve baba: are",
+   "twins uzakta, fiilin yanında Dad var: is"
+  ]
+ ]
+}

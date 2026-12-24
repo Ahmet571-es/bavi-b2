@@ -1,0 +1,19 @@
+{"n":15,
+"gloss":{
+ "o":{"about": "happy about: -den dolayı mutlu", "going": "be going to: -ecek (plan)", "meet": "karşılamak", "come": "come out of: -den çıkmak", "out": "come out of: -den çıkmak", "take": "take a train: trenle gitmek", "pack": "valize koymak, yanına almak", "warm": "sıcak tutan", "one": "one more: bir … daha; bir tane", "more": "one more: bir … daha", "see": "see you soon: yakında görüşürüz", "soon": "see you soon: yakında görüşürüz"},
+ "s":{"in": "in an hour: bir saat sonra; -de", "too": "fazla, aşırı", "pack": "valize koymak", "how": "how many: kaç tane", "many": "how many: kaç tane", "oh": "oh no: eyvah, olamaz", "no": "oh no: eyvah, olamaz", "going": "be going to: -ecek (plan)", "anyway": "zaten, nasıl olsa", "buy": "(yemek) ısmarlamak", "what": "ne; hangi", "stop": "durdurmak"},
+ "n":{"going": "be going to: -ecek (plan)", "by": "yanında", "minute": "not for one minute: bir dakika bile değil", "fly": "(uçak) uçurmak, kullanmak", "then": "o zaman, öyleyse", "all": "all right: tamam, peki", "right": "all right: tamam, peki"},
+ "r":{"would": "would like: istemek", "like": "would like: istemek", "one": "the next one: bir sonraki (tekne)", "all": "all right: tamam, peki", "right": "all right: tamam, peki", "going": "be going to: -ecek (plan)", "come": "come back: geri dönmek", "back": "come back: geri dönmek"}},
+"rolalt":[
+ ["One ticket, please. I'm going to visit the island."],
+ ["I'll wait for the next boat. That's fine."],
+ ["Tomorrow afternoon, I'm going to come back."],
+ ["I'm going to stay there with a friend."],
+ ["Oh! I'll call him. Perhaps it's the wrong island.", "Oh! It's perhaps the wrong island. I'll call him."]],
+"rolyan":{
+ "3":["I packed last night. I was very tired.", "It's a big black bag. It was very expensive."],
+ "5":["They are blue and white. My mother washed them.", "They were very cheap. Only ten dollars."],
+ "7":["Great! I bought three shirts there yesterday.", "Great! You can go there, and I'll wait at home."]},
+"donalt":{
+ "0.5":["Next week, we are going to travel by bus."],
+ "1.5":["I will soon be ready.", "Soon I will be ready."]}}

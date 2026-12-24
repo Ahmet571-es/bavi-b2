@@ -1,0 +1,19 @@
+{"n":2,
+ "gloss":{
+  "o":{"old":"yaşlı","over":"over there: şurada, orada","there":"over there: şurada, orada"},
+  "s":{"morning":"good morning: günaydın","nice":"Nice to meet you: memnun oldum","to":"Nice to meet you: memnun oldum","meet":"Nice to meet you: memnun oldum","who":"kim","that's":"that is: o, şu","so":"peki, öyleyse"},
+  "n":{"morning":"good morning: günaydın; sabah","worker":"çalışan","and":"ve; cümle başında: peki, ya"},
+  "r":{"nice":"ne güzel!","who":"kim","and":"peki, ya","old":"yaşlı","oh":"oh no: eyvah, olamaz","no":"oh no: eyvah, olamaz"}
+ },
+ "rolalt":[
+  [],
+  [],
+  [],
+  ["In the morning, that's me!"]
+ ],
+ "rolyan":{
+  "1":["Yes, I am. I'm the new driver.","No, she isn't a doctor. She's the new driver."],
+  "3":["Nice to meet you! Are you the secretary?","Nice to meet you! Who is that woman?"],
+  "7":["So who is the secretary here?","So what is his job here?"]
+ },
+ "donalt":{}}

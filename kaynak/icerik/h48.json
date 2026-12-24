@@ -1,0 +1,33 @@
+{
+ "n": 48,
+ "ayir": [
+  [
+   "köpeği olmak bir durum, her gün yeniden yapılmaz",
+   "masal anlatmak bir iş, her akşam yeniden yapılır",
+   "utangaç olmak bir hâl, yapılan iş değil",
+   "okula yürümek her sabah yeniden yapılır",
+   "herkesi tanımak bir durum, hep öyle durur",
+   "satranç oynamak tekrar tekrar yapılan bir iş",
+   "çiftlik sahibi olmak bir durum, own iş anlatmaz",
+   "ağaca tırmanmak bir hareket, hep yeniden yapılır",
+   "sütü sevmek bir duygu, yapılan iş değil",
+   "akraba ziyareti her bayram yinelenen bir iş",
+   "bir şehirde yaşamak durumdur, live hep öyle durur",
+   "kurabiye yapmak her seferinde yeniden yapılan iş"
+  ],
+  [
+   "live yalın fiil, geniş zaman: don't",
+   "you're içinde are var, ardında isim: aren't",
+   "grew, grow'un geçmişi: didn't",
+   "know yalın fiil, geniş zaman: don't",
+   "you're joking, yani are + -ing: aren't",
+   "saw, see'nin geçmişi: didn't",
+   "love yalın fiil, geniş zaman: don't",
+   "you're coming, yani are + -ing: aren't",
+   "lost, lose'un geçmişi: didn't",
+   "work yalın fiil, sonunda -ed yok: don't",
+   "you're içinde are var, ardında late: aren't",
+   "told, tell'in geçmişi: didn't"
+  ]
+ ]
+}

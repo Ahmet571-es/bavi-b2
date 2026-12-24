@@ -1,0 +1,33 @@
+{
+ "n": 78,
+ "ayir": [
+  [
+   "too long “fazla uzun”: overcook",
+   "faster than “-den hızlı”: outrun",
+   "wrongly “yanlış”: mishear",
+   "too much “gereğinden çok”: overcharge",
+   "longer than “-den uzun”: outlive",
+   "incorrectly “yanlış”: misread",
+   "too strongly “fazla sert”: overreact",
+   "smarter than “-den zeki”: outsmart",
+   "wrongly “yanlış”: misjudge",
+   "too long “fazla uzun”: oversleep",
+   "incorrectly “yanlış”: mispronounce",
+   "better than “-den iyi”: outplay"
+  ],
+  [
+   "it ortada, olması gereken yerde",
+   "it sona kalmış: plug it in",
+   "her ortada, olması gereken yerde",
+   "it sona kalmış: shut it down",
+   "the tablet isim, sona da gelebilir",
+   "them sona kalmış: back them up",
+   "set off araya bir şey almaz, yer for ile gelir",
+   "us sona kalmış: drop us off",
+   "the laptop isim, ortaya da gelebilir",
+   "it sona kalmış: free it up",
+   "into, hack'in hemen yanında, ayrılmamış",
+   "into sona atılmış: hack into the database"
+  ]
+ ]
+}

@@ -1,0 +1,27 @@
+{"n":35,
+"gloss":{
+"o":{"all": "dear all: arkadaşlar; bütün; all right: iyi", "right": "all right: iyi, yolunda", "could": "could you: … -er misiniz (rica)", "make": "make … complicated: karmaşıklaştırmak", "back": "geri", "about": "… hakkında, … için", "ringing": "(telefon) çalmak", "turn": "turn off: kapatmak", "off": "turn off: kapatmak", "says": "(ekranda) yazmak", "looking": "look for: aramak", "answer": "(telefonu) açmak, cevap vermek", "find": "find out: öğrenmek", "out": "find out: öğrenmek", "left": "(bir yerde) unutmak, bırakmak", "got": "get hungry: acıkmak", "hungry": "get hungry: acıkmak", "there": "orada; there will be: … olacak"},
+"s":{"excuse": "excuse me: affedersiniz", "could": "could you: … -er misiniz (rica)", "sure": "tabii, elbette", "hall": "koridor", "here": "burada; here you are: buyurun", "about": "hakkında", "too": "too many: çok fazla", "many": "too many: çok fazla", "how": "how long: ne kadar (süre)", "long": "uzun; how long: ne kadar (süre)", "take": "(süre) sürmek", "there's": "there is: var", "see": "I see: anlıyorum", "write": "write down: yazmak, not etmek", "down": "write down: yazmak, not etmek", "writing": "yazmak", "no": "no more: artık … yok", "more": "no more: artık … yok", "put": "put up: asmak", "up": "put up: asmak", "sir": "efendim"},
+"n":{"day": "gün; day off: izin günü", "off": "day off: izin günü", "could": "could you: … -er misin (rica)", "out-of-date": "tarihi geçmiş", "back": "call back: geri aramak; arka (yüz)", "here": "burada; Martin here: ben Martin", "put": "put away: yerine kaldırmak", "away": "put away: kaldırmak; he's away: burada yok", "means": "kastetmek", "there": "there are: var", "there's": "there is: var", "writing": "yazmak", "sales": "satış", "much": "this much: bu kadar çok", "letters": "harf", "picked": "pick up: (eline) almak", "up": "pick up: (eline) almak", "well": "neyse, eh"},
+"r":{"could": "could you: … -er misiniz (rica)", "see": "I see: anlıyorum; let me see: bir bakayım", "well": "şey, peki", "free": "boş, müsait", "let": "let me see: bir bakayım", "floor": "kat", "all": "all right: uygun, tamam", "right": "all right: uygun, tamam", "just": "sadece"},
+"ru":{"right": "right next to: hemen yanında", "next": "right next to: hemen yanında", "begin": "to begin with: öncelikle", "there's": "there is: var", "give": "give back: geri vermek", "back": "give back: geri vermek", "put": "put away: yerine kaldırmak", "away": "put away: yerine kaldırmak", "by": "by Monday noon: pazartesi öğlene kadar", "looks": "(aynı) görünmek", "like": "sevmek; would like to: istemek", "opens": "açılmak"},
+"u":{"looked": "bakmak", "there": "orada; there was: vardı", "floor": "kat", "stood": "(bir yerde) durmak; stand up: kalkmak", "next": "next to: yanında", "copy": "copy machine: fotokopi makinesi", "machine": "copy machine: fotokopi makinesi", "leaves": "yaprak", "look": "look after: … -e bakmak, ilgilenmek", "after": "look after: … -e bakmak, ilgilenmek", "could": "-ebilmek; could you: … -er misiniz", "answer": "cevap vermek", "answered": "cevap vermek", "then": "sonra; from then on: o günden sonra", "more": "one more: bir tane daha", "move": "move away: uzaklaştırmak", "away": "move away: uzaklaştırmak; throw away: atmak", "letters": "harf", "sales": "satış", "about": "hakkında", "fact": "in fact: aslında", "good": "good for: … için yararlı", "close": "yakın, samimi", "sorted": "sort out: çözmek, halletmek", "out": "sort out: çözmek, halletmek", "front": "in front of: önünde", "called": "… adlı", "carefully": "dikkatle", "politely": "kibarca", "time": "for the first time: ilk kez", "earth": "toprak", "some": "bazı, bazıları", "end": "in the end: sonunda", "up": "stand up: ayağa kalkmak; go up: kalkmak", "throw": "throw away: çöpe atmak", "went": "go up: (el) kalkmak"}},
+"rolalt":[
+["Hello, I'd like to make an appointment with Ms. Lopez. This is Selin."],
+["It's quite urgent, and it's about the new training program."],
+["Do you know if she's free in the morning? Noon isn't convenient for me."],
+[],
+[],
+["Thank you, Frank. Today, I'll send the email. See you on Thursday!", "I'll send the email today. Thank you, Frank. See you on Thursday!", "Thank you. I'll send the email today, Frank. See you on Thursday!", "Thank you. I'll send the email today. See you on Thursday, Frank!", "I'll send the email today. See you on Thursday! Thank you, Frank."]],
+"rolyan":{
+"3":["It's about an hour long, and it starts at ten.", "Yes, I do. It was a long meeting, and nobody liked it."],
+"5":["At two o'clock. But there's a brief session before it.", "Two hours ago. It was a very brief session."],
+"7":["The arrangements are for Friday. Everyone will get an email about them tomorrow.", "Yes, they are. The new manager likes them, but everyone is a little tired of them."]},
+"donalt":{
+"0.0":["Could you please tell me where the elevator is?", "Could you tell me where the elevator is, please?"],
+"0.1":["Do you know when the meeting starts?"],
+"0.4":["Could you please tell me how much the new equipment costs?", "Could you tell me how much the new equipment costs, please?"],
+"0.5":["Do you know if Lara has sent the file?"],
+"1.0":["Turn them off, please."],
+"1.1":["This morning, I filled it in."],
+"1.3":["Put them away, please."]}}

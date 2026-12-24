@@ -1,0 +1,18 @@
+{"n":18,
+"gloss":{
+ "o":{"twice": "twice a week: haftada iki kez", "by": "yanında", "calls": "çağırmak", "too": "too much: çok fazla", "much": "too much: çok fazla", "gets": "get angry: kızmak", "there": "there is: var"},
+ "s":{"how": "how big: ne kadar büyük", "enough": "big enough: yeterince büyük", "have": "I'll have: … alayım (sipariş)", "one": "bir tane; bir", "of": "of course: tabii ki; cup of: fincan", "course": "of course: tabii ki", "would": "would like: istemek", "like": "would like: istemek", "too": "too much: çok fazla", "much": "too much: çok fazla", "here": "here you are: buyurun; burada", "bigger": "daha büyük", "all": "all right: yolunda, iyi", "right": "all right: yolunda, iyi"},
+ "n":{"cook": "aşçı, yemek yapan kişi", "then": "o zaman, öyleyse; sonra", "broken": "dağılmış, parçalanmış", "pancake": "pankek, tava keki", "mix": "karıştırmak; karışım", "too": "too much: çok fazla", "much": "too much: çok fazla", "lot": "a lot of: çok, bol", "turn": "(ters) çevirmek", "break": "dağılmak; parçalamak", "that's": "that is: bu, o", "even": "even more: daha da çok", "more": "even more: daha da çok", "warm": "sıcak", "just": "sadece"},
+ "r":{"how": "how much: ne kadar; how many: kaç", "much": "how much: ne kadar", "many": "how many: kaç; too many: çok fazla", "too": "too many: çok fazla", "all": "all right: tamam, peki", "right": "all right: tamam, peki", "oh": "ah; oh no: eyvah", "no": "oh no: eyvah, olamaz", "bigger": "daha büyük", "there": "are there: var mı"}},
+"rolalt":[
+ ["A little sugar is enough. Not too much."],
+ ["Only a few friends are coming. Not many."],
+ ["Yes! Four eggs are enough. That's too many!"],
+ ["We can call a few more friends. Don't worry."],
+ []],
+"rolyan":{
+ "3":["That's too small for me. I'm not very hungry.", "Thank you. I made it this morning, with a little butter."],
+ "5":["Yes, I like tea. I drank two cups yesterday.", "No, thank you. I'd like some tea, please."],
+ "9":["Yes, everything is fine. But where are you?", "No, the pretzel is too small. I'd like a bigger one."]},
+"donalt":{
+ "1.3":["For our team, he isn't fast enough."]}}

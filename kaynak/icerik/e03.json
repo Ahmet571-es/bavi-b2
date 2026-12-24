@@ -1,0 +1,22 @@
+{"n":3,
+ "gloss":{
+  "o":{"old":"yaşlı"},
+  "s":{"do":"soru yardımcısı; Yes, I do: evet, var","how":"how old: kaç yaşında","old":"how old: kaç yaşında","babies":"yavru, bebek","dear":"canım (seslenirken)","love":"çok sevmek, bayılmak"},
+  "n":{"morning":"good morning: günaydın","how":"how old: kaç yaşında","old":"how old: kaç yaşında; yaşlı","ninety-nine":"doksan dokuz","dear":"canım (seslenirken)","one":"one hundred: yüz","do":"soru yardımcısı; Yes, I do: evet, var","don't":"No, I don't: hayır, yok","also":"de, da"},
+  "r":{"morning":"good morning: günaydın","how":"how old: kaç yaşında","old":"how old: kaç yaşında","nice":"ne güzel!","here":"here is: işte, buyurun","one":"bir (yaşında)"}
+ },
+ "rolalt":[
+  ["I have a daughter and a son."],
+  ["She's six, and he's ten."],
+  [],
+  ["It's a lion! That isn't a cat!"]
+ ],
+ "rolyan":{
+  "1":["No, I don't! I have eight kids.","Yes, she does! She has eight kids."],
+  "3":["They are my sons and my daughters.","My son's name is Leo. He's a nice boy."],
+  "5":["No, I don't. My daughter Luna is nine.","Yes! Your daughter Luna is two. She has four babies."]
+ },
+ "donalt":{
+  "0.2":["Is Luca his name?"],
+  "0.5":["Leo is my son's name."]
+ }}

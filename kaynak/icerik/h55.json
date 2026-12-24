@@ -1,0 +1,33 @@
+{
+ "n": 55,
+ "ayir": [
+  [
+   "knew tek başına: şimdi bilmiyorum",
+   "had + known: o zaman bilmiyordum",
+   "would have + resigned: o zaman istifa ederdi",
+   "had burada tek fiil, ardında known gibi fiil yok: vaktim olsa",
+   "would + win, arada have yok: şimdi kazanırdık",
+   "had + asked: o zaman sormadılar",
+   "were tek başına: şimdi zengin değiliz",
+   "hadn't + rained: o gün yağdı, geçti",
+   "would + resign, arada have yok: şimdi istifa ederdi",
+   "would have + won: o zaman kazanırdık",
+   "lived tek başına: şimdi burada oturmuyorsun",
+   "had + come: o zaman gelmedi"
+  ],
+  [
+   "should have called: aramalıydım ama aramadım",
+   "shouldn't have laughed: gülmemeliydi ama güldü",
+   "could have helped: yardım edebilirdim ama etmedim",
+   "shouldn't have resigned: istifa etmemeliydiler ama ettiler",
+   "should have waited: beklemeliydin ama beklemedin",
+   "shouldn't have lied: yalan söylememeliydim ama söyledim",
+   "would have helped: yardım ederdik ama engel çıktı",
+   "shouldn't have paid: ödememeliydin ama ödedin",
+   "could have won: kazanabilirdik ama kazanamadık",
+   "should have asked: sormalıydı ama sormadı",
+   "shouldn't have signed: imzalamamalıydık ama imzaladık",
+   "shouldn't have waited: beklememeliydi ama bekledi"
+  ]
+ ]
+}

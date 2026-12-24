@@ -1,0 +1,21 @@
+{"n":13,
+ "dinleme":{"tur":"Radyo haberi","ad":"The Cat with Two Families","adtr":"İki Aileli Kedi","kim":[["Dina","k"]],
+  "s":[
+   [0,"Good evening. This is Dina, with a happy story from Cairo.","İyi akşamlar. Ben Dina, Kahire'den mutlu bir hikâyeyle karşınızdayım."],
+   [0,"Two years ago, the Hassan family moved to a new house. After one week, their cat, Simsim, left.","İki yıl önce Hassan ailesi yeni bir eve taşındı. Bir hafta sonra kedileri Simsim evden gitti."],
+   [0,"They looked for her again and again, but she was lost.","Onu tekrar tekrar aradılar ama kedi kayıptı."],
+   [0,"Last Friday, Mr. Hassan looked in the window of his old house. There was a cat on the sofa. It was Simsim!","Geçen cuma Bay Hassan eski evinin penceresinden içeri baktı. Kanepede bir kedi vardı. Simsim'di bu!"],
+   [0,"Now she has two families, two names and two dinners every day!","Şimdi iki ailesi, iki adı ve her gün iki akşam yemeği var!"]],
+  "soru":[
+   ["Bu haber ne hakkında?",["Eski evine geri dönen bir kedi","Yeni bir kedi arayan bir aile","Kahire'de kaybolan bir çocuk"],"Simsim yeni evden gitmiş; iki yıl sonra eski evde bulunuyor."],
+   ["Hassan ailesi ne zaman taşındı?",["İki yıl önce","İki ay önce","Geçen cuma"],"“Two years ago, the Hassan family moved…” Geçen cuma ise kedinin bulunduğu gün."],
+   ["Bay Hassan kediyi nerede gördü?",["Eski evindeki kanepede","Yeni evindeki kanepede","Eski evinin kapısında"],"Eski evinin içine baktı: “There was a cat on the sofa.”"],
+   ["Simsim'in hayatı şimdi nasıl?",["Günde iki kez akşam yemeği yiyor","Ailesi yok, sokakta yaşıyor","Günde yalnız bir kez yemek yiyor"],"“Two dinners every day!” İki ailesi de onu besliyor."]],
+  "not":[["The family moved, and after one ____ the cat left.","week"],["Mr. Hassan looked in the ____ of his old house.","window"],["Now Simsim has two families, two ____ and two dinners.","names"]]},
+ "rol":{"ad":"Ekmek nerede?","yer":"Kahire'de arkadaşın Karim'in evinde kalıyorsun. İki saat önce ekmek almaya çıktın. Şimdi elinde büyük bir kutuyla döndün.","kim":["Karim","e"],
+  "s":[
+   ["Hello! You left two hours ago. What happened?","Merhaba! İki saat önce çıktın. Ne oldu?","Pazarda bir adamla tanıştığını söyle.","I met a man at the market.","Pazarda bir adamla tanıştım.",["met","market"]],
+   ["That's nice. And where is our bread?","Ne güzel. Peki ekmeğimiz nerede?","Özür dile, ekmeği unuttuğunu söyle.","I'm sorry, I forgot the bread.","Üzgünüm, ekmeği unuttum.",["forgot","bread"]],
+   ["Then what is in that big box?","O zaman o büyük kutuda ne var?","Adamdan bir tavuk satın aldığını söyle.","I bought a chicken from him.","Ondan bir tavuk satın aldım.",["bought","chicken"]],
+   ["A chicken? Oh no! It jumped on my new sofa!","Tavuk mu? Olamaz! Yeni kanepemin üstüne atladı!","Ona bakmasını söyle: Tavuk size bir yumurta verdi!","Look! It gave us an egg!","Bak! Bize bir yumurta verdi!",["look","egg"]]]},
+ "kalip":[["On Saturday I visited …","Cumartesi günü …'i ziyaret ettim."],["First we …, then we …","Önce …, sonra …"],["After that, we …","Ondan sonra …"],["We stayed there for … hours.","Orada … saat kaldık."],["I was tired but happy.","Yorgundum ama mutluydum."]]}

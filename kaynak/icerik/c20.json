@@ -76,7 +76,7 @@
 {"b":"Nasıl kurulur?","m":"myself, yourself, himself, herself, itself tek kişi içindir. ourselves, yourselves, themselves çoğuldur. by myself “tek başıma” demektir.","o":[["She looked at herself.","Kendine baktı."],["We enjoyed ourselves.","Çok eğlendik."],["He lives by himself.","Tek başına yaşıyor."]]},
 {"b":"Dikkat!","m":"Türkçede “kendimi yorgun hissediyorum” deriz ama İngilizcede feel'den sonra myself gelmez. “Birbirimize” derken de ourselves değil each other kullan.","y":"I feel myself tired.","o":[["I feel tired.","Kendimi yorgun hissediyorum."],["We write to each other.","Birbirimize yazarız."]]}],
 "madde":[
-["I cut [myself] in the kitchen.","Mutfakta kendimi kestim.",["me","my","himself"],"I → myself.",["In the kitchen I cut myself."]],
+["I cut [myself] in the kitchen.","Mutfakta yanlışlıkla elimi kestim.",["me","my","himself"],"I → myself.",["In the kitchen I cut myself."]],
 ["Be careful! Don't hurt [yourself].","Dikkatli ol! Kendini incitme.",["you","your","himself"],"Tek kişiye söylüyorsun: yourself.",["Don't hurt yourself! Be careful."]],
 ["She looked at [herself] in the window.","Pencerenin camında kendine baktı.",["himself","she","themselves"],"she → herself."],
 ["He taught [himself] English.","Kendi kendine İngilizce öğrendi.",["itself","he","herself"],"he → himself."],
@@ -99,7 +99,7 @@
 ["I saw my face in the water.","I saw myself in the water.","“my face” yerine “-self” ile söyle"]
 ]}
 ],
-"konusma":{"ad":"Nine hours in the water","yer":"Budapeşte'de bir muayenehanede","kim":[["Anna","k"],["Bence","e"]],
+"konusma":{"ad":"Nine hours in the water","yer":"Budapeşte'de bir muayenehanede","kim":[["Anna","k"],["Mate","e"]],
 "s":[
 [0,"Good morning. How can I help you?","Günaydın. Size nasıl yardımcı olabilirim?"],
 [1,"Doctor, I'm always tired. And look, my hands are very old!","Doktor Hanım, hep yorgunum. Bir de bakın, ellerim çok yaşlı!"],
@@ -118,10 +118,10 @@
 [7,["Turn left at the pharmacy.","My appointment was yesterday."]]
 ],
 "soru":[
-["Why does Bence go to the doctor?",["He is always tired","He hurt his leg","He can't sleep"],"“I'm always tired” diyor."],
+["Why does Mate go to the doctor?",["He is always tired","He hurt his leg","He can't sleep"],"“I'm always tired” diyor."],
 ["What is his job?",["He is a swimming coach","He is a cook","He is a taxi driver"],"“I'm a swimming coach” diyor."],
 ["What is the doctor's advice?",["He should rest for two days","He should swim more","He should work at night"],"Dinlenmeli ve iki gün yüzmemeli."],
-["What does Bence want to do after dinner?",["Take a long bath","Go to the pool","Buy a towel"],"“Can I take a long bath after dinner?” diyor."]
+["What does Mate want to do after dinner?",["Take a long bath","Go to the pool","Buy a towel"],"“Can I take a long bath after dinner?” diyor."]
 ]},
 "okuma":{"ad":"Ask Coach Zita","adtr":"Antrenör Zita'ya Sor","p":[
 ["Dear Coach Zita, I want to be healthy, but I always fail. I start running on Monday, and on Wednesday I'm on the sofa again. What should I do? Peter","Sevgili Antrenör Zita, sağlıklı olmak istiyorum ama hep başarısız oluyorum. Pazartesi koşmaya başlıyorum, çarşamba yine kanepedeyim. Ne yapmalıyım? Peter"],

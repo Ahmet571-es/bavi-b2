@@ -1,0 +1,19 @@
+{"n":5,
+ "gloss":{
+  "o":{"morning":"good morning: günaydın; sabah","so":"demek ki, yani","for":"for breakfast: kahvaltıda"},
+  "s":{"morning":"good morning: günaydın","and":"ve; cümle başında: peki, ya","there":"there isn't: yok","isn't":"there isn't: yok","for":"for breakfast: kahvaltıda","that's":"that is: bu"},
+  "n":{"morning":"good morning: günaydın","for":"için; for breakfast: kahvaltıda","old":"beklemiş, geçkin","and":"ve; cümle başında: peki, ya"},
+  "r":{"no":"No meat?: Et yok mu?","there":"there is: var"}
+ },
+ "rolalt":[
+  [],
+  ["I don't eat meat, sorry."],
+  [],
+  ["I want the chocolate cake, please! Great!"]
+ ],
+ "rolyan":{
+  "1":["Yes, I do! I want two eggs, please.","Yes, he is! He wants two eggs, please."],
+  "3":["OK. Two eggs and some cheese, please.","Thank you! The eggs are really good."],
+  "7":["But he loves salad for breakfast!","But I want a tomato salad, please!"]
+ },
+ "donalt":{}}

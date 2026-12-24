@@ -13,7 +13,21 @@
 0
 ]
 ],
+"Excuse me, are you the new guy?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "Excuse me, are you a doctor?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Excuse me, are you the new English teacher?": [
 [
 "excuse",
 "excuse.f",
@@ -27,6 +41,20 @@
 0
 ]
 ],
+"A picture? Excuse me, is it the picture from the wall?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"The student lives with his brother.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
 "Does he live here?": [
 [
 "live",
@@ -35,6 +63,13 @@
 ]
 ],
 "Where does she live?": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Where do your daughters live?": [
 [
 "live",
 "live.f",
@@ -55,10 +90,31 @@
 0
 ]
 ],
+"Does Rosa live next to a bank?": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Excuse me, can we use your bike?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "Nobody lives on this small island.": [
 [
 "lives",
 "lives.f",
+0
+]
+],
+"Ducks live near the river.": [
+[
+"live",
+"live.f",
 0
 ]
 ],
@@ -76,7 +132,42 @@
 0
 ]
 ],
+"When does the store close?": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Sorry! Excuse me! Oh, sorry!": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"But nobody lives on that island! Is your friend a sheep?": [
+[
+"lives",
+"lives.f",
+0
+]
+],
 "A young couple lives in this house.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Excuse me, where is the nearest bank?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"My best friend lives in the next room.": [
 [
 "lives",
 "lives.f",
@@ -87,6 +178,27 @@
 [
 "excuse",
 "excuse.f",
+0
+]
+],
+"Excuse me! I'm looking for the zoo. Which way is it?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Excuse me, are you Karel? Grandpa left this puppet in Munich. Did you make it?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"You should lie down and close your eyes.": [
+[
+"close",
+"close.f",
 0
 ]
 ],
@@ -165,6 +277,20 @@
 0
 ]
 ],
+"He read the letter sadly.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"Excuse me. Have you seen our… have you seen our friend?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "She didn't use to like camping.": [
 [
 "use",
@@ -228,10 +354,115 @@
 0
 ]
 ],
+"I didn't use to like fish.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did you use to have long hair?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"My brother didn't use to read books.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"There didn't use to be a hotel here.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"What did you use to do on weekends?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"She didn't use to drink tea.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"I didn't use to drink coffee.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did you use to live in a village?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"People didn't use to lock their doors.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Where did they use to go in the summer?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"There didn't use to be so many cars here.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"He didn't use to notice me, but now we're friends.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"She didn't use to like fish.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"My father loves old stories. He used to walk to school alone every day. There didn't use to be a bus, and the snow used to be above his head. Wild animals used to follow him too! Every year the road in this story gets longer. Yesterday I asked his sister about it. Did he really use to walk so far? She laughed for five minutes. Dad used to live next to the school!": [
+[
+"use",
+"use.i",
+0
+]
+],
 "The other shop is my brother's. His bags tear in a week!": [
 [
 "tear",
 "tear.f",
+0
+]
+],
+"All right, sold for fifty! Excuse me? You don't want the box? You were only touching your nose?": [
+[
+"excuse",
+"excuse.f",
 0
 ]
 ],
@@ -253,6 +484,20 @@
 [
 "lives",
 "lives.f",
+0
+]
+],
+"Did you use to live near an airport?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"I started this list on a very bad day. I was twenty-four, and a famous magazine turned me down for the third time. That evening, my uncle came to dinner. He repaired elevators, and he always had a small, dirty notebook in his pocket. He read my letter twice and opened the notebook. \"Every time an elevator breaks, I write down why,\" he said. \"This is the best teacher in New York.\"": [
+[
+"read",
+"read.g",
 0
 ]
 ],
@@ -285,6 +530,62 @@
 ]
 ],
 "People here didn't use to lock their doors at night.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"She didn't use to cook.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did you use to play here?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"We didn't use to know our neighbors.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did you use to live alone?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"There didn't use to be a bank on this corner.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"My uncle didn't use to like cold weather, but now he loves it.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Dear new neighbor, welcome to our building! I am Walter from the third floor, and I am responsible for the garden and the heating. Mrs. Lee lives next to you. She is married to a famous cook, so the whole floor smells wonderful. Are you interested in playing tennis? We play every Tuesday. Please don't be afraid of the dog on the first floor. He is huge, but he is only good at sleeping. There is just one small problem. The residents are tired of your piano music. We all love music, but not at five in the morning! I know that it is hard to stop. I play the guitar, and I always practice late at night. You will get used to it. Your friendly neighbor, Walter.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Didn't you use to feel lonely out there?": [
 [
 "use",
 "use.i",
@@ -326,10 +627,52 @@
 0
 ]
 ],
+"They let us use the piano.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Our director doesn't let anyone use a phone on stage.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Excuse me, we're looking for the concert hall.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Excuse me, are we allowed to ask a question?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "Excuse me, could you tell me where the meeting room is?": [
 [
 "excuse",
 "excuse.f",
+0
+]
+],
+"Excuse me, could you tell me where the post office is?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"The timetable was on the wall above the plant. It had five names, one for each day, and a list of rules. Use cold water. Give it one small cup at noon. Never move it away from the window. At the bottom, in red letters, there was one more: talk to it. I thought this was a joke until I heard Mr. Osman from the sales department. He was telling the leaves about his daughter's wedding.": [
+[
+"use",
+"use.f",
 0
 ]
 ],
@@ -341,6 +684,20 @@
 ]
 ],
 "Use a filter to see only the cheap hotels.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"If I had to live without my cell phone for a week, the first day would be really hard. The first thing I would miss is the map, because I get lost even in my own neighborhood. I would also need an alarm clock, unless the neighbor's dog agreed to wake me up. On the other hand, I would read on the bus, and I would look at people instead of a screen. In the end, I think I would be happier. But I wouldn't do it for two weeks!": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Please use your headphones when you watch videos on the train.": [
 [
 "use",
 "use.f",
@@ -389,6 +746,27 @@
 0
 ]
 ],
+"Elif was bored, so she read a comic.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"Nothing happens. It's such a quiet scene that Bavi's eyes slowly close.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Excuse me! You've just seen The Last Dinosaur. Did you like it?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "The number of cars in the center will decrease next year.": [
 [
 "decrease",
@@ -403,10 +781,52 @@
 0
 ]
 ],
+"Dear neighbors, next Saturday will be our first green day, and everyone is invited. In the morning, ten small trees will be planted behind the building. Please bring your old things with you. Broken phones, paper, and glass can be recycled here, but food waste must be put in the brown bin. In the evening, all the lights should be turned off for one hour. Don't worry, the elevator won't be stopped, because our oldest neighbor lives on the ninth floor. Finally, we have one small request. The person who plays the violin at midnight must be found. We aren't angry at all. We would only like to know if the violin can be recycled, too.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"All right, everybody, let's stop here. Close your eyes and smell the air. That's what fresh air and a lot of moisture smell like. Welcome to the rainforest.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"The farmer uses an electric pump to bring the water up.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"When the ground moves? Excuse me, why would the ground move?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "Years ago, scientists asked a simple question. If there is water in the fog, why can't people use it? So they put up huge nets on the hills. The wind pushes the fog through the net, and tiny drops of water stay on it. The drops come together, get heavier and fall into a pipe. Then the water flows down the hill to a tank. The nets need no electricity, and they work while everyone is sleeping.": [
 [
 "use",
 "use.f",
+0
+]
+],
+"Ingrid Solheim lives alone in a small weather station, three hours on foot from the nearest village. Every morning at six, she measures the wind, the snow and the temperature, and sends the numbers down to the valley. We talked to her by radio, between two storms.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Close your eyes, take a deep breath, and count to ten.": [
+[
+"close",
+"close.f",
 0
 ]
 ],
@@ -424,10 +844,38 @@
 0
 ]
 ],
+"Cape Town, where my aunt lives, is by the sea.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"A beach near Cape Town, where hundreds of penguins live. Table Mountain, which is flat on top, stands behind the city.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"It was a honeyguide, a wild bird which has an unusual habit. It knows where the bees live, but it can't open their nests safely, because the bees would attack it. People can open the nests, but they often can't find them. So the two hunters need each other. Nobody catches these birds or trains them. They come because they want to.": [
+[
+"live",
+"live.f",
+0
+]
+],
 "The orphans live together in a warm, happy home.": [
 [
 "live",
 "live.f",
+0
+]
+],
+"I do. The children at Hilltop School want to grow tomatoes, but they've run out of flower pots. We could fill the shoes with soil and use them instead.": [
+[
+"use",
+"use.f",
 0
 ]
 ],
@@ -494,6 +942,62 @@
 0
 ]
 ],
+"We didn't use to have a television.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did you use to be afraid of the dark?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"I didn't use to eat onions.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"We didn't use to lock our doors at night.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Grandpa didn't use to trust doctors, but now he visits one every week.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did you use to play with dolls as a child?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"My grandfather was a farmer, and he used to live in a tiny house with only two rooms. On winter evenings, all the cousins would sit in a circle around him. He would tell us the same tale about a huge tiger. In his story, it was dark, he was alone, and the tiger was very hungry. Every year, the tiger got bigger, and we loved it. Last summer, I asked my grandmother whether there used to be tigers in their village. She laughed so much that she dropped her tea. The tiger, she said, was their fat orange cat. It used to sleep on his bed and steal his cheese. Grandpa didn't use to mention that part!": [
+[
+"use",
+"use.i",
+0
+]
+],
+"A middle-aged man lives next door with his elderly mother.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
 "In a fire, use the emergency exit, not the elevator.": [
 [
 "use",
@@ -501,10 +1005,87 @@
 0
 ]
 ],
+"Both lanes are closed. Therefore, please use the avenue.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Excuse me, everyone! Whose grandmother makes the best tea?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Excuse me, but it's my grandmother. She adds a little ginger. Oh no. I'm talking!": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "Yes, thanks. Excuse my old shirt. I'm having my jacket cleaned at the hotel.": [
 [
 "excuse",
 "excuse.f",
+0
+]
+],
+"Keep that word, Pip. Use it yourself. It's your decision.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Close the box with strong tape before you send it.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"These glasses are breakable, so please use both hands.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"People from many cultures live here in harmony.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Use your common sense and don't swim in a storm.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Close the curtain because the sun is in my eyes.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Excuse me, we already have a Captain, and it's my friend. You can be the Big Sandwich.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Hundreds of colorful fish live around the reef.": [
+[
+"live",
+"live.f",
 0
 ]
 ],
@@ -522,6 +1103,13 @@
 0
 ]
 ],
+"Excuse me, madam. I don't want to worry you, but you're sitting on a part of the world.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "I wish I had. I read eight hundred pages about painting, and they asked me about cricket.": [
 [
 "read",
@@ -536,7 +1124,28 @@
 0
 ]
 ],
+"The bridge over the gorge is forty-three meters high. I know this because the young man who was tying a rope around my ankles told me so, in the voice that waiters use for the soup of the day. Behind me, eleven strangers were waiting for their turn. Far below, the river looked as thin as a shoelace.": [
+[
+"use",
+"use.f",
+0
+]
+],
 "Our hybrid car uses gas only on the highway.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Now I'm working on a robot that carries medicine around a hospital at night. It has to say excuse me without waking anybody up. By next spring, I will have been working on that single sound for two years, and it lasts half a second.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"The robot uses a laser to navigate around the furniture.": [
 [
 "uses",
 "uses.f",
@@ -557,6 +1166,34 @@
 0
 ]
 ],
+"Quick, close the window! The goat is about to eat your hat.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Last spring, my grandfather and I went to a tea ceremony in Kyoto. It was due to start at three, so we arrived at ten to three. The teacher told us the rules. Guests were supposed to take off their shoes, bow to each other and stay silent until the end. I looked at my grandfather nervously. He can't stay silent for one minute, so something was bound to go wrong. The ceremony was beautiful. The teacher moved slowly, and the whole room smelled of green tea. She was about to hand him the bowl when we heard a terrible noise. Grandpa was asleep, and he was snoring like an old train! I wanted to disappear, but the teacher only smiled. She said that the goal of the ritual was peace, and that nobody had ever found it so quickly. Now he tells everybody that he is a tea master. He is likely to repeat this story at every family dinner, and we are supposed to clap at the end.": [
+[
+"bow",
+"bow.f",
+0
+]
+],
+"We had to bow three times.": [
+[
+"bow",
+"bow.f",
+0
+]
+],
+"So here is my advice to anyone who has been handed something old: use it, repair it and let it change a little, but do it with somebody younger standing next to you. The knife is in my kitchen now. Last month the handle broke again, and my nine-year-old son chose the new wood himself. He tells his friends that our knife is very, very old. He is right.": [
+[
+"use",
+"use.f",
+0
+]
+],
 "Then let's use word of mouth. What is special about your recipe?": [
 [
 "use",
@@ -571,6 +1208,13 @@
 0
 ]
 ],
+"Ticket prices always soar when the schools close for the summer.": [
+[
+"close",
+"close.f",
+0
+]
+],
 "The new machine is more efficient and uses less power.": [
 [
 "uses",
@@ -578,10 +1222,73 @@
 0
 ]
 ],
+"The restaurants pay us every month, and their customers use the glasses for free.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"I have never learned so much in one evening. Nobody talked about dreams or showers. They talked about a partner who had stopped answering the phone, about a contract that no one had read to the end, and about growing too fast because growing had felt like winning. One of the sisters said something that is now on the wall above my desk: \"Decide what would make you stop, and write it down while you are still in a good mood.\" Unlike \"never give up,\" that is advice you can actually use.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"A great deal of money has been spent on this bridge, but nobody uses it.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Excuse me, the curtains aren't for sale tonight.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Today, the people of Yap use ordinary money in their stores, but some of the stones still change hands at important moments, such as weddings.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Our landlady lives downstairs and never forgets to ask for the rent.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Kiruna owes its life to iron. People have been digging for it for more than a century, and now the land under the streets is sinking. Rather than close the mine, its biggest employer, the city decided to move. Its center is being rebuilt three kilometers to the east.": [
+[
+"close",
+"close.f",
+0
+]
+],
 "I read a book written by a child.": [
 [
 "read",
 "read.g",
+0
+]
+],
+"Oh no. My mother lives in the mountains, and for years I've been complaining about her beans!": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Most countries use the metric system, in which length is measured in meters.": [
+[
+"use",
+"use.f",
 0
 ]
 ],
@@ -593,6 +1300,27 @@
 ]
 ],
 "While my old car used gas, my new car uses electricity.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Today a pipe runs through that wall, and water heated by the ovens keeps the pool warm. As a result, the pool uses about half as much gas as before. But not everybody believed in the plan, did they?": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Who should save energy, ordinary people or big companies? Let me look at both sides. On the one hand, what we do at home matters. If I turn off one lamp, nobody notices, whereas a million lamps are a different story. On the other hand, a single factory can use more electricity in a day than my family uses in years. That is why I believe that companies carry the greater responsibility. Nevertheless, I don't want to use that as an excuse. Much as I love long, hot showers, I now get out after one song. My brother, in contrast, still gives whole concerts in there. To sum up, companies should take the big steps, but each of us can take a small one tonight. The switch is right there on the wall.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"This building uses more energy than any other building in the city.": [
 [
 "uses",
 "uses.f",
@@ -648,10 +1376,94 @@
 0
 ]
 ],
+"What my uncle does every night is read a poem to his fish.": [
+[
+"read",
+"read.f",
+0
+]
+],
+"It was not until he was thirty that he read a novel.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"The room looks as if nobody lives there.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"It was me who cut out that page. She read it seven times first. The paper was wet. Sorry.": [
+[
+"read",
+"read.g",
+0
+]
+],
 "The baby is finally asleep, so please close the door quietly.": [
 [
 "close",
 "close.f",
+0
+]
+],
+"Would you rather live alone or with five noisy brothers?": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Last week, delegates from thirty countries met at a hotel in Geneva. The first item on the agenda was lunch. One delegate suggested that the hotel serve only soup, because soup was cheap, warm and neutral. Another delegate insisted that there be bread as well. A third demanded that the soup be cooked without onions. After four hours, the leader of the meeting recommended that everybody take a deep breath and that nobody use the word onion again. Although the talks were difficult, nobody left the room. In the evening, a tired cook walked in. She said it was essential that someone decide at once, because the kitchen was closing in ten minutes. All thirty countries signed the soup declaration immediately. It had no onions, no bread and no seal, but it was the fastest agreement in the history of the hotel.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Excuse me! I'm Ambassador Ferrara, but my badge says Minister of Cheese. How is that possible?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"That is why the handle lives in the drawer, and why I have taken it to every important meeting since then. Whenever someone presented a wonderful plan, I would put it on the table and wait. Sooner or later, somebody would ask what it was, and we would have a much better conversation. You will find that the plans in this building are rarely stupid. They are written by clever people, late at night, with real concern for human rights and basic needs. What is missing, nearly always, is a name: the person who will still be there when the delegates have gone home.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"My brother won't let me use his new headphones.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Excuse me, Your Honor. Evidence Number One isn't feeling very well. The box is moving.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"This is not a scene from a children's book. In parts of Europe, animals were sometimes taken to court, just like people. They could be accused, defended and, in some cases, found guilty. The rats of Autun, the story goes, were given a lawyer named Bartholomew Chassenée. He could have laughed at the job. Instead, he did what a good lawyer does for any client: he read the rules very carefully.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"There were sixty of us, and we were all full of confidence. After all, we had been there. When she read our answers aloud, however, the room filled with laughter. The thief was twenty and also fifty. A dozen people had given him a beard. As for his height, he was either a giant or a small child.": [
+[
+"read",
+"read.g",
 0
 ]
 ],
@@ -676,7 +1488,35 @@
 0
 ]
 ],
+"My thesis lives on one old laptop. Furthermore, I have never made a copy.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Excuse me. You've read a whole page without a single interruption. I've never heard anything so beautiful in this room.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "The explanation turned out to be beautiful. A young plant lives for a while on the food inside the bean. In the dark, it uses that energy to grow taller as fast as it can, because in nature the light is usually above the soil. It is not getting stronger; it is searching. If it finds no light, the food runs out and it dies.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"A blind musician lives next door.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"This tiny microbe lives in hot water deep under the sea.": [
 [
 "lives",
 "lives.f",
@@ -690,7 +1530,49 @@
 0
 ]
 ],
+"We heard him close the gate.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"I'll never forget watching an old shoe repairer in our neighborhood. I had taken him my boots because the left one was letting in water, and I wanted to have it fixed quickly. He told me to sit down. First, I saw him close his eyes and run his thumb slowly along the leather. Then I heard him say, very quietly, \"There you are.\" He had found a hole smaller than a grain of rice, and he closed it with four stitches. What impressed me most was that he never hurried, although three people were waiting. I asked him to do the other boot as well, but he shook his head. \"I don't repair healthy boots,\" he said. Ever since then, I've tried to find the real problem before I start fixing things.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Should the main entrance be closed, use the small door behind the statue.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Excuse me, everyone! Does anybody know a song that begins, \"Sleep, little thread, the day is done\"?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
 "She was right. Rule twenty-six says that whoever lives in the town may speak at a council meeting. It says nothing about age. Neither the council members nor the reporters remembered the rule. Nina had found it by accident while she was doing her homework.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Last spring, our community put a big green shelf next to the bus stop. The idea was simple: leave what you don't need and take whatever you like. Of course, whoever uses the shelf has to keep it tidy. At first, it was wonderful. However small the gifts were, people were happy. A student found a warm coat, and my aunt found a lamp. Then strange things began to appear. One morning, there was half a cake. The next day, there was a live chicken! We asked everybody, but wherever we went, the answer was the same: not mine. The chicken didn't mind at all. No matter what the weather was like, she sat on the top shelf like a judge at a public inquiry. Now she is the most famous bird in town, and people come from other neighborhoods to stare at her. Every morning, she lays one egg, and it goes to whoever needs it most.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Today, anyone in the community can borrow a tool for a week. Membership is free, because the library lives on the generosity of its neighbors. There is only one punishment: if you return something late, you have to stay for tea and cake with the volunteers. Some people are suspiciously late every single time.": [
 [
 "lives",
 "lives.f",
@@ -711,11 +1593,65 @@
 0
 ]
 ],
+"If you have ever been in an elevator that started down too quickly, you have had a taste of it. For a moment, your stomach seems to stay upstairs. Astronauts live inside that moment for about six months. Not surprisingly, many of them feel sick for the first day or two. \"Which way is up?\" is a question the body asks all the time, and for once, nobody can answer it.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Good morning, and welcome to Software and People. Please close your laptops. Yes, really. Today I want to talk about the most important coffee pot in the history of the internet.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"The manual contains sixty warnings but not a single explanation of what the red light means. There is also an app, which needs my permission to read my messages. What does a suitcase want with my messages? On the way home, it suddenly disconnected itself from my phone and stopped in the middle of a crowded corridor.": [
+[
+"read",
+"read.f",
+0
+]
+],
+"My parrot knows ninety words. That isn't bad, given that my brother uses only twelve before noon.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Most people would have gone home and felt sad. Marisol went home and started reading. She learned that many young fish, which spend their first weeks in the open sea, use sound to find a place to live. They swim toward the noise, because a noisy reef is a healthy one. A silent reef, therefore, is in double trouble. New fish stay away from it, and without fish to eat the seaweed, the coral has hardly any room to grow back. In other words, the silence was not only a result of the disaster; it was helping to keep it going.": [
+[
+"use",
+"use.f",
+0
+]
+],
 "Doctors use the word syndrome for a group of symptoms that appear together.": [
 [
 "use",
 "use.f",
 0
+]
+],
+"Excuse me, this seat is mine. Would you mind checking your ticket again?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"The bridge opened four years later. During the party, Gwen looked for Anton; the bridge had, after all, cost him his job. She found him by the water, smiling at his old boat. She told him how sorry she was, and how lucky they had been that the engine had failed on that particular morning. \"Lucky?\" said Anton. \"My daughter lives in Alder, and her doctor lives in Fenwick. Do you know how many nights this river was too rough to cross?\" He put his hand gently on the side of the ferry. \"In forty years, madam, this engine has never once broken down.\"": [
+[
+"lives",
+"lives.f",
+0
+],
+[
+"lives",
+"lives.f",
+1
 ]
 ],
 "Excuse me, is there a toilet on this floor?": [
@@ -725,10 +1661,31 @@
 0
 ]
 ],
+"The robot uses all four limbs to climb the stairs.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
 "Monkeys are so intelligent that some of them use stones as tools.": [
 [
 "use",
 "use.f",
+0
+]
+],
+"I could have sat on the fence. I could have asked a harmless question about the price. Instead, I heard myself say: \"When I was six, my father worked on a ship. He used to send us tapes with his voice on them, and I loved them. But what I remember best is the night he came home. He read the story badly, because he was tired and kept losing his place. My worry is that a perfect bear will make it too easy to stay away.\"": [
+[
+"read",
+"read.g",
+0
+]
+],
+"What I object to is the price, not the design.": [
+[
+"object",
+"object.f",
 0
 ]
 ]

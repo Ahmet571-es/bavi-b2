@@ -1,0 +1,28 @@
+{"n":2,
+"dinleme":{"tur":"İş yeri turu","ad":"Welcome to the Company","adtr":"Şirkete Hoş Geldiniz","kim":[["Dora","k"]],
+"s":[
+[0,"Good morning, everyone, and welcome to the company! I'm Dora, a secretary here.","Herkese günaydın, şirkete hoş geldiniz! Ben Dora, burada sekreterim."],
+[0,"This is the big office. These people are writers. They're great at night, but not in the morning!","Burası büyük ofis. Bu kişiler yazar. Geceleri harikalar ama sabahları pek değil!"],
+[0,"That woman in the small office is Maria. She's a lawyer, and she's also a good friend.","Şu küçük ofisteki kadın Maria. Kendisi avukat, aynı zamanda iyi bir arkadaş."],
+[0,"And that young man? He's nineteen. He isn't a student, and he isn't a new worker. This is his company!","Peki ya şu genç adam? On dokuz yaşında. Öğrenci değil, yeni bir çalışan da değil. Burası onun şirketi!"]],
+"soru":[
+["Dora ne yapıyor?",["Yeni gelenlere iş yerini tanıtıyor","Öğrencilere bir okulu gezdiriyor","Bir yazarla kitabı hakkında konuşuyor"],"“Welcome to the company” diyor, sonra ofisleri ve kişileri gösteriyor."],
+["Yazarlar için hangisi doğru?",["Sabahları pek iyi değiller","Geceleri işte iyi değiller","Küçük ofiste oturuyorlar"],"“They're great at night, but not in the morning!”"],
+["Maria'nın işi ne?",["Avukat","Sekreter","Yazar"],"“She's a lawyer.” Sekreter olan Dora'nın kendisi."],
+["Genç adam kim?",["Şirketin sahibi","Yeni bir çalışan","Bir öğrenci"],"Öğrenci de yeni çalışan da değil: “This is his company!”"]],
+"not":[
+["Dora is a ____ here.","secretary"],
+["Maria is also a good ____.","friend"],
+["The man is very young: he's ____!","nineteen"]]},
+"rol":{"ad":"İş yerinden bir fotoğraf","yer":"Arkadaşın Petros'a iş yerinden bir fotoğraf gösteriyorsun. O soruyor, sen fotoğraftaki kişileri tanıtıyorsun.","kim":["Petros","e"],
+"s":[
+["Nice! Who are these people?","Güzel! Bu insanlar kim?","Onların, işten arkadaşların olduğunu söyle.","They're my friends from work.","Onlar işten arkadaşlarım.",["friends","work"]],
+["And this woman? Is she a doctor?","Peki bu kadın? Doktor mu?","Hayır de, avukat olduğunu söyle.","No, she isn't. She's a lawyer.","Hayır, değil. O bir avukat.",["no","lawyer"]],
+["And that man there? He's very old!","Ya şuradaki adam? Çok yaşlı!","Onun harika bir yazar olduğunu söyle.","Yes, and he's a great writer!","Evet, üstelik harika bir yazar!",["great","writer"]],
+["And who is this? Oh no! Not a happy person!","Peki bu kim? Eyvah! Hiç mutlu birine benzemiyor!","O kişinin sen olduğunu söyle: sabahki hâlin!","That's me in the morning!","O benim, sabahki hâlim!",["me","morning"]]]},
+"kalip":[
+["This is my friend … She's a …","Bu benim arkadaşım … Kendisi bir …"],
+["That is … He's also a …","Şu da … O da bir …"],
+["He's a great doctor.","O harika bir doktor."],
+["They're very nice people.","Onlar çok iyi insanlar."],
+["I'm a student, and I'm also a writer!","Öğrenciyim, aynı zamanda yazarım!"]]}

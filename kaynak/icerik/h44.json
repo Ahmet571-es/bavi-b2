@@ -1,0 +1,33 @@
+{
+ "n": 44,
+ "ayir": [
+  [
+   "had better + yalın fiil: sit down hemen geliyor",
+   "had better'dan sonra to gelmez: had better wait",
+   "ought, to ile gelir: ought to relax tamam",
+   "ought'un to'su eksik: ought to sleep more",
+   "should + yalın fiil: breathe hemen geliyor",
+   "should'dan sonra to gelmez: should exercise",
+   "not doğru yerde, better'dan sonra: had better not swim",
+   "olumsuzu don't değil not yapar: had better not drink",
+   "not doğru yerde, ought ile to arasında",
+   "shouldn't'tan sonra to gelmez: shouldn't worry",
+   "soruda should kişinin önüne geçer: should I",
+   "soruyu should kurar, do fazla: should I go"
+  ],
+  [
+   "stop + eating: şeker yemeyi bırakmak",
+   "remember + to call: aramayı unutma, iş daha önünde",
+   "remember + falling: düştüğünü hatırlamak, olmuş bitmiş",
+   "stopped + crying: ağlamayı bıraktı",
+   "forget + to pay: ödemeyi unutmak, iş yapılmadan kaldı",
+   "remember + meeting: tanıştığı günü hatırlamak",
+   "forget + winning: kazandığı günü hiç unutmamak",
+   "stopped + running: koşmayı bıraktı",
+   "remember + to breathe: nefes almayı unutma",
+   "remember + crying: ağladığını hatırlamak",
+   "stop + worrying: kaygılanmayı bırakmak",
+   "forget + to stretch: esnemeyi unutma, daha yapılacak"
+  ]
+ ]
+}

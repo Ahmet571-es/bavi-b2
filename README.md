@@ -1,6 +1,6 @@
 # Bavi ve Dolaşık
 
-Sıfırdan B2'ye İngilizce oyunu. 84 şehir, 3.360 kelime, 168 dilbilgisi düğümü; dinleme, okuma, konuşma ve yazma durakları.
+Sıfırdan B2'ye İngilizce oyunu. 84 şehir, 168 adım adım ders, 4.980 kelime, 84 bölümlük hikâye; dinleme, okuma, konuşma ve yazma durakları, kendi köyünü kurduğun bir dünya.
 
 **Oyna:** https://ahmet571-es.github.io/bavi-b2/
 

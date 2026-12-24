@@ -1,0 +1,18 @@
+{"n":22,
+ "gloss":{
+  "o":{"has": "has lived: (… yıldır) yaşıyor (yardımcı)", "had": "has had: (o zamandan beri) sahip olmak", "for": "for forty years: kırk yıldır; için", "there": "there was: vardı", "no": "there was no …: … yoktu", "next": "the next morning: ertesi sabah", "director": "(okul) müdürü", "back": "arka yüz; forty cents back: para üstü", "have": "have seen: görmüş olmak (yardımcı)", "know": "tanımak, bilmek", "like": "like that: böyle, bunun gibi"},
+  "s":{"good": "good morning: günaydın", "morning": "good morning: günaydın", "sir": "beyefendi, efendim", "how": "nasıl; how much: ne kadar", "put": "(hesaba para) yatırmak", "of": "of course: tabii ki", "course": "of course: tabii ki", "much": "how much: ne kadar", "fine": "that's fine: sorun değil", "have": "have saved: biriktirmiş olmak (yardımcı)", "for": "for thirty years: otuz yıldır", "has": "has counted: saymış olmak (yardımcı)", "fell": "fall asleep: uyuyakalmak", "all": "all right: tamam, peki", "right": "all right: tamam, peki", "excuse": "excuse me: affedersiniz", "me": "excuse me: affedersiniz", "what": "what time: saat kaçta", "time": "what time: saat kaçta"},
+  "n":{"story": "haber, hikâye", "caf": "café: kafe", "has": "has had: (… yıldır) sahip olmak (yardımcı)", "had": "has had: (… yıldır) sahip olmak", "for": "-dir, boyunca (for years: yıllarca)", "too": "too fast: fazla hızlı", "cup": "kupa, bardak", "keep": "keep … open: açık tutmak", "open": "keep … open: açık tutmak", "next": "next to: yanında; the next day: ertesi gün", "picked": "pick up: eline almak", "up": "pick up: eline almak", "sat": "sit down: oturmak", "down": "sit down: oturmak", "old": "three hundred years old: üç yüz yıllık", "grandmother": "büyükanne, nine", "bag": "a bag of …: bir torba …", "cheaper": "daha ucuz", "makes": "makes a good soup: iyi çorba olur"},
+  "r":{"good": "good morning: günaydın", "morning": "good morning: günaydın", "let": "let me see: bir bakayım", "me": "let me see: bir bakayım", "see": "let me see: bir bakayım; I see: anlıyorum", "looks": "görünmek", "how": "how long: ne zamandır", "long": "how long: ne zamandır", "have": "have had: (… yıldır) sahip olmak (yardımcı)", "had": "have had: (… yıldır) sahip olmak", "watch": "kol saati", "then": "o zaman, öyleyse", "just": "sadece", "turn": "çevirmek", "little": "küçük"}},
+ "rolalt":[
+  [],
+  ["It stopped before breakfast yesterday morning.", "Yesterday morning, before breakfast, it stopped.", "Yesterday morning, it stopped before breakfast.", "Before breakfast yesterday morning, it stopped."],
+  ["For twenty years, I have had it."],
+  [],
+  ["How much do I have to pay? Thank you!"]],
+ "rolyan":{
+  "3":["It's in my bag. I have had it since Monday.", "Yes, it is. I opened my account last year."],
+  "5":["Since last week. I have saved two hundred dollars.", "It's for my wife. She has wanted a new coat for years."],
+  "7":["Yes, I have. I counted them all again yesterday.", "For two weeks. My wife was at her mother's house."]},
+ "donalt":{
+  "1.5":["Last week, I didn't see the owner."]}}

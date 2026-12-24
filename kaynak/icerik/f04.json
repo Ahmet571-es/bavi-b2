@@ -1,0 +1,81 @@
+{"n": 4,
+ "gloss": {
+ "m": {
+  "there": "there is, there are: … var",
+  "there's": "there is: … var",
+  "here": "burada; Here is …: İşte …",
+  "no": "hayır; there's no Kemal: Kemal yok",
+  "all": "bütün; they're all: hepsi",
+  "more": "any more words: başka sözcük",
+  "that's": "o, bu (that is)",
+  "cut": "kesilmiş; clean cut: temiz kesik",
+  "one": "bir, tek bir",
+  "caf": "kafe"
+ },
+ "z0": {
+  "has": "have: sahip olmak (onun … var)",
+  "have": "sahip olmak (bizim … var)",
+  "family": "a family of five: beş kişilik aile",
+  "of": "a family of five: beş kişilik aile",
+  "me": "ben (Kerem, çocuklar ve ben)"
+ },
+ "z1": {
+  "there": "there is, there are: … var",
+  "there's": "there is: … var",
+  "one": "bir; (yataklardan) biri",
+  "me": "for me: benim için",
+  "any": "hiç"
+ }
+ },
+ "kur": {
+  "0.8": "“three” birden çok demek, isim -s ister: “windows”. Türkçedeki “üç pencere” gibi yalın “window” kalmaz.",
+  "0.13": "“child” -s almaz, çoğulu “children”; “childs” diye bir kelime yok. Kadınlar ve çocuklar çok kişi, bu yüzden “is” değil “are”.",
+  "1.8": "“Mutfakta var mı?” derken “there is” kullanılır, soruda “is” öne geçer: “Is there”. “has” ise bir sahip ister.",
+  "1.13": "“aren't” zaten “yok” diyor, yanına “any” ister. “no” eklersen iki kez yok demiş olursun, “some” ise “var” derken gelir."
+ },
+ "bosluk": [
+ [
+  "Arkasından “is” geliyor, yani tek bir daire: “apartment”. “apartments” daireler, “families” aileler demek, ikisi de “are” isterdi.",
+  "“two” iki demek ve İngilizcede sayı olsa da isim -s alır: “two windows”. “a window” ise bir pencere.",
+  "Üç çocuk var, ama “child” -s almaz: çoğulu “children”. “childs” diye bir kelime yok.",
+  "Yirmi kutu var, bu yüzden isim çoğul olur. “box” x ile bittiği için araya e girer: “boxes”. “boxs” diye yazılmaz.",
+  "Arkasında “are” var ve üç çocuktan söz ediyor: “kids”. “kid” tek çocuk demek, “the” ile “a” da yan yana gelmez.",
+  "Kutulardaki çocuklardan söz ediyor, yani onlar: “They”. Arkasındaki “are” de bunu gösterir; “She” ve “It” “is” ister."
+ ],
+ [
+  "“ten rooms” birden çok: “There are”. “They are ten rooms” ise “onlar on oda” demek olur, “var” demez.",
+  "“an elevator” tek bir asansör, bu yüzden “There isn't”. “aren't” birden çok şey ister, “There not” içinde de “is” eksik.",
+  "“aren't” “yok” diyor, yanında “any” ister. “some” “var” derken gelir, “a” ise tek şey ister, “chairs” çoğul.",
+  "“beds” birden çok, soru “Are there” ile başlar. “Is there” tek yatak ister, “Are they” ise “var mı” demek değil.",
+  "“Are there…?” sorusuna “there are” ile cevap verilir. Yatak iki tane, bu yüzden “there is” olmaz.",
+  "Bahçede tek bir at vardı, burada da ondan söz ediyor: “the horse”. “horses” atlar, “lion” aslan demek."
+ ]
+ ],
+ "cikan": [],
+ "don": {
+  "0.0": "“a” bir demek, “two” gelince gider. “box” x ile bittiği için -es alır: “boxes”.",
+  "0.1": "“child” çoğul olunca “children” olur, “childs” değil. Çocuklar birden çok, bu yüzden “is” de “are” olur.",
+  "0.2": "“These” gelince “is” “are” olur, “a” gider, “book” -s alır. “red” ise hiç değişmez, “reds” denmez.",
+  "0.3": "“woman” -s almaz, “women” olur. Kadınlar birden çok: “is” yerine “are”, “a writer” yerine “writers”.",
+  "0.4": "“a” bir demek, “Those” yanında kalamaz. “door” -s alır ama “green” değişmez, renk -s almaz.",
+  "0.5": "“baby”de y'den önce b var, sessiz bir harf: y gider, -ies gelir. “three” geldiği için “a” da düşer.",
+  "1.0": "Sandalye iki olunca “is” yerine “are” gelir, “chair” de -s alır. “a” ile “two” birlikte durmaz.",
+  "1.1": "“Var mı?” derken “is”, “there”in önüne geçer: “Is there”. “an elevator here” aynen arkadan gelir.",
+  "1.2": "“Yok” derken “are”, “aren't” olur ve “some” yerini “any”ye bırakır. “books” yine çoğul kalır.",
+  "1.3": "“three” üç demek: “is” yerine “are” gelir, “lion” -s alır. Türkçede “üç aslan” deriz ama burada -s atılmaz.",
+  "1.4": "Soruda “are”, “there”in önüne geçer ve “some” yerine “any” gelir. “children” zaten çoğul, değişmez.",
+  "1.5": "Tek bir pencere var, bu yüzden “is” “isn't” olur, “aren't” değil. “a window” yerinde kalır."
+ },
+ "alt": {
+  "1.26": ["How many people are in the office?"],
+  "g0.13": ["The women and children are at home.", "The children and women are at home."]
+ },
+ "trm": {
+  "7": "Burada hiç peynir yok! Bu çok kötü bir buzdolabı!",
+  "8": "Dolaşık! Dedemden mektup var mı?",
+  "10": "Aa! Bavi'deki bütün iplikler şimdi karanlık.",
+  "12": "Evet! Şimdi de tezgâhta tek bir parlak iplik var!",
+  "13": "Burada dört kelime var: En iyi öğrencim…",
+  "15": "Başka kelime yok. Kâğıt kesilmiş!",
+  "17": "Şimdi açık bir pencere var. Ama Dolaşık yok."
+ }}

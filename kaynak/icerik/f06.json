@@ -1,0 +1,82 @@
+{"n": 6,
+ "gloss": {
+ "m": {
+  "ball": "a ball of yarn: yün yumağı",
+  "of": "a ball of yarn: yün yumağı",
+  "work": "çalışmak, işlemek",
+  "has": "have: sahip olmak (onun … var)",
+  "that's": "o, bu (that is)",
+  "there's": "there is: … var",
+  "dear": "canım (hitap)",
+  "half": "half past five: beş buçuk",
+  "past": "half past five: beş buçuk",
+  "so": "demek, demek ki",
+  "afternoon": "good afternoon: iyi günler",
+  "about": "için, yüzünden (cry about: … için ağlamak)",
+  "does": "soruyu kurar; does homework: ödev yapar",
+  "from": "-den; from Lisbon: Lizbonlu",
+  "on": "on Sundays: pazar günleri",
+  "english": "in English: İngilizcede"
+ },
+ "z0": {
+  "first": "önce",
+  "who": "kim",
+  "so": "peki, o hâlde",
+  "have": "sahip olmak (bizim … var)",
+  "do": "soruyu kurar; Yes, you do: evet, istiyorsun"
+ },
+ "z1": {
+  "there": "there is: … var",
+  "on": "üstünde; on Sunday: pazar günü"
+ }
+ },
+ "kur": {
+  "0.8": "“your cat” tek bir “o”: soruyu “Does” açar ve -s'yi alır, geriye “eat” kalır. “eat” bir fiil olduğu için “is” gelmez.",
+  "0.13": "“your daughters” birden çok kişi, yani “they”: “does” değil “do”. “live” bir fiil olduğu için “are” de gelmez.",
+  "1.7": "Mart bir ay, ayların önüne “in” gelir: “in March”. “on” ise gün içindir, “on Monday” gibi.",
+  "1.13": "“never” zaten “hiç” demek, yanına “don't” istemez ve “are”dan sonra gelir. Salı bir gün: “in” değil “on”."
+ },
+ "bosluk": [
+ [
+  "“sleep” bir fiil, kişi de “you”: soruyu “Do” açar. “Does” tek bir “o” içindir, “Are” ise sade fiille olmaz.",
+  "“your cat” tek bir “o”, bu yüzden “Does”. “like” bir fiil olduğu için “Is” gelmez.",
+  "“What” en başta dursa da “you eat”ten önce “do” gerekir. “does” yalnız “he”, “she”, “it” ile gelir.",
+  "Bu cümle soru değil ve “My husband” tek kişi: fiil -s alır, “cooks”. Fiilin önüne “is” konmaz.",
+  "“want” bir fiil, kişi de “you”: “do you want”. “are” sade fiille olmaz, “are you happy?” gibi sorularda gelir.",
+  "Soru “do you want…?” idi, kısa cevap da “do” ile biter: “Yes, you do.” “are” soruda hiç yoktu."
+ ],
+ [
+  "“seven” burada saat yedi demek. Saatin önüne “at” gelir; “in” aylar, “on” günler içindir.",
+  "Önündeki “In the” günün bir bölümünü ister: “afternoon”. “Friday” önüne “on”, “seven” önüne “at” gelirdi.",
+  "“happy” bir fiil değil, “I” yanında “am” ister. “always” da “am”in hemen arkasına gelir.",
+  "“Sunday” bir gün, günlerin önüne “On” gelir. “In” aylar, “At” saatler içindir.",
+  "“August” koca bir ay, ayların önüne “In” gelir. “On August” dersen ay bir gün gibi olur.",
+  "“never” fiilin önünde durur ve tek başına “hiç yemem” demeye yeter. Yanına “don't” gelmez."
+ ]
+ ],
+ "cikan": [],
+ "don": {
+  "0.0": "“like” yerinde kalır, soruyu başa gelen “Do” yapar. “Are you like fish?” dersen “Balık gibi misin?” olur.",
+  "0.1": "“She” için başa “Does” gelir ve “lives”in -s'sini alır. Bu yüzden “live” sade kalır.",
+  "0.2": "“When” zamanı sorar, bu yüzden “at nine” gider. Araya “does” girer, -s'yi o aldığı için “goes” da “go” olur.",
+  "0.3": "“Your mom” tek kişi, başa “Does” gelir. -s artık onda, bu yüzden “works” yerine “work”.",
+  "0.4": "“Where” yeri sorar, bu yüzden “in Ankara” gider. “Where”den sonra hemen “they” gelmez, önce “do” gerekir.",
+  "0.5": "Soru “Do” ile geldi, bu yüzden “hayır” derken “I don't” dersin. “I'm not” ancak “Are you…?” sorusuna uyar.",
+  "1.0": "“never” fiilin hemen önüne girer: “never drink”. Yanına “don't” koyma, “never” zaten “hiç” demek.",
+  "1.1": "Burada fiil yok, “is” var. “always” onun arkasına geçer: “She is always”. Türkçedeki sıraya bakma.",
+  "1.2": "“Monday” bir gündü ve “on” istiyordu. “June” ise bir ay, bu yüzden “on” yerine “in” gelir.",
+  "1.3": "“twelve” saatti ve “at” alıyordu. Öğleden sonra ise günün bir bölümü: “at” yerine “in” gelir.",
+  "1.4": "“early” bir fiil değil, cümleyi “is” kuruyor. Bu yüzden “usually”, “is”in hemen arkasına gelir.",
+  "1.5": "“never” tek başına “hiç” demek, “doesn't” gider. O gidince -s fiile geri döner: “drinks”."
+ },
+ "alt": {
+  "0.2": ["On Sunday, does she work?"],
+  "0.7": ["At night, does the baby sleep?"],
+  "1.4": ["On Saturday, do you go to work?"]
+ },
+ "trm": {
+  "1": "Günaydın! İyi geceler! Ben Julio. İngilizcede ben July'yim, yani temmuz!",
+  "9": "Her gün iki kez doğruyu gösterir!",
+  "11": "Ay! O benim karnım. Ben beş buçukta hep aç olurum.",
+  "17": "Eski saatin içinde bir iplik var. Şimdi çok parlak!"
+ }}

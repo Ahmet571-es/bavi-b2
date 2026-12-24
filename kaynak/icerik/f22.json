@@ -1,0 +1,105 @@
+{"n":22,
+ "gloss":{
+  "m":{
+   "there":"there are: var; orada",
+   "there's":"there is: var",
+   "little":"küçük",
+   "good":"iyi; good afternoon: iyi günler",
+   "afternoon":"good afternoon: iyi günler",
+   "worked":"çalışmak",
+   "nineteen":"nineteen eighty: 1980 yılı",
+   "eighty":"nineteen eighty: 1980 yılı",
+   "fine":"güzel, kaliteli",
+   "box":"kutu; (bankada) kasa",
+   "let":"let me …: -eyim",
+   "put":"put away: kaldırmak; put down: indirmek",
+   "away":"put away: yerine kaldırmak",
+   "down":"put down: indirmek",
+   "even":"even better: daha da iyi",
+   "eighty-four":"seksen dört",
+   "how":"how long: ne zamandan beri",
+   "long":"how long: ne zamandan beri",
+   "known":"tanımak",
+   "older":"daha eski",
+   "who":"kim",
+   "left":"bırakmak; sol",
+   "words":"söz, kelime",
+   "lost":"kaybetmek",
+   "then":"since then: o zamandan beri",
+   "opens":"açılmak",
+   "all":"you all: hepiniz",
+   "mean":"I mean: yani",
+   "twenty-two":"yirmi iki",
+   "next":"next to: yanında; sıradaki, sonra",
+   "born":"be born: doğmak",
+   "ever":"şimdiye kadar",
+   "called":"(bir ad ile) seslenmek, demek",
+   "second":"ikinci"
+  },
+  "z0":{
+   "then":"since then: o zamandan beri",
+   "way":"on the way: yolda"
+  },
+  "z1":{
+   "there":"there were: vardı",
+   "just":"az önce",
+   "then":"since then: o zamandan beri"
+  }
+ },
+ "kur":{
+  "0.11":"“Ne zamandır” geçmişten bugüne uzanır: “have you lived”. “do” yalnız bugüne bakar ve “lived” ile yan yana gelmez.",
+  "0.13":"“three days” bir süre, ölçülür: “for”. “since” ise bir başlangıç isterdi: “since Monday”.",
+  "1.10":"“When” tarih sorar, o yüzden “did” gelir ve fiil yalın kalır: “find”. “have” ise “found” isterdi, “When” ile de gelmez.",
+  "1.13":"“two years ago” bitmiş bir zaman, “has” onunla yan yana gelmez. “sold” geçmişi tek başına anlatır."
+ },
+ "bosluk":[
+  [
+   "“forty years” bir süre, cetvelle ölçülür: “for”. “since” bir başlangıç ister, “ago” ise sürenin arkasına gelir.",
+   "“since he was a student” o günden bugüne uzanıyor: “has had”. “has” yalnız bugünü söyler, “have” de “He” ile olmaz.",
+   "“the last century” burada geçen yüzyıl demek, yani bir başlangıç: “since”. “for” olsaydı “for years” gibi bir süre gelirdi.",
+   "“Every Friday” tekrarlanan bir alışkanlık: geniş zaman. “he” tek kişi olduğu için fiil -s alır: “counts”.",
+   "“Last week” bitmiş bir hafta: “gave”. “has given” bitmiş bir zamanla gelmez, “gives” ise her zamanki işi anlatır.",
+   "“since then” o günden bugüne uzanır: “have kept”. “I” ile “has” olmaz, “keep” ise yalnız bugüne bakar."
+  ],
+  [
+   "Taze bir haber, ne zaman olduğu söylenmiyor: “have found”. “we” ile “has” olmaz, “find”ın 3. hâli de “found”.",
+   "“yesterday” bitmiş bir gün: “brought”. “has brought” onunla yan yana gelmez, “brings” ise her zamanki işi anlatır.",
+   "“two old photos” birden çok: “were”. “was” tek şey için olurdu, “is” ise dünü değil bugünü anlatır.",
+   "“yet” “henüz” diyor: “haven't read”. “hasn't” “we” ile gelmez, “aren't read” ise “okunmuyoruz” gibi tuhaf bir şey olur.",
+   "“Last month” kapanmış bir ay: “spent”. “have spent” bitmiş tarihle gelmez, “spend” ise geçmiş hâl değil.",
+   "“Since then” açlığın o günden bugüne sürdüğünü söyler: “have been”. “are” yalnız şu an, “has been” ise “we” ile olmaz."
+  ]
+ ],
+ "cikan":[],
+ "don":{
+  "0.0":"Martta geldin, hâlâ buradasın: köprü gerekir, “have been”. “March” süre değil başlangıç, bu yüzden “since”.",
+  "0.1":"Beş yıl önce tanıştınız ve hâlâ tanışıyorsunuz: “have known”. “five years” bir süre olduğu için “ago” gider, “for” gelir.",
+  "0.2":"Çanta bir yıldır onda: “has had”. “bought” bir anda olup bitti, süreyi “sahip olmak” anlatır.",
+  "0.3":"Haziranda patronun oldu, hâlâ öyle: “has been”. “June” takvimde bir başlangıç: “since”, “for” değil.",
+  "0.4":"En son üç saat önce yediysen üç saattir yemedin: “haven't eaten”. “three hours” süre olarak kalır, önüne “for” gelir.",
+  "0.5":"“for two years” gider, süreyi “How long” sorar. Soruda “has”, “she”nin önüne geçer: “has she taught”.",
+  "1.0":"“yesterday” bitmiş bir gün, “have” onunla gelmez. Haber hikâyeye döner: “have lost” yerine “lost”.",
+  "1.1":"“two days ago” ne zaman olduğunu söylüyor, bu yüzden “has” düşer. “broken” da tek başına duramaz: “broke”.",
+  "1.2":"“last year” varken “have” gelemezdi. O gidince geriye tarihi söylenmeyen bir deneyim kalır: “have visited”.",
+  "1.3":"“last night” bitmiş bir gece: soruyu “Did” sorar. Ondan sonra fiil yalın kalır, “eaten” değil “eat”.",
+  "1.4":"“When” tarih ister, “has” ile gelmez: “When did”. Geçmişi “did” taşıdığı için “opened” değil “open”.",
+  "1.5":"“this week” daha sürüyor, “last week” ise bitti. Bu yüzden “haven't seen” yerine “didn't see” gelir."
+ },
+ "alt":{
+  "0.17":["Since nine o'clock the bank has been open.", "The bank has been open since nine."],
+  "0.18":["Since last year she has been rich."],
+  "0.19":["For six months they have lived in Zurich."],
+  "0.21":["For six hours we haven't eaten."],
+  "0.24":["Since June this business hasn't earned any money."],
+  "0.25":["Since Monday I haven't spent a cent."],
+  "0.26":["For a century the metal box has been under the bed."],
+  "0.28":["Since the window broke, it has been cold here."],
+  "0.29":["Since last summer we have saved some money every month."],
+  "0.33":["You should call your brother. Since Friday he hasn't spoken to us."],
+  "0.34":["My boss is strange. For ten years he has worn one tie."],
+  "0.35":["Since this morning they have already called me six times."],
+  "1.31":["We have already eaten everything. Don't wait for dinner."],
+  "1.35":["You should ask Tom. For ten years he has worked in trade."],
+  "g0.13":["For three days my mother hasn't drunk coffee."]
+ }
+}

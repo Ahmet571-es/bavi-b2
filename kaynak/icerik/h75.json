@@ -1,0 +1,33 @@
+{
+ "n": 75,
+ "ayir": [
+  [
+   "“bu arada” demek, konuyu değiştiriyor",
+   "“bildiğim kadarıyla” demek, yanılma payı bırakıyor",
+   "honest “dürüst” demek: dürüst olmak gerekirse",
+   "“unutmadan” demek, araya başka şey sokuyor",
+   "may be wrong: yanılıyor olabilirim",
+   "truth “gerçek” demek: doğruyu söylemek gerekirse",
+   "“bir şey daha” demek, ek bir söz geliyor",
+   "not sure: emin değilim ama",
+   "honestly “açıkçası” demek",
+   "another subject: başka bir konuda",
+   "“doğru hatırlıyorsam” demek, hafızasına güvenmiyor",
+   "completely honest: tamamen dürüst olmak gerekirse"
+  ],
+  [
+   "love yalın fiil, geniş zaman: do",
+   "I'm içinde am var, growing geliyor: are",
+   "met, meet'in geçmişi: did",
+   "collect yalın fiil, geniş zaman: do",
+   "I'm içinde am var, shy geliyor: are",
+   "broke, break'in geçmişi: did",
+   "speak yalın fiil, geniş zaman: do",
+   "I'm içinde am var, lost geliyor: are",
+   "forgot, forget'in geçmişi: did",
+   "hate yalın fiil, geniş zaman: do",
+   "I'm içinde am var, learning geliyor: are",
+   "yelled sonunda -ed var, geçmiş: did"
+  ]
+ ]
+}

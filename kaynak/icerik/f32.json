@@ -1,0 +1,50 @@
+{"n":32,
+"gloss":{
+"m":{"oldest":"en eski","even":"even older: ondan da eski","older":"daha eski","then":"o zaman, öyleyse; sonra","going":"be going to: -ecek, -acak","just":"az önce, şimdi","first":"önce; ilk","here":"here is: işte; burada","give":"give back: geri vermek; vermek","back":"geri; yerine","soon":"as soon as: -er -mez","fills":"fill out: (formu) doldurmak","fill":"fill out: (formu) doldurmak","out":"fill out: doldurmak; find out: öğrenmek","how":"nasıl; (How honest!) ne kadar","study":"(bölüm) okumak; öğrenim","travel":"yolculuk","love":"aşk, sevgi","having":"have breakfast: kahvaltı etmek","bell":"Mrs. Bell: kadının soyadı","holding":"hold together: bir arada tutmak","hold":"hold together: bir arada tutmak","together":"hold together: bir arada tutmak","ever":"hiç, bugüne kadar","asked":"ask for: istemek, sormak","one":"this one: bunu; every one: her biri","such":"such a long time: öyle uzun zaman","time":"zaman; every time: her seferinde","finds":"find out: öğrenmek, anlamak","gets":"get there: oraya varmak","let's":"hadi … -elim","itself":"kendi kendine","takes":"(zaman) sürmek","about":"aşağı yukarı, yaklaşık","put":"put back: yerine koymak","dear":"my dear: canım","there":"there are: var; orada, oraya","there's":"there is: var","like":"gibi","gave":"give a talk: konuşma yapmak","talks":"konuşma, sunum","interrupted":"sözü kesilmiş","stopped":"durdurmak, susturmak","done":"yapmak","go":"go on: devam etmek","last":"son","well":"as well: de, da; ayrıca","hang":"hang up: telefonu kapatmak","up":"hang up: telefonu kapatmak","answer":"cevap vermek"},
+"z0":{"meeting":"buluşmak, görüşmek","taken":"take a course: ders almak, kursa gitmek","course":"ders, kurs","going":"be going to: -ecek, -acak","there":"there is: var","rain":"yağmur yağmak","never":"never mind: boş ver","mind":"never mind: boş ver","ask":"rica etmek, istemek","just":"az önce","love":"(mektup sonunda) sevgiler"},
+"z1":{"professor":"Professor: kedinin adı","soon":"as soon as: -er -mez","wake":"wake up: uyanmak","wakes":"wake up: uyanmak","up":"wake up: uyanmak","gets":"get angry: kızmak, öfkelenmek","thanks":"sağ ol, teşekkürler","love":"(mektup sonunda) sevgiler","mark":"Mark: bir erkek adı","one":"one more thing: bir şey daha","more":"one more thing: bir şey daha","back":"be back: geri gelmiş olmak","next":"next to: yanında, yanına"}},
+"kur":{
+"0.11":"“They” birden çok kişi, bu yüzden “isn't” değil “aren't”. “going to” arkasında fiil yalın kalır: “pays” değil “pay”.",
+"0.13":"Teklif o anda ağızdan çıkıyor: “will”. Arkasından fiil yalın gelir, “waiting” olmaz. Beklenen kişi “to” ile değil “for” ile söylenir.",
+"1.9":"“As soon as” arkasında geniş zaman var; “you” ile “selects” değil “select” gelir. “help” araya “to” almaz: “help you”.",
+"1.13":"“before” arkasında “will” olmaz, “you” ile “sends” de olmaz: “before you send”. Öteki yarı emir, bu yüzden “Check” ile başlar."},
+"bosluk":[[
+"Dersin saati programda yazıyor, geniş zaman yeter. “lesson” tek olduğu için “starts”; “is start” diye bir kalıp yok.",
+"Müdürle on birde sözleşilmiş bir randevu var: “am” ile “meeting” birlikte. “am meet” içinde -ing yok, “will” ise -ing almaz.",
+"“twice” kaç kez olduğunu sayıyor, sonuç söylenir: “has taken”. “has been taking” süren uğraşı anlatır, sayıyla kullanılmaz.",
+"Karar önceden verilmiş, defterler bile alınmış: “am going to use”. Yanlışların birinde “to”, ötekinde “am” düşmüş.",
+"“The sky is black” gözle görülen işaret: birazdan yağacak. “rains” ise “her zaman yağar” gibi bir alışkanlık anlatır.",
+"“Never mind” deyip o anda karar veriyor: “will ask”. Yalın “ask” her zaman yaptığı bir şeyi anlatırdı."],[
+"Yazı bitene kadar kütüphanede kalacak: “until”. “as soon as” yazar yazmaz kalırım gibi tuhaf bir şey söylerdi.",
+"“as soon as” arkasında “will” olmaz: “wake”. “woke” geçmişi anlatır, oysa Tom daha uyanacak.",
+"“before” arkasında “will close” olmaz. Pencere daha açılmadı, iş önümüzde; bu yüzden geçmişteki “closed” da uymaz.",
+"“When” arkasında “will” yok, geniş zaman var. “he” için -s de gerekir: “arrive” değil “arrives”.",
+"Adam gidince pastaya izin var: “can eat”. “did” geçmişe gider; “have” ise “to” olmadan “eat” önüne gelemez.",
+"Kedi uyanana kadar yanında oturacak, iş gelecekte: “will sit”. “sat” geçmişi anlatır, “am sit” içinde de -ing eksik."]],
+"cikan":[
+"“He” bir önceki cümledeki Ebbinghaus. Öğrenci olarak kendini seçtiği için arkadan “tested himself” geliyor.",
+"“After that” ilk saatlerden sonrası demek: önce hızlı unutma, sonra yavaşlama. Arkadaki “But” iyi habere geçiyor.",
+"“in a similar way” biraz önceki kar patikasına benzetiyor. Arkadan gelen “memory” de beynin patikası gibi anlatılıyor.",
+"“It” kitabı kapatıp kendine soru sorma işi. Arkadan gelen “Don't worry” bu yavaşlığa ve hatalara üzülme diyor."],
+"don":{
+"0.0":"“I have decided” kararın çoktan verildiğini söylüyor, yani niyet: “am going to”. “to” düşerse “going study” gibi bozuk bir cümle çıkar.",
+"0.1":"Saat tarifede yazıyor; yarın da olsa geniş zaman yeter. “Our train” tek tren: “leave” değil “leaves”, “is” de gider.",
+"0.2":"Randevu alınmış, doktor seni bekliyor: “am seeing”. “see” kişiyi doğrudan alır, bu yüzden “with” kalkar.",
+"0.3":"Saat afişte yazıyor, geniş zaman yeter. “starts” zaten fiildir, önünde “is” kalmaz; konser tek olduğu için -s var.",
+"0.4":"Söz vermek “will” işidir. “I promise to” gidince “to” da gider: “I will call”, “I will to call” değil.",
+"0.5":"Plan sizin aklınızda duran niyet: “are going to”. “We” ile “is” değil “are” gelir, “visit” ise yalın kalır.",
+"1.0":"“after” önce olan işin önünde durur, burada okulun bitmesi. Bu yarıda “will” olmaz: “after I finish school”.",
+"1.1":"“When” gelince, “As soon as” gelir gelmez demek. İkisinin de arkası aynı: “the letter comes”, “will come” değil.",
+"1.2":"O gelene kadar başlayamıyoruz: “until”. Gelmesi gelecekte ama “until” arkasında “will come” olmaz; “he” ile “comes” gelir.",
+"1.3":"“will” yalnız yürüme yarısında kalır. “when” arkasında “will stop” olmaz; “the rain” tek olduğu için “stops”.",
+"1.4":"“First” ve “Then” gider, sırayı “before” kurar. Sonra yapılacak iş “before” arkasına geçer: “before you choose a topic”.",
+"1.5":"Türkçede “almadan” deriz ama “until” “-ene kadar” demektir, “don't” istemez: “until you get a card”, kart alana kadar."},
+"alt":{
+"g0.13":["I will wait for you at the dormitory, don't worry.","Don't worry, I will wait at the dormitory for you."],
+"0.4":["What time does the lesson on Friday finish?"],
+"0.24":["I promise I won't tell anyone your grade.","I won't tell anyone your grade, I promise."],
+"0.28":["Is the cafeteria closed? Then I will eat this old apple."],
+"0.34":["Mina thinks this theory will change the world one day."],
+"1.26":["As soon as he wakes up, my brother will eat all the cookies."],
+"1.31":["I've been writing this essay for a week. I'll sleep when I finish.","I've been writing this essay for a week. When I finish, I'll sleep."]}
+}

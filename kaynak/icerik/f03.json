@@ -1,0 +1,83 @@
+{"n": 3,
+ "gloss": {
+ "m": {
+  "who": "kim",
+  "cats'": "kedilerin (birden çok kedi)",
+  "that's": "o, bu (that is)",
+  "her": "onun (kadının)",
+  "dear": "canım (hitap)",
+  "one": "bir; (kedilerden) biri",
+  "so": "çok (so sorry: çok üzgün)",
+  "sorry": "I'm so sorry: çok özür dilerim",
+  "have": "sahip olmak (benim … var)",
+  "has": "have: sahip olmak (onun … var)",
+  "don't": "don't have: … yok",
+  "doesn't": "No, he doesn't: hayır, yok",
+  "does": "Does he have …?: onun … var mı?",
+  "do": "Do you have …?: … var mı?"
+ },
+ "z0": {
+  "that": "şu, o",
+  "her": "onun (kadının)",
+  "its": "onun (köpeğin)",
+  "dad's": "dad's cat: babanın kedisi"
+ },
+ "z1": {
+  "has": "have: sahip olmak (onun … var)",
+  "have": "sahip olmak (… var)",
+  "do": "Do we have …?: … var mı?",
+  "don't": "No, we don't: hayır, yok",
+  "me": "my brother and me: kardeşimle ben",
+  "ninety-two": "doksan iki"
+ }
+ },
+ "kur": {
+  "0.5": "Kız, erkek kardeşine ait; bu yüzden sahibine 's takılır: “my brother's daughter”. Yalın “brother” ile kız sahipsiz kalır.",
+  "0.13": "“he” “o” demek, “onun” için “his” gerekir. Ad da karısının, o yüzden 's “wife”a takılır: “his wife's name”.",
+  "1.6": "“doesn't” varsa “has” olmaz, çünkü -s zaten “doesn't”in içinde. Sıra: “She”, “doesn't”, “have”, en sonda koca.",
+  "1.13": "“your parents” iki kişi, yani “they”: soru “Do” ile başlar. “Does” tek bir “o” için olurdu."
+ },
+ "bosluk": [
+ [
+  "Arkasında “name” var, “benim adım” diyorsun: “My”. “I” ben, “me” ise beni ya da bana demek.",
+  "“Onun” derken sahibine bakılır: Emre erkek, o yüzden “His wife”. Eşi kadın diye “Her” deme.",
+  "Oğlanın annesi Ada, yani sahibi kadın: “her son”. Oğul erkek diye “his” olmaz; “she” ise “o” demek.",
+  "Köpek bizim: “our dog”. “we” biz, “us” bizi ya da bize demek; ikisi de “bizim” anlamını vermez.",
+  "Köpeğin adını soruyor, yani “onun adı”: “its name”. “it” yalnız “o” demek, “they” ise onlar.",
+  "Kedi babanın, bu yüzden sahibine 's takılır: “dad's cat”. Araya “his” girmez, “dad his cat” denmez."
+ ],
+ [
+  "“My dad” tek kişi, yani “he”; “var” derken “has” gelir. “is” dersen baban doksan koyunun kendisi olur!",
+  "“sheep” bir tane de olsa çok da olsa aynı yazılır. Burada doksan koyun var, yani “they”; soru “Do” ile başlar.",
+  "Soru “Do” ile geldi, kısa cevap da “do” ile biter: “Yes, they do.” “are” soruda hiç geçmedi.",
+  "“My mom and dad” iki kişi, yani “they”; bu yüzden “have”. “has” tek bir “o” içindir.",
+  "Son cümlede “my brother is Ninety-two” diyor, demek ki öbür çocuk erkek kardeş. “sister” kız kardeş olurdu.",
+  "Soru “Do we have…?” idi, “hayır” derken “we don't” olur. “doesn't” yalnız “he”, “she”, “it” ile gelir."
+ ]
+ ],
+ "cikan": [],
+ "don": {
+  "0.0": "Kedinin sahibi artık bir kadın: “my” yerine “her”. “she” yalnız “o” demek, “onun” anlamını vermez.",
+  "0.1": "Sahibi Marco, yani erkek: “his wife”. Eşi kadın diye “her” seçme, sahibine bak.",
+  "0.2": "Soruda “is” en başa geçer, “his name” ayrılmadan arkasından gelir. “Luca” sonda kalır.",
+  "0.3": "“my” benim, “our” bizim demek. At yine tek bir at, bu yüzden “is” değişmez.",
+  "0.4": "“Marta's” gider, yerine tek kelime gelir: “her”. Tavşana değil Marta'ya bak: o bir kadın.",
+  "0.5": "Ad artık senin değil, oğlunun. 's sahibine, yani “son”a takılır: “my son's name”. “name” ek almaz.",
+  "1.0": "“She” tek kişi olduğu için “have”, “has” olur. “a brother” aynen kalır.",
+  "1.1": "“Yok” derken “he” ile “doesn't” gelir ve -s onda kalır. “has” yeniden “have” olur, “doesn't has” denmez.",
+  "1.2": "“have” yerinden oynamaz, soruyu başa gelen “Do” yapar. “Are you have” olmaz, “var mı” derken “are” kullanılmaz.",
+  "1.3": "“My sister” tek kişi, yani “she”. Bu yüzden baştaki kelimeyle birlikte “have” de değişir, “has” olur.",
+  "1.4": "“They” birden çok kişi, “yok” derken “don't have” dersin. “doesn't” yalnız tek bir “o” ile gelir.",
+  "1.5": "“your friend” tek kişi: başa “Does” gelir ve “has”in -s'sini alır. Arkada “have” kalır."
+ },
+ "alt": {
+  "0.35": ["It's not our cat. That's their cat."],
+  "1.31": ["My dad is seventy and has ten cows."]
+ },
+ "trm": {
+  "6": "Hayır, yok. Fotoğrafım da yok!",
+  "9": "İmdat! Bacağım bu kedide! Ben onun oyuncağı değilim!",
+  "11": "Mina'nın fotoğrafı şimdi Dolaşık'ta. Dolaşık çok sessiz.",
+  "16": "Peki ya bu kadın? Yüzü burada yok. O kim?",
+  "18": "Fotoğraf çok parlak! İçinde bir iplik var!"
+ }}

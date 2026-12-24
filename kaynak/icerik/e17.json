@@ -1,0 +1,18 @@
+{"n":17,
+"gloss":{
+ "o":{"open": "açık; (kapıyı) açmak", "have": "have to: zorunda olmak", "follow": "(kurala) uymak", "gate": "kapı, giriş", "works": "çalışmak", "one": "one more thing: bir şey daha; bir", "more": "one more thing: bir şey daha", "out": "out of: -den dışarı"},
+ "s":{"excuse": "excuse me: affedersiniz", "sir": "beyefendi, efendim", "have": "have to: zorunda olmak", "for": "wait for: beklemek; for me: benim yerime", "little": "küçük", "what": "what time: saat kaçta", "time": "what time: saat kaçta", "there": "there he is: işte orada", "say": "say hello: selam vermek; söylemek", "across": "bir uçtan bir uca", "past": "-nin önünden (geçip)", "next": "next to: yanında"},
+ "n":{"there": "there is / there are: var", "opened": "açılmak", "oranges": "portakal", "hurt": "yaralı", "have": "have to: zorunda olmak", "past": "-nin önünden (geçip)", "then": "o zaman, öyleyse", "home": "take … home: eve götürmek", "enjoy": "tadını çıkarmak"},
+ "r":{"excuse": "excuse me: affedersiniz", "looking": "look for: aramak", "for": "look for: aramak", "all": "all right: tamam, peki", "right": "all right: tamam, peki", "have": "have to: zorunda olmak", "gate": "kapı, giriş"}},
+"rolalt":[
+ [],
+ [],
+ ["You have to wait, but you don't have to pay."],
+ ["What does he want to eat? There's a restaurant ahead."],
+ ["Oh! You have to go to the market, then!"]],
+"rolyan":{
+ "3":["Thank you. Then I can cross the street now.", "No, I'm not the green man. I'm a doctor."],
+ "5":["Oh, she has a nice hat! Is she your sister?", "And where is he? Is he in the park?"],
+ "7":["From the hotel. I walked along the river this morning.", "By bus. I don't have a car, and my feet hurt."]},
+"donalt":{
+ "0.1":["On Sunday, she doesn't have to work."]}}

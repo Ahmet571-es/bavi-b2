@@ -1,0 +1,33 @@
+{
+ "n": 63,
+ "ayir": [
+  [
+   "payments -s almış, ödemeler sayılır: few",
+   "money sayılmaz, moneys denmez: little",
+   "patience “sabır”, tek tek sayılmaz: little",
+   "investors -s almış, yatırımcılar sayılır: few",
+   "advice sayılmaz, advices denmez: little",
+   "loans -s almış, krediler sayılır: few",
+   "stability “istikrar”, tek tek sayılmaz: little",
+   "dealers -s almış, satıcılar sayılır: few",
+   "time burada “vakit”, tek tek sayılmaz: little",
+   "days -s almış, günler sayılır: few",
+   "furniture sayılmaz, furnitures denmez: little",
+   "problems -s almış, sorunlar sayılır: few"
+  ],
+  [
+   "twice'tan sonra as big var: as ile biter",
+   "bigger sonunda -er taşıyor: than ister",
+   "half'tan sonra as much var: as ile biter",
+   "more kıyas yapar: more than",
+   "higher sonunda -er taşıyor: than ister",
+   "near'dan sonra as fast var: as ile biter",
+   "cheaper sonunda -er taşıyor: than ister",
+   "three times'tan sonra as many var: as ile biter",
+   "longer sonunda -er taşıyor: than ister",
+   "four times'tan sonra as old var: as ile biter",
+   "more expensive, uzun sıfatın kıyası: than ister",
+   "twice'tan sonra as good var: as ile biter"
+  ]
+ ]
+}

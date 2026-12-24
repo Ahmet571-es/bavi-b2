@@ -60,8 +60,8 @@
 ["[Washing] the dishes is my least favorite job.","Bulaşık yıkamak en az sevdiğim iştir.",["Wash","Washed","I wash"],"İşin kendisi özne: Washing the dishes is…",["My least favorite job is washing the dishes."]],
 ["Are you interested in [learning] about Mexican food?","Meksika yemekleri hakkında bilgi edinmek ilgini çeker mi?",["learn","to learn","learned"],"interested in + fiil-ing."],
 ["My father isn't used to [eating] so early.","Babam bu kadar erken yemek yemeye alışkın değil.",["eat","ate","eaten"],"be used to “alışkın olmak”: ardından fiil-ing gelir."],
-["[Chopping] vegetables quickly takes a lot of practice.","Sebzeleri hızlı doğramak çok alıştırma ister.",["Chop","Chops","I chop"],"Özne bir iş ve tekil: Chopping … takes."],
-["Instead of [ordering] pizza, let's make our own.","Pizza sipariş etmek yerine kendi pizzamızı yapalım.",["order","to order","ordered"],"instead of'tan sonra fiil -ing alır.",["Let's make our own instead of ordering pizza.","Let's make our own pizza instead of ordering."]],
+["[Chopping] vegetables quickly takes a lot of practice.","Sebzeleri hızlı doğramak çok alıştırma ister.",["Chop","Chops","I chop"],"Özne bir iş ve tekil: Chopping … takes.",["Quickly chopping vegetables takes a lot of practice."]],
+["Instead of [ordering] pizza, let's make our own.","Pizza sipariş etmek yerine kendi pizzamızı yapalım.",["order","to order","ordered"],"instead of'tan sonra fiil -ing alır.",["Let's make our own instead of ordering pizza.","Let's make our own pizza instead of ordering.","Instead of ordering, let's make our own pizza."]],
 ["After [tasting] the soup, the cook added some salt.","Çorbayı tattıktan sonra aşçı biraz tuz ekledi.",["taste","to taste","tasted"],"after + fiil-ing: “-dikten sonra”.",["The cook added some salt after tasting the soup."]],
 ["Is [cooking] at home cheaper than eating out?","Evde yemek yapmak dışarıda yemekten daha mı ucuz?",["cook","cooked","cooks"],"Soruda da özne bir iş: Is cooking…?"]
 ],
@@ -86,9 +86,9 @@
 ["It's normal [for babies to] throw their food.","Bebeklerin yemeklerini fırlatması normal.",["babies to","for babies","that babies to"],"for + kişi + to + fiil: for babies to throw.",["For babies, it's normal to throw their food."]],
 ["It's better [not to add] any salt yet.","Henüz hiç tuz eklememek daha iyi.",["don't add","to don't add","not adding to"],"“-memek”: not to + yalın fiil."],
 ["Was it easy [for you to] find the restaurant?","Restoranı bulmak senin için kolay oldu mu?",["to you to","for you","you to"],"for you + to find: “senin için bulmak”."],
-["It won't be possible [for us to] come tonight.","Bu akşam gelmemiz mümkün olmayacak.",["us to","for us","for we to"],"Gelecekte: It won't be possible + for us to…",["Tonight, it won't be possible for us to come."]],
+["It won't be possible [for us to] come tonight.","Bu akşam gelmemiz mümkün olmayacak.",["us to","for us","for we to"],"Gelecekte: It won't be possible + for us to…",["Tonight, it won't be possible for us to come.","It won't be possible tonight for us to come."]],
 ["It's polite [to wait] for everyone before you start eating.","Yemeye başlamadan önce herkesi beklemek kibarlıktır.",["wait","for wait","to waiting"],"It's + sıfat + to + yalın fiil.",["Before you start eating, it's polite to wait for everyone."]],
-["It isn't necessary [for guests to] bring any food.","Misafirlerin yiyecek getirmesi gerekmiyor.",["guests to","for guests","that guests to"],"Kimin için? for guests, sonra to bring."],
+["It isn't necessary [for guests to] bring any food.","Misafirlerin yiyecek getirmesi gerekmiyor.",["guests to","for guests","that guests to"],"Kimin için? for guests, sonra to bring.",["For guests, it isn't necessary to bring any food."]],
 ["It was exciting [to try] a dish without knowing its name.","Adını bilmeden bir yemeği denemek heyecan vericiydi.",["try","for try","to trying"],"It was + sıfat + to + yalın fiil."],
 ["Is it necessary [for me to] freeze this meat today?","Bu eti bugün dondurmam gerekli mi?",["to me to","for me","for I to"],"Soruda da sıra aynı: for me + to freeze."]
 ],

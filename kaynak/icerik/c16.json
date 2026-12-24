@@ -50,7 +50,7 @@
 "madde":[
 ["The train is [faster] than the bus.","Tren otobüsten daha hızlı.",["more fast","fast","fastest"],"Kısa sıfat: fast → faster than."],
 ["Your room is [bigger] than my room.","Senin odan benim odamdan daha büyük.",["big","more big","biggest"],"Kısa sıfat: big → bigger than."],
-["Tea is [cheaper than] coffee here.","Burada çay kahveden daha ucuz.",["more cheap than","cheaper from","cheap than"],"cheap → cheaper, “-den” için than gelir.",["Here tea is cheaper than coffee."]],
+["Tea is [cheaper than] coffee here.","Burada çay kahveden daha ucuz.",["more cheap than","cheaper from","cheap than"],"cheap → cheaper, “-den” için than gelir.",["Here tea is cheaper than coffee.","Tea here is cheaper than coffee.","Tea is cheaper here than coffee."]],
 ["Taxis are [more expensive] than buses.","Taksiler otobüslerden daha pahalıdır.",["expensiver","expensive","most expensive"],"Uzun sıfatın önüne more gelir."],
 ["I am [happier] than my brother.","Ben kardeşimden daha mutluyum.",["happy","happiest","more happier"],"happy → happier. more ile -er birlikte olmaz."],
 ["Today is [colder than] yesterday.","Bugün dünden daha soğuk.",["more cold than","colder from","cold than"],"cold → colder, ardından than."],
@@ -63,7 +63,7 @@
 ["Is this job [more important] than your family?","Bu iş ailenden daha mı önemli?",["importanter","important","most important"],"Uzun sıfat: more important than."],
 ["Your story is [funnier] than the movie.","Senin hikâyen filmden daha komik.",["more funnier","funny","funniest"],"funny → funnier. more ile birlikte kullanılmaz."],
 ["The station is [farther] than the airport.","İstasyon havaalanından daha uzak.",["more far","farer","farthest"],"Kural dışı: far → farther."],
-["Which is [easier], English or Spanish?","Hangisi daha kolay, İngilizce mi, İspanyolca mı?",["easy","more easy","more easier"],"easy → easier: y gider, -ier gelir.",["Which is easier, Spanish or English?","English or Spanish, which is easier?"]]
+["Which is [easier], English or Spanish?","Hangisi daha kolay, İngilizce mi, İspanyolca mı?",["easy","more easy","more easier"],"easy → easier: y gider, -ier gelir.",["Which is easier, Spanish or English?","English or Spanish, which is easier?","Spanish or English, which is easier?"]]
 ],
 "don":[
 ["The dog is slower than the cat.","The cat is faster than the dog.","“The cat” ile başla, “fast” kelimesini kullan"],
@@ -76,21 +76,21 @@
 {"b":"Nasıl kurulur?","m":"Kısa sıfat: the + -est (the cheapest, the biggest, the easiest). Uzun sıfat: the most + sıfat. Kural dışı olanlar: good → the best, bad → the worst, far → the farthest.","o":[["It's the cheapest room.","Bu en ucuz oda."],["It's the most expensive dress.","Bu en pahalı elbise."],["You are the best cook!","En iyi aşçı sensin!"]]},
 {"b":"Dikkat!","m":"“En” için most ile -est birlikte kullanılmaz ve the unutulmaz. “Dünyanın en uzunu” derken yer için in kullan: in the world, in the city.","y":"It is most old house of the city.","o":[["It is the oldest house in the city.","Bu, şehrin en eski evi."]]}],
 "madde":[
-["This is [the oldest] street in the city.","Burası şehrin en eski sokağı.",["the most old","oldest","more old"],"Kısa sıfat: the + old + -est."],
-["Leo is [the youngest] child in the family.","Leo ailenin en küçük çocuğu.",["the most young","youngest","more young"],"“En” için the + young + -est.",["The youngest child in the family is Leo."]],
+["This is [the oldest] street in the city.","Burası şehrin en eski sokağı.",["the most old","oldest","more old"],"Kısa sıfat: the + old + -est.",["This street is the oldest in the city."]],
+["Leo is [the youngest] child in the family.","Leo ailenin en küçük çocuğu.",["the most young","youngest","more young"],"“En” için the + young + -est.",["The youngest child in the family is Leo.","In the family the youngest child is Leo."]],
 ["It's [the cheapest] room in the hotel.","Oteldeki en ucuz oda bu.",["the most cheap","cheapest","more cheap"],"the unutulmaz: the cheapest."],
 ["She bought [the most expensive] dress in the store.","Mağazadaki en pahalı elbiseyi aldı.",["the expensivest","most expensive","more expensive"],"Uzun sıfat: the most expensive."],
-["This is [the best] restaurant in Edinburgh.","Burası Edinburgh'un en iyi restoranı.",["the goodest","the most good","best"],"Kural dışı: good → the best."],
+["This is [the best] restaurant in Edinburgh.","Burası Edinburgh'un en iyi restoranı.",["the goodest","the most good","best"],"Kural dışı: good → the best.",["This restaurant is the best in Edinburgh."]],
 ["Yesterday was [the worst] day of my trip.","Dün yolculuğumun en kötü günüydü.",["the baddest","the most bad","worst"],"Kural dışı: bad → the worst.",["The worst day of my trip was yesterday."]],
 ["February is [the shortest] month of the year.","Şubat yılın en kısa ayıdır.",["the most short","shortest","more short"],"Kısa sıfat: the + short + -est.",["The shortest month of the year is February."]],
-["August is [the hottest] month here.","Burada en sıcak ay ağustostur.",["the most hot","hottest","more hot"],"hot → the hottest: “en sıcak”.",["The hottest month here is August.","Here August is the hottest month."]],
-["That was [the funniest] movie of the year.","O, yılın en komik filmiydi.",["funniest","more funny","most funny"],"funny → the funniest: y gider, -iest gelir."],
-["Family is [the most important] thing for me.","Benim için en önemli şey aile.",["the importantest","most important","more important"],"Uzun sıfat: the most important.",["The most important thing for me is family.","For me family is the most important thing."]],
+["August is [the hottest] month here.","Burada en sıcak ay ağustostur.",["the most hot","hottest","more hot"],"hot → the hottest: “en sıcak”.",["The hottest month here is August.","Here August is the hottest month.","Here the hottest month is August."]],
+["That was [the funniest] movie of the year.","O, yılın en komik filmiydi.",["funniest","more funny","most funny"],"funny → the funniest: y gider, -iest gelir.",["That movie was the funniest of the year."]],
+["Family is [the most important] thing for me.","Benim için en önemli şey aile.",["the importantest","most important","more important"],"Uzun sıfat: the most important.",["The most important thing for me is family.","For me family is the most important thing.","For me the most important thing is family."]],
 ["What is [the biggest] animal in the world?","Dünyanın en büyük hayvanı hangisi?",["the most big","biggest","more big"],"big → the biggest.",["What animal is the biggest in the world?"]],
 ["Who is [the fastest] boy in your class?","Sınıfınızdaki en hızlı çocuk kim?",["the most fast","fastest","more fast"],"Soruda da the + fast + -est."],
 ["It's the longest river [in the world].","Bu, dünyanın en uzun nehri.",["from the world","at the world","than the world"],"Yer için in kullanılır: in the world."],
-["This isn't [the easiest] question on the test.","Bu, sınavdaki en kolay soru değil.",["the most easy","easiest","more easy"],"easy → the easiest, olumsuzda da aynı."],
-["The kitchen is [the smallest] room in our house.","Mutfak, evimizin en küçük odası.",["the most small","smallest","more small"],"small → the smallest.",["The smallest room in our house is the kitchen."]],
+["This isn't [the easiest] question on the test.","Bu, sınavdaki en kolay soru değil.",["the most easy","easiest","more easy"],"easy → the easiest, olumsuzda da aynı.",["This question isn't the easiest on the test."]],
+["The kitchen is [the smallest] room in our house.","Mutfak, evimizin en küçük odası.",["the most small","smallest","more small"],"small → the smallest.",["The smallest room in our house is the kitchen.","In our house the smallest room is the kitchen."]],
 ["Which hotel is [the nearest]?","Hangi otel en yakın?",["the most near","more near","the near"],"near → the nearest.",["Which is the nearest hotel?"]]
 ],
 "don":[

@@ -1,0 +1,33 @@
+{
+ "n": 64,
+ "ayir": [
+  [
+   "yemeği ben pişirebilirim: I",
+   "telefon yemek pişiremez: the phone",
+   "karşıdan karşıya o geçebilir: he",
+   "kapı öğle yemeği yiyemez: the door",
+   "arabayı teyzem sürebilir: my aunt",
+   "kitabı o okuyabilir: she",
+   "lamba kitap okuyamaz: the lamp",
+   "dışarıda biz bekleyebiliriz: we",
+   "sabun bulaşığı tek başına yıkayamaz: the soap",
+   "şarkıyı çocuklar söyleyebilir: the children",
+   "yatak yorgun hissedemez: the bed",
+   "gözlerimi müzik kapatamaz: the music"
+  ],
+  [
+   "having + eaten: yemeği yiyen kendisi",
+   "eaten by mice: onu fareler yemiş",
+   "invited by friends: onu arkadaşları çağırmış",
+   "having + invited: çağıran kendisi",
+   "painted tek başına: yeşile boyanmış",
+   "having + painted it: boyayan kendisi",
+   "written tek başına: elle yazılmış",
+   "having + written: eve mektup yazan kendisi",
+   "having been + chosen, been var: onu seçmişler",
+   "having + left: erken çıkan kendisi",
+   "loved by everyone: onu herkes seviyor",
+   "having + paid: kirayı ödeyen kendisi"
+  ]
+ ]
+}

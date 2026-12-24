@@ -1,0 +1,29 @@
+{"n":9,
+"dinleme":{"tur":"Maç anlatımı","ad":"A Dog in the Game","adtr":"Maçta Bir Köpek","kim":[["Lucas","e"]],
+"s":[
+[0,"Welcome back to the game! Number seven, Eva, has the ball. She loves running, and she can really run!","Maça tekrar hoş geldiniz! Top yedi numarada, Eva'da. Koşmayı çok seviyor ve gerçekten iyi koşuyor!"],
+[0,"But look! There is a big dog in the park. It can run too, and it likes playing football!","Ama bakın! Parkta büyük bir köpek var. O da koşabiliyor ve futbol oynamayı seviyor!"],
+[0,"It jumps, and it catches the ball! Nobody can stop it!","Zıplıyor ve topu yakalıyor! Onu kimse durduramıyor!"],
+[0,"Now the dog is in the street with our ball. Can we play without a ball? No, we can't!","Köpek şimdi topumuzla sokakta. Topsuz oynayabilir miyiz? Hayır, oynayamayız!"],
+[0,"Alright. Let's listen to some music!","Peki. Haydi biraz müzik dinleyelim!"]],
+"soru":[
+["Bu kayıtta ne anlatılıyor?",["Yarıda kalan bir maç","Köpekler için bir yarış","Parkta bir müzik gecesi"],"Maç anlatılırken top gidiyor ve oyun duruyor."],
+["Eva neyi çok seviyor?",["Koşmayı","Müzik dinlemeyi","Köpeklerle oynamayı"],"“She loves running.”"],
+["Spiker köpek için ne diyor?",["Futbol oynamayı seviyor","Küçük ama iyi koşuyor","Toptan nefret ediyor"],"“It likes playing football!” Üstelik köpek küçük değil, büyük."],
+["Neden müzik dinliyorlar?",["Oynayacak top kalmadığı için","Eva artık koşamadığı için","Maç güzel bittiği için"],"“Can we play without a ball? No, we can't!”"]],
+"not":[
+["Eva is number ____.","seven"],
+["The dog jumps and ____ the ball.","catches"],
+["Now the dog is in the ____.","street"]]},
+"rol":{"ad":"Film için oyuncu aranıyor","yer":"Amsterdam'da bir film için oyuncu seçiyorlar. Sanne neler yapabildiğini soruyor. Sen bu filmde oynamayı çok istiyorsun.","kim":["Sanne","k"],
+"s":[
+["Hi! Welcome! Can you ride a horse?","Selam! Hoş geldin! Ata binebiliyor musun?","Hayır de ama yüzebildiğini söyle.","No, I can't, but I can swim.","Hayır, binemem ama yüzebilirim.",["no","swim"]],
+["Okay. Do you like climbing?","Tamam. Tırmanmayı sever misin?","Tırmanmaktan nefret ettiğini, koşmayı çok sevdiğini söyle.","I hate climbing, but I love running.","Tırmanmaktan nefret ederim ama koşmaya bayılırım.",["hate","running"]],
+["Alright. Can you sing and dance?","Peki. Şarkı söyleyip dans edebiliyor musun?","Dans edebildiğini ama şarkı söyleyemediğini söyle.","I can dance, but I can't sing.","Dans edebilirim ama şarkı söyleyemem.",["dance","sing"]],
+["Great! In our movie, you sleep on a sofa for an hour. Can you do that?","Harika! Filmimizde bir saat boyunca kanepede uyuyorsun. Bunu yapabilir misin?","Evet de, uyumayı çok sevdiğini söyle.","Yes, I can! I love sleeping!","Evet, yapabilirim! Uyumaya bayılırım!",["yes","sleeping"]]]},
+"kalip":[
+["I can …, but I can't …","…-ebilirim ama …-emem"],
+["I really enjoy playing …","… oynamaktan gerçekten keyif alırım"],
+["I hate …ing in the morning.","Sabahları …-mekten nefret ederim."],
+["On weekends, I like making videos.","Hafta sonları video çekmeyi severim."],
+["My friend can …, and I can too.","Arkadaşım …-ebilir, ben de yapabilirim."]]}

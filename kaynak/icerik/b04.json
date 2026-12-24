@@ -1,0 +1,29 @@
+{"n":4,
+"dinleme":{"tur":"Apartman duyurusu","ad":"The Red Bag","adtr":"Kırmızı Çanta","kim":[["Matteo","e"]],
+"s":[
+[0,"Good evening, everyone! This is Matteo, from apartment one.","Herkese iyi akşamlar! Ben bir numaralı daireden Matteo."],
+[0,"There is a red bag in the elevator. There isn't a name on it.","Asansörde kırmızı bir çanta var. Üstünde isim yok."],
+[0,"There are three pencils, a black phone and some paper in the bag. There aren't any keys.","Çantada üç kurşun kalem, siyah bir telefon ve biraz kâğıt var. Hiç anahtar yok."],
+[0,"There is also a small green box. And in the box? A turtle!","Bir de küçük yeşil bir kutu var. Peki kutuda ne var? Bir kaplumbağa!"],
+[0,"The turtle is fine. It's in my bathroom now. My kids are happy, but I'm not! Is it your bag? Call me!","Kaplumbağa iyi. Şimdi benim banyomda. Çocuklarım mutlu ama ben değilim! Çanta sizin mi? Beni arayın!"]],
+"soru":[
+["Matteo bu duyuruyu neden yapıyor?",["Bir çantanın sahibini arıyor","Kendi çantasını arıyor","Dairesinin anahtarını arıyor"],"“Is it your bag? Call me!” Çanta onun değil."],
+["Çantada hangisi yok?",["Anahtar","Telefon","Kâğıt"],"“There aren't any keys.”"],
+["Kaplumbağa şimdi nerede?",["Matteo'nun banyosunda","Yeşil kutunun içinde","Asansörde"],"Önce kutudaydı ama “It's in my bathroom now.”"],
+["Matteo kaplumbağa konusunda ne hissediyor?",["Evinde olmasından pek memnun değil","Çok seviyor, onda kalmasını istiyor","Hasta olduğu için çok üzülüyor"],"“My kids are happy, but I'm not!” Kaplumbağa ise gayet iyi."]],
+"not":[
+["There isn't a ____ on the bag.","name"],
+["In the bag: three ____ and a black phone","pencils"],
+["The turtle's box is small and ____.","green"]]},
+"rol":{"ad":"Duvardaki resim nerede?","yer":"Floransa'da küçük bir müzede gece çalışıyorsun. Duvardaki bir resim yerinde yok! Polisi aradın, telefonu Luca açtı.","kim":["Luca","e"],
+"s":[
+["Good evening! This is the police.","İyi akşamlar! Burası polis.","Resmin duvarda olmadığını söyle.","The picture isn't on the wall!","Resim duvarda yok!",["picture","wall"]],
+["Okay. Is there a bag or a box in the room?","Tamam. Odada bir çanta ya da kutu var mı?","Evet de, yerde bir çanta olduğunu söyle.","Yes, there's a bag on the floor.","Evet, yerde bir çanta var.",["bag","floor"]],
+["Good. And what is in the bag?","Güzel. Peki çantada ne var?","İçinde bazı kitaplar ve bir resim olduğunu söyle.","There are some books and a picture.","Bazı kitaplar ve bir resim var.",["books","picture"]],
+["A picture? Excuse me, is it the picture from the wall?","Resim mi? Affedersiniz, duvardaki resim o mu?","Evet de, özür dile ve teşekkür et.","Yes, it is! Sorry, and thank you!","Evet, o! Özür dilerim, teşekkürler!",["yes","sorry","thank"]]]},
+"kalip":[
+["There is a … in my room.","Odamda bir … var."],
+["There are some … on the table.","Masanın üstünde birkaç … var."],
+["There aren't any … on the walls.","Duvarlarda hiç … yok."],
+["The door is white, and the chairs are …","Kapı beyaz, sandalyeler ise …"],
+["There isn't a …, but there is a big …","… yok ama büyük bir … var."]]}

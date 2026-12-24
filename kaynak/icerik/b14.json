@@ -1,0 +1,21 @@
+{"n":14,
+ "dinleme":{"tur":"Havaalanı anonsu","ad":"Who Is Lost?","adtr":"Kaybolan Kim?","kim":[["Grace","k"]],
+  "s":[
+   [0,"Good evening! This is for the mother and father of Leo Brown.","İyi akşamlar! Bu anons Leo Brown'ın annesi ve babası için."],
+   [0,"Leo is six years old, and he is wearing a yellow hat. He is in the airport office with me.","Leo altı yaşında ve sarı bir şapka takıyor. Şu anda havaalanı ofisinde, benim yanımda."],
+   [0,"He didn't cry. He says, “I'm not lost. My parents are lost!”","Hiç ağlamadı. “Ben kaybolmadım. Annemle babam kayboldu!” diyor."],
+   [0,"He ate nine cookies and told everybody a long story.","Dokuz kurabiye yedi ve herkese uzun bir hikâye anlattı."],
+   [0,"Now he wants to fly a plane! The office is next to the bookstore. Please come fast!","Şimdi de uçak kullanmak istiyor! Ofis, kitapçının yanında. Lütfen çabuk gelin!"]],
+  "soru":[
+   ["Bu anons neden yapılıyor?",["Bir çocuğun anne babasını çağırmak için","Kayıp bir şapkanın sahibini bulmak için","Yolcuları uçağa çağırmak için"],"“This is for the mother and father of Leo Brown.” Sonunda da “Please come fast!” diyor."],
+   ["Leo'ya göre kim kayboldu?",["Annesi ve babası","Kendisi","Ofisteki kadın"],"“I'm not lost. My parents are lost!” diyor."],
+   ["Leo ofiste ne yaptı?",["Kurabiye yedi ve hikâye anlattı","Ağladı ve annesini aradı","Kitap okudu ve uyudu"],"“He ate nine cookies and told everybody a long story.” Hiç ağlamamış."],
+   ["Leo şimdi ne istiyor?",["Uçak kullanmak","Eve gitmek","Yeni bir şapka almak"],"“Now he wants to fly a plane!” Bu yüzden Grace anne babanın çabuk gelmesini istiyor."]],
+  "not":[["Leo is ____ years old.","six"],["He is wearing a ____ hat.","yellow"],["The office is next to the ____.","bookstore"]]},
+ "rol":{"ad":"Londra fotoğrafları","yer":"Londra yolculuğundan yeni döndün. Arkadaşın Emma yolculuğunu merak ediyor ve fotoğraflarına bakıyor.","kim":["Emma","k"],
+  "s":[
+   ["Hello again! Did you have a good trip?","Tekrar merhaba! Yolculuğun iyi geçti mi?","Evet de; yolculuğunun harika olduğunu söyle.","Yes, my trip was great!","Evet, yolculuğum harikaydı!",["yes","great"]],
+   ["Did you visit the British Museum?","British Museum'u gezdin mi?","Hayır de; o gün kapalı olduğunu söyle.","No, I didn't. It was closed.","Hayır, gezmedim. Kapalıydı.",["no","closed"]],
+   ["Oh no! What did you do then?","Tüh! Peki sen ne yaptın?","Bir parkta öğle yemeği yediğini söyle.","I had lunch in a park.","Bir parkta öğle yemeği yedim.",["lunch","park"]],
+   ["Nice! And who is this in the photo?","Ne güzel! Peki fotoğraftaki bu kim?","Bunun bir köpek olduğunu ve her şeyi yediğini söyle.","That's a dog. It ate everything!","O bir köpek. Her şeyi yedi!",["dog","everything"]]]},
+ "kalip":[["Last summer I went to … with …","Geçen yaz … ile birlikte …'e gittim."],["We stayed there for … days.","Orada … gün kaldık."],["The … was great, but the … was slow.","… harikaydı ama … yavaştı."],["I didn't see …, but I saw …","…'i görmedim ama …'i gördüm."],["Everybody was very nice.","Herkes çok nazikti."]]}

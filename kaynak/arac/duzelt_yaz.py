@@ -7,11 +7,16 @@ for l in open('/home/claude/b2/uretim/tum.jsonl',encoding='utf8'):
     c=json.loads(l)
     if not c['w']: L[c['t']]=c
 NB=r"(?:a|an|the|this|that|my|your|his|her|its|our|their|no|any|some|every|each|new|old|big|first|last|good|bad|great|of|in|for|with|full|special|more|many|two|three|whole|own|same|public|local|heavy|careful|clear|sharp|sudden|steady|slight|small|large|huge|strange|birthday|current|world|school|science|group|environmental|conservation|online|game|singing|video|social|quiet|peaceful|year|home|email)"
+TEK=[('live','live? then she','live.s'),('live','unfold live on','live.s'),('read','are read by','read.g'),('read','simply read the word','read.g'),('read','had her read it','read.f'),('use','make use of','use.i'),('lives','working lives','lives.i')]
 def karar(w,o,s,t):
     """w kelime, o önceki metin, s sonraki metin"""
+    cev=(o[-40:]+w+s[:40]).lower()
+    for a,b,c in TEK:
+        if a==w and b in cev and b.index(w)>=0 and (o[-40:].lower()+w).endswith(b[:b.index(w)]+w): return c
     o=o.lower().rstrip(); s=s.lower().lstrip(' '); b=re.search(r"([a-z']+)[,]?$",o); b=b[1] if b else ''; a=re.match(r"[ ]*([a-z']+)",s); a=a[1] if a else ''
     ad=bool(re.fullmatch(NB,b)); to=b=='to'; mod=b in("to can could will would shall should may might must don't doesn't didn't can't won't couldn't wouldn't shouldn't not i we you they and please let's never always often usually ever cannot mustn't".split())
     if w=='live':
+        if b=='a' or (b=='be' and a=='') or (b in('report','reports','reporting','reported') and a=='from'): return 'live.s'
         if b in('play','plays','played','concert','sing','sings','broadcast','perform','music','show','it','watch') and a in('','here','on','in','every','at') and b!='it': return 'live.s'
         if a in('music','jazz','concert','concerts','show','shows','broadcast','transmission','performance','stream','band','television','tv','report'): return 'live.s'
         return 'live.f'
@@ -20,7 +25,7 @@ def karar(w,o,s,t):
     if w=='close':
         if a in('to','together','friend','friends','relationship','family','enough','by','look','eye','behind') and not (b in('to','will','would','bound') and a!='to'): 
             if a=='to' or b not in('to','will'): return 'close.s'
-        if b in('too','so','very','how','quite','stand','stay','get','really','pretty','as','come','came','sit','sat','surprisingly','is','are','was','were') : return 'close.s'
+        if b in('too','so','very','how','quite','stand','stay','get','really','pretty','as','been','come','came','sit','sat','surprisingly','is','are','was','were') : return 'close.s'
         return 'close.f'
     if w in('closer','closest'): return w+'.s'
     if w=='closed': return 'closed.f'
@@ -47,6 +52,7 @@ def karar(w,o,s,t):
     if w=='reads': return None
     if w=='read':
         if re.search(r"\b(have|has|had|'ve|'s|haven't|hasn't|hadn't|been|was|were)( (just|already|ever|never|also|only|not))?( you| she| he| they| i| we)?$",o) and not re.search(r'\b(did|do) was$',o): return 'read.g'
+        if b in('be','being','having') or re.search(r"\bhad \w+( not)?$",o): return 'read.g'
         if re.search(r"\b(is|do is|did was)$",o): return 'read.f'
         if re.search(r"\b(did|do|does|can|could|will|would|should|didn't|don't)( \w+){0,2}$",o) and b not in('and','that'): return 'read.f'
         if mod and b not in('i','you','we','they','and','usually','always','often','that'): return 'read.f'

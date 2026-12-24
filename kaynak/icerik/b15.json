@@ -1,0 +1,27 @@
+{"n":15,
+ "dinleme":{"tur":"Telefon görüşmesi","ad":"Joe's First Flight","adtr":"Joe'nun İlk Uçuşu","kim":[["Ruth","k"],["Joe","e"]],
+  "s":[
+   [0,"Hi, Dad! Your first flight is tomorrow. Are you ready?","Selam baba! Yarın ilk kez uçağa bineceksin. Hazır mısın?"],
+   [1,"I'm ready! I'm going to sit by the window, and I'm not going to sleep. Not for one minute!","Hazırım! Pencerenin yanında oturacağım ve uyumayacağım. Bir dakika bile!"],
+   [0,"Great. And your passport?","Harika. Peki pasaportun?"],
+   [1,"It's in my coat. My ticket is in my hat, and the cake is in the fridge.","Paltomda. Biletim şapkamda, pasta da buzdolabında."],
+   [0,"The cake? What cake?","Pasta mı? Ne pastası?"],
+   [1,"The chocolate cake for the pilot. She'll probably be hungry.","Pilota götüreceğim çikolatalı pasta. Büyük ihtimalle karnı acıkır."],
+   [0,"Dad! She's going to fly the plane. She won't have time for cake.","Baba! O, uçağı uçuracak. Pasta yiyecek vakti olmayacak."],
+   [1,"Then she and I will eat it together in Dublin.","O zaman onu ikimiz Dublin'de birlikte yeriz."],
+   [0,"All right. But go to the airport early, please. The plane won't wait for you.","Peki. Ama lütfen havaalanına erken git. Uçak seni beklemez."],
+   [1,"Don't worry, Ruth. It will! The pilot is your daughter, and she promised.","Merak etme Ruth, bekler! Pilot senin kızın, bana söz verdi."]],
+  "soru":[
+   ["Why is tomorrow a special day for Joe?",["He is going to fly for the first time.","He is going to meet a new pilot.","He is going to work at the airport."],"Ruth “Your first flight is tomorrow.” diyor. Pilotu ise zaten tanıyor."],
+   ["What is Joe going to do with the cake?",["Eat it with the pilot in Dublin","Eat it himself on the plane","Give it to Ruth before the flight"],"“She and I will eat it together in Dublin.” “She” burada pilot."],
+   ["Why does Ruth say no to cake on the plane?",["The pilot will be at work.","The pilot doesn't like chocolate.","The pilot won't be hungry."],"“She's going to fly the plane. She won't have time for cake.”"],
+   ["Joe isn't worried about the time. Why not?",["The pilot is from his own family.","His flight is going to be late.","Ruth will drive him to the airport."],"Pilot, Ruth'un kızı; yani Joe'nun torunu. Dedesini bekleyeceğine söz vermiş."]],
+  "not":[["Joe is going to sit by the ____.","window"],["Joe's passport is in his ____.","coat"],["Ruth says, “Go to the airport ____.”","early"]]},
+ "rol":{"ad":"Adaya bir bilet","yer":"Dublin'de, limandaki bilet gişesindesin. Yakındaki bir adada yaşayan arkadaşını görmek istiyorsun. Görevli Sean sana yardım ediyor.","kim":["Sean","e"],
+  "s":[
+   ["Good morning! Where would you like to go?","Günaydın! Nereye gitmek istiyorsunuz?","Adayı ziyaret edeceğini söyle ve bir bilet iste.","I'm going to visit the island. One ticket, please.","Adayı ziyaret edeceğim. Bir bilet, lütfen.",["island","ticket"]],
+   ["The boat is leaving now. The next one is at two o'clock.","Tekne şimdi kalkıyor. Bir sonraki saat ikide.","Sorun olmadığını, bir sonraki tekneyi bekleyeceğini söyle.","That's fine. I'll wait for the next boat.","Sorun değil. Bir sonraki tekneyi beklerim.",["wait","next"]],
+   ["All right. When are you going to come back?","Tamam. Ne zaman döneceksiniz?","Yarın öğleden sonra döneceğini söyle.","I'm going to come back tomorrow afternoon.","Yarın öğleden sonra döneceğim.",["tomorrow","afternoon"]],
+   ["And where are you going to sleep tonight?","Peki bu gece nerede uyuyacaksınız?","Oradaki bir arkadaşında kalacağını söyle.","I'm going to stay with a friend there.","Oradaki bir arkadaşımda kalacağım.",["stay","friend"]],
+   ["But nobody lives on that island! Is your friend a sheep?","Ama o adada kimse yaşamıyor ki! Arkadaşınız koyun mu?","Şaşır. Bunun belki yanlış ada olduğunu ve arkadaşını arayacağını söyle.","Oh! Perhaps it's the wrong island. I'll call him.","Ah! Belki de bu yanlış adadır. Onu arayayım.",["wrong","call"]]]},
+ "kalip":[["This weekend I'm going to …","Bu hafta sonu …eceğim / …acağım."],["On Sunday we are going to … together.","Pazar günü birlikte …eceğiz / …acağız."],["It will probably be cold, so …","Hava büyük ihtimalle soğuk olacak, bu yüzden …"],["Don't worry, I won't forget.","Merak etme, unutmayacağım."],["I'll call you on …, I promise.","Seni … günü arayacağım, söz."]]}

@@ -1,0 +1,93 @@
+{"n":24,
+ "gloss":{
+  "m":{
+   "opens":"açmak",
+   "texts":"yazı, mesaj",
+   "too":"de, da; too fast: çok hızlı",
+   "changes":"değiştirmek",
+   "quiet":"be quiet: susmak; sessiz",
+   "leave":"gitmek, ayrılmak",
+   "come":"come out: (dışarı) çıkmak",
+   "comes":"come out: çıkmak; come back: geri gelmek",
+   "out":"come out: (dışarı) çıkmak",
+   "mean":"I mean: yani",
+   "right":"be right: haklı olmak",
+   "hurts":"üzmek, incitmek",
+   "get":"get back: geri almak",
+   "gets":"get dark: kararmak; ele geçirmek",
+   "back":"geri",
+   "more":"one more: bir tane daha",
+   "one":"bir; one more: bir tane daha",
+   "chance":"hak, şans",
+   "wide":"ardına kadar, kocaman",
+   "birthday":"happy birthday: iyi ki doğdun",
+   "last":"son; last night: dün gece",
+   "knows":"tanımak",
+   "meet":"buluşmak",
+   "turns":"turn around: arkasına dönmek",
+   "around":"turn around: arkasına dönmek",
+   "gone":"be gone: ortadan kaybolmak",
+   "packed":"hazırlamak, paketlemek",
+   "goes":"go down: batmak (güneş)",
+   "down":"go down: batmak (güneş)"
+  },
+  "z0":{
+   "breaks":"bozulmak",
+   "ask":"ask for help: yardım istemek",
+   "help":"yardım; ask for help: yardım istemek",
+   "just":"az önce"
+  },
+  "z1":{
+   "starts":"çalışmaya başlamak",
+   "work":"çalışmak",
+   "gets":"get angry: kızmak",
+   "strangest":"en tuhaf",
+   "replies":"cevap vermek",
+   "more":"ten more: on tane daha",
+   "good":"good night: iyi geceler"
+  }
+ },
+ "kur":{
+  "0.11":"Soruyu “will” kurar: “What will happen”, “does”a yer yok. “if”in yanında ise “will” durmaz: “if I change”.",
+  "0.13":"“it” tek şey, geniş zamanda fiil -s alır: “it snows”. “tomorrow” olsa da “if”in yanına “will” gelmez, “won't” sonuçta durur.",
+  "1.7":"“My car” tek şey, yani “it”: “doesn't”. “don't” I, you, we, they ile gelir. “doesn't”tan sonra “start” -s almaz.",
+  "1.13":"“Dad” tek kişi, yani “he”: “gets angry”. Her seferinde olan bir şey, bu yüzden iki yarıda da geniş zaman var."
+ },
+ "bosluk":[
+  [
+   "“if”in yanında geniş zaman durur, “will” gelmez. “you” ile fiil -s almaz: “receive”.",
+   "Cevap gelmezse ne yapacağını söylüyor, bu sonuç kısmı: “will call”. “called” “aradım” demek, baba ise daha aramadı.",
+   "Daha tıklamadı, “ne olacak?” diye merak ediyor: “will happen”. “happened” olup bitmiş bir şeyi anlatır.",
+   "“the phone” tek şey, yani “it”: “breaks”. “Yine bozulursa” gelecekte ama “if”in yanına “will” konmaz.",
+   "“than me” ile iki kişi karşılaştırılıyor: “better”. “good” yalnız “iyi” demek, “best” ise “en iyi”.",
+   "“if”ten sonra geniş zaman gelir: “I ask”. “will” zaten sonuç kısmında: “she'll laugh”. “asks” ise “I” ile olmaz."
+  ],
+  [
+   "“the radio” tek şey, yani “it”: fiil -s alır, “starts”. Buzdolabı her açılınca aynı şey oluyor, o yüzden geniş zaman.",
+   "“it” ile geniş zamanda -s gelir: “it rains”. “if”in yanına “will” konmaz, üstelik bu hep olan bir şey.",
+   "“My computer” tek şey: “doesn't work”. “don't” I, you, we, they ile gelir; “not” ise tek başına fiili olumsuz yapamaz.",
+   "“he” tek kişi: “talks”. Babası her kızdığında böyle yapıyor; “talking” ise önünde “is” olmadan duramaz.",
+   "“of all” diyor, hepsinin içinde en tuhafı bu: “the strangest”. “stranger” iki şeyi karşılaştırır ve “than” ister.",
+   "“it” burada telefon, tek şey: fiil -s alır. “reply”ın sonundaki y, -s gelince ies olur: “replies”."
+  ]
+ ],
+ "cikan":[],
+ "don":{
+  "0.0":"Emir “Read”, “if you read” olur ve “and” düşer. İki parçayı artık “if” bağlar, “will” yalnız sonuçta kalır.",
+  "0.1":"“Maybe”nin “belki”sini artık “if” söyler. Yanına “will” gelmez: “it will snow” değil “it snows”.",
+  "0.2":"İki kısmın “değil”i ayrıdır: “if” tarafında “don't”, sonuçta “won't”. “if you won't ask” dersen kural bozulur.",
+  "0.3":"“or” burada “yoksa” demek: yardım etmezsen bitiremem. Bu yüzden “Help me”, “If you don't help me” olur.",
+  "0.4":"“if” kısmı arkaya geçince ortadaki virgül kalkar. “will” yine sonuçta durur, “if”in yanına geçmez.",
+  "0.5":"Soruda “will”, “you”nun önüne geçer: “What will you do”. “if” tarafı düz cümle kalır, yalnız “I” yerine “you” gelir.",
+  "1.0":"“if” “yorgunsam”, “when” ise “yorgun olunca” demek. Yalnız ilk kelime değişir, iki yarıda da geniş zaman kalır.",
+  "1.1":"“The bus” tek şey, soruyu “Does” kurar ve -s ona geçer: “stops” değil “stop”. “it snows” soru olmaz, aynı kalır.",
+  "1.2":"“he” ile “değil” “doesn't” olur. -s onun içinde kaldığı için fiiller yalın: “works” değil “work”, “calls” değil “call”.",
+  "1.3":"Yarılar yer değiştirir, anlam aynı kalır. “when” hep “I drink tea”nin yanında durur, ortadaysa virgül olmaz.",
+  "1.4":"Önce basarsın, sonra kapı açılır: “When” basma işinin önüne gelir. Her seferinde aynı şey olduğu için iki yarıda da geniş zaman kalır.",
+  "1.5":"“your phone” tek şey, soruyu “Does” kurar; bu yüzden “gets” değil “get”. “my” ve “I” da “your” ve “you” olur."
+ },
+ "alt":{"0.35":["If you have already watched the movie, we will watch something else."],
+  "0.25":["If your brother isn't home, I'll leave the mail at the door.", "I'll leave the mail at the door if your brother isn't home."],
+  "0.29":["If nobody helps, we won't finish this research.", "We won't finish this research if nobody helps."]
+ }
+}

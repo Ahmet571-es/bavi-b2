@@ -1,0 +1,29 @@
+{"n":10,
+"dinleme":{"tur":"Doğa belgeseli","ad":"The Tiger Is Coming","adtr":"Kaplan Geliyor","kim":[["Viggo","e"]],
+"s":[
+[0,"It's six in the morning, and it's raining. I'm sitting under a tree with my camera.","Saat sabahın altısı ve yağmur yağıyor. Kameramla bir ağacın altında oturuyorum."],
+[0,"Please don't speak! The tiger is coming.","Lütfen konuşmayın! Kaplan geliyor."],
+[0,"It's walking in the grass. It's looking at a yellow butterfly. Is it hungry? No, it isn't. It's playing!","Çimenlerin arasında yürüyor. Sarı bir kelebeğe bakıyor. Aç mı? Hayır, değil. Oyun oynuyor!"],
+[0,"Tigers usually love water, but this tiger hates the rain. Look! Now it's running to my kitchen door!","Kaplanlar genellikle suyu çok sever ama bu kaplan yağmurdan nefret ediyor. Bakın! Şimdi mutfak kapıma koşuyor!"],
+[0,"Good morning, Tiger! Do you want some breakfast? You're a good cat!","Günaydın Kaplan! Kahvaltı ister misin? Sen uslu bir kedisin!"]],
+"soru":[
+["Bu “kaplan” aslında kim?",["Viggo'nun kedisi","Ormanda yaşayan bir kaplan","Komşunun büyük köpeği"],"Sonunda anlaşılıyor: “You're a good cat!” Adı Tiger."],
+["Hayvan çimenlerde ne yapıyor?",["Kelebekle oynuyor","Yiyecek arıyor","Ağacın altında uyuyor"],"“Is it hungry? No, it isn't. It's playing!”"],
+["Hayvan neden kapıya koşuyor?",["Yağmuru sevmediği için","Kameradan korktuğu için","Kelebeği yakalamak için"],"“This tiger hates the rain.”"],
+["Viggo bu kaydı nerede yapıyor?",["Kendi evinin bahçesinde","Evden uzak bir ormanda","Bir hayvan hastanesinde"],"Hayvan ağacın yanından Viggo'nun mutfak kapısına koşuyor; demek ki evin bahçesindeler."]],
+"not":[
+["It's ____ in the morning.","six"],
+["Viggo has his ____ with him.","camera"],
+["The butterfly is ____.","yellow"]]},
+"rol":{"ad":"Bahçedeki yabancı","yer":"Karlı bir gün, evdesin. Komşun Ida telefon ediyor: Bahçende birini görmüş! Oysa o “kişiyi” sabah sen yaptın.","kim":["Ida","k"],
+"s":[
+["Hi, it's Ida! It's snowing! What are you doing?","Selam, ben Ida! Kar yağıyor! Ne yapıyorsun?","Evde kitap okuduğunu söyle.","I'm reading a book at home.","Evde kitap okuyorum.",["reading","book"]],
+["At home? But there's a man in your garden!","Evde mi? Ama bahçende bir adam var!","Şaşır ve adamın ne yaptığını sor.","Really? What is he doing?","Gerçekten mi? Ne yapıyor?",["what","doing"]],
+["He's standing under a tree. And he's wearing your red hat!","Bir ağacın altında duruyor. Üstelik senin kırmızı şapkanı takıyor!","Onun gerçek bir adam değil, kardan adam olduğunu söyle.","He isn't a man! He's a snowman!","O bir adam değil! O bir kardan adam!",["man","snowman"]],
+["Oh! He's great! Can I come and take a photo?","Aa! Harika olmuş! Gelip bir fotoğraf çekebilir miyim?","Hemen gelmesini söyle, çünkü güneş çıkıyor!","Come now! The sun is coming out!","Hemen gel! Güneş çıkıyor!",["come","sun"]]]},
+"kalip":[
+["I'm sitting by the window.","Pencerenin yanında oturuyorum."],
+["The sky is …, and the wind is cold.","Gökyüzü …, rüzgâr da soğuk."],
+["It isn't raining now.","Şu anda yağmur yağmıyor."],
+["Two people are walking in the street.","Sokakta iki kişi yürüyor."],
+["I usually …, but today I'm …ing","Genellikle …, ama bugün …-iyorum"]]}

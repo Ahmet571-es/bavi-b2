@@ -1,0 +1,29 @@
+{"n":8,
+"dinleme":{"tur":"Radyo reklamı","ad":"The One Sock Store","adtr":"Tek Çorap Mağazası","kim":[["Hugo","e"]],
+"s":[
+[0,"How many socks do you have at home? How many are without a friend?","Evde kaç çorabınız var? Bunların kaçı arkadaşsız kalmış?"],
+[0,"Come to the One Sock Store, next to the station! Nobody sells one sock, but we do!","İstasyonun yanındaki Tek Çorap Mağazası'na gelin! Kimse tek çorap satmaz ama biz satıyoruz!"],
+[0,"How much is a sock? It's very cheap! On Fridays, give us an old sock and take a new sock for free.","Bir çorap ne kadar mı? Çok ucuz! Cumaları bize eski bir çorap verin, bedavaya yeni bir çorap alın."],
+[0,"We open at ten and close at six. We don't take cards, so come with cash.","Onda açılır, altıda kapanırız. Kart kabul etmiyoruz, o yüzden nakit getirin."],
+[0,"Buy a friend for your sock!","Çorabınıza bir arkadaş alın!"]],
+"soru":[
+["Bu mağaza en çok kimin işine yarar?",["Çorabının teki kaybolan birinin","Arkadaşına ayakkabı arayan birinin","Eski paltosunu satan birinin"],"“Without a friend” dediği, eşi kaybolmuş tek çoraplar."],
+["Cuma günleri ne oluyor?",["Eski çorap veren yenisini bedava alıyor","Mağaza bütün çorapları bedava veriyor","Mağaza eski çorapları parayla alıyor"],"“Give us an old sock and take a new sock for free.”"],
+["Mağazada nasıl ödeme yapılıyor?",["Yalnız nakit","Yalnız kart","Nakit ya da kart"],"“We don't take cards, so come with cash.”"],
+["Bu mağazanın başkalarından farkı ne?",["Çorabı tek tek satması","Gece de açık olması","Herkese bedava çorap vermesi"],"“Nobody sells one sock, but we do!”"]],
+"not":[
+["The store is next to the ____.","station"],
+["A sock is very ____.","cheap"],
+["The store opens at ten and closes at ____.","six"]]},
+"rol":{"ad":"Mavi palto kimin?","yer":"Paris'te eski giysiler satan küçük bir mağazadasın. Gözün mavi bir paltoda. Mağaza sahibi Camille yanına geliyor.","kim":["Camille","k"],
+"s":[
+["Hello! What would you like?","Merhaba! Ne istersiniz?","Mavi paltoyu istediğini söyle.","I'd like the blue coat, please.","Mavi paltoyu istiyorum, lütfen.",["blue","coat"]],
+["That blue coat? Really? It's very old!","Şu mavi palto mu? Gerçekten mi? Çok eski!","Evet de, deneyip deneyemeyeceğini sor.","Yes! Can I try it on, please?","Evet! Deneyebilir miyim, lütfen?",["yes","try"]],
+["Okay, okay. Oh! It looks very nice on you!","Peki, peki. Aa! Üstünüzde çok güzel durdu!","Teşekkür et ve fiyatını sor.","Thank you! How much is it?","Teşekkür ederim! Ne kadar?",["thank","how much"]],
+["How much? It isn't for sale! It's my coat, and I need it!","Ne kadar mı? Satılık değil ki! O benim paltom ve bana lazım!","Özür dile ve siyah şapkayı iste.","Oh, sorry! I'd like the black hat.","Ah, özür dilerim! Siyah şapkayı istiyorum.",["sorry","black","hat"]]]},
+"kalip":[
+["I'd like to buy …","… satın almak istiyorum."],
+["Do you have this in a small size?","Bunun küçük bedeni var mı?"],
+["Can I try it on, please?","Deneyebilir miyim, lütfen?"],
+["That's too expensive for me.","Bu benim için çok pahalı."],
+["Can I have a receipt, please?","Fiş alabilir miyim, lütfen?"]]}

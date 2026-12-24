@@ -6,6 +6,9 @@ from fonem import kfonem as fonem
 H=hepsi(); os.makedirs(B+'ses',exist_ok=True)
 HZ={'A1':.86,'A2':.91,'B1':.96,'B2':1.0}
 KL={}; SY={}
+MV={'anlat':'af_heart','bavi':'am_puck','tangle':'am_onyx','fuzz':'bm_fable','mina':'af_nova','kemal':'bm_george','snip':'bf_isabella','pip':'am_eric','sen':'af_river'}; YV={'k':['af_bella','af_sarah','bf_emma'],'e':['am_michael','am_fenrir','bm_daniel']}
+yuk=lambda t,n: json.load(open(B+f'icerik/{t}{n:02d}.json',encoding='utf8')) if os.path.exists(B+f'icerik/{t}{n:02d}.json') else None
+kb=lambda t:' '.join(t.split())
 def ek(t,v,h,w=0,tip=''):
     t=t.replace('[','').replace(']','').replace('’',"'").replace('“','"').replace('”','"').strip(); f=fonem(t,tip,w,'en-gb' if v[0]=='b' else 'en-us')
     i=hashlib.sha1(f'{f}|{v}|{h}'.encode()).hexdigest()[:14]; KL[i]={'id':i,'t':t,'v':v,'h':h,'f':f,'w':w}; return i
@@ -19,7 +22,37 @@ for n in sec:
     s=c['konusma']; ks=('bf_emma','bm_george') if ing else (['af_heart','af_bella'][n%2],['am_michael','am_fenrir'][n//2%2])
     d+=[ek(l[1],ks[0] if s['kim'][l[0]][1]=='k' else ks[1],h+.02) for l in s['s']]
     ov=('bm_george' if n%2 else 'bf_emma') if ing else U[n%4]; d+=[ek(p[0],ov,h) for p in c['okuma']['p']]
-    json.dump({'k':k,'d':d},open(B+f'ses/sira{n-1}.json','w')); SY[n]=len(k)+len(d)
+    e={}; G,M,Q=yuk('g',n),yuk('m',n),yuk('b',n)
+    if G:
+        for z in (0,1):
+            for j,A in enumerate(G['ders'][z]):
+                O=[o[0] for o in (A[2] if len(A)>2 else [])] if A[0] in('anlat','kesfet','ozet') else [A[1]] if A[0]=='sor' else [A[2][0][0]] if A[0]=='durum' else [A[4]] if A[0]=='dolasik' else [A[2]] if A[0]=='kur' else []
+                for v,t in enumerate(O): e[f'g{z}.{j}.{v}']=ek(t,U[(j+v)%2],h)
+            for j,m in enumerate(G['madde'][z]): e[f'm{z}.{16+j}']=ek(m[0],U[(j+z)%4],h)
+            for j,x2 in enumerate(G['don'][z]): e[f't{z}.{3+j}']=ek(x2[1],'af_heart',h)
+            b=G['bosluk'][z]; t=re.sub(r'\{(\d)\}',lambda q:b['b'][int(q[1])-1][0],b['t']); t=re.sub(r'(^|[.!?]["”]?\s+)([a-z])',lambda q:q[1]+q[2].upper(),t); e[f'z{z}']=ek(kb(t),U[(n+z)%4],h)
+    if M:
+        yn={a:YV[g][(n+i)%3] for i,(a,g,*_) in enumerate(M['yeni'])}; vs=lambda a:MV.get(a) or yn[a]
+        for j,q in enumerate(M['s']):
+            if q[0] in('fon','ses'): continue
+            if q[0]=='?':
+                for v,a in enumerate(q[2]): e[f'v{j}.{v}']=ek(a[0],MV['sen'],h+.02) if v==0 else ek(a[3],vs(a[2]),h+.04)
+            else: e[f'v{j}']=ek(q[1],vs(q[0]),h+(.02 if q[0]=='anlat' else .05))
+    if Q:
+        D2=Q['dinleme']; kv=[YV[g][(n+i)%3] for i,(_,g) in enumerate(D2['kim'])]
+        for j,l in enumerate(D2['s']): e[f'n{j}']=ek(l[1],kv[l[0]],h+.02)
+        R2=Q['rol']; rv=YV[R2['kim'][1]][n%3]
+        for j,l in enumerate(R2['s']): e[f'rn{j}']=ek(l[0],rv,h+.02); e[f'rb{j}']=ek(l[3],'af_heart' if n%2 else 'am_michael',h)
+        if 'uzun' in R2: e['ru0']=ek(kb(R2['uzun']['ornek']),'am_michael' if n%2 else 'af_heart',h)
+        for j,p2 in enumerate(Q.get('uzun',{}).get('p',[])): e[f'u{j}']=ek(kb(p2[0]),['af_bella','am_michael','bf_emma','am_fenrir','af_sarah','bm_daniel'][n%6],h)
+        for j,q in enumerate(Q.get('obek',[])): e[f'w{40+j}']=ek(q[0],'af_heart',.88,1,q[2]); e[f'c{40+j}']=ek(q[4],U[j%4],h)
+    P=yuk('p',n)
+    if P:
+        for a in('acik','turet'):
+            q=P[a]; ck=(lambda i:q['b'][i][0]) if a=='acik' else (lambda i:q['b'][i][1]); t=re.sub(r'\{(\d)\}',lambda z:ck(int(z[1])-1),q['t'])
+            for j,pr in enumerate([z for z in re.split(r'\n+',t) if z.strip()]): e[f'p{a[0]}{j}']=ek(kb(pr),['am_michael','af_heart'][(n+(a=='acik'))%2],h)
+        for j,q in enumerate(P['es']): e[f'pe{j}']=ek(kb(q['b'].replace('____',q['c'][0])),U[j%4],h)
+    json.dump({'k':k,'d':d,'e':e},open(B+f'ses/sira{n-1}.json','w')); SY[n]=len(k)+len(d)+len(e)
 var=set(); 
 if os.path.isdir(B+'ses/mp3'): var={f[:-4] for f in os.listdir(B+'ses/mp3')}
 Y=[v for i,v in KL.items() if i not in var]; Y.sort(key=lambda c:len(c['f']))

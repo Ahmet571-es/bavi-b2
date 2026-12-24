@@ -1,0 +1,33 @@
+{
+ "n": 54,
+ "ayir": [
+  [
+   "first “ilk” demek: öncelikle",
+   "addition “ekleme” demek: buna ek olarak",
+   "example “örnek” demek: örneğin",
+   "second “ikinci” demek: ikinci madde",
+   "besides “üstelik” demek, yeni bilgi getirir",
+   "such as “gibi” demek, ardından örnekler sayılır",
+   "next “sıradaki” demek: bundan sonra",
+   "also “ayrıca” demek, yeni bilgi getirir",
+   "for instance “mesela” demek",
+   "finally “son olarak” demek: son madde",
+   "moreover içinde more var: dahası",
+   "example “örnek” demek: bir örnek de şu"
+  ],
+  [
+   "if ile başlıyor: yerinde olsam",
+   "was + stolen: çalındı, çalan söylenmiyor",
+   "said that: onun söylediği aktarılıyor",
+   "unless “-mezse” demek: yağmur yağmazsa",
+   "has been + found: bulundu, bulan söylenmiyor",
+   "told me to: bana söylediği aktarılıyor",
+   "if + geniş zaman: ararsa",
+   "will be + printed: basılacak, basan söylenmiyor",
+   "asked var: bilip bilmediğimi sordular, soru aktarılıyor",
+   "would go yanında if var: şu olsa giderdim",
+   "is + made: yapılıyor, yapan söylenmiyor",
+   "asked where: onun sorusu aktarılıyor"
+  ]
+ ]
+}

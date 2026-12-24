@@ -1,0 +1,29 @@
+{"n":36,
+"gloss":{
+"o":{"looked": "bakmak", "set": "set off: yola çıkmak", "off": "set off: yola çıkmak; take off: çıkarmak", "hill": "Hill: bir soyadı", "took": "take off: (üstünden) çıkarmak", "put": "put on: giymek; put down: yere bırakmak", "down": "put down: yere bırakmak", "one": "bir; a green one: yeşil bir tane", "came": "come back: geri gelmek", "back": "come back: geri gelmek", "look": "look for: aramak", "called": "seslenmek, bağırmak", "rescue": "kurtarma", "too": "de, da"},
+"s":{"happened": "happen to: başına gelmek", "ran": "run into: karşılaşmak; koşmak", "into": "run into: karşılaşmak, rastlamak", "doing": "yapmak", "left": "bırakmak", "there": "there are: var", "too": "fazla, aşırı", "back": "sırt", "little": "küçük", "looking": "look for: aramak"},
+"n":{"opened": "açmak", "set": "set off: yola çıkmak", "off": "set off: yola çıkmak", "just": "just in time: tam zamanında", "time": "just in time: tam zamanında", "open": "açık; açmak", "inside": "içeride", "left": "bırakmak", "leave": "bırakmak", "leaving": "bırakmak", "what": "what you need: ihtiyacın olan şey", "made": "make a fire: ateş yakmak", "fire": "ateş; make a fire: ateş yakmak", "scared": "korkmuş", "blew": "(düdük) çalmak, üflemek", "stop": "durmak, kesilmek", "end": "in the end: sonunda", "unhappy": "mutsuz", "right": "right past me: tam yanımdan", "past": "walk past: yanından geçmek", "lay": "lie down: uzanmak, yatmak", "down": "lie down: uzanmak, yatmak", "by": "by the fire: ateşin yanında", "done": "yapmak", "went": "go to sleep: uyumak, uykuya dalmak", "sleep": "go to sleep: uyumak, uykuya dalmak", "here's": "here is: işte", "says": "(notta) yazmak", "well": "neyse, eh"},
+"r":{"rescue": "mountain rescue: dağ kurtarma ekibi", "doing": "yapmak", "left": "(patikadan) ayrılmak", "see": "I see: anlıyorum; görmek", "hurt": "yaralı", "warm": "sıcak tutan, kalın", "clothes": "giysi, kıyafet", "all": "all right: tamam, peki", "right": "all right: tamam, peki", "carefully": "dikkatle", "there": "is there …?: … var mı", "that's": "that's me: o benim", "come": "come in: içeri girmek", "open": "açık"},
+"ru":{"going": "go camping: kampa gitmek", "time": "for the first time: ilk kez", "most": "the most important: en önemli", "warm": "sıcak tutan", "sleeping": "sleeping bag: uyku tulumu", "bag": "sleeping bag: uyku tulumu", "make": "make sure: … -e dikkat etmek", "sure": "make sure: … -e dikkat etmek", "put": "put up: (çadır) kurmak", "up": "put up: (çadır) kurmak; yukarı", "too": "fazla, aşırı", "whatever": "whatever you do: ne yaparsan yap", "leave": "bırakmak", "by": "by morning: sabaha kadar"},
+"u":{"come": "come down: (sis) inmek, çökmek", "down": "aşağı; come down: inmek; sit down: oturmak", "all": "all of a sudden: birdenbire; hepsi", "sudden": "all of a sudden: birdenbire", "past": "… -in ötesini, ilerisini", "sense": "duyu; sense of direction: yön duygusu", "lost": "kaybetmek; get lost: kaybolmak", "just": "just like: tıpkı; just before: hemen önce", "like": "gibi", "where": "where I had started: başladığım yer", "about": "hakkında", "met": "karşılaşmak", "end": "in the end: sonunda", "some": "bazı; biraz", "find": "find out: öğrenmek, anlamak", "out": "find out: öğrenmek, anlamak", "if": "… -ip -mediği (find out if); eğer", "straight": "straight ahead: dümdüz ileri", "ahead": "straight ahead: dümdüz ileri", "could": "-ebiliyordu", "well": "do well: başarılı olmak", "cloudy": "bulutlu", "little": "little by little: yavaş yavaş", "by": "little by little: yavaş yavaş", "crossed": "(yolu) kesmek, üstünden geçmek", "path": "(yürüdükleri) yol", "idea": "fikir; have no idea: hiç bilmemek", "stronger": "daha güçlü", "left": "sola", "time": "at one time: bir seferinde", "right": "sağa", "add": "add up: birikmek", "up": "add up: birikmek", "get": "get lost: kaybolmak", "such": "such as: örneğin, … gibi", "went": "go away: dağılmak, yok olmak", "away": "go away: dağılmak, yok olmak", "completely": "tamamen"}},
+"rolalt":[
+[],
+["I was taking photos of a waterfall. My friends had left when I turned around."],
+["I left my coat at the campsite, but I'm not hurt."],
+["I can see a small green hut and a narrow stream."],
+[],
+["Thank you so much! I'm really thirsty. I'm coming right now.", "I'm coming right now. Thank you so much! I'm really thirsty.", "I'm coming right now. I'm really thirsty. Thank you so much!", "I'm really thirsty. Thank you so much! I'm coming right now.", "I'm really thirsty. I'm coming right now. Thank you so much!"]],
+"rolyan":{
+"3":["I'm going to sleep now. I'll hear it when it comes.", "It was brown and very big. It came down from the mountain."],
+"5":["Yes, I will. I'll put it next to the signs.", "I know. I had read them, so I left it all outside."],
+"7":["I'll take my helmet and my compass, and I'll run north.", "The bear took a cookie, and it ran away. South, I think."]},
+"donalt":{
+"0.0":["When we arrived, the bus had already left."],
+"0.1":["I had never slept in a forest before."],
+"0.2":["Because he hadn't eaten breakfast, he was hungry.", "He was hungry because he hadn't eaten any breakfast."],
+"0.3":["When we woke up, somebody had already taken our map.", "When we woke up, someone had taken our map."],
+"0.5":["Because they hadn't checked the weather, they got wet."],
+"1.0":["When the alarm rang, we were eating."],
+"1.1":["Because he had lost his key, he broke the window."],
+"1.3":["I saw a snake while crossing the bridge."],
+"1.5":["While we were walking, it started raining.", "It started to rain while we were walking."]}}

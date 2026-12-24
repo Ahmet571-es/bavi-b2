@@ -53,7 +53,7 @@
 ["My neighbor [said] that he had heard a noise.","Komşum bir ses duyduğunu söyledi.",["told","told to","said me"],"Kime söylediği yok: said that…"],
 ["The woman said that she [had] a key, but she was lying.","Kadın anahtarı olduğunu söyledi ama yalan söylüyordu.",["has","have","having"],"Söz aktarılırken have → had."],
 ["Jack said that he [would call] me, but he never did.","Jack beni arayacağını söyledi ama hiç aramadı.",["will call","calls","would calls"],"Aktarırken will → would; ardından yalın fiil."],
-["When she was five, Ada said that she [could fly].","Ada beş yaşındayken uçabildiğini söyledi.",["can fly","could flew","could to fly"],"Aktarırken can → could; ardından yalın fiil.",["Ada said that she could fly when she was five.","Ada said when she was five that she could fly."]],
+["When she was five, Ada said that she [could fly].","Ada beş yaşındayken uçabildiğini söyledi.",["can fly","could flew","could to fly"],"Aktarırken can → could; ardından yalın fiil.",["Ada said that she could fly when she was five.","Ada said when she was five that she could fly.","When Ada was five, she said that she could fly."]],
 ["The guard said that he [hadn't seen] anyone that night.","Görevli o gece kimseyi görmediğini söyledi.",["hasn't seen","hadn't see","hadn't saw"],"I didn't see → he hadn't seen.",["The guard said that night that he hadn't seen anyone."]],
 ["He said that he [was waiting] outside, but I couldn't see him.","Dışarıda beklediğini söyledi ama onu göremedim.",["is waiting","were waiting","was wait"],"am waiting → was waiting."],
 ["Maria said that she [had left] her bag on the bus.","Maria çantasını otobüste unuttuğunu söyledi.",["had leave","have left","was left"],"I left → she had left."],
@@ -61,7 +61,7 @@
 ["Grandpa said that [he was] looking for his glasses.","Dedem gözlüğünü aradığını söyledi.",["I was","I am","he were"],"Dedem kendinden söz ediyor: I am → he was."],
 ["The doctor told us that the operation [would take] two hours.","Doktor bize ameliyatın iki saat süreceğini söyledi.",["would takes","would took","would taking"],"will take → would take: would + yalın fiil."],
 ["I [told the officer] that my pocket was empty.","Polis memuruna cebimin boş olduğunu söyledim.",["said the officer","told to the officer","said me the officer"],"told + kişi, araya to girmez."],
-["They said that they [had already found] my suitcase.","Bavulumu çoktan bulduklarını söylediler.",["had already find","has already found","had already finding"],"have already found → had already found."],
+["They said that they [had already found] my suitcase.","Bavulumu çoktan bulduklarını söylediler.",["had already find","has already found","had already finding"],"have already found → had already found.",["They said that they had found my suitcase already."]],
 ["Last week, the manager said that we [didn't have to] pay.","Geçen hafta müdür ödememiz gerekmediğini söyledi.",["don't had to","didn't had to","not have to"],"You don't have to → we didn't have to.",["The manager said last week that we didn't have to pay."]],
 ["She said that she [had never been] there, but I had seen her.","Oraya hiç gitmediğini söyledi ama ben onu görmüştüm.",["had never be","had never went","have never been"],"have never been → had never been."]
 ],

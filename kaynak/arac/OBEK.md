@@ -1,0 +1,7 @@
+# Assign extra words to cities
+File to write: a JSON object {"31":[30 items], "32":[…], …} for your cities. The game already teaches 3,360 words; B1–B2 cities get 30 more items each: **20 single words** from the pool and **10 multi-word items** you choose.
+- `python3 /home/claude/b2/arac/sehir.py N` prints a city's theme, its knots and 40 existing words. The pool with levels is your pool file (JSON list of [word, level, part of speech], sorted by frequency; it contains function words and unsuitable words: skip them).
+- 20 words: useful for an adult learner, fitting the city's theme where possible, prefer higher in the pool and B1 for cities 31–54, B2 for 55–84. Skip: sex, alcohol, drugs, weapons, war, murder, religion, party politics, slurs, British/American duplicates, contractions, inflected forms (doing, best), -self words, words already taught in any form (`/home/claude/b2/dagitim/sehirler.json` holds all taught words), trivially guessable numbers.
+- 10 multi-word items: phrasal verbs, collocations (make progress, heavy traffic), fixed phrases (in the long run, on purpose), linkers, a few common idioms at B2. Dictionary form, no "something/someone" placeholders, 2–5 words, not already in sehirler.json.
+- No item twice across all cities; American spelling; lower case.
+Work by writing a short Python script or JSON directly; then verify by script: 30 per city, 20 single + 10 multi-word, no duplicates, none already taught, every single word exists in the pool. Final reply: one line.

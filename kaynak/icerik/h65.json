@@ -1,0 +1,33 @@
+{
+ "n": 65,
+ "ayir": [
+  [
+   "kız şiir yazıyor, işi yapan o: writing",
+   "kitap yazmaz, yazılır: written in Latin",
+   "doktor notlarını yazıyor, işi yapan o: writing",
+   "mesaj yazmaz, elle yazılır: written by hand",
+   "bana yazan kişi, işi yapan anyone: writing",
+   "kelimeler kırmızıyla yazılmış: written in red",
+   "öğrenci adını yazıyor, işi yapan o: writing",
+   "şarkı yazmaz, çocuklar için yazılır: written",
+   "denklem aşağıda yazılı duruyor: written below",
+   "insanlar uzun e-posta yazıyor, yapan onlar: writing",
+   "by scholars var, mektupları bilginler yazmış: written",
+   "kadın roman yazıyor, işi yapan o: writing"
+  ],
+  [
+   "friend “arkadaş”, insan: with whom",
+   "chair “sandalye”, eşya: on which",
+   "laboratory “laboratuvar”, yer: in which",
+   "physician “doktor”, insan: to whom",
+   "people “insanlar”: from whom",
+   "speed “hız”, insan değil: at which",
+   "aunts “teyzeler”, insan: all of whom",
+   "coins “madenî paralar”, eşya: most of which",
+   "equation “denklem”, insan değil: with which",
+   "children “çocuklar”, insan: two of whom",
+   "day “gün”, insan değil: on which",
+   "teacher “öğretmen”, insan: for whom"
+  ]
+ ]
+}

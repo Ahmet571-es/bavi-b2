@@ -1,0 +1,33 @@
+{
+ "n": 51,
+ "ayir": [
+  [
+   "happy, unhappy olur: mutsuz",
+   "possible p ile başlar, impossible olur: imkânsız",
+   "honest, dishonest olur: dürüst olmayan",
+   "fair, unfair olur: haksız",
+   "patient p ile başlar, impatient olur: sabırsız",
+   "obey bir fiil, disobey olur: söz dinlememek",
+   "lucky, unlucky olur: şanssız",
+   "polite p ile başlar, impolite olur: kaba",
+   "respectful, disrespectful olur: saygısız",
+   "usual, unusual olur: alışılmadık",
+   "perfect p ile başlar, imperfect olur: kusurlu",
+   "agree bir fiil, disagree olur: katılmamak"
+  ],
+  [
+   "opinion “görüş” demek: bence diye başlıyor",
+   "agree “katılmak” demek: seninle aynı fikirdeyim",
+   "disagree “katılmamak”; I'm afraid yalnız yumuşatır",
+   "“bana sorarsan” diyor, sıra kendi fikrinde",
+   "right “haklı” demek: kesinlikle haklısın",
+   "against “karşı” demek: buna karşıyım",
+   "“benim gördüğüm kadarıyla” diyor, kendi bakışı",
+   "“bundan çok katılamazdım” diyor, yani tamamen katılıyor",
+   "don't agree olumsuz: katılmıyorum",
+   "personally “şahsen” demek, I think ile kendi fikri",
+   "good point “iyi nokta”: karşıdakini haklı buluyor",
+   "completely disagree: hiç katılmıyorum"
+  ]
+ ]
+}

@@ -54,7 +54,7 @@
 ["My father is so [indecisive] that he takes an hour to order lunch.","Babam o kadar kararsız ki öğle yemeği siparişi vermesi bir saat sürüyor.",["indecision","undecide","indecisively"],"is so'dan sonra sıfat; “kararsız” = indecisive."],
 ["This virus can [infect] a whole office in one week.","Bu virüs bir haftada bütün bir ofise bulaşabilir.",["infection","infectious","infected"],"can'den sonra yalın fiil: infect.",["In one week, this virus can infect a whole office."]],
 ["The nurse cleaned the cut so as to prevent an [infection].","Hemşire enfeksiyonu önlemek için kesiği temizledi.",["infect","infectious","infecting"],"an'den sonra isim: infection.",["So as to prevent an infection, the nurse cleaned the cut."]],
-["Most accidents at home are easily [preventable].","Ev kazalarının çoğu kolayca önlenebilir.",["prevent","prevention","preventing"],"“Önlenebilir” = prevent + -able."],
+["Most accidents at home are easily [preventable].","Ev kazalarının çoğu kolayca önlenebilir.",["prevent","prevention","preventing"],"“Önlenebilir” = prevent + -able.",["At home, most accidents are easily preventable."]],
 ["This plant is [harmless], so you can touch it safely.","Bu bitki zararsızdır, o yüzden ona güvenle dokunabilirsin.",["harm","harmful","harmlessly"],"“Zararsız” = harm + -less; harmful “zararlı” demek.",["This plant is harmless, so you can safely touch it."]],
 ["Regular exercise is the secret of a [healthy] heart.","Sağlıklı bir kalbin sırrı düzenli egzersizdir.",["health","healthily","unhealth"],"İsmin (heart) önünde sıfat: healthy.",["The secret of a healthy heart is regular exercise."]],
 ["Sleep is an important part of [recovery] after an illness.","Uyku, bir hastalıktan sonra iyileşmenin önemli bir parçasıdır.",["recover","recovered","recoverable"],"of'tan sonra isim gerekir: recovery.",["After an illness, sleep is an important part of recovery."]],
@@ -77,7 +77,7 @@
 "madde":[
 ["The driving test was [a piece of cake].","Direksiyon sınavı çocuk oyuncağıydı.",["a slice of cake","a child toy","a cake piece"],"“Çocuk oyuncağı” = a piece of cake."],
 ["My uncle visits us [once in a blue moon].","Dayım bizi kırk yılda bir ziyaret eder.",["once in a blue sky","one in forty years","once at a blue moon"],"“Kırk yılda bir” = once in a blue moon.",["Once in a blue moon, my uncle visits us."]],
-["Please [keep an eye on] the baby while I cook.","Ben yemek yaparken lütfen bebeğe göz kulak ol.",["keep an eye at","give an eye on","keep eyes to"],"“Göz kulak olmak” = keep an eye on.",["While I cook, please keep an eye on the baby."]],
+["Please [keep an eye on] the baby while I cook.","Ben yemek yaparken lütfen bebeğe göz kulak ol.",["keep an eye at","give an eye on","keep eyes to"],"“Göz kulak olmak” = keep an eye on.",["While I cook, please keep an eye on the baby.","While I cook, keep an eye on the baby, please."]],
 ["I feel a little [under the weather], so I'll stay at home.","Biraz hasta gibiyim, o yüzden evde kalacağım.",["under weather","below the weather","under the rain"],"“Hasta gibi, keyifsiz” = under the weather."],
 ["Their new kitchen cost an [arm and a leg].","Yeni mutfakları ateş pahasına geldi.",["eye and a leg","arm and a foot","arm and a hand"],"“Ateş pahası olmak” = cost an arm and a leg."],
 ["She [got cold feet] on the morning of the wedding.","Düğün sabahı son anda korkup vazgeçti.",["got cold hands","took cold feet","got cold legs"],"“Son anda korkup vazgeçmek” = get cold feet.",["On the morning of the wedding, she got cold feet."]],

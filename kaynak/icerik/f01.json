@@ -1,0 +1,85 @@
+{"n": 1,
+ "gloss": {
+ "m": {
+  "who": "kim",
+  "that": "o, şu",
+  "excuse": "excuse me: affedersin",
+  "me": "excuse me: affedersin",
+  "thank": "thank you: teşekkürler",
+  "okay": "tamam; (iplik için) iyi, sağlam",
+  "one": "bir; (içlerinden) biri",
+  "with": "yanında, ile",
+  "to": "-e, -a (Atina'ya giden)"
+ },
+ "z0": {
+  "from": "from Izmir: İzmirli",
+  "so": "çok (so happy: çok mutlu)",
+  "old": "yaşlı",
+  "it's": "it is (saati söylerken de kullanılır)"
+ },
+ "z1": {
+  "so": "çok (so sorry: çok üzgün)",
+  "sorry": "I'm so sorry: çok özür dilerim",
+  "with": "happy with: -den memnun"
+ }
+ },
+ "kur": {
+  "0.9": "“Ada” tek kişi, yani “she” gibi; yanına “is” gelir. “are” ancak iki kişi olsaydı gelirdi: “Ada and Mert are…”.",
+  "0.14": "“You” tek kişi de olsa “are” ister; “is” yalnız “o” içindir. “a” da “good”un önüne geçer: “a good person”.",
+  "1.8": "Soruda “is” en başa geçer. “your baby” tek bir bebek, bu yüzden “are” değil “is”.",
+  "1.13": "“no” “hayır” demek, “değil” demek değil. “Değil” anlamını “aren't” tek başına veriyor, “no” açıkta kalır."
+ },
+ "bosluk": [
+ [
+  "Cümlenin başı “I” değil, “my name”: tek bir ad, yani “it” gibi. Bu yüzden “am” değil “is”.",
+  "“I” yanına “am” gelir. “is” ve “are” başka kişiler içindir.",
+  "“Mert and I” iki kişi, yani “we” (biz). “I” sözünü görüp “am” deme; ikisi birlikte “are” ister.",
+  "“she's” bebeğin kız olduğunu söylüyor. “boy” erkek çocuk, “man” ise yetişkin bir adam demek.",
+  "“we” (biz) yanına “are” gelir. “am” yalnız “I” için, “is” yalnız “o” içindir.",
+  "“Ece” tek kişi, bir kız bebek; yerine “she” diyebilirsin. “she” ile “is” gelir, “are” birden çok kişi içindir."
+ ],
+ [
+  "Sam kendi sorusuna “Evet, arkadaşımsın!” diyor: kişi “you”, yanına “are” gelir. “am” yalnız “I”, “is” yalnız “o” içindir.",
+  "“I'm” içinde “am” zaten var, “değil” için yalnız “not” eklenir. “no” “hayır” demek, “isn't” ise “o” içindir.",
+  "Sorulan kişi “I” değil, “my baby”: tek bir bebek, yani “he”. Soru bu yüzden “Is” ile başlar.",
+  "Cevap “No” ile başlıyor, demek ki “değil” gelecek: “isn't”. “aren't” ise “he” ile kullanılmaz.",
+  "“in the morning” sabah demek; buraya da günün bir vakti gerekir: “evening”, akşam. “name” ad, “person” kişi demek.",
+  "Sorulan kişi “you”, yanına “are” gelir. Soru olduğu için “Are”, “you”nun önüne geçmiş."
+ ]
+ ],
+ "cikan": [],
+ "don": {
+  "0.0": "“We” birden çok kişi, bu yüzden “am” yerine “are” gelir. “am” yalnız “I” ile olur.",
+  "0.1": "“She” tek bir kadın, bu yüzden “are” yerini “is”e bırakır. “from Ankara” hiç değişmez.",
+  "0.2": "“They” onlar demek, birden çok kişi: “is” gider, “are” gelir. “old” ve “happy” ise aynı kalır, ek almaz.",
+  "0.3": "Artık yalnız kendinden söz ediyorsun. “I” yanında “are” olmaz, “am” gerekir.",
+  "0.4": "“It” ile “is” birleşince “is”in i harfi düşer, yerine kesme işareti gelir: “It's”.",
+  "0.5": "“You” da “They” da “are” ister, bu yüzden yalnız baştaki kelime değişir. “friends” sonundaki -s de kalır.",
+  "1.0": "“not”, “is”in hemen arkasına gelir. Türkçedeki “değil” gibi cümlenin sonuna koyma.",
+  "1.1": "Soruda “are” ile “you” yer değiştirir. Türkçedeki “mı” gibi ayrı bir soru kelimesi eklenmez.",
+  "1.2": "Kısa cevapta “your friend” tekrarlanmaz: “Yes”, kişi, sonra “is”. “Yes, he's” denmez, “is” uzun kalır.",
+  "1.3": "“not”, “are” ile “from London” arasına girer. “no” koyma, o “hayır” demek.",
+  "1.4": "“Your friend” iki kelime ama tek kişi, ayrılmaz. “is” ikisinin de önüne geçer, “here” sonda kalır.",
+  "1.5": "Soru sana soruldu, cevap “I” ile verilir. “Yes”ten sonra “I'm” diye kısaltılmaz: “I am”."
+ },
+ "alt": {
+  "0.31": ["It's six o'clock. Good morning!"],
+  "1.35": ["I'm old, but not a bad friend."]
+ },
+ "trm": {
+  "0": "İstanbul'da sabah vakti. Vapur burada.",
+  "3": "Eyvah! Sözcükleri yerde!",
+  "4": "Bebek mi? O bebek değil ki! Altmış yaşında!",
+  "7": "Çayın içinde küçük bir iplik var. İplik karanlık.",
+  "8": "Bu, Dünya Halısı'ndan! Doğru söz, parlak iplik!",
+  "9": "Tamam… Ben aç değilim! Aa. Karanlık.",
+  "10": "Tamam, tamam! Çok açım! Evet! Şimdi parlak!",
+  "14": "Günaydın! Ben Dolaşık, üstelik güzelim!",
+  "15": "Vapurda iki iplik var! Biri Dolaşık'ta!",
+  "18": "İplik ise parlak. Hem de çok, çok parlak.",
+  "19": "Ne? O iplik sağlam mı?",
+  "21": "Dolaşık büyük bir gemide. Bu, Atina gemisi!",
+  "22": "Olamaz! Arkadaşım, sen benim kaptanım mısın?",
+  "23.0": "Evet, öyleyim! Selam Atina!",
+  "24": "Harika Kaptan! Selam Atina! … Atina kim?"
+ }}

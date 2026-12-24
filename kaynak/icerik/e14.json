@@ -1,0 +1,20 @@
+{"n":14,
+"gloss":{
+ "o":{"about": "hakkında", "home": "go home: eve dönmek", "for": "for a week: bir hafta boyunca", "made": "make friends: arkadaş edinmek", "friends": "make friends: arkadaş edinmek"},
+ "s":{"have": "have a good trip: yolculuğu iyi geçmek", "last": "en son", "that's": "that is: o, bu", "open": "açık"},
+ "n":{"brown": "Brown (soyadı)", "years": "six years old: altı yaşında", "old": "six years old: altı yaşında", "wearing": "(şapka) takmak", "parents": "anne ve baba", "fly": "(uçak) uçurmak, kullanmak", "next": "next to: yanında", "bookstore": "kitapçı"},
+ "r":{"have": "have a good trip: yolculuğu iyi geçmek", "oh": "oh no: eyvah, olamaz", "no": "oh no: eyvah, olamaz", "who": "kim"}},
+"rolalt":[
+ [],
+ [],
+ [],
+ []],
+"rolyan":{
+ "3":["It's a big blue bag. My mother gave it to me.", "At the airport. It was next to my chair."],
+ "5":["Last Friday, at five o'clock. I was very tired.", "I see it every morning. It's a very nice bag."],
+ "7":["Yes, he's my brother. His bag is blue, too.", "No, I didn't bring your bag. I'm sorry."]},
+"donalt":{
+ "1.1":["Yesterday, they watched a movie."],
+ "1.3":["He is now flying to Rome.", "Now he is flying to Rome."],
+ "1.4":["Yesterday, I read a story."],
+ "1.5":["On Sundays, Dad washes the car."]}}

@@ -1,0 +1,22 @@
+{"n":16,
+ "dinleme":{"tur":"Tur rehberi","ad":"The Cheapest Tour in Edinburgh","adtr":"Edinburgh'un En Ucuz Turu","kim":[["Callum","e"]],
+  "s":[
+   [0,"Good morning, everyone! I'm Callum, and this is the cheapest tour in Edinburgh, because we don't have a bus.","Herkese günaydın! Ben Callum. Bu, Edinburgh'un en ucuz turu, çünkü otobüsümüz yok."],
+   [0,"This hill is called Arthur's Seat, but there is no seat at the top. Sorry!","Bu tepenin adı Arthur's Seat, yani Arthur'un Koltuğu; ama tepede koltuk falan yok. Kusura bakmayın!"],
+   [0,"It's higher than any building in the city. It's also an old volcano, but don't run! Its fire stopped more than three hundred million years ago.","Şehirdeki bütün binalardan daha yüksek. Aynı zamanda eski bir volkan, ama kaçmayın! Ateşi üç yüz milyon yıldan daha uzun bir süre önce söndü."],
+   [0,"There are two ways up. The left one is shorter, but the right one is easier. My grandmother always takes the right one, and she is faster than me!","Yukarı çıkan iki yol var. Soldaki daha kısa ama sağdaki daha kolay. Büyükannem hep sağdakinden gider ve benden daha hızlıdır!"],
+   [0,"One more important thing: the wind up there is stronger than you think. Last week it took my lunch, and a bird ate it! So hold your bags, and let's go!","Önemli bir şey daha: Yukarıdaki rüzgâr sandığınızdan daha güçlüdür. Geçen hafta öğle yemeğimi kaptı, onu da bir kuş yedi! O yüzden çantalarınızı sıkı tutun, gidelim!"]],
+  "soru":[
+   ["Why is this tour so cheap?",["Everybody walks.","It is very short.","It has no guide."],"“We don't have a bus.” Otobüs yok; yani herkes yürüyor. Rehber ise Callum'un kendisi."],
+   ["What does Callum say about the volcano?",["It is safe now.","It is the youngest one in the world.","You can see its fire from the top."],"Ateşi milyonlarca yıl önce sönmüş: “Its fire stopped…” Yani artık tehlikesi yok."],
+   ["What do we learn about Callum's grandmother?",["She climbs faster than Callum.","She always takes the shorter way.","She waits for the tour at the top."],"“She is faster than me!” Üstelik o, kısa olan sol yoldan değil, sağdakinden gidiyor."],
+   ["Why does Callum talk about his lunch?",["The wind can take things from people.","People can buy a better lunch at the top.","He is going to eat it on this tour."],"Rüzgâr geçen hafta onun yemeğini kapmış; bu yüzden “Hold your bags!” diyor."]],
+  "not":[["Arthur's Seat is higher than any ____ in the city.","building"],["The left way is shorter, but the right way is ____.","easier"],["The wind up there is ____ than people think.","stronger"]]},
+ "rol":{"ad":"İki koltuklu bisiklet","yer":"Edinburgh'da bir bisiklet dükkânındasın. Bugün için bir bisiklet kiralamak istiyorsun. Dükkânın sahibi Fiona seninle ilgileniyor.","kim":["Fiona","k"],
+  "s":[
+   ["Hello! We have a red bike, a blue bike and a green bike.","Merhaba! Kırmızı, mavi ve yeşil birer bisikletimiz var.","Emin olmadığını söyle ve hangisinin en ucuz olduğunu sor.","I'm not sure. Which one is the cheapest?","Emin değilim. En ucuzu hangisi?",["sure","cheapest"]],
+   ["The green one. But it's a bike for two people.","Yeşil olan. Ama o iki kişilik bir bisiklet.","Sorun olmadığını, çantanın kendi koltuğuna ihtiyacı olduğunu söyle.","That's fine. My bag needs its own seat.","Sorun değil. Çantamın kendi koltuğuna ihtiyacı var.",["bag","seat"]],
+   ["All right! How long do you need it?","Peki! Ne kadar süreyle lazım?","Yarım gün istediğini söyle ve fiyatını sor.","Half a day, please. How much is it?","Yarım gün, lütfen. Ne kadar?",["half","how much"]],
+   ["Twenty pounds. But you can have it for a full day for twenty-two.","Yirmi sterlin. Ama yirmi iki sterline tam gün alabilirsiniz.","Bunun daha iyi olduğunu ve tam gün alacağını söyle.","That's better. I'll take it for a full day.","Bu daha iyi. Tam günlük alıyorum.",["full","day"]],
+   ["Here you are. Be careful! Our streets go up, up and up.","Buyurun. Dikkatli olun! Bizim sokaklar hep yukarı, yukarı, yukarı çıkar.","Şaka yap: O zaman en yakın otobüs durağının nerede olduğunu sor.","Then where is the nearest bus stop?","O zaman en yakın otobüs durağı nerede?",["nearest","bus"]]]},
+ "kalip":[["I know three … in my city.","Şehrimde üç … biliyorum."],["… is bigger than …","…, …'den daha büyük."],["… is more expensive, but the food is better.","… daha pahalı ama yemekleri daha iyi."],["The other one is just a normal …","Diğeri sıradan bir …"],["For me, … is the best because …","Bence en iyisi …, çünkü …"]]}

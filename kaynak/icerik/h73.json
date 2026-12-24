@@ -1,0 +1,33 @@
+{
+ "n": 73,
+ "ayir": [
+  [
+   "had + driver + wait, to yok: şoförü beklettim",
+   "got + him + to smile: onu gülmeye razı ettim",
+   "door + fixed: kapı tamir edildi, eden söylenmiyor",
+   "had + guard + check, to yok: bekçiye kontrol ettirdim",
+   "walls + cleaned: duvarlar temizlendi, eden söylenmiyor",
+   "got + Dad + to dance: babamı dansa razı ettim",
+   "hair + cut: saçım kesildi, kesen söylenmiyor",
+   "had + cook + start, to yok: aşçıyı işe başlattım",
+   "got + them + to agree: onları razı ettim",
+   "tires + changed: lastikler değişti, eden söylenmiyor",
+   "got + her + to stay: onu kalmaya razı ettim",
+   "had + assistant + call, to yok: asistanıma arattım"
+  ],
+  [
+   "climbing, -ing var: tırmanırken gördü",
+   "stop yalın: ses kesildi, olay tamam",
+   "finish yalın: bitirdiklerini sonuna dek izledi",
+   "arguing, -ing var: tartışırlarken duydu",
+   "leave yalın: kalkıp gitti, olay tamam",
+   "win yalın: kazandığımı gördü, olay tamam",
+   "waiting, -ing var: beklerken fark etti",
+   "melting, -ing var: erirken izledi, daha bitmedi",
+   "bounce yalın: sekti, olay tamam",
+   "snoring, -ing var: horlarken duydu",
+   "lock up yalın: kapıyı kilitledi, olay tamam",
+   "dancing, -ing var: dans ederken gördü"
+  ]
+ ]
+}

@@ -1,0 +1,28 @@
+{"n":1,
+"dinleme":{"tur":"Sesli mesaj","ad":"Hello from Nora","adtr":"Nora'dan Selam","kim":[["Nora","k"]],
+"s":[
+[0,"Hello, Emre! Good evening! It's me, Nora, your old friend from London. How are you?","Merhaba Emre! İyi akşamlar! Benim, Nora, Londra'dan eski arkadaşın. Nasılsın?"],
+[0,"I'm fine, and I'm happy! I'm not in London. I'm in Istanbul, and I'm with my new baby!","Ben iyiyim ve mutluyum! Londra'da değilim. İstanbul'dayım ve yeni bebeğimleyim!"],
+[0,"Her name is Mia. M, I, A. She's good in the morning and in the evening. But at night? Oh no!","Adı Mia. M, I, A. Sabahları ve akşamları uslu. Ya geceleri? Eyvah!"],
+[0,"So please call me in the morning, not at night. It's five, five, six, two, zero, nine. Bye!","O yüzden lütfen beni sabah ara, gece değil. Numaram beş, beş, altı, iki, sıfır, dokuz. Hoşça kal!"]],
+"soru":[
+["Mia kim?",["Nora'nın bebeği","Nora'nın Londra'daki komşusu","Emre'nin yeni arkadaşı"],"Nora “my new baby” diyor, sonra adını söylüyor: Mia."],
+["Nora bu mesajı nereden ve ne zaman bırakıyor?",["İstanbul'dan, akşam","Londra'dan, akşam","İstanbul'dan, sabah"],"“Good evening!” diyor ve “I'm in Istanbul” diye ekliyor."],
+["Mia ne zaman huysuz?",["Gece","Sabah","Akşam"],"Sabah ve akşam uslu; gece için “Oh no!” diyor."],
+["Nora Emre'den ne istiyor?",["Onu sabah aramasını","Onu gece aramasını","Londra'ya gelmesini"],"“Please call me in the morning, not at night.”"]],
+"not":[
+["Nora is an ____ friend from London.","old"],
+["Nora is fine and ____.","happy"],
+["Call five, five, six, two, zero, ____.","nine"]]},
+"rol":{"ad":"Kapıdaki misafir","yer":"Adın Alex, Romalısın. Arkadaşın Emma ile bir akşam davetine gidiyorsun. Kapıyı Derya açıyor. Ama doğru kapı mı?","kim":["Derya","k"],
+"s":[
+["Good evening! Welcome! How are you?","İyi akşamlar! Hoş geldiniz! Nasılsınız?","İyi olduğunu söyle ve teşekkür et.","I'm fine, thank you!","İyiyim, teşekkür ederim!",["fine","thank"]],
+["Good! And who is the young woman?","Güzel! Peki bu genç hanım kim?","Onun arkadaşın olduğunu, adının Emma olduğunu söyle.","She's my friend. Her name is Emma.","O benim arkadaşım. Adı Emma.",["friend","emma"]],
+["Hello, Emma! Are you two from London?","Merhaba Emma! İkiniz Londralı mısınız?","Hayır de, Romalı olduğunuzu söyle.","No, we aren't. We're from Rome.","Hayır, değiliz. Biz Romalıyız.",["no","rome"]],
+["Rome? But my new friend Sam is from London! Are you Sam?","Roma mı? Ama yeni arkadaşım Sam Londralı! Sen Sam misin?","Özür dile. Sam değil, Alex olduğunu söyle.","Sorry! I'm not Sam. I'm Alex.","Özür dilerim! Ben Sam değilim. Ben Alex'im.",["sorry","not","alex"]]]},
+"kalip":[
+["Good morning! My name is …","Günaydın! Benim adım …"],
+["I'm from …, and I'm …","Ben …'lıyım ve … yaşındayım"],
+["I'm not old. I'm young!","Yaşlı değilim. Gencim!"],
+["I'm happy in the morning, but not at night.","Sabahları mutluyum ama geceleri değil."],
+["Thank you, my new friends! Bye!","Teşekkürler, yeni arkadaşlarım! Hoşça kalın!"]]}

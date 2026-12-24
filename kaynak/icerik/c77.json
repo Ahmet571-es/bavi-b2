@@ -53,8 +53,8 @@
 ["Is the mission safe? I [think so], but nothing is certain.","Görev güvenli mi? Sanırım öyle ama hiçbir şey kesin değil.",["think it","think yes","think that so"],"“Sanırım öyle” kalıbı: I think so."],
 ["Will the storm delay the launch? I really [hope not].","Fırtına fırlatmayı geciktirir mi? Umarım geciktirmez.",["don't hope so","hope no","not hope"],"“Umarım olmaz” kalıbı: I hope not."],
 ["The old suits were heavy, but the new [ones] are light.","Eski giysiler ağırdı ama yenileri hafif.",["one","them","so"],"suits çoğul: the new ones."],
-["He was nervous before the flight, and [so was] I.","Uçuştan önce gergindi, ben de öyle.",["so did","so were","so am"],"was'ın yedeği yine was: so was I."],
-["If you want to check in early, please [do so] online.","Erken giriş yapmak istiyorsanız lütfen bunu internetten yapın.",["do it so","do one","make so"],"do so: bunu yapmak (resmî)."],
+["He was nervous before the flight, and [so was] I.","Uçuştan önce gergindi, ben de öyle.",["so did","so were","so am"],"was'ın yedeği yine was: so was I.",["Before the flight, he was nervous, and so was I."]],
+["If you want to check in early, please [do so] online.","Erken giriş yapmak istiyorsanız lütfen bunu internetten yapın.",["do it so","do one","make so"],"do so: bunu yapmak (resmî).",["If you want to check in early, do so online, please."]],
 ["Are you free at midnight? [If so], come and watch the stars.","Gece yarısı boş musun? Öyleyse gel, yıldızları izle.",["If it so","So if","If do so"],"If so: öyleyse, durum buysa."],
 ["She can fly an aircraft, and [so can] her twin sister.","Uçak kullanabiliyor, ikiz kardeşi de öyle.",["so does","so is","so she can"],"can'in yedeği yine can: so can + kişi."],
 ["Your ticket should be here. [If not], please call us at once.","Biletinizin burada olması gerekir. Değilse lütfen bizi hemen arayın.",["If no","If don't","If isn't"],"If not: değilse."],
@@ -62,7 +62,7 @@
 ["Is there life elsewhere in the universe? Many scientists [believe so].","Evrenin başka yerlerinde yaşam var mı? Birçok bilim insanı öyle olduğuna inanıyor.",["believe yes","believe it so","are believe so"],"believe so: öyle olduğuna inanmak."],
 ["This spacecraft is small, but the next [one] will carry six people.","Bu uzay aracı küçük ama bir sonraki altı kişi taşıyacak.",["it","them","other"],"spacecraft'ı tekrar etme: the next one."],
 ["My brother has never seen snow, and [neither have] I.","Kardeşim hiç kar görmedi, ben de görmedim.",["so have","neither has","neither do"],"Olumsuzda so yerine neither: neither have I."],
-["They can stop the launch, but they won't [do so] without a reason.","Fırlatmayı durdurabilirler ama nedensiz yere bunu yapmazlar.",["do one","do it so","make so"],"stop the launch yerine: do so."],
+["They can stop the launch, but they won't [do so] without a reason.","Fırlatmayı durdurabilirler ama nedensiz yere bunu yapmazlar.",["do one","do it so","make so"],"stop the launch yerine: do so.",["They can stop the launch, but without a reason they won't do so."]],
 ["Everybody told him to give up, but he refused [to do so].","Herkes ona vazgeçmesini söyledi ama o bunu yapmayı reddetti.",["doing so","do so","to make so"],"refuse + to: refused to do so."]
 ],
 "don":[
@@ -85,7 +85,7 @@
 ["They denied [having changed] the numbers in the report.","Rapordaki rakamları değiştirdiklerini inkâr ettiler.",["to have changed","have changed","having change"],"deny + having + üçüncü hâl."],
 ["You must be proud [to have worked] on such a famous mission.","Böyle ünlü bir görevde çalışmış olmaktan gurur duyuyor olmalısın.",["have worked","to had worked","to have working"],"be proud + to have + üçüncü hâl."],
 ["She regrets not [having studied] engineering at university.","Üniversitede mühendislik okumadığına pişman.",["had studied","have studied","having study"],"regret not + having + üçüncü hâl."],
-["The planet is thought [to have had] water billions of years ago.","Gezegende milyarlarca yıl önce su bulunduğu düşünülüyor.",["to had","having had","to having had"],"Çok eskiden vardı: is thought to have had."],
+["The planet is thought [to have had] water billions of years ago.","Gezegende milyarlarca yıl önce su bulunduğu düşünülüyor.",["to had","having had","to having had"],"Çok eskiden vardı: is thought to have had.",["Billions of years ago, the planet is thought to have had water."]],
 ["He was accused of [having sold] secret plans to a rival company.","Rakip bir şirkete gizli planlar satmış olmakla suçlandı.",["to have sold","have sold","having sell"],"of edattır: having + üçüncü hâl."],
 ["The robot appears [to have stopped] beside a large rock.","Robot büyük bir kayanın yanında durmuşa benziyor.",["having stopped","to has stopped","to have stop"],"appear + to have + üçüncü hâl."],
 ["She thanked us for [having waited] until midnight.","Gece yarısına kadar beklediğimiz için bize teşekkür etti.",["to have waited","have waited","having wait"],"for edattır: having + üçüncü hâl."],

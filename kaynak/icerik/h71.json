@@ -1,0 +1,33 @@
+{
+ "n": 71,
+ "ayir": [
+  [
+   "“ayrıca” demek, aynı yöne bir fikir daha koyar",
+   "“sonuç olarak” demek, olanın neye vardığını söyler",
+   "“yine de” demek, beklenenin tersine döner",
+   "moreover içinde more var: “dahası”",
+   "“bu yüzden” demek, sebepten sonuca geçer",
+   "“ancak” demek, ters fikre döner",
+   "addition “ekleme” demek: “buna ek olarak”",
+   "result “sonuç” demek: “bunun sonucunda”",
+   "contrast “karşıtlık” demek: “buna karşılık”",
+   "“bir de” demek, bir bilgi daha koyar",
+   "consequence “sonuç” demek: “sonuç olarak”",
+   "“buna rağmen” demek, beklenmeyeni getirir"
+  ],
+  [
+   "always “her zaman”: istisna bırakmıyor",
+   "tends to “genelde”: istisnaya yer var",
+   "never “hiçbir zaman”: istisna yok",
+   "appears to “görünüşe göre”: emin değil",
+   "proves “kanıtlar”: tartışmaya yer yok",
+   "may “-ebilir”: yalnızca olasılık",
+   "everybody “herkes”: tek istisna bile yok",
+   "seems “öyle görünüyor”: emin değil",
+   "no doubt “hiç şüphe yok” demek",
+   "could be argued “öne sürülebilir”: yumuşak",
+   "absolutely certain “yüzde yüz kesin” demek",
+   "some extent “bir ölçüde”: hepsi değil"
+  ]
+ ]
+}

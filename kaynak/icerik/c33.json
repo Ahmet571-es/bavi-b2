@@ -48,7 +48,7 @@
 {"b":"be used to, get used to","m":"am / is / are used to: alışkınım. get used to: alışmak. İkisinin de ardından isim ya da fiil-ing gelir.","o":[["I'm used to cold weather.","Soğuk havaya alışkınım."],["She is used to driving at night.","Gece araba kullanmaya alışkın."],["You'll get used to it.","Buna alışırsın."]]},
 {"b":"Dikkat!","m":"“Erken kalkmaya alışkınım” derken to'dan sonra yalın fiil koymak isteriz. Alışkınlık anlatırken fiil -ing alır. Yalın fiil gelirse anlam “eskiden kalkardım” olur.","y":"I'm used to get up early.","o":[["I'm used to getting up early.","Erken kalkmaya alışkınım."],["I used to get up early.","Eskiden erken kalkardım."]]}],
 "madde":[
-["I [used to live] in a village, but now I live in Toronto.","Eskiden bir köyde yaşardım ama şimdi Toronto'da yaşıyorum.",["am used to live","used live","used to living"],"Eskiden öyleydi, artık değil: used to + yalın fiil.",["I used to live in a village, but I live in Toronto now.","Now I live in Toronto, but I used to live in a village."]],
+["I [used to live] in a village, but now I live in Toronto.","Eskiden bir köyde yaşardım ama şimdi Toronto'da yaşıyorum.",["am used to live","used live","used to living"],"Eskiden öyleydi, artık değil: used to + yalın fiil.",["I used to live in a village, but I live in Toronto now.","Now I live in Toronto, but I used to live in a village.","I live in Toronto now, but I used to live in a village."]],
 ["She [is used to] cold winters because she grew up here.","Soğuk kışlara alışkın, çünkü burada büyüdü.",["used to","is used","uses to"],"“Alışkın”: is used to + isim.",["Because she grew up here, she is used to cold winters."]],
 ["We [didn't use to have] a car in our old neighborhood.","Eski mahallemizdeyken arabamız yoktu.",["didn't use to having","aren't used to have","don't use to have"],"Eskiden yoktu: didn't use to + yalın fiil.",["In our old neighborhood we didn't use to have a car."]],
 ["I'm slowly [getting used to] the food here.","Buradaki yemeklere yavaş yavaş alışıyorum.",["used to","get used to","getting used"],"“Alışıyorum”: am getting used to.",["I'm getting used to the food here slowly.","Slowly I'm getting used to the food here."]],
@@ -61,7 +61,7 @@
 ["He [used to be] afraid of dogs, but now he has three.","Eskiden köpeklerden korkardı ama şimdi üç köpeği var.",["is used to be","is used to being","used to being"],"Eskiden öyleydi, artık değil: used to be.",["He used to be afraid of dogs, but he has three now."]],
 ["[Are you used to] your new school yet?","Yeni okuluna alıştın mı artık?",["Did you use to","Do you used to","Are you used"],"Alışkınlık sorusu: Are you used to + isim?"],
 ["It took her a year to [get used to] living alone.","Yalnız yaşamaya alışması bir yılını aldı.",["used to","be used","get used"],"“Alışmak”: get used to + fiil-ing."],
-["People here [didn't use to lock] their doors at night.","Buradaki insanlar eskiden geceleri kapılarını kilitlemezdi.",["aren't used to lock","didn't use to locking","don't used to lock"],"Eskiden yapmazlardı: didn't use to + yalın fiil.",["At night people here didn't use to lock their doors."]],
+["People here [didn't use to lock] their doors at night.","Buradaki insanlar eskiden geceleri kapılarını kilitlemezdi.",["aren't used to lock","didn't use to locking","don't used to lock"],"Eskiden yapmazlardı: didn't use to + yalın fiil.",["At night people here didn't use to lock their doors.","Here people didn't use to lock their doors at night."]],
 ["I can't get used to [waking up] so early every day.","Her gün bu kadar erken uyanmaya alışamıyorum.",["wake up","woke up","wakes up"],"get used to'dan sonra fiil -ing alır."],
 ["Everyday English was hard at first, but I [got used to] it.","Günlük İngilizce başta zordu ama ona alıştım.",["used to","was used","got used"],"“Alıştım”: got used to.",["At first everyday English was hard, but I got used to it."]]
 ],
@@ -76,7 +76,7 @@
 {"b":"Dikkat!","m":"Türkçedeki ekler yanıltır. “-den korkmak” afraid from değil, afraid of. “-le evli” married with değil, married to.","y":"She is married with a doctor.","o":[["She is married to a doctor.","Bir doktorla evli."],["I'm afraid of snakes.","Yılanlardan korkarım."]]}],
 "madde":[
 ["I'm [interested in] the history of this city.","Bu şehrin tarihiyle ilgileniyorum.",["interested to","interested with","interesting in"],"“Bir şeyle ilgilenmek”: interested in."],
-["My sister is really [good at] languages.","Ablam dil konusunda gerçekten iyi.",["good to","good on","well at"],"Bir işte iyi olmak: good at."],
+["My sister is really [good at] languages.","Ablam dil konusunda gerçekten iyi.",["good to","good on","well at"],"Bir işte iyi olmak: good at.",["My sister really is good at languages."]],
 ["Are you [afraid of] the dark?","Karanlıktan korkar mısın?",["afraid from","afraid to","afraid with"],"Türkçede “-den”, İngilizcede of: afraid of."],
 ["Who is [responsible for] these children?","Bu çocuklardan kim sorumlu?",["responsible from","responsible of","responsible with"],"“Bir şeyden sorumlu”: responsible for."],
 ["They are very [proud of] their daughter.","Kızlarıyla çok gurur duyuyorlar.",["proud with","proud from","proud by"],"“Biriyle gurur duymak”: proud of."],

@@ -1,0 +1,21 @@
+{"n":11,
+ "dinleme":{"tur":"Radyoda sabah sporu","ad":"Good Morning, Body!","adtr":"Günaydın, Vücudum!","kim":[["Lena","k"]],
+  "s":[
+   [0,"Good morning! This is Lena on Radio Oslo. Are you tired? Great! You can do this exercise in bed.","Günaydın! Ben Lena, Radyo Oslo'dayım. Yorgun musunuz? Harika! Bu egzersizi yatakta yapabilirsiniz."],
+   [0,"First, open your eyes. Now close them. Open them, close them. Good!","Önce gözlerinizi açın. Şimdi kapatın. Açın, kapatın. Güzel!"],
+   [0,"Where is your left foot? Look at it and smile. It works for you every day.","Sol ayağınız nerede? Ona bakın ve gülümseyin. O, her gün sizin için çalışıyor."],
+   [0,"Now wash your face with your hands. No, you don't need water!","Şimdi ellerinizle yüzünüzü yıkayın. Hayır, suya ihtiyacınız yok!"],
+   [0,"How do you feel? Strong? Good. Now sleep for five minutes. Your body needs it. Bye!","Kendinizi nasıl hissediyorsunuz? Güçlü mü? Güzel. Şimdi beş dakika uyuyun. Vücudunuzun buna ihtiyacı var. Hoşça kalın!"]],
+  "soru":[
+   ["Bu sporun farkı ne?",["Yatakta yapılıyor","Suyun içinde yapılıyor","Ayakta yapılıyor"],"Lena en başta “You can do this exercise in bed.” diyor."],
+   ["Sol ayağın için ne yapmalısın?",["Ona bakıp gülümsemelisin","Onu ellerinle yıkamalısın","Onu açıp kapatmalısın"],"“Look at it and smile.” Buradaki “it” sol ayak."],
+   ["Yüzünü nasıl yıkıyorsun?",["Yalnızca ellerinle, susuz","Sıcak suyla","Beş dakika boyunca soğuk suyla"],"“You don't need water!” Yani suya gerek yok."],
+   ["Lena en sonda ne yapmanı istiyor?",["Biraz daha uyumanı","Yataktan kalkıp yürümeni","Radyoyu kapatmanı"],"“Now sleep for five minutes.” Spor, uykuyla bitiyor!"]],
+  "not":[["First, ____ your eyes.","open"],["Your left foot works for you every ____.","day"],["How do you feel? ____?","strong"]]},
+ "rol":{"ad":"Karda ilk gün","yer":"Oslo'da karlı bir tepedesin. İlk kez kayak yapıyorsun ve yerde oturuyorsun. Öğretmenin Ingrid yanına geliyor.","kim":["Ingrid","k"],
+  "s":[
+   ["Hello! Why are you sitting in the snow?","Merhaba! Neden karda oturuyorsun?","Yorgun olduğunu ve bacağının ağrıdığını söyle.","I'm tired, and my leg hurts.","Yorgunum ve bacağım ağrıyor.",["tired","leg"]],
+   ["Oh, I'm sorry. Which leg hurts? The right leg?","Ah, geçmiş olsun. Hangi bacağın ağrıyor? Sağ bacağın mı?","Hayır de; ağrıyanın sol bacağın olduğunu söyle.","No, my left leg hurts.","Hayır, sol bacağım ağrıyor.",["left","leg"]],
+   ["Can you stand? Give me your hand.","Ayağa kalkabilir misin? Bana elini ver.","Ayağa kalkabildiğini söyle, ama sana yardım etmesini rica et.","I can stand, but please help me.","Kalkabilirim ama lütfen bana yardım et.",["stand","help"]],
+   ["Great! I have a new teacher for you. Look at that girl. She is six!","Harika! Senin için yeni bir öğretmenim var. Şu kıza bak. Altı yaşında!","Kızın güçlü göründüğünü söyle ve adını sor.","She looks strong! What's her name?","Güçlü görünüyor! Adı ne?",["strong","name"]]]},
+ "kalip":[["Good evening. I don't feel very well.","İyi akşamlar. Kendimi pek iyi hissetmiyorum."],["I feel … today.","Bugün kendimi … hissediyorum."],["My … hurts.","… ağrıyor."],["I have a fever, too.","Ateşim de var."],["Can you help me, please?","Bana yardım edebilir misiniz, lütfen?"]]}

@@ -77,21 +77,21 @@
 {"b":"Dikkat!","m":"Araya to koyma, ikinci fiili de geçmişe çevirme. Türkçede “düştüğünü gördüm” deriz; “düştü” kısmı İngilizcede yalın kalır: fall.","y":"I saw him to fall.","o":[["I saw him fall.","Düştüğünü gördüm."]]}],
 "madde":[
 ["I saw him [climb] over the wall and run away.","Duvarı aşıp kaçtığını gördüm.",["to climb","climbed","climbs"],"Olayın tamamını gördüm: see + him + yalın fiil."],
-["We heard them [singing] inside the empty tunnel.","Boş tünelin içinde şarkı söylediklerini duyduk.",["to sing","sang","were singing"],"İş sürerken duyduk: hear + them + -ing."],
+["We heard them [singing] inside the empty tunnel.","Boş tünelin içinde şarkı söylediklerini duyduk.",["to sing","sang","were singing"],"İş sürerken duyduk: hear + them + -ing.",["Inside the empty tunnel, we heard them singing."]],
 ["The children watched the huge ship [enter] the harbor.","Çocuklar dev geminin limana girişini izledi.",["to enter","entered","enters"],"watch + şey + yalın fiil; ikinci fiil geçmişe girmez."],
 ["I didn't notice him [take] the keys from the hook.","Anahtarları kancadan aldığını fark etmedim.",["to take","took","takes"],"notice + him + yalın fiil: take."],
 ["Did you hear me [call] your name?","Sana adınla seslendiğimi duydun mu?",["to call","called","calls"],"hear + me + yalın fiil: call."],
 ["We watched the workers [assemble] the car from start to finish.","İşçilerin arabayı baştan sona monte edişini izledik.",["to assemble","assembled","were assembling"],"Baştan sona izledik: watch + kişi + yalın fiil."],
-["I heard the phone [ring] just once, and then it stopped.","Telefonun sadece bir kez çaldığını duydum, sonra sustu.",["to ring","rung","to ringing"],"Bir kez olup biten iş: hear + şey + yalın fiil."],
+["I heard the phone [ring] just once, and then it stopped.","Telefonun sadece bir kez çaldığını duydum, sonra sustu.",["to ring","rung","to ringing"],"Bir kez olup biten iş: hear + şey + yalın fiil.",["I heard the phone ring just once, and it then stopped."]],
 ["As I was passing the mill, I saw them [loading] a container.","Fabrikanın önünden geçerken onları konteyner yüklerken gördüm.",["to load","loaded","were loading"],"İşin ortasına denk geldim: see + them + -ing.",["I saw them loading a container as I was passing the mill."]],
 ["We saw the ball [bounce] twice and roll under the car.","Topun iki kez sekip arabanın altına yuvarlandığını gördük.",["to bounce","bouncing","bounced"],"Peş peşe biten işler: bounce … and roll, ikisi de yalın."],
 ["Can you hear the rain [hitting] the metal roof?","Yağmurun metal çatıya vurduğunu duyuyor musun?",["to hit","is hit","to hitting"],"Şu anda süren ses: hear + şey + -ing."],
 ["I noticed him [looking] at my shoes all through the meeting.","Toplantı boyunca ayakkabılarıma baktığını fark ettim.",["to look","looked","was looking"],"Süren iş: notice + him + -ing; araya was girmez.",["All through the meeting, I noticed him looking at my shoes."]],
-["The inspector watched me [test] every bolt and write down the results.","Müfettiş, her cıvatayı test edip sonuçları yazışımı izledi.",["to test","tested","testing"],"test … and write: iki iş de yalın hâlde sıralanır."],
-["I have never seen them [work] this hard.","Onların bu kadar sıkı çalıştığını hiç görmedim.",["to work","worked","works"],"see + them + yalın fiil: work."],
+["The inspector watched me [test] every bolt and write down the results.","Müfettiş, her cıvatayı test edip sonuçları yazışımı izledi.",["to test","tested","testing"],"test … and write: iki iş de yalın hâlde sıralanır.",["The inspector watched me test every bolt and write the results down."]],
+["I have never seen them [work] this hard.","Onların bu kadar sıkı çalıştığını hiç görmedim.",["to work","worked","works"],"see + them + yalın fiil: work.",["Never have I seen them work this hard."]],
 ["We watched him [paint] the whole wall without a break.","Bütün duvarı hiç ara vermeden boyayışını izledik.",["to paint","painted","paints"],"İşin tamamını izledik: watch + him + yalın fiil."],
 ["When I opened the door, I saw them [sleeping] on some boxes.","Kapıyı açınca onları birkaç kutunun üstünde uyurken gördüm.",["to sleep","slept","were sleeping"],"Kapı açıldığında uyku sürüyordu: see + them + -ing.",["I saw them sleeping on some boxes when I opened the door."]],
-["From my window I can see them [building] the new bridge.","Penceremden yeni köprüyü inşa ettiklerini görebiliyorum.",["to build","built","are building"],"Şu anda süren iş: see + them + -ing.",["I can see them building the new bridge from my window."]]
+["From my window I can see them [building] the new bridge.","Penceremden yeni köprüyü inşa ettiklerini görebiliyorum.",["to build","built","are building"],"Şu anda süren iş: see + them + -ing.",["I can see them building the new bridge from my window.","I can see them from my window building the new bridge."]]
 ],
 "don":[
 ["He locked the gate. I saw him.","I saw him lock the gate.","“I saw him” ile tek cümle yap (işin tamamını gördün)"],

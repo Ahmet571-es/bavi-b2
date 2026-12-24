@@ -1,0 +1,109 @@
+{"n":21,
+ "gloss":{
+  "m":{
+   "looking":"look for: aramak; look at: bakmak",
+   "just":"az önce",
+   "stop":"durdurmak; durmak",
+   "stopped":"durmak",
+   "stops":"durmak",
+   "words":"söz, kelime",
+   "there":"there is: var",
+   "played":"(müzik) çalmak",
+   "too":"çok, fazla",
+   "afraid":"be afraid of: -den korkmak",
+   "puts":"put up: (yukarı) kaldırmak",
+   "up":"put up: (yukarı) kaldırmak",
+   "second":"saniye",
+   "all":"bütün; all by itself: kendi kendine",
+   "by":"by itself: kendi kendine",
+   "itself":"by itself: kendi kendine",
+   "that's":"that is: bu, o",
+   "times":"kez, kere",
+   "inside":"içinde, içine",
+   "moves":"kımıldamak, hareket etmek",
+   "next":"next to: yanında",
+   "about":"hakkında",
+   "little":"küçük",
+   "eighty-four":"seksen dört",
+   "box":"kutu; (bankada) kasa",
+   "such":"bu kadar, böyle",
+   "lost":"kaybetmek",
+   "put":"put back: geri koymak",
+   "back":"put back: geri koymak",
+   "dear":"my dear: canım",
+   "anything":"haven't … anything: hiçbir şey",
+   "oh":"aa, ah",
+   "here":"burada; here is: işte"
+  },
+  "z0":{
+   "played":"(rol) oynamak, canlandırmak",
+   "once":"bir keresinde, bir kez",
+   "words":"söz, replik"
+  },
+  "z1":{
+   "five":"five to eight: sekize beş var",
+   "sat":"sit down: oturmak",
+   "down":"sit down: oturmak",
+   "times":"kez, kere",
+   "just":"az önce",
+   "show":"gösteri"
+  }
+ },
+ "kur":{
+  "0.9":"“The director” tek kişi, yani “he”: “has”, “have” değil. “Hiç”i “never” söylediği için “hasn't” de gerekmez.",
+  "0.13":"“recorded” burada 3. hâl, soruyu “have” sorar ve “you”nun önüne geçer. “did” gelseydi fiil yalın olurdu: “record”.",
+  "1.11":"“Henüz” için “hasn't” ve en sonda “yet”. “didn't” ile “learned” yan yana gelmez, “didn't” yalın fiil ister.",
+  "1.13":"“Çoktan” “already”dir ve “has” ile “started” arasına girer. “yet” ise “henüz” der, olmuş bir işi anlatmaz."
+ },
+ "bosluk":[
+  [
+   "“He” ile “has” gelir, “have” değil. Ardından üçlünün sonuncusu: play, played, “played”.",
+   "“Have you ever”dan sonra 3. hâl gelir: forget, forgot, “forgotten”. “forget” yalın hâli, burada duramaz.",
+   "Soru “Have you…?” diye başladı, kısa cevap da aynı kelimeyle verilir: “Yes, I have.” “did”, “Did you…?” sorusunun cevabıdır.",
+   "“Last spring” bitmiş bir zaman, tarih belli: “forgot”. “have forgotten” böyle bir tarihle yan yana gelmez.",
+   "Sahnede dans etti, seyirci bayıldı: hayatının en iyi gösterisi, “performance”. “magazine” dergi, “screen” ekran demek.",
+   "“never” “hiç”i tek başına söyler, yanına “haven't” gelirse iki olumsuz olur. “have”den sonra da “tell” değil “told” gerekir."
+  ],
+  [
+   "“has” ile “sat” arasına “already” girer: çoktan oturdular. “yet” en sonda durur, “ago” ise süre ister: “an hour ago”.",
+   "“hasn't come” dedi, sonda “henüz” eksik: “yet”. “just” “az önce” demek, gelmemiş birini anlatmaz.",
+   "“has”ten sonra 3. hâl gelir: “called”. “ten times” o ana kadar on kez aradığını söylüyor; “calls” ise “has” ile olmaz.",
+   "“Oh, wait!” diyor, haber sıcacık: “I've just seen him”. “yet” “henüz” demek ve en sonda durur.",
+   "“last month” bitmiş bir zaman, tarih belli: “bought”. “has bought” tarihle gelmez, “buys” ise her zamanki işi anlatır.",
+   "“hasn't” 3. hâl ister: “realized”. “realize” yalın kalmış, “realizing” ise “hasn't” ile yan yana gelmez."
+  ]
+ ],
+ "cikan":[],
+ "don":{
+  "0.0":"Soruda “have”, “you”nun önüne geçer. Olumsuzdaki “never”, soruda “ever” olur; “been” aynı kalır.",
+  "0.1":"“never” tek başına “hiç” der, “has” ile “met” arasına girer. “hasn't never” dersen iki olumsuz olur.",
+  "0.2":"“Have” başa geçer, “ever” “they” ile “danced” arasına girer. “Did” koysaydın “danced” değil “dance” gerekirdi.",
+  "0.3":"Daha iyisini hiç duymadıysan bu en iyisi: “the best”. “Şimdiye kadar” için “never” değil “ever” gelir.",
+  "0.4":"Tom gitti ve döndü, bu bir deneyim: “has been to”. “has gone to” dersen hâlâ Viyana'da olur.",
+  "0.5":"“hasn't” gider, “değil”i artık “never” taşır. Bu yüzden “has” olumlu kalır: “has never acted”.",
+  "1.0":"“a minute ago” yerine “just” gelir ve “have” ile “finished” arasında durur. İkisi aynı şeyi söyler, “ago” artık kalmaz.",
+  "1.1":"“already” “çoktan oldu” der, “hasn't” ile kavga eder. Onun yerine “yet” gelir, ama ortaya değil en sona.",
+  "1.2":"“Has”, “the train”in önüne geçer. “yet” en sonda “geldi mi artık?” anlamı katar, “arrived” değişmez.",
+  "1.3":"Haber çok taze: “just”. Yeri “has” ile “left” arasıdır. “leave” için 3. hâl de “left” olur.",
+  "1.4":"“Hâlâ kapalı” demek “henüz açılmadı” demek: “hasn't” ve en sonda “yet”. Fiil “open” değil “opened” olur.",
+  "1.5":"“yet” soruyu soruyordu, olmuş işi “already” anlatır. Sona değil, “have” ile “painted” arasına girer."
+ },
+ "alt":{
+  "0.4":["Has he ever sung on stage?"],
+  "1.3":["Have you finished your homework?"],
+  "1.7":["Has the performance started?"],
+  "1.12":["Have you met our new teacher?"],
+  "1.18":["The magazine hasn't yet come."],
+  "1.25":["I've just painted the door. My hands are blue."],
+  "1.35":["You should wait. The doctor hasn't yet checked your eyes."],
+  "g1.11":["The actor hasn't yet learned his role."]
+ },
+ "trm":{
+  "2":"Soğuk limon mu? Hayır, teşekkürler! Az önce yemek yedim!",
+  "5":"Durmak mı? Biz hiç durmadık ki! Sessizlik tehlikeli. Az önce bir kutu şarkıcımızın bütün sözlerini yedi!",
+  "9":"Müzisyenler! Dünyadaki bütün popüler şarkıları çaldık. Ama bunu henüz çalmadık.",
+  "16":"Bu doğru bir söz. Kemanın içinde bir iplik parlıyor, yanında da küçük bir şey kımıldıyor.",
+  "17.0":"İçine baktınız mı artık?",
+  "17.1":"Onu çoktan yıkadınız mı?"
+ }
+}

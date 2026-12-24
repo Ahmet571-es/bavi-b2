@@ -1,0 +1,29 @@
+{"n":6,
+"dinleme":{"tur":"Podcast","ad":"Friday Is My Big Day","adtr":"Cuma Benim Büyük Günüm","kim":[["Ruben","e"]],
+"s":[
+[0,"Hi! I'm Ruben, and I wash windows at a children's hospital in Madrid.","Selam! Ben Ruben, Madrid'de bir çocuk hastanesinde cam siliyorum."],
+[0,"I go to work at six in the morning, from Monday to Friday. I usually come home at two.","Pazartesiden cumaya kadar sabah altıda işe giderim. Genellikle ikide eve gelirim."],
+[0,"On Fridays, I'm not a man at the window. I'm a big brown bear!","Cumaları camdaki adam değilim. Büyük, kahverengi bir ayıyım!"],
+[0,"The children love it. They never sleep late on Friday. They always come to the windows early!","Çocuklar buna bayılıyor. Cumaları asla geç saate kadar uyumazlar. Hep erkenden camlara gelirler!"],
+[0,"Tomorrow is Friday, and bears need sleep. Good night!","Yarın cuma ve ayıların uykuya ihtiyacı var. İyi geceler!"]],
+"soru":[
+["Ruben'in işi ne?",["Hastanenin camlarını silmek","Hastanede çocuklara bakmak","Hastanede geceleri çalışmak"],"“I wash windows at a children's hospital.”"],
+["Ruben cuma günleri ne yapıyor?",["Ayı kılığında çalışıyor","Evde kalıp uyuyor","İşe geç gidiyor"],"“On Fridays … I'm a big brown bear!”"],
+["Çocuklar cuma sabahı neden erken kalkıyor?",["Ruben'i görmek için","Eve gitmek için","Okula gitmek için"],"Camdaki ayıya bayılıyorlar, bu yüzden erkenden camlara geliyorlar."],
+["Ruben bu kaydı hangi gün yapıyor?",["Perşembe","Cuma","Pazartesi"],"“Tomorrow is Friday” diyor; demek ki bugün perşembe."]],
+"not":[
+["Ruben goes to work at ____ in the morning.","six"],
+["He usually comes home at ____.","two"],
+["On Friday, the children come to the windows ____.","early"]]},
+"rol":{"ad":"Sokakta bir anket","yer":"Madrid'de yürürken radyocu Lola seni durduruyor. Dinleyiciler senin bir gününü merak ediyor.","kim":["Lola","k"],
+"s":[
+["Good afternoon! When do you go to work?","İyi günler! İşe ne zaman gidiyorsunuz?","Dokuzda işe gittiğini söyle.","I go to work at nine.","İşe dokuzda giderim.",["work","nine"]],
+["And do you work on weekends too?","Peki hafta sonları da çalışıyor musunuz?","Hayır de, hafta sonları asla çalışmadığını söyle.","No, I never work on weekends.","Hayır, hafta sonları asla çalışmam.",["no","never"]],
+["Nice! When do you eat dinner?","Ne güzel! Akşam yemeğini ne zaman yersiniz?","Genellikle onda yediğini söyle.","I usually eat dinner at ten.","Akşam yemeğini genellikle onda yerim.",["usually","ten"]],
+["At ten? That's late! And when do you sleep?","Onda mı? Çok geç! Peki ne zaman uyuyorsunuz?","Bazen ofiste uyuduğunu söyle.","Sometimes I sleep at the office!","Bazen ofiste uyurum!",["sometimes","office"]]]},
+"kalip":[
+["I usually have breakfast at …","Genellikle saat …'de kahvaltı ederim."],
+["In the afternoon, I …","Öğleden sonra …"],
+["I sometimes come home late.","Bazen eve geç gelirim."],
+["On weekends, I never …","Hafta sonları asla …"],
+["At eleven, I drink some milk and go to bed.","On birde biraz süt içer, yatarım."]]}

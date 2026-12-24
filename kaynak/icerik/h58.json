@@ -1,0 +1,33 @@
+{
+ "n": 58,
+ "ayir": [
+  [
+   "göndermek bir anda biter, son gün cuma: by",
+   "beklemek altıya kadar sürer: until",
+   "uyku öğlene kadar sürer: until",
+   "ödemek bir anda biter, son gün pazartesi: by",
+   "varmak bir anda olur, en geç onda: by",
+   "koşu gün batımına kadar sürer: until",
+   "dans gece yarısına kadar sürer: until",
+   "bitirmek bir anda olur, son gün salı: by",
+   "eve varmak bir anda olur, en geç dokuzda: by",
+   "yatakta kalmak on bire kadar sürer: until",
+   "karar bir anda verilir, en geç yarın: by",
+   "burada oturmak mayısa kadar sürer: until"
+  ],
+  [
+   "I'll be + cooking: o anda yemek yapıyor olacağım",
+   "she'll have + left: çoktan gitmiş olacak",
+   "have been + driving: kaç saattir yolda olduğumuz sayılıyor",
+   "he'll be + waiting: o anda bekliyor olacak",
+   "have been + talking: kaç saattir konuştukları sayılıyor",
+   "it'll have + stopped: çoktan durmuş olacak",
+   "have been + waiting: ne kadardır beklediğin sayılıyor",
+   "we'll be + flying: o anda uçuyor olacağız",
+   "I'll have + finished: çoktan bitirmiş olacağım",
+   "have been + running: ne kadardır koştuğu sayılıyor",
+   "they'll have + arrived: çoktan varmış olacaklar",
+   "you'll be + sleeping: o anda uyuyor olacaksın"
+  ]
+ ]
+}

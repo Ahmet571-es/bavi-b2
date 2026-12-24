@@ -5,7 +5,7 @@ B='/home/claude/b2/'
 from kokoro_onnx.tokenizer import Tokenizer
 _T=Tokenizer()
 # ses motorunun Amerikan okunuşu yanlış ya da İngiliz olan kelimeler (CMU sözlüğüyle karşılaştırılarak bulundu)
-DEG={'ɹᵻsɪstəns':'ɹᵻzˈɪstəns','sɛkɹətɹi':'sˈɛkɹətˌɛɹi','sɛɹᵻməni':'sˈɛɹᵻmˌoʊni','tɛstᵻməni':'tˈɛstᵻmˌoʊni','lɛdʒəndɚɹi':'lˈɛdʒəndˌɛɹi','sɛkəndɚɹi':'sˈɛkəndˌɛɹi','nɛsᵻsɚɹi':'nˈɛsᵻsˌɛɹi','pɹaɪmɚɹi':'pɹˈaɪmˌɛɹi','kæɾɪɡɚɹi':'kˈæɾᵻɡˌɔːɹi','ɐkwɪsɪʃən':'ˌækwᵻzˈɪʃən','feɪlɪɹ':'fˈeɪljɚ','fəmɪlɪɹ':'fəmˈɪljɚ','nuːklɪɹ':'nˈuːkliɚ','ɪntɜːnʃɪp':'ˈɪntɜːnʃˌɪp','dɪstɹɪbjuːt':'dᵻstɹˈɪbjuːt','dɪstɹɪbjuːɾ':'dᵻstɹˈɪbjuːɾ','tɹænsɪʃən':'tɹænzˈɪʃən','spiːsiːz':'spˈiːʃiːz','lɛdʒɪslətɪv':'lˈɛdʒᵻslˌeɪɾɪv','lɛdʒɪslətʃɚ':'lˈɛdʒᵻslˌeɪtʃɚ','aʊtdɔːɹ':'ˈaʊtdɔːɹ','hɛdkwɔːɹɾɚz':'hˈɛdkwɔːɹɾɚz','hjuːmɐnɪtɛɹiən':'hjuːmˌænᵻtˈɛɹiən','vɛdʒɪɾəbəl':'vˈɛdʒtəbəl','hændsʌm':'hˈænsəm','ɹᵻsɔːɹs':'ɹˈiːsɔːɹs'}
+DEG={'suːpɚstɪʃən':'sˌuːpɚstˈɪʃən','ɪntɚɹʌpt':'ˌɪntɚɹˈʌpt','saʊθiːst':'sˌaʊθˈiːst','nɔːɹθiːst':'nˌɔːɹθˈiːst','mʌltɪplaɪ':'mˈʌltɪplˌaɪ','mʌltɪpəl':'mˈʌltɪpəl','wɛɹæz':'wɛɹˈæz','pɹɪfɜːɹəbəl':'pɹˈɛfɚɹəbəl','koʊɑːpɚɹeɪʃən':'koʊˌɑːpɚɹˈeɪʃən','pɑːɹtɪsɪpeɪʃən':'pɑːɹtˌɪsɪpˈeɪʃən','aɪdɛntɪfɪkeɪʃən':'aɪdˌɛntɪfɪkˈeɪʃən','ɹiːduː':'ɹiːdˈuː','ʌpbɹɪŋɪŋ':'ˈʌpbɹˌɪŋɪŋ','ɹɛkəlɛkt':'ɹˌɛkəlˈɛkt','ɛksplɔɪt':'ɪksplˈɔɪt','ʌndɚɹɛstᵻmət':'ˌʌndɚɹˈɛstᵻmˌeɪt','sɪsɚz':'sˈɪzɚz','bʌfɪt':'bəfˈeɪ','mjʊɹɹæt':'mʊɹˈɑːt','jumʌt':'ˈuːmʊt','juːmʌt':'ˈuːmʊt','dɚjæ':'dˈɛɹjə','njʊɹɹi':'nˈʊɹi','bjuːdi':'bˈuːdi','thændi':'tˈɑːndi','kɛməl':'kəmˈɑːl','ɹᵻsɪstəns':'ɹᵻzˈɪstəns','sɛkɹətɹi':'sˈɛkɹətˌɛɹi','sɛɹᵻməni':'sˈɛɹᵻmˌoʊni','tɛstᵻməni':'tˈɛstᵻmˌoʊni','lɛdʒəndɚɹi':'lˈɛdʒəndˌɛɹi','sɛkəndɚɹi':'sˈɛkəndˌɛɹi','nɛsᵻsɚɹi':'nˈɛsᵻsˌɛɹi','pɹaɪmɚɹi':'pɹˈaɪmˌɛɹi','kæɾɪɡɚɹi':'kˈæɾᵻɡˌɔːɹi','ɐkwɪsɪʃən':'ˌækwᵻzˈɪʃən','feɪlɪɹ':'fˈeɪljɚ','fəmɪlɪɹ':'fəmˈɪljɚ','nuːklɪɹ':'nˈuːkliɚ','ɪntɜːnʃɪp':'ˈɪntɜːnʃˌɪp','dɪstɹɪbjuːt':'dᵻstɹˈɪbjuːt','dɪstɹɪbjuːɾ':'dᵻstɹˈɪbjuːɾ','tɹænsɪʃən':'tɹænzˈɪʃən','spiːsiːz':'spˈiːʃiːz','lɛdʒɪslətɪv':'lˈɛdʒᵻslˌeɪɾɪv','lɛdʒɪslətʃɚ':'lˈɛdʒᵻslˌeɪtʃɚ','aʊtdɔːɹ':'ˈaʊtdɔːɹ','hɛdkwɔːɹɾɚz':'hˈɛdkwɔːɹɾɚz','hjuːmɐnɪtɛɹiən':'hjuːmˌænᵻtˈɛɹiən','vɛdʒɪɾəbəl':'vˈɛdʒtəbəl','hændsʌm':'hˈænsəm','ɹᵻsɔːɹs':'ɹˈiːsɔːɹs'}
 _DR=[(re.compile(r'(?:(?<=^)|(?<=[ "]))'+''.join('[ˈˌ]?'+re.escape(c) if c in 'aeiouæɑɔəɛɪʊʌɜɚᵻɐ' else re.escape(c) for c in k)),v) for k,v in DEG.items()]
 @functools.lru_cache(None)
 def ham(t,dil):
@@ -41,10 +41,23 @@ def incele(f,tek):
     if tek: return re.sub('ʤ$','dʒ',f)+('' if f[-1:] in '.!?' else '.')
     f=re.sub(_K+r'(ɪn|ʌv|ɔn|fɹʌm|wɪð|ðæt|wʌz)(ðə|ðɪ|ði|ə)(?=\s)',r'\1 \2',f); f=re.sub(_K+r'I(ˈæm|ˈam|əm)(?=[\s,.!?;:]|$)',lambda m:'ˌI '+(m[1] if 'ˈ' in m[1] else 'ɐm'),f)
     f=re.sub(_K+r"I(?=(m|d|v|l|ᵊl)?(?:[\s,.!?;:—…]|$))",'ˌI',f); return re.sub(_K+r'ə(n?)(?=\s)',r'ɐ\1',f)
+# Türkçe ve başka adlar: ses motorunun doğru okuduğu yazım
+SOY={'Ece':'Ejjay','Efe':'Effay','Cem':'Jem','Naciye':'Nahjiya','Otieno':'Ottyenno','Beridze':'Beridzuh','Zanele':'Zanellay'}
+_SR=re.compile(r'\b('+'|'.join(SOY)+r')\b')
+def bagR(t,f):
+    """“Mina writes” → motor araya r ekliyor (Miner writes); a ile biten kelimede bu r silinir"""
+    if not re.search(r'[a-z]a (r|wr)',t): return f
+    K=[m[1] for m in re.finditer(r"\b([A-Za-z']*(?:er|or|ar|ure|re|a)) (?=r|wr)",t)]; i=0
+    def d(m):
+        nonlocal i; w=K[i] if i<len(K) else ''; i+=1; return 'ə ɹ' if w.endswith('a') else m[0]
+    return re.sub('ɚ ɹ',d,re.sub('ɚ ([ˈˌ]?)ɹ',lambda m:'ɚ ɹ' if not m[1] else m[0],f))
+KTEK={'into':'ˈɪntʊ','any':'ˈɛni'}
 def kfonem(t,tip='',tek=0,dil='en-us'): return incele(misaki(fonem(t,tip,tek,dil),dil),tek)
 def fonem(t,tip='',tek=0,dil='en-us'):
-    f=ham(t,dil)
+    f=ham(_SR.sub(lambda m:SOY[m[1]],t).replace(' / ','. '),dil)
+    if not tek: f=bagR(t,f)
     if tek and t.lower() in KALIP: a,b=KALIP[t.lower()]; return f.replace(a,b)
+    if tek and t.lower() in KTEK: return KTEK[t.lower()]
     if tek:
         y={'f':'f','i':'i','s':'s'}.get(tip); k=f'{t.lower()}.{y}'
         return A[k] if k in A else f

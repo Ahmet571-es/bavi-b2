@@ -62,7 +62,7 @@
 ["He [had better call] the doctor before it gets worse.","Daha kötü olmadan doktoru arasa iyi olur.",["has better call","had better calls","had better called"],"Kişi değişse de had better aynı kalır; fiil yalındır.",["Before it gets worse, he had better call the doctor."]],
 ["There is ice on the road; you [had better drive] slowly.","Yolda buz var, yavaş sürsen iyi olur.",["would better drive","had better to drive","have better drive"],"'d better kısaltması had better'dır, would değil.",["You had better drive slowly; there is ice on the road."]],
 ["The sign says the water is dirty; we [had better not swim] here.","Tabelada suyun kirli olduğu yazıyor; burada yüzmesek iyi olur.",["had better not to swim","had not better to swim","better had not swim"],"Sıra: had better + not + yalın fiil.",["We had better not swim here; the sign says the water is dirty."]],
-["Do you think I [should see] a doctor?","Sence doktora görünmeli miyim?",["should to see","had better to see","ought see"],"should + yalın fiil. ought deseydik to gerekirdi."],
+["Do you think I [should see] a doctor?","Sence doktora görünmeli miyim?",["should to see","had better to see","ought see"],"should + yalın fiil. ought deseydik to gerekirdi.",["Should I see a doctor, do you think?"]],
 ["People with back pain [ought to avoid] heavy bags.","Sırtı ağrıyanlar ağır çantalardan kaçınmalı.",["ought avoiding","ought avoid","ought to avoiding"],"ought to + yalın fiil."]
 ],
 "don":[
@@ -78,7 +78,7 @@
 "madde":[
 ["My doctor told me to [stop eating] so much sugar.","Doktorum bu kadar çok şeker yemeyi bırakmamı söyledi.",["stop to eat","stop eat","stopping eat"],"Bir işi bırakmak: stop + -ing."],
 ["[Remember to take] your vitamins with breakfast.","Vitaminlerini kahvaltıda almayı unutma.",["Remember taking","Remember take","Remember to taking"],"Yapılacak işi unutmamak: remember to + fiil."],
-["We were tired, so we [stopped to rest] under a tree.","Yorulmuştuk, o yüzden bir ağacın altında dinlenmek için durduk.",["stopped resting","stopped rest","stopped to resting"],"Başka bir şey yapmak için durmak: stop to + fiil."],
+["We were tired, so we [stopped to rest] under a tree.","Yorulmuştuk, o yüzden bir ağacın altında dinlenmek için durduk.",["stopped resting","stopped rest","stopped to resting"],"Başka bir şey yapmak için durmak: stop to + fiil.",["We were tired, so we stopped under a tree to rest."]],
 ["I [remember breaking] my arm when I was six.","Altı yaşındayken kolumu kırdığımı hatırlıyorum.",["remember to break","remember break","remember to breaking"],"Yaşanmış bir anı hatırlamak: remember + -ing."],
 ["Don't [forget to drink] water after you work out.","Spor yaptıktan sonra su içmeyi unutma.",["forget drinking","forget drink","forget to drinking"],"Yapılacak iş: forget to + fiil.",["After you work out, don't forget to drink water."]],
 ["If you can't sleep, [try drinking] a glass of warm milk.","Uyuyamıyorsan bir bardak ılık süt içmeyi dene.",["try drink","try to drinking","trying drink"],"Çare olarak denemek: try + -ing.",["Try drinking a glass of warm milk if you can't sleep."]],
@@ -86,12 +86,12 @@
 ["She will never [forget seeing] the sea for the first time.","Denizi ilk kez gördüğü anı asla unutmayacak.",["forget to see","forget see","forget to seeing"],"Yaşanmış an: forget + -ing."],
 ["The nurse [forgot to check] my weight and height.","Hemşire kilomu ve boyumu ölçmeyi unuttu.",["forgot checking","forgot check","forgot to checked"],"Yapılacak işi unutmak: forget to + fiil. Ölçüm hiç yapılmadı.",["The nurse forgot to check my height and weight."]],
 ["It has [stopped raining], so we can go for a walk.","Yağmur durdu, artık yürüyüşe çıkabiliriz.",["stopped to rain","stopped rain","stop raining"],"Yağmur bitti: stop + -ing."],
-["On the way home, he [stopped to buy] some fresh fruit.","Eve giderken biraz taze meyve almak için durdu.",["stopped buying","stopped buy","stopped for buy"],"“Almak için durdu”: stop to + fiil.",["He stopped to buy some fresh fruit on the way home."]],
+["On the way home, he [stopped to buy] some fresh fruit.","Eve giderken biraz taze meyve almak için durdu.",["stopped buying","stopped buy","stopped for buy"],"“Almak için durdu”: stop to + fiil.",["He stopped to buy some fresh fruit on the way home.","He stopped on the way home to buy some fresh fruit."]],
 ["Do you [remember meeting] my sister at the gym?","Ablamla spor salonunda tanıştığını hatırlıyor musun?",["remember to meet","remember meet","remember to meeting"],"Geçmişte yaşanmış bir an: remember + -ing."],
 ["I've [tried going] to bed earlier, but it doesn't help.","Daha erken yatmayı denedim ama işe yaramıyor.",["tried go","tried to going","try going"],"Çare olarak denedi, sonucu gördü: try + -ing."],
 ["Did you [remember to lock] the door?","Kapıyı kilitlemeyi unutmadın, değil mi?",["remember lock","remember to locking","remembered to lock"],"Yapılması gereken iş: remember to + yalın fiil."],
 ["He couldn't [stop laughing] when he saw my photo.","Fotoğrafımı görünce gülmesini durduramadı.",["stop to laugh","stop laugh","stopped laughing"],"Süren bir işi kesmek: stop + -ing. couldn't + yalın fiil: stop.",["When he saw my photo, he couldn't stop laughing."]],
-["I'm [trying to lose] weight, so I've cut out bread.","Kilo vermeye çalışıyorum, o yüzden ekmeği kestim.",["trying to losing","trying lose","try to lose"],"“-meye çalışmak”: try to + yalın fiil."]
+["I'm [trying to lose] weight, so I've cut out bread.","Kilo vermeye çalışıyorum, o yüzden ekmeği kestim.",["trying to losing","trying lose","try to lose"],"“-meye çalışmak”: try to + yalın fiil.",["I'm trying to lose weight, so I've cut bread out."]]
 ],
 "don":[
 ["He doesn't eat sugar anymore.","He has stopped eating sugar.","“has stopped” kullan"],

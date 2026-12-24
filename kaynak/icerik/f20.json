@@ -1,0 +1,119 @@
+{"n":20,
+ "gloss":{
+  "m":{
+   "warm":"sıcak, ılık",
+   "memory":"hafıza",
+   "memories":"anı, hatıra",
+   "lost":"kaybetmek; (kilo) vermek",
+   "that's":"that is: bu, o",
+   "let":"let me …: -eyim (let me check: bakayım)",
+   "breathe":"breathe in: nefes almak",
+   "there":"there is: var; in there: içinde",
+   "well":"iyi; get well soon: geçmiş olsun",
+   "down":"lie down: uzanmak",
+   "lie":"lie down: uzanmak",
+   "what":"hangi; ne; what a …!: ne …!",
+   "look":"bakmak; look after: göz kulak olmak",
+   "after":"look after: göz kulak olmak",
+   "left":"bırakmak",
+   "there's":"there is: var",
+   "yourself":"kendin, tek başına",
+   "get":"get well: iyileşmek",
+   "soon":"get well soon: geçmiş olsun",
+   "already":"şimdiden; zaten",
+   "open":"açık; açmak",
+   "then":"o zaman",
+   "stop":"durmak, (ağrı) dinmek",
+   "gives":"give back: geri vermek",
+   "back":"give back: geri vermek",
+   "anything":"never … anything: hiçbir şey",
+   "each":"each other: birbiri",
+   "other":"each other: birbiri",
+   "about":"hakkında",
+   "jump":"jump in: içine atlamak",
+   "all":"bütün; all right: peki, tamam",
+   "right":"all right: peki, tamam",
+   "little":"küçük",
+   "by":"by herself: tek başına",
+   "herself":"kendi kendine; by herself: tek başına",
+   "long":"long before: çok önce",
+   "saddest":"en üzücü",
+   "really":"not … really: aslında … değil"
+  },
+  "z0":{
+   "running":"koşmak; running shoes: koşu ayakkabısı",
+   "climb":"climb into bed: yatağa çıkmak",
+   "hide":"saklamak",
+   "hid":"saklamak"
+  },
+  "z1":{
+   "even":"not even: … bile",
+   "each":"each other: birbiri",
+   "other":"each other: birbiri",
+   "himself":"kendi kendine; by himself: tek başına",
+   "by":"by himself: tek başına",
+   "game":"maç",
+   "mobile":"mobile phone: cep telefonu",
+   "phone":"mobile phone: cep telefonu",
+   "enjoy":"enjoy yourselves: iyi vakit geçirmek",
+   "yourselves":"enjoy yourselves: iyi vakit geçirmek"
+  }
+ },
+ "kur":{
+  "0.7":"“-mamalısın” için “not”, “should”a yapışır: “shouldn't”. “You don't use” dersen “kullanmıyorsun” olur, öğüt kaybolur.",
+  "0.13":"Soruda “should”, “I”ın önüne geçer: “When should I…?” Soruyu “should” kendisi sorar, “do”ya iş kalmaz.",
+  "1.6":"“by himself” “tek başına” demek. “by him” dersen odayı başka bir adam boyamış gibi olur.",
+  "1.13":"Cesaret birinden ötekine, ondan geri geliyor: “each other”. “herself” tek bir kadın içindir, “players” ise çok kişi."
+ },
+ "bosluk":[
+  [
+   "Mektubun devamında “What should we do?” diye soruyor, yani öğüt istiyor: “advice”. “appointment” randevu, “towel” havlu.",
+   "“should”dan sonra fiil hep yalın: “run”. “he” olsa da -s almaz, araya “to” da girmez.",
+   "Bacakları ağrıyor, koşmasa iyi olur: “shouldn't run”. “not”, “should”a yapışır; “don't should” diye bir şey yok.",
+   "Bu bir soru, “should” “we”nin önüne geçer: “What should we do?” “we should do” düz cümlenin sırasıdır.",
+   "“your husband” tek kişi ama “should”dan sonra fiil değişmez: “rest”. Ne “to” gelir ne de -ing.",
+   "Öğüt şimdi veriliyor: ayakkabıları sakla. “should”dan sonra yalın hâl gelir: “hide”; “hid” onun geçmiş hâli."
+  ],
+  [
+   "İki adam aynı odada ama biri ötekine bakmıyor: “each other”. Sonuna -s takılmaz; “himself” tek bir adam içindir.",
+   "Konuşan da dinleyen de “Mr. Nagy”, iş ona geri dönüyor: “himself”. “herself” kadınlar içindir, “he” ise “o” demek.",
+   "“by himself” “tek başına” demek. “by his” yarım kalır, “itself” de insan için değil, eşya ya da hayvan için.",
+   "Biri ötekine, öteki de ona şarkı öğretti: “each other”. Kaç kişi olursa olsun -s almaz; “they” ise öğreteni anlatır.",
+   "Hemşire öğüt veriyor: evde dinlenseniz iyi olur, “should rest”. Araya “to” girmez, fiil -ing de almaz.",
+   "Hemşire iki hastayla konuşuyor, yani “siz”: “yourselves”. “yourself” tek kişiye söylenir."
+  ]
+ ],
+ "cikan":[],
+ "don":{
+  "0.0":"Emir doğrudan “Go” ile başlar. Öğütte öne “You should” gelir, “go” hiç değişmez, önüne “to” da girmez.",
+  "0.1":"“Don't” gider, “değil” artık “should”un içinde: “shouldn't”. “You don't should” diye bir kalıp yok.",
+  "0.2":"Soruda “should” ile “I” yer değiştirir: “Should I call…?” Başa “Do” eklenmez.",
+  "0.3":"“must” “zorunda” der, “should” ise “iyi olur” der. İkisinden sonra da fiil yalın: “He” olsa bile “avoid”.",
+  "0.4":"“at the hospital” gider, yerine başa “Where” gelir. Ardından “should”, “she”nin önüne geçer.",
+  "0.5":"Türkçede “Bence taşımamalısın” deriz, İngilizce “değil”i genelde başa alır: “I don't think”. “should” artık olumlu kalır.",
+  "1.0":"Yardım iki yönlü: benden sana, senden bana. Buna “each other” denir. “ourselves” dersen herkes yalnız kendine yardım eder.",
+  "1.1":"Yardım almadan yapmış, yani tek başına: “by herself”. Yapan “She” olduğu için “himself” değil “herself”.",
+  "1.2":"Bakan da benim, suda görünen de: “myself”. “I saw me” denmez, iş yapana dönünce “me” yetmez.",
+  "1.3":"“Emma” tek kişi, “kids” ise birden çok kişi, yani “siz”. “self”in çoğulu “selves”: “yourselves”.",
+  "1.4":"Kimse yardım etmemiş, demek ki tek başına boyamış: “by herself”. “Nobody helped her” kısmına artık gerek yok.",
+  "1.5":"Tom Emma'yı, Emma Tom'u seviyor: “each other”. İki kişi olduğu için “likes” değil “like” gelir."
+ },
+ "alt":{
+  "0.30":["You should wait a minute. This tea is too hot."],
+  "0.34":["Yesterday he hurt his foot. Should he run today?"],
+  "0.35":["Last night I ate nine cookies. Should I worry?"],
+  "1.16":["In an old photo I saw myself."],
+  "1.19":["Every day the brothers fight with each other."],
+  "1.20":["In the car he talks to himself."],
+  "1.33":["Take better care of yourself. Your health is important."]
+ },
+ "trm":{
+  "0":"Budapeşte. Dışarıda insanlar sıcak kaplıcalarda satranç oynuyor. İçeride bir bulutun ateşi var.",
+  "5":"Harika değil, hasta. Kontrol edeyim. Nefes al lütfen.",
+  "8":"Bir de Dolaşık… Gri bir kart hatırlıyorum, Dolaşık'ın…",
+  "9":"Devam etmemeli! Dinlenmeli! İyi geceler Unutkan! İyi uykular!",
+  "15":"Al şu… hayır! Sakın dokunma Unutkan! O kutu hiçbir şeyi asla geri vermez!",
+  "25":"Kendimi hafif hissediyorum! Bütün o ağırlığı verdim! Ne diyorduk? Kart mı? Ördek mi?",
+  "27":"Ama bir resim hâlâ burada. Kemal Dede, Viyana'da, elinde eski bir keman ve bir anahtar!"
+ }
+}

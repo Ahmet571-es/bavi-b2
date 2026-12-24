@@ -1,0 +1,19 @@
+{"n":19,
+ "gloss":{
+  "o":{"for": "wait for: -i beklemek", "old": "eski; … years old: … yaşında", "more": "more than: -den fazla", "than": "more than: -den fazla", "taking": "take a photo: fotoğraf çekmek", "took": "take … out of: -den kapıp almak", "out": "take … out of: -den kapıp almak", "of": "take … out of: -den kapıp almak", "at": "look at: -e bakmak; smile at: -e gülümsemek", "jumped": "(yürek) hoplamak", "number": "telefon numarası", "next": "the next day: ertesi gün", "about": "laugh about: -e gülmek"},
+  "s":{"doing": "yapmak", "last": "last night: dün gece", "me": "Me?: Ben mi?", "reading": "okumak", "about": "hakkında", "when": "-diği zaman, -ince", "there": "orada; there is: var", "all": "all right: tamam, peki", "right": "all right: tamam, peki", "here": "here is …: işte …"},
+  "n":{"working": "çalışmak", "looked": "look for: aramak", "for": "look for: aramak", "one": "a new one: yenisi, yeni bir tane", "grandson": "erkek torun", "carrots": "havuç", "carrot": "havuç", "wearing": "(yüzük) takmak", "took": "take a photo of: fotoğrafını çekmek", "most": "the most expensive: en pahalı"},
+  "r":{"good": "good morning: günaydın", "morning": "good morning: günaydın", "doing": "yapmak", "poor": "zavallı"}},
+ "rolalt":[
+  ["When a turtle came, I was waiting for the bus."],
+  ["It was very slowly crossing the street."],
+  ["While they were waiting, they were laughing."],
+  ["Yes. My bus left while I was carrying it."],
+  ["It's true, yes. The turtle is still in my bag!"]],
+ "rolyan":{
+  "1":["Me? I'm going to read in my room.", "Yes, she was reading in her room."],
+  "5":["I'm going to hear something strange in the kitchen.", "Yes, the book about birds was very interesting."],
+  "7":["A cat! It's going to eat your cake tomorrow night.", "The kitchen! It was very dark when I opened the door."]},
+ "donalt":{
+  "1.1":["The doctor called when we were eating."],
+  "1.5":["We heard a strange song while we were watching the movie."]}}

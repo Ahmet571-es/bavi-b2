@@ -1,0 +1,1698 @@
+{
+ "yanlis": [
+  {
+   "metin": "My name is Burak. I am 34 years old and I live in Izmir. I am engineer in a small company. My wife name is Derya and she work in a bank. We have two childs. They are go to primary school. On Sundays we go to the park and eat ice cream.",
+   "hatalar": [
+    [
+     "I am engineer",
+     "missing article: I am an engineer"
+    ],
+    [
+     "My wife name",
+     "missing possessive 's: My wife's name"
+    ],
+    [
+     "she work",
+     "third person -s: she works"
+    ],
+    [
+     "two childs",
+     "irregular plural: two children"
+    ],
+    [
+     "They are go",
+     "are + base verb: They go"
+    ]
+   ]
+  },
+  {
+   "metin": "Hello Emma,\n\nI am very happy because today is my birthday. I have 25 years old now. My mother maked a chocolate cake for me. My friends comed to my house in the evening. We listened music and danced. It was a great night!\n\nLove,\nZeynep",
+   "hatalar": [
+    [
+     "I have 25 years old",
+     "age with be: I am 25 years old"
+    ],
+    [
+     "maked",
+     "irregular past: made"
+    ],
+    [
+     "comed",
+     "irregular past: came"
+    ],
+    [
+     "listened music",
+     "missing preposition: listened to music"
+    ]
+   ]
+  },
+  {
+   "metin": "I get up at 7 o'clock every day. I wash my face and I have breakfast with my family. I go to work with bus. My work start at 9 o'clock. In the evening I come to home and I watch TV. I go to bed at 11 o'clock in the night.",
+   "hatalar": [
+    [
+     "with bus",
+     "transport: by bus"
+    ],
+    [
+     "My work start",
+     "third person -s: My work starts"
+    ],
+    [
+     "come to home",
+     "no 'to' before home: come home"
+    ],
+    [
+     "in the night",
+     "preposition: at night"
+    ]
+   ]
+  },
+  {
+   "metin": "There is three bedrooms in my house. The kitchen is small but it very modern. My favourite room is living room becouse it has a big window. I love sit there in the morning. We have a cat too and it sleeps on sofa.",
+   "hatalar": [
+    [
+     "There is three",
+     "plural: There are three"
+    ],
+    [
+     "it very modern",
+     "missing 'is': it is very modern"
+    ],
+    [
+     "is living room",
+     "missing article: is the living room"
+    ],
+    [
+     "becouse",
+     "spelling: because"
+    ],
+    [
+     "love sit",
+     "verb pattern: love sitting / love to sit"
+    ],
+    [
+     "on sofa",
+     "missing article: on the sofa"
+    ]
+   ]
+  },
+  {
+   "metin": "My best friend is Selin. She have long brown hair and green eyes. She is very funny and I like she very much. She lives in Bursa with her parents. She don’t eat meat because she loves animals. We are speak on the phone every evening.",
+   "hatalar": [
+    [
+     "She have",
+     "third person: She has"
+    ],
+    [
+     "I like she",
+     "object pronoun: I like her"
+    ],
+    [
+     "She don’t",
+     "third person negative: She doesn’t"
+    ],
+    [
+     "We are speak",
+     "are + base verb: We speak"
+    ]
+   ]
+  },
+  {
+   "metin": "Last week I go to Antalya with my husband. The weather was very hot and the sea was beautifull. We swam every day and ate fish in the evenings. We stayed in a hotel near the beach. The hotel was no expensive. I want to go there again.",
+   "hatalar": [
+    [
+     "I go to Antalya",
+     "past simple needed: I went to Antalya"
+    ],
+    [
+     "beautifull",
+     "spelling: beautiful"
+    ],
+    [
+     "was no expensive",
+     "negation: was not expensive"
+    ]
+   ]
+  },
+  {
+   "metin": "Dear Tom,\n\nHow are you? I am in Ankara this week. I stay with my aunt now. The weather is cold and it snow every day. Yesterday we visited to Anıtkabir. It is a very big and important place. I buyed a postcard for you.\n\nSee you soon,\nMert",
+   "hatalar": [
+    [
+     "I stay with my aunt now",
+     "present continuous: I am staying with my aunt now"
+    ],
+    [
+     "it snow",
+     "third person -s: it snows"
+    ],
+    [
+     "visited to",
+     "no preposition after visit: visited"
+    ],
+    [
+     "buyed",
+     "irregular past: bought"
+    ]
+   ]
+  },
+  {
+   "metin": "My hobby is cook. I can to make very good soup and pasta. Every Saturdays I cook for my friends. They always say my food is delicious. My favourite food is lahmacun, but I can't make it. It is too much difficult for me.",
+   "hatalar": [
+    [
+     "is cook",
+     "gerund needed: is cooking"
+    ],
+    [
+     "can to make",
+     "modal + base verb: can make"
+    ],
+    [
+     "Every Saturdays",
+     "singular after every: Every Saturday"
+    ],
+    [
+     "too much difficult",
+     "too + adjective: too difficult"
+    ]
+   ]
+  },
+  {
+   "metin": "My school is in the centre of city. There are a lot of student in my class. Our teacher is from the England and she is very kind. She speaks slow for us. Today we learned new words about animals. I like english but it is difficult language.",
+   "hatalar": [
+    [
+     "centre of city",
+     "missing article: centre of the city"
+    ],
+    [
+     "a lot of student",
+     "plural noun: a lot of students"
+    ],
+    [
+     "the England",
+     "no article with country: England"
+    ],
+    [
+     "speaks slow",
+     "adverb needed: speaks slowly"
+    ],
+    [
+     "english",
+     "capital letter: English"
+    ],
+    [
+     "it is difficult language",
+     "missing article: it is a difficult language"
+    ]
+   ]
+  },
+  {
+   "metin": "I am student at a university in Konya. I study the history. My lessons starts at half past eight. I usually eat lunch in cafeteria with my friends. After lessons I go always to the libary. I read book there for two hours.",
+   "hatalar": [
+    [
+     "I am student",
+     "missing article: I am a student"
+    ],
+    [
+     "the history",
+     "no article with school subject: history"
+    ],
+    [
+     "My lessons starts",
+     "plural subject: My lessons start"
+    ],
+    [
+     "in cafeteria",
+     "missing article: in the cafeteria"
+    ],
+    [
+     "go always",
+     "word order: always go"
+    ],
+    [
+     "libary",
+     "spelling: library"
+    ],
+    [
+     "read book",
+     "missing article/plural: read books / read a book"
+    ]
+   ]
+  },
+  {
+   "metin": "This is a photo of my family. The tall man is my father. He is a driver and he work very hard. My mother is housewife. The little boy is my brother and he name is Can. He likes play football. I am next to he in the photo.",
+   "hatalar": [
+    [
+     "he work",
+     "third person -s: he works"
+    ],
+    [
+     "is housewife",
+     "missing article: is a housewife"
+    ],
+    [
+     "he name",
+     "possessive adjective: his name"
+    ],
+    [
+     "likes play",
+     "verb pattern: likes playing / likes to play"
+    ],
+    [
+     "next to he",
+     "object pronoun: next to him"
+    ]
+   ]
+  },
+  {
+   "metin": "Yesterday I am very tired. I didn't went to my English course. I stayed at home and drinked hot tea. My husband cooked dinner. Then we watched a film and I sleeped at 9 o'clock. Today I feel more better.",
+   "hatalar": [
+    [
+     "Yesterday I am",
+     "past needed: Yesterday I was"
+    ],
+    [
+     "didn't went",
+     "didn't + base verb: didn't go"
+    ],
+    [
+     "drinked",
+     "irregular past: drank"
+    ],
+    [
+     "sleeped",
+     "irregular past: slept / went to sleep"
+    ],
+    [
+     "more better",
+     "double comparative: better"
+    ]
+   ]
+  },
+  {
+   "metin": "Hi Ayşe! Are you free in Saturday? I want go to the cinema with you. There is a new film and it look very funny. It starts at 6.15. Tickets is not expensive. Please call me tommorow!",
+   "hatalar": [
+    [
+     "in Saturday",
+     "preposition with day: on Saturday"
+    ],
+    [
+     "want go",
+     "verb pattern: want to go"
+    ],
+    [
+     "it look",
+     "third person -s: it looks"
+    ],
+    [
+     "Tickets is",
+     "plural subject: Tickets are"
+    ],
+    [
+     "tommorow",
+     "spelling: tomorrow"
+    ]
+   ]
+  },
+  {
+   "metin": "My favourite season is summer. I love it because the days are long and weather is hot. In summer I go to my village at Samsun. My grandmother live there. She has five chickens and two cow. We eats fresh eggs every morning.",
+   "hatalar": [
+    [
+     "and weather is",
+     "missing article: and the weather is"
+    ],
+    [
+     "at Samsun",
+     "preposition with city: in Samsun"
+    ],
+    [
+     "My grandmother live",
+     "third person -s: My grandmother lives"
+    ],
+    [
+     "two cow",
+     "plural: two cows"
+    ],
+    [
+     "We eats",
+     "no -s with we: We eat"
+    ]
+   ]
+  },
+  {
+   "metin": "I have a dog. His name is Karamel. He is three years old and he is very friendly. I walk with he every morning. He has big ears brown. Sometimes he sleep on my bed. My mother doesn’t likes this.",
+   "hatalar": [
+    [
+     "with he",
+     "object pronoun: with him"
+    ],
+    [
+     "big ears brown",
+     "adjective order: big brown ears"
+    ],
+    [
+     "he sleep",
+     "third person -s: he sleeps"
+    ],
+    [
+     "doesn’t likes",
+     "doesn’t + base verb: doesn’t like"
+    ]
+   ]
+  },
+  {
+   "metin": "There is a nice café near my house. It's name is Kahve Durağı. I go there with my friends in the weekend. The coffee is cheap and the waiters are kindly. They also sells homemade cakes. You must to try the lemon cake!",
+   "hatalar": [
+    [
+     "It's name",
+     "possessive: Its name"
+    ],
+    [
+     "in the weekend",
+     "preposition: at the weekend"
+    ],
+    [
+     "are kindly",
+     "adjective needed: are kind"
+    ],
+    [
+     "also sells",
+     "no -s with they: also sell"
+    ],
+    [
+     "must to try",
+     "modal + base verb: must try"
+    ]
+   ]
+  },
+  {
+   "metin": "I don't like my neighbour because he is very noise. He listen to loud music at night. I can't sleep and I always tired in the morning. Yesterday I speaked to him. He said sorry for me. Now it is quiet and I am happy.",
+   "hatalar": [
+    [
+     "very noise",
+     "adjective needed: very noisy"
+    ],
+    [
+     "He listen",
+     "third person -s: He listens"
+    ],
+    [
+     "I always tired",
+     "missing 'am': I am always tired"
+    ],
+    [
+     "speaked",
+     "irregular past: spoke"
+    ],
+    [
+     "said sorry for me",
+     "preposition: said sorry to me"
+    ]
+   ]
+  },
+  {
+   "metin": "On Monday I have an exam of English. I am very nervous. I am studying at every evening. My sister help me because her English is good. The exam have four parts. The speaking part is most difficult for me. Please wish me a good luck!",
+   "hatalar": [
+    [
+     "an exam of English",
+     "compound noun: an English exam"
+    ],
+    [
+     "at every evening",
+     "no preposition: every evening"
+    ],
+    [
+     "My sister help",
+     "third person -s: My sister helps / is helping"
+    ],
+    [
+     "The exam have",
+     "third person: The exam has"
+    ],
+    [
+     "is most difficult",
+     "superlative needs 'the': is the most difficult"
+    ],
+    [
+     "a good luck",
+     "uncountable: good luck / luck"
+    ]
+   ]
+  },
+  {
+   "metin": "I am work in a supermarket in Adana. I start at 8 o'clock and finish at 5 o'clock. My boss is a good man but he talks too much. Sometimes customers is angry. I am say \"I'm sorry\" and I smile. I don't working on Sundays. On Sundays I go to shopping with my wife.",
+   "hatalar": [
+    [
+     "I am work",
+     "am + base verb: I work"
+    ],
+    [
+     "customers is",
+     "plural subject: customers are"
+    ],
+    [
+     "I am say",
+     "am + base verb: I say"
+    ],
+    [
+     "don't working",
+     "don't + base verb: don't work"
+    ],
+    [
+     "go to shopping",
+     "go + -ing: go shopping"
+    ]
+   ]
+  },
+  {
+   "metin": "My dream holiday is in Italy. I want to see Rome and Venice. I love the Italian food. I want travel with my sister because she is speak a little italian. My passport is ready but my sister don't have a passport. We don't have many money now. We are going to go in next year.",
+   "hatalar": [
+    [
+     "the Italian food",
+     "no article in general statement: Italian food"
+    ],
+    [
+     "want travel",
+     "verb pattern: want to travel"
+    ],
+    [
+     "she is speak",
+     "is + base verb: she speaks"
+    ],
+    [
+     "italian",
+     "capital letter: Italian"
+    ],
+    [
+     "my sister don't",
+     "third person negative: my sister doesn't"
+    ],
+    [
+     "many money",
+     "uncountable: much money"
+    ],
+    [
+     "in next year",
+     "no preposition: next year"
+    ]
+   ]
+  },
+  {
+   "metin": "Hi Daniel,\n\nThank you for your e-mail. I am sorry I couldn’t wrote earlier, but I was very busy at work. Last week my boss goed on holiday and I did all his job. Are you still coming to Istanbul at July? You can stay with us because we have a spare room. I’m really exciting to see you! Please tell me when does your plane land.\n\nBest wishes,\nOnur",
+   "hatalar": [
+    [
+     "couldn’t wrote",
+     "modal + base verb: couldn’t write"
+    ],
+    [
+     "goed",
+     "irregular past: went"
+    ],
+    [
+     "all his job",
+     "word choice: all his work"
+    ],
+    [
+     "at July",
+     "preposition with month: in July"
+    ],
+    [
+     "exciting to see",
+     "-ed adjective: excited to see"
+    ],
+    [
+     "when does your plane land",
+     "indirect question word order: when your plane lands"
+    ]
+   ]
+  },
+  {
+   "metin": "Two weeks ago I moved to a new flat in Eskişehir. It is more cheaper than my old flat, and it is close my office. There are many furnitures in the living room, but the bedroom is nearly empty. Yesterday I was buying a bed and a wardrobe from a second-hand shop. The man which owns the shop was very helpful. He gave me a discount because I paid in cash.",
+   "hatalar": [
+    [
+     "more cheaper",
+     "double comparative: cheaper"
+    ],
+    [
+     "close my office",
+     "missing preposition: close to my office"
+    ],
+    [
+     "There are many furnitures",
+     "uncountable: There is a lot of furniture"
+    ],
+    [
+     "I was buying",
+     "past simple for finished action: I bought"
+    ],
+    [
+     "The man which",
+     "relative pronoun for people: The man who"
+    ]
+   ]
+  },
+  {
+   "metin": "We ate at Deniz Restaurant last Friday for my father's birthday. The view was amazing, but the service was very slowly. We waited our food for fifty minutes. The waiter was polite, but he forget our drinks. My soup was cold and too salty for eat. The bill was very high for food of this quality. I don't recommend you this restaurant.",
+   "hatalar": [
+    [
+     "very slowly",
+     "adjective after be: very slow"
+    ],
+    [
+     "waited our food",
+     "missing preposition: waited for our food"
+    ],
+    [
+     "he forget",
+     "irregular past: he forgot"
+    ],
+    [
+     "too salty for eat",
+     "too + adjective + to: too salty to eat"
+    ],
+    [
+     "recommend you this restaurant",
+     "verb pattern: recommend this restaurant (to you)"
+    ]
+   ]
+  },
+  {
+   "metin": "When I was ten years old, I losed my favourite toy at the beach. I was looked for it everywhere, but I couldn't find it. My father said me not to worry. The next morning, an old woman knocked our door. She had my toy on her hand! She had found it while she was walking her dog.",
+   "hatalar": [
+    [
+     "losed",
+     "irregular past: lost"
+    ],
+    [
+     "I was looked for",
+     "active past simple: I looked for"
+    ],
+    [
+     "said me",
+     "say/tell: told me"
+    ],
+    [
+     "knocked our door",
+     "missing preposition: knocked on our door"
+    ],
+    [
+     "on her hand",
+     "preposition: in her hand"
+    ]
+   ]
+  },
+  {
+   "metin": "I have been learning English since two years. I go to an evening course twice a week. In my opinion, grammar is not so hard, but the listening is very hard. Native speakers speak too fast and I can't understand nothing. My teacher suggested me to watch series with subtitles, and it definately helps. I know I must to practise more, but I am enjoying it.",
+   "hatalar": [
+    [
+     "since two years",
+     "for + period: for two years"
+    ],
+    [
+     "the listening",
+     "no article: listening"
+    ],
+    [
+     "can't understand nothing",
+     "double negative: can't understand anything"
+    ],
+    [
+     "suggested me to watch",
+     "verb pattern: suggested watching / suggested that I watch"
+    ],
+    [
+     "definately",
+     "spelling: definitely"
+    ],
+    [
+     "must to practise",
+     "modal + base verb: must practise"
+    ]
+   ]
+  },
+  {
+   "metin": "Dear Diary,\n\nToday was the worse day of my life. I woke up late because my alarm didn’t rang. I missed the ferry and arrived to work at ten o’clock. My manager was very angry to me. In the afternoon I spilled coffee on my laptop. Now I am sitting at home and I don’t want to see nobody.",
+   "hatalar": [
+    [
+     "the worse day",
+     "superlative: the worst day"
+    ],
+    [
+     "didn’t rang",
+     "didn’t + base verb: didn’t ring"
+    ],
+    [
+     "arrived to work",
+     "preposition: arrived at work"
+    ],
+    [
+     "angry to me",
+     "preposition: angry with me"
+    ],
+    [
+     "don’t want to see nobody",
+     "double negative: don’t want to see anybody"
+    ]
+   ]
+  },
+  {
+   "metin": "My brother is taller and more strong than me. He goes to gym four times a week. He has bought a car last month, but he can't drive very good. Yesterday he hit to a tree near our house. Luckily, nobody hurt.",
+   "hatalar": [
+    [
+     "more strong",
+     "short adjective comparative: stronger"
+    ],
+    [
+     "goes to gym",
+     "missing article: goes to the gym"
+    ],
+    [
+     "has bought",
+     "past simple with finished time: bought"
+    ],
+    [
+     "drive very good",
+     "adverb needed: drive very well"
+    ],
+    [
+     "hit to a tree",
+     "no preposition: hit a tree"
+    ],
+    [
+     "nobody hurt",
+     "passive needed: nobody was hurt"
+    ]
+   ]
+  },
+  {
+   "metin": "Dear Mrs Carter,\n\nI am writing to ask about the English course in your website. I would like to know how much does it cost. I am free in the evenings, but I can't come on the Wednesdays. My level is A2 and I want to improve my speaking. Is there a exam at the end of the course? I am looking forward to hear from you.\n\nYours sincerely,\nHakan Yıldız",
+   "hatalar": [
+    [
+     "in your website",
+     "preposition: on your website"
+    ],
+    [
+     "how much does it cost",
+     "indirect question word order: how much it costs"
+    ],
+    [
+     "on the Wednesdays",
+     "no article with days: on Wednesdays"
+    ],
+    [
+     "a exam",
+     "a/an: an exam"
+    ],
+    [
+     "looking forward to hear",
+     "to + -ing: looking forward to hearing"
+    ]
+   ]
+  },
+  {
+   "metin": "Last summer I visited to Cappadocia with my cousins. We woke up at four o'clock to see the balloons. There was hundreds of balloons in the sky and the view was breathtaking. We took many photos and we have eaten a traditional breakfast. After, we walked in the valley for three hour. I was tired but I wasn't boring. You should definitely to go there.",
+   "hatalar": [
+    [
+     "visited to",
+     "no preposition after visit: visited"
+    ],
+    [
+     "There was hundreds",
+     "plural: There were hundreds"
+    ],
+    [
+     "we have eaten",
+     "past simple in narrative: we ate"
+    ],
+    [
+     "After, we",
+     "linker: After that, / Afterwards, we"
+    ],
+    [
+     "three hour",
+     "plural: three hours"
+    ],
+    [
+     "wasn't boring",
+     "-ed adjective: wasn't bored"
+    ],
+    [
+     "should definitely to go",
+     "modal + base verb: should definitely go"
+    ]
+   ]
+  },
+  {
+   "metin": "I think mobile phones are very useful, but people uses them too much. When I am in a restaurant, I see families who doesn't talk to each other. They just look their phones. My daughter is 12 years old and she wants a new phone because of all her friends have one. I told her to wait until next year. If she will get good marks, I will buy one for her.",
+   "hatalar": [
+    [
+     "people uses",
+     "plural subject: people use"
+    ],
+    [
+     "families who doesn't",
+     "plural antecedent: families who don't"
+    ],
+    [
+     "look their phones",
+     "missing preposition: look at their phones"
+    ],
+    [
+     "because of all",
+     "because + clause: because all"
+    ],
+    [
+     "If she will get",
+     "first conditional: If she gets"
+    ]
+   ]
+  },
+  {
+   "metin": "Hi Merve,\n\nI have a bad news. I can't come to your wedding because I broke my leg in last week. I felt down the stairs at home. The doctor said that I must stay at bed for ten days. I'm so sad about it. I send you a small present with my sister. I hope you have a wonderful day!\n\nHugs,\nGizem",
+   "hatalar": [
+    [
+     "a bad news",
+     "uncountable: some bad news / bad news"
+    ],
+    [
+     "in last week",
+     "no preposition: last week"
+    ],
+    [
+     "felt down",
+     "fall/feel confusion: fell down"
+    ],
+    [
+     "at bed",
+     "preposition: in bed"
+    ],
+    [
+     "I send you",
+     "present continuous: I'm sending you"
+    ]
+   ]
+  },
+  {
+   "metin": "Every Sunday my family meets at my grandparents's house. My grandmother cooks so much food that we can't finish it. My uncle tells always the same jokes, but we laugh anyway. After lunch the men play backgammon and the childrens play in the garden. Last Sunday my grandfather teached me an old song. It was very enjoyful.",
+   "hatalar": [
+    [
+     "grandparents's",
+     "plural possessive: grandparents'"
+    ],
+    [
+     "tells always",
+     "word order: always tells"
+    ],
+    [
+     "the childrens",
+     "irregular plural: the children"
+    ],
+    [
+     "teached",
+     "irregular past: taught"
+    ],
+    [
+     "enjoyful",
+     "word formation: enjoyable"
+    ]
+   ]
+  },
+  {
+   "metin": "I'd like to tell you about my new job. I started working in a travel agency three weeks before. There are six persons in my office and they are all friendly. I have to answering the phone and write emails. Sometimes tourists ask me where is the bus station. The salary isn't high, but I am learning lots of new thing.",
+   "hatalar": [
+    [
+     "three weeks before",
+     "time expression: three weeks ago"
+    ],
+    [
+     "six persons",
+     "plural: six people"
+    ],
+    [
+     "have to answering",
+     "have to + base verb: have to answer"
+    ],
+    [
+     "where is the bus station",
+     "indirect question word order: where the bus station is"
+    ],
+    [
+     "lots of new thing",
+     "plural: lots of new things"
+    ]
+   ]
+  },
+  {
+   "metin": "My favourite film is Babam ve Oğlum. It was wrote and directed by Çağan Irmak. It is about a man who return to his village with his son. At first his father doesn't wants to speak to him. The story is sad and I cried when I watched it first time. It is most emotional film I have ever seen. If you like dramas, you should watch it.",
+   "hatalar": [
+    [
+     "was wrote",
+     "past participle: was written"
+    ],
+    [
+     "who return",
+     "third person -s: who returns"
+    ],
+    [
+     "doesn't wants",
+     "doesn't + base verb: doesn't want"
+    ],
+    [
+     "it first time",
+     "missing for the: it for the first time"
+    ],
+    [
+     "is most emotional film",
+     "superlative needs 'the': is the most emotional film"
+    ]
+   ]
+  },
+  {
+   "metin": "Yesterday there was a strong storm in Trabzon. I was waiting for the bus when it started raining. I didn’t have an umbrella, so I get very wet. A taxi stopped and the driver asked me where was I going. He didn’t wanted any money from me. When I arrived home, my mother made me some soup. Today I have a cold and my head is hurt. I’m not going to work until I’ll feel better.",
+   "hatalar": [
+    [
+     "so I get",
+     "past needed: so I got"
+    ],
+    [
+     "where was I going",
+     "reported question word order: where I was going"
+    ],
+    [
+     "didn’t wanted",
+     "didn’t + base verb: didn’t want"
+    ],
+    [
+     "my head is hurt",
+     "active verb: my head hurts"
+    ],
+    [
+     "until I’ll feel",
+     "no will after until: until I feel"
+    ]
+   ]
+  },
+  {
+   "metin": "In my opinion, working from home has more advantages than disadvantages. First of all, people don't spend hours for commuting. Secondly, they can make their own schedule and see their families more often. On the other hand, it is so lonely job that some people get depressed. I have been working from home since six months and I miss to chat with my colleagues. The best solution depends of the person. To sum up, I believe companies should let their employees to choose.",
+   "hatalar": [
+    [
+     "spend hours for commuting",
+     "spend time + -ing: spend hours commuting"
+    ],
+    [
+     "so lonely job",
+     "such + a + noun: such a lonely job"
+    ],
+    [
+     "since six months",
+     "for + period: for six months"
+    ],
+    [
+     "miss to chat",
+     "verb pattern: miss chatting"
+    ],
+    [
+     "depends of",
+     "preposition: depends on"
+    ],
+    [
+     "let their employees to choose",
+     "let + object + base verb: let their employees choose"
+    ]
+   ]
+  },
+  {
+   "metin": "Dear Sir or Madam,\n\nI am writing to complain about the headphones that I bought them from your website on 3 March. When I opened the box, I realised that the left side didn't work. I called your customer service three times, but nobody didn't help me. One of your employee told that I had to wait for fifteen days. I am very disappointed from your company. I would like to get my money back as soon as possible.\n\nYours faithfully,\nSerkan Aydın",
+   "hatalar": [
+    [
+     "that I bought them",
+     "extra pronoun in relative clause: that I bought"
+    ],
+    [
+     "nobody didn't help",
+     "double negative: nobody helped"
+    ],
+    [
+     "One of your employee",
+     "one of + plural: One of your employees"
+    ],
+    [
+     "told that",
+     "tell + object: told me that"
+    ],
+    [
+     "disappointed from",
+     "preposition: disappointed with"
+    ]
+   ]
+  },
+  {
+   "metin": "It was a dark and rainy night. Murat was driving to home when he saw a old woman at the side of the road. He stopped and asked her if she needs help. She said that she had lost her way and was looking for her daughter house. Murat gave her a lift, and she thanked him many times. The next day he went back for return the umbrella she had left in his car, but the neighbours said that nobody had lived there for ten years. He was so shocking that he couldn't speak.",
+   "hatalar": [
+    [
+     "driving to home",
+     "no 'to' before home: driving home"
+    ],
+    [
+     "a old woman",
+     "a/an: an old woman"
+    ],
+    [
+     "if she needs help",
+     "backshift: if she needed help"
+    ],
+    [
+     "her daughter house",
+     "missing possessive 's: her daughter's house"
+    ],
+    [
+     "for return",
+     "purpose: to return"
+    ],
+    [
+     "so shocking",
+     "-ed adjective: so shocked"
+    ]
+   ]
+  },
+  {
+   "metin": "I have always wanted to learn playing the bağlama. Last year I finally joined to a course near my home. At the beginning my fingers hurt a lot and I was thinking to give up. However, my teacher encouraged me to continue. Now I can play about ten songs, although I still do mistakes. If I would have more free time, I would practise every day. My advice is that you are never too old to start something new.",
+   "hatalar": [
+    [
+     "learn playing",
+     "verb pattern: learn to play"
+    ],
+    [
+     "joined to",
+     "no preposition: joined"
+    ],
+    [
+     "thinking to give up",
+     "preposition + -ing: thinking of giving up"
+    ],
+    [
+     "do mistakes",
+     "collocation: make mistakes"
+    ],
+    [
+     "If I would have",
+     "second conditional: If I had"
+    ]
+   ]
+  },
+  {
+   "metin": "I have just finished to read a novel called Kürk Mantolu Madonna by Sabahattin Ali. It tells the story of a shy man called Raif who goes to Berlin in the 1920s. There he falls in love to a painter. Although the book was written in the 1940s, but it still feels modern. The ending was so sad that I couldn't sleep that night. I would recommend it to everyone who like classic novels. It is worth to read.",
+   "hatalar": [
+    [
+     "finished to read",
+     "verb pattern: finished reading"
+    ],
+    [
+     "in love to",
+     "preposition: in love with"
+    ],
+    [
+     "but it still",
+     "although + but: it still"
+    ],
+    [
+     "everyone who like",
+     "singular verb: everyone who likes"
+    ],
+    [
+     "worth to read",
+     "worth + -ing: worth reading"
+    ]
+   ]
+  },
+  {
+   "metin": "Nowadays, many young people want to live in abroad. They think that they will find better job there and earn more money. My cousin Emre moved to Germany four years ago and he is working there since then. He says that life is comfortable, but he misses his family very much. He is not used to live alone. If he had stayed in Turkey, he would had become a manager by now.",
+   "hatalar": [
+    [
+     "in abroad",
+     "no preposition: abroad"
+    ],
+    [
+     "find better job",
+     "missing article/plural: find a better job / find better jobs"
+    ],
+    [
+     "he is working there since",
+     "present perfect continuous: he has been working there since"
+    ],
+    [
+     "not used to live",
+     "be used to + -ing: not used to living"
+    ],
+    [
+     "would had become",
+     "third conditional: would have become"
+    ]
+   ]
+  },
+  {
+   "metin": "Hi Lucy,\n\nHow’s it going? I’m sorry for not to write sooner. I’ve been really busy because I’m preparing my exams. You asked me for an advice about your trip to Turkey. If I were you, I will go in May because it isn’t so crowded then. You must see Ephesus, which it is one of the most famous ancient cities in the world. Don’t forget to bring comfortable shoes! Let me know when will you arrive so that I can pick you up.\n\nTake care,\nSibel",
+   "hatalar": [
+    [
+     "for not to write",
+     "preposition + -ing: for not writing"
+    ],
+    [
+     "preparing my exams",
+     "missing preposition: preparing for my exams"
+    ],
+    [
+     "an advice",
+     "uncountable: some advice"
+    ],
+    [
+     "I will go in May",
+     "second conditional: I would go in May"
+    ],
+    [
+     "which it is",
+     "extra pronoun in relative clause: which is"
+    ],
+    [
+     "when will you arrive",
+     "indirect question word order: when you will arrive"
+    ]
+   ]
+  },
+  {
+   "metin": "Social media plays a big role in our lives. It helps us to keep in touch with friends who live far away. However, it also causes to many problems. For instance, teenagers compare theirselves with celebrities and feel unhappy. Some researches show that people who use their phones in bed sleep badly. Personally, I try to don't use my phone after ten o'clock. In conclusion, social media is useful if we use it on a right way.",
+   "hatalar": [
+    [
+     "causes to many",
+     "no preposition: causes many"
+    ],
+    [
+     "theirselves",
+     "reflexive pronoun: themselves"
+    ],
+    [
+     "Some researches show",
+     "uncountable: Some research shows"
+    ],
+    [
+     "try to don't use",
+     "negative infinitive: try not to use"
+    ],
+    [
+     "on a right way",
+     "fixed phrase: in the right way"
+    ]
+   ]
+  },
+  {
+   "metin": "My hometown has changed a lot since I was a child. There used to be orange trees everywhere, but now there are tall buildings instead. When I was young, we were used to play in the streets until it got dark. Now the streets are full with cars, and parents are afraid to let their children go out. A new shopping centre built last year, and a lot of small shops had to close. I think the council should protect the green areas before it will be too late. Despite I miss the old days, I still love living in Mersin.",
+   "hatalar": [
+    [
+     "were used to play",
+     "past habit: used to play"
+    ],
+    [
+     "full with",
+     "preposition: full of"
+    ],
+    [
+     "shopping centre built",
+     "passive needed: shopping centre was built"
+    ],
+    [
+     "before it will be",
+     "no will after before: before it is"
+    ],
+    [
+     "Despite I miss",
+     "although + clause: Although I miss"
+    ]
+   ]
+  },
+  {
+   "metin": "Last month I had a job interview at a big company in Levent. I was so nervous that I could hardly speak. They asked me why did I want to leave my current job. I explained them that i needed a new challenge. One of the managers was really interesting in my projects. At the end of the interview, she told me that they will call me in a week. I'm still waiting for, but I haven't lost my hope.",
+   "hatalar": [
+    [
+     "why did I want",
+     "reported question word order: why I wanted"
+    ],
+    [
+     "explained them",
+     "explain to someone: explained to them"
+    ],
+    [
+     "i needed",
+     "capital letter: I needed"
+    ],
+    [
+     "interesting in",
+     "-ed adjective: interested in"
+    ],
+    [
+     "they will call",
+     "backshift: they would call"
+    ],
+    [
+     "waiting for,",
+     "no preposition without object: waiting,"
+    ],
+    [
+     "lost my hope",
+     "collocation: lost hope"
+    ]
+   ]
+  },
+  {
+   "metin": "Sport is very important for our healthy. If you do exercise regularly, you feel more energetic and you get sick less often. I started running two years ago, when my doctor warned me about my weight. Since then I lost fifteen kilos and made some new friends. The most difficult part is finding the motivation in winter. I always run with a friend because it's more funnier than running alone. I succeeded to finish my first half marathon last autumn, and I was very proud of me.",
+   "hatalar": [
+    [
+     "our healthy",
+     "noun needed: our health"
+    ],
+    [
+     "Since then I lost",
+     "present perfect with since: Since then I have lost"
+    ],
+    [
+     "more funnier",
+     "comparative / word choice: more fun"
+    ],
+    [
+     "succeeded to finish",
+     "succeed in + -ing: succeeded in finishing"
+    ],
+    [
+     "proud of me",
+     "reflexive pronoun: proud of myself"
+    ]
+   ]
+  },
+  {
+   "metin": "Dear Mr Wilson,\n\nI am writing to apply for the position of receptionist which I saw it on your website. I am graduated from Akdeniz University in 2023 with a degree in tourism. Since then I have been working in a four-star hotel in Alanya. I am a hardworking and responsible person who can work under the pressure. I speak fluent English and a little Russian. I have attached my CV in this email. I am available for an interview on any time.\n\nYours sincerely,\nGamze Polat",
+   "hatalar": [
+    [
+     "which I saw it",
+     "extra pronoun in relative clause: which I saw"
+    ],
+    [
+     "I am graduated",
+     "past simple active: I graduated"
+    ],
+    [
+     "under the pressure",
+     "fixed phrase: under pressure"
+    ],
+    [
+     "attached my CV in",
+     "preposition: attached my CV to"
+    ],
+    [
+     "on any time",
+     "preposition: at any time"
+    ]
+   ]
+  },
+  {
+   "metin": "When I was in high school, I had a very embarrasing experience. We were having a maths exam, and the classroom was complete silent. Suddenly my phone started to ring very loudly. Everybody turned and looked to me. The teacher asked whose phone was it. I wanted to disappear, but I had no another choice, so I raised my hand. She just smiled and told me switching it off.",
+   "hatalar": [
+    [
+     "embarrasing",
+     "spelling: embarrassing"
+    ],
+    [
+     "complete silent",
+     "adverb needed: completely silent"
+    ],
+    [
+     "looked to me",
+     "preposition: looked at me"
+    ],
+    [
+     "whose phone was it",
+     "reported question word order: whose phone it was"
+    ],
+    [
+     "no another choice",
+     "determiner: no other choice"
+    ],
+    [
+     "told me switching",
+     "tell someone to do: told me to switch"
+    ]
+   ]
+  },
+  {
+   "metin": "Living in a big city has both pros and cons. On the one hand, there are much more job opportunities and you can find whatever you want. On the other hand, the life is expensive and the air is dirty. I live in Istanbul for ten years, and I spend three hours in traffic every day. It makes me to feel stressed. If I had enough money, I bought a small house near Muğla. I would grow tomatoes and wake up with the sound of birds.",
+   "hatalar": [
+    [
+     "much more job opportunities",
+     "countable plural: many more job opportunities"
+    ],
+    [
+     "the life",
+     "no article in general statement: life"
+    ],
+    [
+     "I live in Istanbul for",
+     "present perfect with for: I have lived in Istanbul for"
+    ],
+    [
+     "makes me to feel",
+     "make + object + base verb: makes me feel"
+    ],
+    [
+     "I bought a small house",
+     "second conditional: I would buy a small house"
+    ],
+    [
+     "wake up with the sound",
+     "preposition: wake up to the sound"
+    ]
+   ]
+  },
+  {
+   "metin": "Yesterday my sister and me went to a concert in Harbiye. We had booked the tickets two months before, so we were very exciting. Unfortunately, we got stuck in traffic and missed first two songs. The singer was great, and the audience sang along with her. During she was singing our favourite song, it started to rain. Nobody cared the rain. We got home at 1 a.m., completely wet but happy. I wish we can do it again soon.",
+   "hatalar": [
+    [
+     "my sister and me went",
+     "subject pronoun: my sister and I went"
+    ],
+    [
+     "very exciting",
+     "-ed adjective: very excited"
+    ],
+    [
+     "missed first two songs",
+     "missing article: missed the first two songs"
+    ],
+    [
+     "During she was",
+     "while + clause: While she was"
+    ],
+    [
+     "cared the rain",
+     "missing preposition: cared about the rain"
+    ],
+    [
+     "I wish we can",
+     "wish + past: I wish we could"
+    ]
+   ]
+  },
+  {
+   "metin": "It is often argued that university education should be free for everyone. While I agree with this idea to some extent, I believe there are several drawbacks that we must consider about. Firstly, if the state would pay for every student, taxes would inevitably increase. Secondly, not every young people is suited to academic life. Furthermore, the number of graduates have risen so sharply that employers no longer value a diploma. This has leaded to high unemployment among graduates. What goverments should do is offering scholarships to those who really need them. To conclude, free education sounds attractive, but it is not as a simple solution as it seems.",
+   "hatalar": [
+    [
+     "consider about",
+     "no preposition: consider"
+    ],
+    [
+     "if the state would pay",
+     "second conditional: if the state paid"
+    ],
+    [
+     "every young people is",
+     "every + singular: every young person is"
+    ],
+    [
+     "the number of graduates have",
+     "singular subject: the number of graduates has"
+    ],
+    [
+     "has leaded",
+     "irregular participle: has led"
+    ],
+    [
+     "goverments",
+     "spelling: governments"
+    ],
+    [
+     "is offering scholarships",
+     "cleft with do: is offer scholarships"
+    ],
+    [
+     "not as a simple solution",
+     "as + adjective + a + noun: not as simple a solution"
+    ]
+   ]
+  },
+  {
+   "metin": "Dear Sir or Madam,\n\nI am writing to express my dissatisfaction with the service we received during our stay at your hotel last month. According to your brochure, the rooms were supposed to be renovated recently. However, neither the shower or the air conditioning was working when we arrived. I drew the receptionist’s attention on this problem, but he insisted that nothing can be done until Monday. Had we known this, we would choose another hotel. I would appreciate if you could offer us a partial refund.\n\nYours faithfully,\nBurcu Erdem",
+   "hatalar": [
+    [
+     "supposed to be renovated",
+     "perfect infinitive: supposed to have been renovated"
+    ],
+    [
+     "neither the shower or",
+     "neither ... nor: neither the shower nor"
+    ],
+    [
+     "attention on this",
+     "preposition: attention to this"
+    ],
+    [
+     "nothing can be done",
+     "backshift: nothing could be done"
+    ],
+    [
+     "we would choose",
+     "third conditional: we would have chosen"
+    ],
+    [
+     "would appreciate if",
+     "missing object: would appreciate it if"
+    ]
+   ]
+  },
+  {
+   "metin": "Over the last two decades, the tourism has become a vital source of income for the Turkish coast. Nevertheless, its impact on the enviroment should not be underestimated. In the summer months, the population of some towns increase tenfold, that puts enormous pressure on the water supply. Beaches which were once empty are now covered in litter. It is high time the authorities take measures to protect these areas. Otherwise, visitors will stop to come, and local people will lose their jobs. As tourists, we are also responsible of keeping the beaches clean.",
+   "hatalar": [
+    [
+     "the tourism",
+     "no article in general statement: tourism"
+    ],
+    [
+     "enviroment",
+     "spelling: environment"
+    ],
+    [
+     "the population of some towns increase",
+     "singular subject: the population of some towns increases"
+    ],
+    [
+     "that puts",
+     "non-defining relative clause: which puts"
+    ],
+    [
+     "the authorities take",
+     "it is high time + past: the authorities took"
+    ],
+    [
+     "stop to come",
+     "stop + -ing: stop coming"
+    ],
+    [
+     "responsible of",
+     "preposition: responsible for"
+    ]
+   ]
+  },
+  {
+   "metin": "Hardly I had closed the door when I realised that my keys were still inside. It was nearly midnight, and none of my neighbours were seeming to be awake. I tried phoning my husband, but he didn't answer because he had fallen asleep in front of television. I had no choice but waiting on the stairs. An hour later, a man whom I had never seen him before came upstairs. He turned out to be the locksmith my neighbour had called for herself! I felt so relieved that I nearly have kissed him.",
+   "hatalar": [
+    [
+     "Hardly I had closed",
+     "inversion: Hardly had I closed"
+    ],
+    [
+     "were seeming",
+     "stative verb: seemed"
+    ],
+    [
+     "in front of television",
+     "missing article: in front of the television"
+    ],
+    [
+     "no choice but waiting",
+     "but + to-infinitive: no choice but to wait"
+    ],
+    [
+     "had never seen him before",
+     "extra pronoun in relative clause: had never seen before"
+    ],
+    [
+     "nearly have kissed",
+     "past simple: nearly kissed"
+    ]
+   ]
+  },
+  {
+   "metin": "Artificial intelligence is changing the way of we learn languages. Apps can correct our pronunciation, suggest exercises and even having conversations with us. That said, I doubt whether a machine could ever replace a good teacher. A good teacher notices when a student is lost or boring. Besides, students who rely too much on technology stop thinking by their own. These tools are useful, however we should see them as an aid rather than a substitution. The more we will depend on them, the less we will practise real communication.",
+   "hatalar": [
+    [
+     "the way of we learn",
+     "relative structure: the way we learn"
+    ],
+    [
+     "even having conversations",
+     "parallel structure: even have conversations"
+    ],
+    [
+     "lost or boring",
+     "-ed adjective: lost or bored"
+    ],
+    [
+     "by their own",
+     "fixed phrase: on their own / for themselves"
+    ],
+    [
+     "useful, however we",
+     "comma splice: useful; however, we"
+    ],
+    [
+     "substitution",
+     "word choice: substitute"
+    ],
+    [
+     "The more we will depend",
+     "the more + present: The more we depend"
+    ]
+   ]
+  },
+  {
+   "metin": "Hi Jake,\n\nIt was great to hear from you after so long time! I can’t believe you’ve finally made up your mind about moving to Izmir. I wish you told me earlier, because my cousin has just rented out his flat. Anyway, I’d suggest you to look for somewhere in Karşıyaka, as it’s much quieter than the city centre. Rents have gone up recently, so you’d better to start saving! By the time you will get here, I’ll have finished my exams, so I’ll be able to show you around. Let me know if you need any help about finding a flat.\n\nCheers,\nDeniz",
+   "hatalar": [
+    [
+     "after so long time",
+     "such + a + noun: after such a long time"
+    ],
+    [
+     "I wish you told",
+     "wish + past perfect: I wish you had told"
+    ],
+    [
+     "suggest you to look",
+     "verb pattern: suggest (that) you look"
+    ],
+    [
+     "you’d better to start",
+     "had better + base verb: you’d better start"
+    ],
+    [
+     "By the time you will get",
+     "no will in time clause: By the time you get"
+    ],
+    [
+     "help about finding",
+     "preposition: help with finding / help finding"
+    ]
+   ]
+  },
+  {
+   "metin": "Few years ago, I was given the opportunity to spend a semester in Poland as an Erasmus student. At first, I had difficulty to adapt to the food and the weather. What surprised me most was how much quiet the streets were on Sundays. Not only I improved my English, but I also learnt to cook pierogi. I still keep in touch with the most of my flatmates. It was an experience that I will never forget it.",
+   "hatalar": [
+    [
+     "Few years ago",
+     "few / a few: A few years ago"
+    ],
+    [
+     "difficulty to adapt",
+     "difficulty (in) + -ing: difficulty adapting"
+    ],
+    [
+     "how much quiet",
+     "how + adjective: how quiet"
+    ],
+    [
+     "Not only I improved",
+     "inversion: Not only did I improve"
+    ],
+    [
+     "the most of my",
+     "no article: most of my"
+    ],
+    [
+     "never forget it",
+     "extra pronoun in relative clause: never forget"
+    ]
+   ]
+  },
+  {
+   "metin": "Despite of numerous campaigns, plastic pollution remains one of the most serious problem of our time. Every year, million tonnes of plastic end up in the sea, where it is mistaken to food by fish and birds. Individuals can certainly make a difference by refusing single-use products. Nonetheless, unless companies don't change their packaging, our efforts will have little effect. The state should prevent them to produce unnecessary waste, and those who break the rules should be fined. If stricter laws had been introduced earlier, we would not be facing to such a crisis now.",
+   "hatalar": [
+    [
+     "Despite of",
+     "no preposition: Despite"
+    ],
+    [
+     "the most serious problem",
+     "one of + plural: the most serious problems"
+    ],
+    [
+     "million tonnes",
+     "plural + of: millions of tonnes"
+    ],
+    [
+     "mistaken to",
+     "preposition: mistaken for"
+    ],
+    [
+     "unless companies don't change",
+     "unless + affirmative: unless companies change"
+    ],
+    [
+     "prevent them to produce",
+     "prevent + from -ing: prevent them from producing"
+    ],
+    [
+     "facing to",
+     "no preposition: facing"
+    ]
+   ]
+  },
+  {
+   "metin": "Last weekend I saw a new production of Keşanlı Ali Destanı at the city theatre, and I was deeply impressed from the performances. The lead actor, that is only twenty-three, has a remarkable stage presence. The costumes were so detailed as if they had come from a museum. My main criticism concerns the second act, which I found it a bit slow. The seats, too, were not comfortable enough to sit for three hours. Nevertheless, I can't help to recommend this play to everyone I meet.",
+   "hatalar": [
+    [
+     "impressed from",
+     "preposition: impressed by"
+    ],
+    [
+     "that is only twenty-three",
+     "non-defining relative clause: who is only twenty-three"
+    ],
+    [
+     "so detailed as if",
+     "so + adjective + that: so detailed that they looked as if"
+    ],
+    [
+     "which I found it",
+     "extra pronoun in relative clause: which I found"
+    ],
+    [
+     "to sit for three hours",
+     "missing preposition: to sit in for three hours"
+    ],
+    [
+     "can't help to recommend",
+     "can't help + -ing: can't help recommending"
+    ]
+   ]
+  },
+  {
+   "metin": "The working conditions of delivery riders have been widely discussed since recent years. Most of them are paid per package, what means that they have to ride as fast as possible. My neighbour's son, who works for one of these companies, was injured in an accident last winter. The company refused paying his hospital bills and said that it was his own fault. It was not until a journalist wrote about him that they accepted to help. As customers, we also have a responsibility: no meal is enough urgent to risk someone's life. I am strongly believe that new laws are needed. The sooner the government takes an action, the better.",
+   "hatalar": [
+    [
+     "since recent years",
+     "time expression: in recent years"
+    ],
+    [
+     "what means",
+     "sentential relative clause: which means"
+    ],
+    [
+     "refused paying",
+     "verb pattern: refused to pay"
+    ],
+    [
+     "accepted to help",
+     "word choice: agreed to help"
+    ],
+    [
+     "enough urgent",
+     "word order: urgent enough"
+    ],
+    [
+     "I am strongly believe",
+     "am + base verb: I strongly believe"
+    ],
+    [
+     "takes an action",
+     "collocation: takes action"
+    ]
+   ]
+  }
+ ],
+ "dogru": [
+  "Hi! I'm Kerem and I'm from Kayseri. I'm twenty-nine years old and I work as a nurse. My hospital is big, and it's always busy. I work at night three times a week. My wife's name is Buse. She's a hairdresser, and she's really good at her job.",
+  "My day starts at half past six. I get up, have a shower and make tea. My children leave for school at eight o'clock. Then I walk to work because my office isn't far. I finish at five and get home at about a quarter to six. In the evening we eat together and talk about our day.",
+  "There are five people in my family: my parents, my two brothers and me. My father is retired, but my mother still works in a pharmacy. My brothers are twins. They look the same, but they’re very different. Ali loves football, and Arda loves books. I love them both!",
+  "Dear Anna,\n\nThank you for your postcard. Your town looks lovely! I live in a small town near Rize. It rains a lot here, so everything is green. My uncle grows tea, and I help him in summer. Do you like tea?\n\nLove,\nHatice",
+  "\"Excuse me, how much is this scarf?\" I ask. \"It's 350 lira,\" the man says. \"That's a bit expensive. Do you have a cheaper one?\" He smiles and shows me a blue scarf. It's only 200 lira, and it's beautiful. I buy two: one for me and one for my mum.",
+  "Yesterday was Saturday, so I didn't go to work. I cleaned the flat in the morning and did the shopping in the afternoon. I bought some bread, a kilo of tomatoes, six eggs and a bottle of olive oil. In the evening my sister came to dinner. We had lentil soup and salad. It was a quiet day, but I enjoyed it.",
+  "My flat is on the third floor. It has two bedrooms, a living room, a small kitchen and a bathroom. There isn't a lift, so I climb the stairs every day. There's a desk next to the window, and I study there. My neighbours are friendly. The rent is high, but I love the view.",
+  "I can swim, but I can’t ski. My cousin Tolga can ski very well. He lives in Erzurum, and there’s a lot of snow there in winter. He wants to teach me in January. I’m a little nervous, but I’m excited too. Wish me luck!",
+  "Hi Leo,\n\nAre you busy on Friday evening? We're having a small party at my place. It starts at 7.30. Please bring some music and something to drink. My address is 14 Gül Street, and the number 8 bus stops near the house. See you there!\n\nCan",
+  "My favourite day is Sunday. I don't set an alarm, and I have a long breakfast. We eat cheese, olives, honey, eggs and fresh bread. After breakfast my dad reads the newspaper and my mum waters her plants. I usually call my grandmother. She always asks, \"When are you coming?\"",
+  "This is my classroom. There are twelve chairs, a whiteboard and a map of the world. Our teacher is Ms Brown. She comes from Scotland, and she speaks a little Turkish. We have lessons on Tuesdays and Thursdays. The lessons are fun, but the homework isn't easy.",
+  "I don't eat meat, but I eat fish. My favourite dish is baked sea bass with rice. I often cook it at home. First, I wash the fish. Then I put some salt, lemon and olive oil on it. It takes twenty minutes in the oven. My husband doesn't like fish, so he has an omelette.",
+  "What’s the weather like in your country? Here in Ankara it’s cold and cloudy today. It’s only three degrees! I’m wearing a thick jumper, a scarf and gloves. My son is playing in the snow with his friends. I’m watching them from the window and drinking hot chocolate.",
+  "My brother has got a new job. He's a bus driver in Denizli. He gets up at five and starts work at six. He likes his job because he meets a lot of people. Some passengers talk to him, and others just sleep. He doesn't work on Mondays.",
+  "We were in Bodrum last week. Our hotel was small but clean, and it was near the beach. The sea was warm and the food was delicious. There weren't many tourists because it was October. My children were sad on the last day. \"Can we stay?\" they asked.",
+  "I have a cat called Pamuk. She's white, and she has one blue eye and one green eye. She sleeps all day and plays all night! Her favourite toy is an old sock. She doesn't like dogs or loud music. When I come home, she waits for me at the door.",
+  "I'm learning English because I want to travel. I know about five hundred words now. I study for half an hour every evening. I listen to songs, write new words in a notebook and talk to myself in the mirror. My daughter thinks it's funny. My English isn't perfect, but it's getting better.",
+  "Dear Mr Kaya,\n\nI’m sorry, but I can’t come to class today. My son is ill, and we’re at the doctor’s. What is our homework for Thursday? Please send it to me. Thank you very much.\n\nBest wishes,\nNurcan",
+  "There's a market in our street every Wednesday. It opens early and closes at seven in the evening. You can buy fruit, vegetables, cheese, clothes and even shoes there. Strawberries are 120 lira a kilo this week. An old woman sells flowers near the gate. I always buy some from her.",
+  "Tonight is film night at our house. The children want a cartoon, my wife wants a comedy, and I want an action film. So, who decides? The answer is easy: the cat! We write the names on three pieces of paper, and she sits on one. Tonight's film is a cartoon.",
+  "Last spring I went to Safranbolu with two old friends from university. We stayed in a 200-year-old house that is now a small hotel. The owner, a cheerful woman in her sixties, made us breakfast every morning. We walked around the old streets, took lots of photos and bought some Turkish delight. The weather wasn't great, but we didn't mind. I'd love to go back one day.",
+  "Hi Sophie,\n\nHow are things? I've just got back from my cousin's wedding in Gaziantep. There were more than four hundred guests, and I think I danced with all of them! The food was even better than at my brother's wedding. I ate so much baklava that I couldn't sleep. I'll send you some photos tomorrow.\n\nLots of love,\nPınar",
+  "When I was a child, I used to be afraid of dogs. One day, while I was walking home from school, a small brown dog started following me. I walked faster, and so did the dog. When I got home, my mother opened the door and laughed. “He’s just hungry,” she said. We gave him some food, and he stayed with us for eleven years.",
+  "I'm thinking of changing my job. I've worked in the same shop for six years, and I'm a bit bored. A friend of mine told me about a job at the airport. The salary is higher, but I'd have to work at weekends. My husband says I should try it. What would you do?",
+  "If you're looking for good food at a fair price, try Nar Café in Kadıköy. The menu is short, but everything on it is fresh. I had the mushroom soup, which was excellent, and my friend had a cheese toastie. The staff were friendly and quick. We paid 480 lira for two people, including drinks. The only problem is that it gets very crowded after one o'clock.",
+  "My sister and I are very different. She's tidy, quiet and good with numbers, while I'm messy and talkative. She gets up earlier than me, even on Sundays. However, we both love cooking, and neither of us can live without coffee. We don't see each other as often as we'd like because she lives in Van. We talk on the phone almost every night, though.",
+  "To get to my house from the station, take the number 12 tram and get off at the fourth stop. Cross the road and walk past the post office. You'll see a bakery on the corner. Turn left there and go straight on for about 200 metres. My building is the yellow one opposite the park. If you get lost, just give me a ring!",
+  "Dear Sir or Madam,\n\nI bought a rice cooker from your website two weeks ago, but it hasn’t arrived yet. My order number is 40718. Could you please tell me where it is? I need it before the end of the month because it’s a present for my parents. I would also like to know how long delivery usually takes.\n\nYours faithfully,\nCemal Arslan",
+  "I lost my phone on the ferry last Tuesday. I was so worried that I couldn't think clearly. My colleague lent me hers, and I called my own number. After a few seconds, a man answered. He told me he worked on the ferry and had found the phone under a seat. I met him at the pier that evening and gave him a box of chocolates to thank him.",
+  "Next month my husband and I are going to run our first 10-kilometre race. We've been training since September. At first I couldn't run for more than five minutes without stopping. Now I can run for almost an hour. It isn't always fun, especially when it's raining. Still, I feel much healthier than I did last year.",
+  "Do you prefer living in a city or in a village? I grew up in a village near Çorum, and I moved to Istanbul when I was nineteen. In the city there are more jobs, better hospitals and lots of things to do. On the other hand, everything is more expensive and nobody has any time. In the village, people stop to talk to each other. I think I'll go back when I retire.",
+  "My grandfather is eighty-six, and he still works in his garden every day. He grows peppers, aubergines, beans and the sweetest tomatoes in the world. He has never used a computer, but he can tell you what the weather will be like tomorrow. Last summer he taught me how to plant onions. It was harder than I expected! He told me not to give up, so I didn't.",
+  "“Have you finished your homework yet?” asked my mother. “Not yet,” I said. “I’ll do it after dinner.” She looked at the clock and shook her head. It was already half past nine, and we had eaten two hours before! I turned off the TV and opened my books. That night I went to bed at midnight.",
+  "I've never been to Japan, but it's the country I'd most like to visit. I became interested in it when a school friend gave me a Japanese comic. Since then I've read dozens of them. I know how to count to a hundred in Japanese, and I can use chopsticks. The flight costs about 40,000 lira, so I'm saving a little every month. If everything goes well, I'll be there in two years' time.",
+  "On Saturday morning we helped to clean the beach in Şile. There were about thirty of us, including two student volunteers from Germany. We worked from nine until noon and filled forty-five bags with rubbish. We found bottles, plastic bags, an old chair and even a wedding ring! Afterwards we had a picnic under the trees. Everyone was tired but happy.",
+  "Dear Diary,\n\nI passed my driving test today! I'd failed it twice before, so I was really nervous. The examiner was a serious woman who hardly said a word. I parked perfectly, and I didn't go too fast. At the end she finally smiled and said, \"Well done, Ms Demir.\" I called everyone I know. Dad says I can borrow his car, but only on Sundays.",
+  "There are two gyms near my office, but neither of them is cheap. The first one costs 1,500 lira a month and has a pool. The second one is smaller, but it's open 24 hours a day. I visited both last week and talked to the trainers. In the end I decided to buy a pair of running shoes instead. The park is free, and so is the fresh air.",
+  "Hi Baran,\n\nThanks for inviting me to your barbecue. I’d love to come, but I have to work until six on Saturday. Is it OK if I get there a little late? I can bring a salad or some dessert if you like. By the way, does anyone in your family have a food allergy? Let me know.\n\nCheers,\nIşıl",
+  "Winter holidays are better than summer holidays, at least for me. I don't like lying on the beach because I get sunburnt in ten minutes. In winter, however, I can ski, read by the fire and drink hot salep. Hotels are often less crowded in January, too. My wife disagrees with me, of course. That's why we always have two short holidays instead of one long one.",
+  "My first day at work was a disaster. I got on the wrong bus, so I was twenty minutes late. Then I called my boss by the wrong name. At lunch I dropped a glass of ayran on the floor, and everybody looked at me. A woman called Esra helped me clean it up. That was five years ago, and she's still my best friend.",
+  "I've been living in Ankara for almost eight years, but I still feel like a visitor sometimes. What I miss most about my hometown is the sea. When I was at school, my friends and I would meet on the rocks after class and swim until sunset. Ankara has its own charm, though. The autumn light is beautiful, the theatres are excellent, and you can get almost anywhere by metro. If I could bring the sea here, it would be the perfect city.",
+  "Dear Ms Taylor,\n\nI am writing to apply for the position of assistant librarian advertised on your website last week. I graduated from Ege University in 2021, and since then I have worked in a school library. My duties include ordering books, helping students with their research and organising reading events. I consider myself patient, reliable and good at solving problems. I have attached my CV and two references. I would be happy to attend an interview at any time that suits you.\n\nYours sincerely,\nEce Korkmaz",
+  "Should children have mobile phones? In my view, it depends on their age. A ten-year-old hardly needs a smartphone, but a teenager who travels to school alone probably does. Parents ought to set clear rules, such as no phones at the dinner table. They should follow the same rules themselves, of course. Otherwise, their children won’t take them seriously.",
+  "As soon as Levent opened the letter, he knew something was wrong. It had been posted in 1998, and it was addressed to a woman he'd never heard of. He asked his neighbours, but none of them recognised the name. Finally, the baker across the street remembered her. \"She used to live in your flat,\" he said. \"She moved to Sinop to be near her son.\" Two days later Levent was on a bus, with the letter in his pocket.",
+  "I've just finished reading a detective novel set in Istanbul in the 1950s. The main character, a retired police officer, is asked to find a missing pianist. The plot is full of surprises, and I didn't guess the ending until the last ten pages. My only complaint is that some of the descriptions are too long. Even so, I couldn't put it down. If you enjoy crime stories, this one is well worth reading.",
+  "Hi Oliver,\n\nSorry I haven't written for ages. Life's been pretty hectic since we moved house. The new place needs a lot of work: the roof leaks, the doors don't close properly, and we've only got hot water in the kitchen. We're having the bathroom redone next week, so we'll be staying with my in-laws. Anyway, enough about me! How did your interview go? Fingers crossed you got the job.\n\nAll the best,\nTuna",
+  "Last year I gave up sugar for three months, and it was much harder than I'd imagined. For the first two weeks I had headaches and was in a terrible mood. My colleagues, who kept bringing cakes to the office, weren't much help. Little by little, however, I stopped thinking about it. Fruit began to taste sweeter, and I slept better. I've started eating dessert again, but only at weekends.",
+  "Public transport in our city has improved a great deal over the past decade. Two new metro lines have been opened, and most buses are now air-conditioned. However, there is still room for improvement. Trains are so crowded in the morning that passengers often have to let two or three go by. In addition, there aren’t enough lifts for elderly people and parents with pushchairs. I suggest that the council ask passengers what they need before it spends any more money.",
+  "My aunt runs a small guesthouse in Assos, and I helped her there last August. I had to get up at six, bake bread, change the sheets and carry suitcases up a steep hill. It was exhausting, but I've never laughed so much in my life. The guests came from all over the world and had the most amazing stories. One couple had cycled all the way from Belgium! By the end of the month I could say \"Good morning\" in nine languages.",
+  "If you want to learn a language, don't be afraid of sounding silly. That's the best piece of advice I've ever been given. For years I avoided speaking because I was embarrassed about my accent. Then I joined a conversation club, where everybody made mistakes and nobody cared. Not only did my English improve, but I also made some close friends. Now I'm the one who tells new members to relax.",
+  "The power went out just as we were sitting down to dinner. My father lit some candles, and my grandmother began telling us stories about her childhood in Kars. She told us how she'd walked to school through snow that came up to her knees. None of us looked at our phones, partly because the batteries were dead. When the lights came back on two hours later, my little brother shouted, \"Turn them off again!\" So we did.",
+  "Online shopping is convenient, but it isn't always as cheap as it seems. For example, I recently ordered a pair of trousers for 600 lira. They were too long, so I had to send them back and pay for the delivery myself. I also think that small shops deserve our support. The man who owns the hardware shop near me knows every customer by name. No website can offer that kind of service.",
+  "To whom it may concern,\n\nI stayed at your hotel from 4 to 7 June, and I’d like to thank your staff for their kindness. On the second night my daughter had a high temperature. The night receptionist, whose name was Volkan, called a doctor and brought us fresh towels and some soup. Neither my husband nor I will forget how calm and helpful he was. Please pass on our thanks to him. We’ll certainly be staying with you again.\n\nKind regards,\nSelda Acar",
+  "Everyone in our office has been talking about the four-day week. Some of my colleagues think we'd be less stressed and more productive. Others are worried that we'd have to do the same amount of work in less time. Personally, I'd be willing to give it a try. We could test it for three months and then decide. After all, if it doesn't work, we can always go back to the old system.",
+  "I was brought up by my grandparents, who had a farm outside Niğde. They weren't rich, but there was always enough food on the table. My grandmother taught me to knit, and my grandfather taught me to be patient with animals and people. He used to say that potatoes don't grow any faster if you shout at them. I still think of that whenever I'm stuck in a queue. It nearly always makes me smile.",
+  "Have you ever slept in a cave? I hadn't until last November, when some friends and I spent a weekend in Cappadocia. Our room, carved out of the rock hundreds of years ago, was surprisingly warm. On Sunday the balloon flights were cancelled because of the wind, so we hiked through the Rose Valley instead. We didn't meet a single person for two hours. To be honest, I'm glad we weren't able to fly.",
+  "There's been a lot of discussion about whether zoos should be closed. People who support them say that they protect endangered species and teach children about nature. I understand that argument, but I felt sad the last time I visited one. A bear was walking round and round in a space no bigger than my living room. Animals like that need far more room. Instead of building more zoos, we should spend the money on protecting their natural homes.",
+  "My plan was simple: make a three-course dinner for my parents’ anniversary. Unfortunately, I’d never cooked anything more complicated than pasta. The soup was fine, the chicken was burnt, and the chocolate pudding looked like a map of Australia. My parents ate everything without complaining. “It’s the thought that counts,” said my father, reaching for the bread. Next year I’m taking them to a restaurant.",
+  "Volunteering at an animal shelter has taught me a lot about responsibility. Every Saturday I feed the cats, clean the cages and take the older dogs for a walk. Some of them have been treated badly, so it takes time to win their trust. The saddest part is saying goodbye when they're adopted, even though that's exactly what we want. Last week a family took home a three-legged dog called Şanslı. I cried all the way home, but I was happy for him.",
+  "Dear Editor,\n\nI was pleased to read your article about cycling in Eskişehir. I've been cycling to work for three years, and I agree that the new paths are a big step forward. What worries me is that drivers often park on them. Last Monday I had to ride on the main road because four cars were blocking the path. Wouldn't it be better if the police fined these drivers? I hope you'll write about this problem as well.\n\nYours faithfully,\nOğuz Şen",
+  "Rarely have I come across a film that divides audiences as sharply as this one. Shot entirely in black and white, it follows a lighthouse keeper whose only companion is a radio. Some viewers will find the pace unbearably slow; others, myself included, will be hypnotised by it. The cinematography is stunning, and the sound design deserves every award it has won. Had the script been a little tighter, I would have called it a masterpiece. As it is, it comes remarkably close.",
+  "It is widely believed that success at school leads to success in life, yet the evidence is mixed. Exams measure what can easily be measured: memory, speed and accuracy. They tell us little about curiosity, kindness or the ability to work with others. This is not to say that grades are meaningless. Rather, they should be treated as one piece of information among many. Were I in charge of education policy, I would insist that every student take part in at least one community project.",
+  "Dear Mr Hughes,\n\nFurther to our telephone conversation of 12 May, I am writing to confirm the arrangements for the conference. Registration opens at 8.45 a.m. in the main hall, and the first session begins at 9.30. You will be speaking at 11 o’clock, immediately after the coffee break. Should you require any special equipment, please let me know by Friday. A member of our team will meet you at the airport and take you to your hotel. We very much look forward to welcoming you to Izmir.\n\nYours sincerely,\nDilek Aksoy",
+  "Not until I left home did I appreciate how much my mother had done for us. She ran a busy household, held down a full-time job and still found time to help us with our homework. When I rang her from my student flat to ask how to remove a coffee stain, she laughed for a good five minutes. \"So now you know,\" she said. These days I ring her every Sunday, and I let her do most of the talking. I only wish I'd thanked her sooner.",
+  "The idea that technology isolates us is, in my opinion, only half true. During the pandemic, my ninety-year-old grandmother learnt to make video calls, something none of us would have thought possible. She has since joined an online choir, made friends in three countries and developed strong opinions about headphones. What matters is not how much time we spend in front of a screen but what we do there. Passive scrolling may well make us lonely. Singing with strangers, on the other hand, does quite the opposite.",
+  "Few cities reward the early riser as generously as Mardin. By six o'clock the stone houses have turned the colour of honey, and the only sound is that of swallows circling above the rooftops. Walk down any of the narrow alleys leading off the main street and you will soon smell fresh bread. By ten, however, the tour buses have arrived, and the magic begins to fade. My advice is simple: get up at dawn, see the old town, and spend the afternoon asleep.",
+  "I'd been working as an accountant for fifteen years when I was offered voluntary redundancy. Terrified though I was, I accepted it and opened a bakery with my oldest friend. We hardly made any money in the first year, and there were mornings when I'd have given anything to be back at my desk. Gradually, word spread. We now employ six people, two of whom are former accountants. I may earn less than I used to, but I've never once looked at the clock and wished it were five.",
+  "A recent survey carried out by our student council shows that nearly two thirds of students skip breakfast. The most common reason given was a lack of time, followed by the cost of food on campus. It is therefore recommended that the cafeteria open at 7.30 instead of 8.30. We also propose that a simple breakfast be offered for no more than 60 lira. Were these changes to be introduced, students would be able to concentrate better in morning classes. The full results are available from the council office.",
+  "Hi Rachel,\n\nGuess who I bumped into at the airport! Mr Tekin, our old chemistry teacher! He hasn't changed a bit, apart from the beard. He asked after you and wanted to know whether you'd ever finished that novel. I said you had, although I wasn't sure. He's retired now and spends most of his time restoring old radios. We ought to go and see him next time you're over.\n\nLove,\nBegüm",
+  "Fast fashion has made clothes cheaper than ever, but somebody, somewhere, is paying the price. The workers who sew our T-shirts are often paid so little that they cannot afford to buy them. Meanwhile, tonnes of unsold clothing are burnt or sent to landfill each year. It would be unrealistic to expect everyone to buy expensive, ethically made garments. What we can do is buy less, repair more and ask brands awkward questions. The longer we stay silent, the less likely they are to change.",
+  "The jury has reached its decision, and I'm delighted to say that our short story came second. My co-author, Nilay, and I had almost given up hope of hearing back. The judges praised the dialogue, which they described as \"sharp and utterly convincing\". They did point out, however, that the ending felt rushed. I can't say I disagree, given that we wrote it at three in the morning on the day of the deadline. Next time we'll leave ourselves at least a week.",
+  "No sooner had the plane taken off than the woman beside me burst into tears. It turned out she was on her way to meet the brother from whom she had been separated at birth. They had found each other through a DNA test only three months earlier. Having shown me his photograph, she asked whether I thought they looked alike. They had exactly the same smile. When we landed in Adana, I pretended to have lost something so that I could stay and watch them meet.",
+  "Critics of remote work argue that it weakens team spirit, and there is some truth in this. It’s difficult to build trust with people you’ve only ever seen from the shoulders up. Nevertheless, forcing staff to commute for two hours a day hardly seems the answer. A more sensible approach would be for teams to meet in person once a fortnight and work from wherever they like the rest of the time. My own team has been doing so since 2022. Not one of us has asked to go back.",
+  "Having lived next to a construction site for eighteen months, I consider myself something of an expert on noise. The drilling starts at seven on the dot, Sundays excepted, and goes on until dusk. I've tried earplugs, white noise and even meditation, all to no avail. What finally helped was getting to know the workers. Now that I know whose drill is whose, the racket bothers me less than it used to. Last week they even gave me a hard hat with my name on it.",
+  "It wasn't the heat that surprised me about Şanlıurfa, nor was it the food, splendid as it was. It was the hospitality. Having asked an elderly shopkeeper for directions, I found myself drinking bitter coffee with three generations of his family. They wouldn't hear of my leaving before lunch. By mid-afternoon I'd been shown the family photographs, invited to a wedding and given a bag of dried peppers to take home. I never did find the museum.",
+  "Many parents worry about how much sugar their children eat, but far fewer worry about how little they sleep. According to our school nurse, one in three pupils regularly gets less than seven hours a night. The consequences are easy to spot: poor concentration, short tempers and a steady stream of headaches. It is essential that parents be given clear information about this. Taking phones out of the bedroom would be a good start. Children may protest at first, but most will thank us eventually, if only in their thirties.",
+  "My flatmate's latest project is a vegetable garden on our balcony, which measures two metres by one. So far she has planted lettuce, mint, three kinds of pepper and, for reasons best known to herself, a pumpkin. The pumpkin has taken over. It has climbed the railings and wrapped itself around the washing line, and it is now making its way towards next door's satellite dish. I did suggest that she cut it back, but she wouldn't dream of it. If you don't hear from me again, you'll know what happened.",
+  "Dear Council Members,\n\nWe, the residents of Papatya Street, are deeply concerned about plans to replace our playground with a car park. The playground is used by some eighty children, many of whom have no garden of their own. While we accept that parking is a problem, we do not believe that it should be solved at the expense of our youngest residents. There is, moreover, an empty plot less than 300 metres away. We urge you to consider it before any final decision is made. A petition signed by 412 people is enclosed.\n\nYours faithfully,\nHalil Uçar",
+  "To say that the concert was a success would be an understatement. Every seat had been sold, and dozens of fans were listening from the pavement outside. The band, who hadn't played together since 2009, opened with their best-known song and never let the energy drop. Between songs, the singer joked about his age, his knees and the price of hotel rooms. By the final encore, even the security guards were singing along. If only all reunions were like this one!",
+  "Learning to drive at fifty-two was, without doubt, the most frightening thing I've ever done. My instructor, a man of few words, would sigh every time I reached for the gearstick. \"Mirrors,\" he'd say, and nothing more. It took me forty lessons, four tests and a small fortune, but I got there in the end. I've since driven to the Aegean coast and back on my own. Sometimes the best view in the world is an empty road and a full tank of petrol."
+ ]
+}

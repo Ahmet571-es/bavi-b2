@@ -1,0 +1,85 @@
+{"n": 5,
+ "gloss": {
+ "m": {
+  "caf": "kafe",
+  "there's": "there is: … var",
+  "have": "have breakfast: kahvaltı etmek; … var",
+  "that's": "o, şu (that is)",
+  "one": "bir; one for him: biri kendine",
+  "half": "half past five: beş buçuk",
+  "past": "half past five: beş buçuk",
+  "me": "beni; in me: içimde",
+  "says": "(kartta) yazmak",
+  "does": "soruyu kurar (… mı?)",
+  "do": "soruyu kurar (vaktimiz var mı?)"
+ },
+ "z0": {
+  "there": "there is, there are: … var",
+  "of": "a family of four: dört kişilik aile",
+  "family": "a family of four: dört kişilik aile",
+  "dad's": "babamın (dad's eggs: babamın yumurtası)",
+  "good": "güzel, lezzetli",
+  "any": "hiç"
+ },
+ "z1": {
+  "there": "there is: … var",
+  "for": "for dinner: akşam yemeği için",
+  "has": "have: sahip olmak (pasta onda)",
+  "any": "hiç",
+  "some": "biraz"
+ }
+ },
+ "kur": {
+  "0.10": "“My son” tek kişi, yani “he”: fiil -s alır, “eat” değil “eats”. “with salt” (tuzla) Türkçedekinin tersine sona gelir.",
+  "0.13": "“Our cat” tek bir “o”, bu yüzden “love” değil “loves”. “bayılır” demeye “loves” yeter, önüne “is” konmaz.",
+  "1.6": "“eat” bir fiil, “yemeyiz” derken önüne “don't” gelir. “aren't” sade fiilin önüne gelmez, “aç değiliz” derken kullanılır.",
+  "1.13": "“My husband” tek kişi, bu yüzden “don't” değil “doesn't”. -s “doesn't”in içinde olduğu için “wants” değil “want”."
+ },
+ "bosluk": [
+ [
+  "“Mom” tek kişi, yani “she”: fiil -s alır. “içer” demeye “drinks” yeter, önüne “is” konmaz.",
+  "“My brother and I” iki kişi, yani “we”; fiil sade kalır. Yalnız “my brother” olsaydı “eats” derdin.",
+  "“Dad” tek kişi, yani “he”: “cooks”. “cooking” tek başına “pişirir” demek değildir.",
+  "“everyone” herkes demek ama İngilizcede tek kişi gibi sayılır, fiil -s alır: “wants”.",
+  "“The cat” tek bir “o”, bu yüzden “loves”. “love” zaten bir fiil, önüne “is” gelmez.",
+  "“any eggs” birden çok yumurta ve “hiç” anlamı var: “aren't”. “isn't” tek şey ister, “are” ise “hiç” ile çelişir."
+ ],
+ [
+  "“Tom” tek kişi, “eat” de bir fiil: “doesn't eat”. “isn't” sade fiilin önüne gelmez, “don't” ise “he” ile olmaz.",
+  "“he” ile “doesn't” gelir ve -s'yi o taşır, geriye “want” kalır. “doesn't wants” dersen -s iki kez söylenmiş olur.",
+  "Önünde “doesn't” var, -s onun içinde. Bu yüzden “likes” değil, sade “like” gelir.",
+  "“My kids” birden çok kişi, yani “they”: “don't want”. “want” bir fiil olduğu için “aren't” olmaz.",
+  "“Pasta yok” derken “there isn't” dersin. “any cake” burada tek şey gibi sayılır, bu yüzden “aren't” olmaz.",
+  "“Tom” tek kişi olduğu için “have”, “has” olur. “haves” diye bir kelime yok."
+ ]
+ ],
+ "cikan": [],
+ "don": {
+  "0.0": "“She” tek kişi, bu yüzden “like” -s alır: “likes”. -s, “cheese”e değil fiile takılır.",
+  "0.1": "“He” ile fiil ek alır. “go” o ile bittiği için yalnız -s değil -es gelir: “goes”.",
+  "0.2": "“sisters” birden çok kişi, yani “they”. Artık fiil ek almaz: “drinks” yerine sade “drink”.",
+  "0.3": "“My son” tek kişi, yani “he”: “want” yerine “wants” gelir. “some juice” hiç değişmez.",
+  "0.4": "“They” ile fiil ek almaz, “washes” sonundaki -es düşer: “wash”. “spoons”taki -s kalır, çünkü kaşıklar çok.",
+  "0.5": "“He” ile “have” değişir ve “has” olur. “haves” diye bir kelime yok, “He have” de denmez.",
+  "1.0": "“drink” bir fiil, “içmem” derken önüne “don't” gelir. “I'm not drink” olmaz, “not” tek başına da yetmez.",
+  "1.1": "“She” ile “doesn't” gelir ve “likes”ın -s'sini alır. Geriye sade “like” kalır, “doesn't likes” olmaz.",
+  "1.2": "“They” yerine tek kişi geldi: “don't” da “doesn't” olur. “eat” sade kalır, -s “doesn't”in içinde.",
+  "1.3": "“needs”teki -s “doesn't”e geçer: “doesn't need”. “a spoon” olduğu gibi kalır.",
+  "1.4": "“We” ile “don't” gelir. “istemiyoruz” derken “some” da yerini “any”ye bırakır: hiç ekmek.",
+  "1.5": "“daughters” birden çok kişi, yani “they”: “doesn't” yerine “don't” gelir. “eat” zaten sadeydi, değişmez."
+ },
+ "alt": {
+  "0.32": ["Dad is hungry and wants meat."],
+  "0.33": ["These potatoes are good but need salt."],
+  "1.11": ["At home, I don't have breakfast."],
+  "1.13": ["At home, Elif and I don't cook."],
+  "1.15": ["She eats fruit but doesn't eat cake."],
+  "1.34": ["She likes cake but doesn't eat sugar."]
+ },
+ "trm": {
+  "5": "Bavi! Biz tabak yemeyiz! Çatal da yemeyiz!",
+  "6": "Ama ben bu çatalı seviyorum. Çatal da beni seviyor!",
+  "7": "Peki ya bal? İplik balın içinde!",
+  "17": "İki sandviç ister: biri kendine, biri arkadaşına.",
+  "18": "Ama arkadaşı gelmez."
+ }}

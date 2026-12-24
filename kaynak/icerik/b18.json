@@ -1,0 +1,22 @@
+{"n":18,
+ "dinleme":{"tur":"Yemek programı","ad":"The Broken Pancake","adtr":"Kırık Dökük Pankek","kim":[["Rosa","k"]],
+  "s":[
+   [0,"Hello! I'm Rosa. Are you a bad cook? Great! Then today's dish is for you: the broken pancake. People love it here in Munich.","Merhaba! Ben Rosa. Yemek yapmayı beceremiyor musunuz? Harika! O zaman bugünün yemeği tam size göre: kırık dökük pankek. Burada, Münih'te herkes ona bayılır."],
+   [0,"Mix three eggs, a cup of milk and a cup of flour in a big bowl. Add a little salt, but not too much.","Büyük bir kâsede üç yumurtayı, bir fincan sütü ve bir fincan unu karıştırın. Biraz tuz ekleyin ama çok fazla olmasın."],
+   [0,"Now put a lot of butter in a hot pan. Is it enough? No, it's never enough! Add the mix and wait for a few minutes.","Şimdi sıcak bir tavaya bol tereyağı koyun. Yeter mi? Hayır, asla yetmez! Karışımı ekleyin ve birkaç dakika bekleyin."],
+   [0,"Then turn the pancake. It will break, and that's good! Take two forks and break it even more.","Sonra pankeki çevirin. Dağılacak ama bu iyi bir şey! İki çatal alın ve onu daha da parçalayın."],
+   [0,"Serve it warm, with sugar and a few apples. Your guests will ask, “Did it fall on the floor?” Just smile and say, “No, I'm a professional.”","Sıcak servis edin; yanına şeker ve birkaç elma koyun. Misafirleriniz “Yere mi düştü bu?” diye soracak. Siz sadece gülümseyip “Hayır, ben profesyonelim.” deyin."]],
+  "soru":[
+   ["Why is this dish good for bad cooks?",["The pancake has to break.","You don't have to cook it.","It is ready in one minute."],"“It will break, and that's good!” Pankekin dağılması hata değil, tarifin bir parçası."],
+   ["What does Rosa say about butter?",["You need a lot of it.","A little butter is enough.","You have to mix it with the eggs."],"“Put a lot of butter… It's never enough!” Az koyulması gereken şey tuz."],
+   ["What do you do with the two forks?",["Break the pancake into small parts","Mix the eggs and the milk","Add a little salt to the bowl"],"“Take two forks and break it even more.”"],
+   ["What will the guests probably think?",["The pancake fell on the floor.","The cook is a real professional.","There isn't enough sugar on it."],"“Did it fall on the floor?” diye soracaklar; yani yemeğin yere düştüğünü sanacaklar."]],
+  "not":[["You need ____ eggs for this dish.","three"],["Put the butter in a hot ____.","pan"],["Serve the pancake with sugar and a few ____.","apples"]]},
+ "rol":{"ad":"Çok büyük bir pasta","yer":"Bugün doğum günün. Arkadaşın Greta sana pasta yapıyor ve mutfaktan seni telefonla arıyor.","kim":["Greta","k"],
+  "s":[
+   ["Hi! I'm making your birthday cake. How much sugar do you like?","Selam! Doğum günü pastanı yapıyorum. Ne kadar şeker seversin?","Çok fazla olmasın de; biraz şekerin yeterli olduğunu söyle.","Not too much. A little sugar is enough.","Çok fazla olmasın. Biraz şeker yeter.",["little","sugar"]],
+   ["All right. How many people are coming tonight?","Tamam. Bu akşam kaç kişi geliyor?","Çok kişi olmadığını, sadece birkaç arkadaşının geleceğini söyle.","Not many. Only a few friends are coming.","Çok değil. Sadece birkaç arkadaşım geliyor.",["few","friends"]],
+   ["Oh! I used twenty eggs. Is that too many?","Ah! Yirmi yumurta kullandım. Çok mu fazla?","Evet de; bunun çok fazla olduğunu, dört yumurtanın yettiğini söyle.","Yes, that's too many! Four eggs are enough.","Evet, bu çok fazla! Dört yumurta yeter.",["too many","four"]],
+   ["Oh no! Now the cake is bigger than your table.","Eyvah! Şimdi pasta senin masandan daha büyük.","Endişelenmemesini söyle; birkaç arkadaşı daha arayabileceğinizi ekle.","Don't worry. We can call a few more friends.","Endişelenme. Birkaç arkadaşı daha arayabiliriz.",["call","friends"]],
+   ["Good idea! But are there enough chairs?","İyi fikir! Ama yeterince sandalye var mı?","Hayır de ve şaka yap: Pasta, üstüne oturacak kadar büyük!","No, but the cake is big enough to sit on!","Hayır, ama pasta üstüne oturacak kadar büyük!",["cake","big enough"]]]},
+ "kalip":[["Last night we ate at …","Dün akşam …'de yemek yedik."],["The waiter was quick and very nice.","Garson hızlı ve çok nazikti."],["There were only a few … on the menu.","Menüde sadece birkaç … vardı."],["The … was too salty for me.","… benim için fazla tuzluydu."],["I'll go there again because …","Oraya yine gideceğim, çünkü …"]]}

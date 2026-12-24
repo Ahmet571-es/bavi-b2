@@ -1,0 +1,29 @@
+{"n":7,
+"dinleme":{"tur":"Navigasyon","ad":"The Map on Your Phone","adtr":"Telefondaki Harita","kim":[["Ada","k"]],
+"s":[
+[0,"Hello! I'm Ada, the map on your phone. Your restaurant is near here. Let's go!","Merhaba! Ben Ada, telefonundaki harita. Gideceğin lokanta buraya yakın. Haydi gidelim!"],
+[0,"Go straight for two minutes. Turn right at the bank. Right, please. No, no! That's left!","İki dakika düz git. Bankadan sağa dön. Sağa, lütfen. Hayır, hayır! Orası sol!"],
+[0,"Okay. Don't stop. Drive around the park. Now turn left at the corner, next to the station.","Tamam. Durma. Parkın etrafından dolaş. Şimdi istasyonun yanındaki köşeden sola dön."],
+[0,"The restaurant is between the hotel and the school. Stop here, in front of the door.","Lokanta otel ile okulun arasında. Burada, kapının önünde dur."],
+[0,"Oh. Today is Sunday, and nobody is here. Sorry! Let's go home!","Ah. Bugün pazar ve burada kimse yok. Kusura bakma! Haydi eve gidelim!"]],
+"soru":[
+["Ada kim?",["Telefondaki yol tarifi sesi","Lokantanın yeni sahibi","Sürücünün yanındaki arkadaşı"],"“I'm Ada, the map on your phone.”"],
+["Sürücü bankaya gelince hangi hatayı yapıyor?",["Sağa değil, sola dönüyor","Sola değil, sağa dönüyor","Bankanın önünde duruyor"],"Ada “Turn right” diyor, sonra “No, no! That's left!” diye uyarıyor."],
+["Sürücü parka gelince ne yapmalı?",["Çevresinden dolaşmalı","Önünde beklemeli","İçinden yürümeli"],"“Drive around the park.”"],
+["Yolun sonunda ne anlaşılıyor?",["Lokantada bugün kimse yok","Lokanta çok uzakta","Lokantanın adresi yanlış"],"Lokantayı buluyorlar ama pazar günü: “Nobody is here.”"]],
+"not":[
+["Go straight for ____ minutes.","two"],
+["Turn left at the corner, next to the ____.","station"],
+["The restaurant is between the hotel and the ____.","school"]]},
+"rol":{"ad":"Yolu bilmeyen taksici","yer":"Lizbon'da bir taksidesin, evine gidiyorsun. Şoför Tiago şehirde çok yeni; yolu sen tarif ediyorsun.","kim":["Tiago","e"],
+"s":[
+["Good evening! Where is your house, please?","İyi akşamlar! Eviniz nerede acaba?","İstasyonun arkasında olduğunu söyle.","It's behind the station.","İstasyonun arkasında.",["behind","station"]],
+["Okay, but I'm new here. Is this the right way?","Tamam ama ben burada yeniyim. Doğru yol bu mu?","Evet de. Düz gitmesini, sonra sağa dönmesini söyle.","Yes. Go straight and turn right.","Evet. Düz gidin ve sağa dönün.",["yes","straight","right"]],
+["Oh no! There's a big dog in the road!","Eyvah! Yolda büyük bir köpek var!","Durmasını söyle ve beklemeyi öner.","Stop, please! Let's wait.","Durun, lütfen! Bekleyelim.",["stop","wait"]],
+["What? Now the dog is in the taxi, next to you!","Ne? Şimdi köpek takside, sizin yanınızda!","Onun senin köpeğin olduğunu söyle ve eve gitmeyi öner.","That's my dog! Let's go home!","O benim köpeğim! Haydi eve gidelim!",["dog","home"]]]},
+"kalip":[
+["From the bus stop, walk for … minutes.","Otobüs durağından … dakika yürü."],
+["Turn left at the corner.","Köşeden sola dön."],
+["My house is between the … and the …","Evim … ile … arasında."],
+["There's a … in front of the house.","Evin önünde bir … var."],
+["Wait outside and call me!","Dışarıda bekle ve beni ara!"]]}

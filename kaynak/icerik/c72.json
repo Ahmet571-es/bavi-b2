@@ -62,7 +62,7 @@
 ["The sudden [increase in temperature] damaged the samples.","Sıcaklıktaki ani artış örneklere zarar verdi.",["increase temperature","increasing in temperature","temperature increased"],"increase burada isim: an increase in + isim."],
 ["[Climate research] needs more patience than most people have.","İklim araştırması çoğu insanın sahip olduğundan fazla sabır ister.",["Research climate","Climate researches","Climate researching of"],"İsim + isim; research sayılmaz, -es almaz."],
 ["The [decision to close] the lab was not popular.","Laboratuvarı kapatma kararı pek sevilmedi.",["decide to close","decision closing","decision for close"],"decide → decision; ardından to + fiil."],
-["The [treatment of] rare diseases is often very expensive.","Nadir hastalıkların tedavisi çoğu zaman çok pahalıdır.",["treat of","treated of","treatment the"],"treat → the treatment of."],
+["The [treatment of] rare diseases is often very expensive.","Nadir hastalıkların tedavisi çoğu zaman çok pahalıdır.",["treat of","treated of","treatment the"],"treat → the treatment of.",["Often, the treatment of rare diseases is very expensive."]],
 ["A [lack of sleep] affects the accuracy of your work.","Uykusuzluk işinin doğruluğunu etkiler.",["lack sleep","sleep lack of","lacking of sleep"],"“-in yokluğu, eksikliği”: a lack of + isim."],
 ["The [development of] this medicine took twenty years.","Bu ilacın geliştirilmesi yirmi yıl sürdü.",["develop of","developed of","development the"],"develop → the development of."]
 ],
@@ -78,11 +78,11 @@
 {"b":"Dikkat!","m":"the rich bütün zenginlerdir; tek kişi için isim eklemen gerekir: a rich man, an elderly woman. a rich ya da the riches bu anlamda olmaz. Genel konuşurken de The nature deme.","y":"The nature heals itself.","o":[["Nature heals itself.","Doğa kendini iyileştirir."],["A rich man paid for the lab.","Laboratuvarın parasını zengin bir adam ödedi."]]}
 ],
 "madde":[
-["[Nature] was here long before people, and it doesn't need us.","Doğa insanlardan çok önce de buradaydı ve bize ihtiyacı yok.",["The nature","A nature","Natures"],"Genel anlamda doğa: the yok."],
-["[The elderly] often know more about plants than doctors do.","Yaşlılar çoğu zaman bitkileri doktorlardan daha iyi bilir.",["The elderlies","Elderly","An elderly"],"the + sıfat = o gruptaki herkes; -s almaz.",["Often, the elderly know more about plants than doctors do."]],
-["Rich countries should do more to help [the poor].","Zengin ülkeler yoksullara yardım için daha fazlasını yapmalı.",["the poors","poor","a poor"],"“Yoksullar”: the poor, -s almaz."],
+["[Nature] was here long before people, and it doesn't need us.","Doğa insanlardan çok önce de buradaydı ve bize ihtiyacı yok.",["The nature","A nature","Natures"],"Genel anlamda doğa: the yok.",["Long before people, nature was here, and it doesn't need us."]],
+["[The elderly] often know more about plants than doctors do.","Yaşlılar çoğu zaman bitkileri doktorlardan daha iyi bilir.",["The elderlies","Elderly","An elderly"],"the + sıfat = o gruptaki herkes; -s almaz.",["Often, the elderly know more about plants than doctors do.","The elderly often know more about plants than do doctors."]],
+["Rich countries should do more to help [the poor].","Zengin ülkeler yoksullara yardım için daha fazlasını yapmalı.",["the poors","poor","a poor"],"“Yoksullar”: the poor, -s almaz.",["To help the poor, rich countries should do more."]],
 ["[Science], like art, starts with a simple question.","Bilim de sanat gibi basit bir soruyla başlar.",["The science","A science","Sciences"],"Sanat gibi bilim de genel bir kavram: the yok.",["Like art, science starts with a simple question."]],
-["The unemployed [are] offered free computer courses here.","Burada işsizlere ücretsiz bilgisayar kursları sunuluyor.",["is","be","has"],"the + sıfat çoğuldur: the unemployed are.",["Here, the unemployed are offered free computer courses."]],
+["The unemployed [are] offered free computer courses here.","Burada işsizlere ücretsiz bilgisayar kursları sunuluyor.",["is","be","has"],"the + sıfat çoğuldur: the unemployed are.",["Here, the unemployed are offered free computer courses.","The unemployed here are offered free computer courses."]],
 ["[The life of] a spider is harder than you think.","Bir örümceğin hayatı sandığından daha zordur.",["Life of","The life","A life from"],"Belli bir hayat: the life of …"],
 ["[Happiness] is harder to measure than temperature.","Mutluluğu ölçmek, sıcaklığı ölçmekten daha zordur.",["The happiness","A happiness","Happinesses"],"Genel anlamda mutluluk: the yok."],
 ["I'll never forget [the happiness] in her voice that day.","O gün sesindeki mutluluğu asla unutmayacağım.",["a happiness","happy","the happy"],"Belli bir mutluluk (sesindeki): the var."],
@@ -90,7 +90,7 @@
 ["She studies [the history of] medicine at Cambridge.","Cambridge'de tıp tarihi okuyor.",["the history","a history for","history of the"],"Belli bir tarih: the history of + isim.",["At Cambridge, she studies the history of medicine."]],
 ["The young [are] not always braver than the old.","Gençler her zaman yaşlılardan daha cesur değildir.",["is","be","was"],"the young = gençler, çoğul: are."],
 ["This program reads street signs aloud for [the blind].","Bu program görme engelliler için sokak tabelalarını sesli okuyor.",["the blinds","blind","a blind"],"“Görme engelliler”: the blind, -s almaz.",["This program for the blind reads street signs aloud."]],
-["[Knowledge], unlike money, grows when you share it.","Bilgi, paranın aksine, paylaştıkça büyür.",["The knowledge","A knowledge","Knowledges"],"Genel anlamda bilgi: the yok, çoğulu da yok.",["Unlike money, knowledge grows when you share it."]],
+["[Knowledge], unlike money, grows when you share it.","Bilgi, paranın aksine, paylaştıkça büyür.",["The knowledge","A knowledge","Knowledges"],"Genel anlamda bilgi: the yok, çoğulu da yok.",["Unlike money, knowledge grows when you share it.","Knowledge grows when you share it, unlike money.","When you share it, knowledge grows, unlike money.","When you share knowledge, it grows, unlike money."]],
 ["[The knowledge that] he gained in the lab saved many lives.","Laboratuvarda edindiği bilgi birçok hayat kurtardı.",["Knowledge what","A knowledge who","The knowledge who"],"Belli bir bilgi (edindiği): the knowledge that …"],
 ["What can we do for [the homeless] this winter?","Bu kış evsizler için ne yapabiliriz?",["the homelesses","homeless","a homeless"],"“Evsizler”: the homeless, -s almaz.",["This winter, what can we do for the homeless?","What can we do this winter for the homeless?"]],
 ["A [rich man] paid for this whole laboratory.","Bu laboratuvarın tamamının parasını zengin bir adam ödedi.",["rich","riches","rich men"],"Tek kişi için sıfat yetmez: a rich man."]

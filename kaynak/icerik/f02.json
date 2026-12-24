@@ -1,0 +1,86 @@
+{"n": 2,
+ "gloss": {
+ "m": {
+  "that's": "o, şu (that is)",
+  "that": "şu, o",
+  "who": "kim",
+  "so": "demek, o zaman",
+  "thank": "thank you: teşekkürler",
+  "excuse": "excuse me: affedersiniz",
+  "me": "excuse me: affedersiniz",
+  "nice": "güzel, hoş; (kişi için) iyi",
+  "old": "eski; (ekmek için) bayat",
+  "two": "you two: siz ikiniz",
+  "with": "with wheels: tekerlekli",
+  "to": "-e, -a (Roma'ya bilet)"
+ },
+ "z0": {
+  "welcome": "welcome to …: …'e hoş geldiniz",
+  "to": "welcome to …: …'e hoş geldiniz",
+  "who": "kim",
+  "old": "eski",
+  "nice": "hoş, cana yakın"
+ },
+ "z1": {
+  "welcome": "welcome to …: …'e hoş geldiniz",
+  "to": "welcome to …: …'e hoş geldiniz",
+  "over": "over there: orada, şurada",
+  "there": "over there: orada, şurada",
+  "who": "kim",
+  "that's": "o, şu (that is)",
+  "that": "şu, o"
+ }
+ },
+ "kur": {
+  "0.10": "“an” yalnız a, e, i, o, u sesinden önce gelir. Burada hemen arkasında “great” var, g ile başlıyor: “a great teacher”.",
+  "0.13": "“old” o sesiyle başlar, önüne “a” değil “an” ister. “bir” en başa geçer: “an old school”, “old an school” değil.",
+  "1.9": "“students” birden çok, bu yüzden “this” değil “these”. Soru olduğu için “are” en başa geçer.",
+  "1.13": "“people” insanlar demek, yani birden çok. “that” tek kişi içindir, uzaktaki çok kişide “those” gerekir."
+ },
+ "bosluk": [
+ [
+  "“company” tek bir şirket, önüne “bir” ister. “small” s sesiyle başladığı için “an” değil “a” gelir.",
+  "“old” o sesiyle başlıyor. “a old” derken dil takılır, araya n girer: “an old school”.",
+  "Türkçede “avukatım” deriz ama İngilizcede tek kişinin mesleği “a” ister. “lawyer” l ile başlar, “an” olmaz.",
+  "Şirkette tek şoför var ve hangisi olduğu belli. “the” bunu gösterir; “driver” önünde hiçbir şey olmadan kalamaz.",
+  "“everyone” herkes demek ama İngilizcede tek kişi gibi sayılır. Bu yüzden “Are” değil “Is”.",
+  "Kaya hem avukat hem şoför hem sekreter, yani üç iş: “three jobs”. “schools” okullar, “hospitals” hastaneler demek."
+ ],
+ [
+  "“office” tek bir yer ve konuşan seni oraya getirmiş, yani yakın: “This”. “These” ve “Those” birden çok şey ister.",
+  "“These” ile “students” birden çok kişiyi gösteriyor, bu yüzden “is” değil “are”.",
+  "“man” tek bir adam, “over there” de onun uzakta olduğunu söylüyor: “That”. “Those” için “men” gerekirdi.",
+  "Önünde “those”, arkasında “are” var; ikisi de birden çok kişi ister. “woman” tek kadın, “women” kadınlar demek.",
+  "“guy” tek kişi, “over there” ise uzakta demek. Tek ve uzak olan için “that”; “those” ve “these” birden çok kişi içindir.",
+  "“he” tek kişi, onunla “is” gider. Soru olduğu için “Is”, “he”nin önüne geçmiş."
+ ]
+ ],
+ "cikan": [],
+ "don": {
+  "0.0": "“not”, “am”in hemen arkasına girer. Türkçede “doktor değilim” deriz ama İngilizcede “a” düşmez: “not a doctor”.",
+  "0.1": "“Is” başa geçer, gerisi aynı kalır. “Öğretmen mi?” derken “bir” demeyiz ama İngilizcede “a teacher” kalır.",
+  "0.2": "Artık “a”nın hemen arkasında “old” var. “old” o sesiyle başladığı için “a” yerini “an”a bırakır.",
+  "0.3": "“He” tek kişi: “are” yerine “is” gelir, “lawyers” sonundaki -s düşer. Tek kişinin mesleği de “a” ister.",
+  "0.4": "Önce “a hospital” idi, şimdi araya “old” girdi. “a old” denmez, “an old hospital” olur.",
+  "0.5": "Soruda “is”, “your friend”in önüne geçer. “a writer” yerinde kalır, “a” burada da atılmaz.",
+  "1.0": "“These” birden çok kişiyi gösterir. Onunla birlikte “is” yerine “are” gelir, “student” de -s alır.",
+  "1.1": "“that” ile “is” yer değiştirir, “a hospital” aynen kalır. Türkçede “bir” demesek de “a” atılmaz.",
+  "1.2": "“not”, “are”ın hemen arkasına, “my friends”in önüne gelir. Türkçedeki “değil” gibi sona gitmez.",
+  "1.3": "Türkçede “bu iş, bu işler” deriz, “bu” değişmez. İngilizcede hepsi değişir: “These”, “are”, “jobs”.",
+  "1.4": "“an” bir tane demek, “Those” ise birden çok. Bu yüzden “an” düşer, “is” “are” olur, “school” -s alır.",
+  "1.5": "“are” en başa geçer, “those women” birlikte kalır. “writers” birden çok kişi olduğu için önüne “a” gelmez."
+ },
+ "alt": {
+  "1.6": ["These are very nice people."],
+  "g1.13": ["Those are really nice people.", "Those people really are nice."]
+ },
+ "trm": {
+  "2": "Taksi mi? Gerçekten mi? Onlar çok küçük taksiler!",
+  "8": "Ekmek! Güzel ekmek! Ben fırıncıyım, gerçekten harika bir fırıncı!",
+  "9": "Ah, dişim! Bu ekmek değil. Bu bir taş!",
+  "10": "Bu bayat ekmek. Ben de yeni bir fırıncıyım!",
+  "11": "Koca şapkasının altında uzun, pembe bir iplik var.",
+  "16": "Herhangi bir bavul mu? Hayır, hayır! Ben o bildiğiniz bavulum!",
+  "17": "Şimdi taş parlak! Altında bir iplik var!",
+  "18": "Ama Dolaşık burada değil! Bu da bir Roma bileti."
+ }}

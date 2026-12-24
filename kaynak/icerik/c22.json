@@ -48,7 +48,7 @@
 {"b":"Nasıl kurulur?","m":"for + süre: for two hours, for ten years. since + başlangıç noktası: since Monday, since May, since I was a child. Süreyi sormak için: How long have you…?","o":[["We have been friends for ten years.","On yıldır arkadaşız."],["He hasn't eaten since last night.","Dün geceden beri yemek yemedi."],["How long have you lived here?","Ne zamandır burada yaşıyorsun?"]]},
 {"b":"Dikkat!","m":"Türkçede “on yıldır tanıyorum” deriz, bu yüzden I know demek kolay gelir. Ama “-dır” ya da “-den beri” varsa ve iş hâlâ sürüyorsa have / has gerekir.","y":"I know him for ten years.","o":[["I have known him for ten years.","Onu on yıldır tanıyorum."]]}],
 "madde":[
-["I have lived in this house [for] ten years.","On yıldır bu evde yaşıyorum.",["since","from","ago"],"Süre (on yıl) → for.",["For ten years I have lived in this house."]],
+["I have lived in this house [for] ten years.","On yıldır bu evde yaşıyorum.",["since","from","ago"],"Süre (on yıl) → for.",["For ten years I have lived in this house.","I have lived for ten years in this house."]],
 ["She has worked at the bank [since] May.","Mayıstan beri bankada çalışıyor.",["for","from","ago"],"Başlangıç noktası (mayıs) → since.",["Since May she has worked at the bank."]],
 ["We [have known] each other for years.","Birbirimizi yıllardır tanıyoruz.",["know","are knowing","has known"],"Hâlâ süren durum: have + 3. hâl.",["For years we have known each other."]],
 ["He [has been] sick since Monday.","Pazartesiden beri hasta.",["is","have been","was being"],"since varsa “is” olmaz: has been.",["Since Monday he has been sick."]],
@@ -61,7 +61,7 @@
 ["How long [has she been] in Zurich?","Ne zamandır Zürih'te?",["has she be","she has been","have she been"],"Soruda has, she'den önce gelir."],
 ["It hasn't rained [for] three months.","Üç aydır yağmur yağmıyor.",["since","ago","from"],"Süre (üç ay) → for.",["For three months it hasn't rained."]],
 ["We [haven't eaten] anything since breakfast.","Kahvaltıdan beri hiçbir şey yemedik.",["don't eat","haven't ate","hasn't eaten"],"Olumsuz: haven't + 3. hâl.",["Since breakfast we haven't eaten anything."]],
-["Nina has loved music since she [was] six.","Nina altı yaşından beri müziği çok seviyor.",["is","were","been"],"Başlangıç noktası geçmişte: since she was six.",["Since she was six, Nina has loved music."]],
+["Nina has loved music since she [was] six.","Nina altı yaşından beri müziği çok seviyor.",["is","were","been"],"Başlangıç noktası geçmişte: since she was six.",["Since she was six, Nina has loved music.","Since Nina was six, she has loved music."]],
 ["Has he been your customer [for] a long time?","Uzun zamandır mı müşteriniz?",["since","ago","from"],"a long time bir süredir → for."],
 ["The cat [has been] under the bed since morning.","Kedi sabahtan beri yatağın altında.",["is","have been","has be"],"Sabahtan beri, hâlâ orada: has been.",["Since morning the cat has been under the bed."]]
 ],

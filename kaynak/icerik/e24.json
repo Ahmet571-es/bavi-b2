@@ -1,0 +1,20 @@
+{"n":24,
+ "gloss":{
+  "o":{"there": "there was: vardı", "number": "telefon numarası", "answered": "(telefonu) açmak, cevap vermek", "when": "-diği zaman, -ince", "seventh": "yedinci", "time": "kez, kere (the seventh time: yedinci kez)", "met": "buluşmak", "caf": "café: kafe"},
+  "s":{"help": "yardım", "this": "(telefonda) this is Laura: ben Laura", "times": "kez, kere (three times: üç kez)", "how": "how many: kaç", "many": "how many: kaç; not many: çok değil", "closed": "kapalı", "right": "you're right: haklısınız", "then": "o zaman, öyleyse", "they": "o kişi (somebody yerine)", "when": "-diği zaman, -ince", "me": "not even me: ben bile"},
+  "n":{"help": "yardım (hattı)", "carefully": "dikkatle", "has": "has changed: değişmiş olmak (yardımcı)", "changed": "değişmek", "press": "(tuşa) basmak", "one": "bir; a new one: yenisi, yeni bir tane", "by": "by text message: kısa mesajla", "text": "text message: kısa mesaj", "turn": "turn on: yanmak, açılmak", "on": "turn on: yanmak, açılmak", "only": "sadece", "when": "-diği zaman, -ince", "usually": "genellikle", "there": "there are: var", "ahead": "ahead of: -in önünde, -den önce", "speak": "speak to: ile konuşmak", "peter": "Peter (erkek adı)", "in": "-de; in two hours: iki saat sonra", "have": "Have a … day!: … günler! (iyi dilek)"},
+  "r":{"doing": "yapmak", "number": "telefon numarası"}},
+ "rolalt":[
+  ["I don't have a computer! That's strange."],
+  [],
+  ["I will call the police if you call again."],
+  ["What is your name and phone number, then?", "Then what is your phone number and name?"],
+  ["You should find a new job! Goodbye, Mr. Password.", "You should find a new job, Mr. Password! Goodbye.", "Goodbye! You should find a new job, Mr. Password."]],
+ "rolyan":{
+  "3":["At eleven o'clock last night.", "Not much. Only eleven dollars."],
+  "5":["If I send an email, you won't see it. Your computer is closed!", "If you send an email, I'll read it now. My computer is open!"],
+  "7":["Yes, she's here. Oh, wait! Her phone is behind the computer!", "Yes, I did. I texted you a note about my password last night!"]},
+ "donalt":{"0.1":["If it snows, then we will stay home."],
+  "0.2":["He won't help you if you don't ask him."],
+  "1.1":["When it snows, does the bus stop?"],
+  "1.2":["He doesn't call me if he doesn't work late."]}}

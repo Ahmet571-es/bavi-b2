@@ -104,10 +104,10 @@
 [0,"Yes, he is! Hello, Tom! Bye, Ben!","Evet, o! Merhaba Tom! Hoşça kal Ben!"]],
 "rol":[[1,["I'm ten, thank you.","Good night, baby."]],[5,["No, he isn't.","I'm fine, and you?"]],[7,["No, she isn't.","It's five o'clock."]]],
 "soru":[
-["Elif kimi arıyor?",["Tom'u","Ben'i","Bir bebeği"],"İlk sorusu “Are you Tom?”; sonunda da Tom'u buluyor."],
+["Elif kimi arıyor?",["Tom'u","Bir kediyi","Bir bebeği"],"İlk sorusu “Are you Tom?”; sonunda da Tom'u buluyor."],
 ["Ben adındaki adam burada yeni mi?",["Evet, yeni","Hayır, hep burada","Bunu söylemiyor"],"“Are you new here?” sorusuna “Yes, I am” diyor."],
-["Ben, Elif'e ne soruyor?",["Adının nasıl yazıldığını","Kaç yaşında olduğunu","Saatin kaç olduğunu"],"“How do you spell Elif?” diye soruyor."],
-["Sonunda ne oluyor?",["Elif, Tom'u buluyor","Tom hiç gelmiyor","Ben'in adı Tom çıkıyor"],"Elif son cümlede “Hello, Tom!” diyor."]]},
+["Ben adındaki adam Elif'e ne soruyor?",["Adının nasıl yazıldığını","Kaç yaşında olduğunu","Saatin kaç olduğunu"],"“How do you spell Elif?” diye soruyor."],
+["Sonunda ne oluyor?",["Elif, Tom'u buluyor","Tom hiç gelmiyor","Karşısındaki adamın adı Tom çıkıyor"],"Elif son cümlede “Hello, Tom!” diyor."]]},
 "okuma":{"ad":"Who am I?","adtr":"Ben kimim?",
 "p":[
 ["Good evening! My name is Bavi. I am from Istanbul. I am not a man, and I am not a woman. I am not a boy or a girl.","İyi akşamlar! Benim adım Bavi. İstanbulluyum. Adam değilim, kadın da değilim. Erkek çocuk değilim, kız da değilim."],

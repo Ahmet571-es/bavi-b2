@@ -75,7 +75,7 @@
 ["[Turn] left at the bank.","Bankadan sola dön.",["Turns","Turning","To turn"],"Emir yalın fiille başlar: Turn.",["At the bank turn left."]],
 ["[Stop] here, please.","Burada dur lütfen.",["Stops","Stopping","To stop"],"Emir yalın fiille başlar: Stop.",["Please stop here."]],
 ["[Follow] this road.","Bu yolu takip et.",["Follows","Following","To follow"],"Emir yalın fiille başlar: Follow."],
-["[Wait] for me at the corner.","Beni köşede bekle.",["Waits","Waiting","To wait"],"Emir yalın fiille başlar: Wait."],
+["[Wait] for me at the corner.","Beni köşede bekle.",["Waits","Waiting","To wait"],"Emir yalın fiille başlar: Wait.",["Wait at the corner for me."]],
 ["[Don't stop] here.","Burada durma.",["Not stop","No stop","Doesn't stop"],"“Yapma” demek için: Don't + fiil."],
 ["[Don't walk] on the road.","Araç yolunda yürüme.",["Not walk","No walk","Don't walking"],"“Yapma” demek için: Don't + fiil."],
 ["[Let's go] to the park.","Hadi parka gidelim.",["Let's to go","Let's going","Let's goes"],"“Gidelim”: Let's + yalın fiil."],

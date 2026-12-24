@@ -1,0 +1,53 @@
+{"n":35,
+"gloss":{
+"m":{"there's":"there is: var","calls":"(bir ad takıp) … demek","gate":"kapı, büyük kapı","expecting":"(gelecek birini) beklemek","come":"come on: hadi","going":"go on: sürmek, devam etmek","people":"kişi, insanlar","brief":"in brief: kısacası","let":"let us: hadi … -elim","came":"come in: girmek; come back: dönmek","pick":"pick up: (gelip) almak","up":"pick up: almak; turn up: sesini açmak","direct":"doğrudan","too":"fazla, gereğinden çok","then":"o hâlde; sonra","wrap":"wrap up: paketlemek","like":"gibi","could":"could you …?: -ebilir misiniz?","if":"-ip -mediği (iyi olup olmadığı)","ends":"bitmek","goes":"go well with: -e uymak; go out: sönmek","go":"go well with: -e uymak, yakışmak","well":"iyi; go well with: -e uymak","used":"used to: eskiden …-rdi","what":"What a …!: Ne kadar …!","one":"the red one: kırmızı olan; bir","says":"(üstünde) yazmak","secret":"gizli","little":"küçük","give":"give back: geri vermek","back":"geri","all":"all right: iyi, sağ salim; hepsi","right":"all right: iyi, sağ salim","hall":"koridor","longer":"daha uzun","left":"sol","great":"büyük","quiet":"sessizlik","switch":"switch on: (düğmeyle) çalıştırmak","gone":"yok olup gitmiş","turn":"turn off: kapatmak; turn up: sesini açmak","off":"turn off: kapatmak","fill":"fill in: (formu) doldurmak","put":"put away: yerine kaldırmak","away":"put away: yerine kaldırmak","out":"go out: sönmek; find out: öğrenmek; dışarı","find":"bulmak; find out: öğrenmek","once":"all at once: hep birden","never":"never mind: neyse, boş ver","mind":"never mind: neyse, boş ver"},
+"z0":{"stone":"Ms. Stone: kadının soyadı","could":"could you …?: -ebilir misiniz?","if":"-ip -mediği (olup olmadığı)","there":"there is: var","both":"both times: iki seferde de","times":"both times: iki seferde de","one":"one more thing: bir şey daha","more":"one more thing: bir şey daha","what":"ne; what time: saat kaçta","time":"what time: saat kaçta","finally":"son olarak","just":"az önce, şimdi","found":"find out: öğrenmek","out":"find out: öğrenmek","director":"müdür","best":"best wishes: en iyi dileklerimle","wishes":"best wishes: en iyi dileklerimle"},
+"z1":{"turn":"turn off: kapatmak","turned":"turn off: kapatmak","off":"turn off: kapatmak","there":"there are: var","put":"put away: yerine kaldırmak","away":"put away: kaldırmak; throw away: atmak","pick":"pick up: yerden almak","up":"pick up: yerden almak","throw":"throw away: çöpe atmak","came":"come back: geri dönmek","back":"come back: geri dönmek","by":"by itself: kendi kendine","itself":"by itself: kendi kendine"}},
+"kur":{
+"0.11":"Soruyu “Do you know” zaten soruyor. “why” arkasında düz sıra gelir: “the elevator isn't working”; “does” ya da “did” içeri girmez.",
+"0.13":"“Gelip gelmeyeceğini” sözünü “if” karşılar, “does” değil. “will” arkasında da fiil yalın kalır: “coming” değil “come”.",
+"1.10":"“this word” tek bir kelime: “them” değil “it”. “it” iki parçanın arasında durur, “down” ise sözlükten bakma anlamını vermez.",
+"1.13":"Geçmişi “Did” taşıyor, bu yüzden fiil “print” kalır, “printed” olmaz. “does” ise dünü değil her zamanki işi sorar."},
+"bosluk":[[
+"Soruyu “Could you tell me” sordu bile. “where” arkasında önce “my desk”, sonra “is” gelir; “is my desk” düz sorunun sırası.",
+"Cevap evet ya da hayır: şifre var mı, yok mu? “Olup olmadığı” anlamını “if” verir; “does” kibar sorunun içine girmez.",
+"“who” sorumlu kişinin kendisi, hemen arkasından “is” gelir. “responsible” fiil olmadığı için “does” onunla kullanılamaz.",
+"“What time does lunch start?” sarılınca “does” gider, -s ekini fiile bırakır: “lunch starts”.",
+"“has” yanında fiilin 3. hâli gerekir: eat, ate, eaten. “ate” ancak “has” olmasaydı doğru olurdu.",
+"“Do you know what” arkasında önce “his job”, sonra “is” gelir. “is his job” yalnız “What is his job?” derken olur."],[
+"“it” küçük bir kelime, iki parçanın arasında yürür: “turn it off”. Makine bir tane olduğu için “them” de uymaz.",
+"On bir tabak var, bu yüzden “it” değil “them”. Yeri de “put” ile “away” arası, sona kalamaz.",
+"Kalemler birden çok: “them”. “pick up them” dersen küçük kelime sona düşer; “pick” ile “up” arasına girmeli.",
+"“has” yanında fiilin 3. hâli gelir: “has opened”. Kimsenin yıllardır açmadığını anlatıyor; “has open” kurulmaz.",
+"“should” arkasında fiil yalın kalır: “turned” değil “turn”. “off” da “the” ile “lights” arasına giremez, “the lights” bölünmez.",
+"“Last summer” geçmiş, bu yüzden ilk parça “turned” olur. “it” ise arada kalır: “turned off it” denmez."]],
+"cikan":[
+"“Before I could answer” hemen önceki soruya bağlanıyor. Arkadaki “Thursdays” de adının yazıldığı “timetable” yüzünden.",
+"Kurallar sayılıyor, “there was one more” bir kural daha demek. “a joke” sandığı şey de bu: bitkiyle konuşmak.",
+"Alma yaprağa dokunuyor ve gerçeği anlıyor. Arkadan gelen “It's plastic” bu dokunuşun sonucu, “she” de Alma.",
+"Müdür “Should we throw the timetable away?” diye soruyor. Hiç elin kalkmaması bu soruya verilen cevap: hayır."],
+"don":{
+"0.0":"Soruyu artık “Could you tell me” soruyor. Bu yüzden “is” öne atlamaz, “the elevator” arkasına geçer.",
+"0.1":"“does” gider ama -s izini fiile bırakır: “the meeting starts”. “what time does the meeting” dersen düz soruya dönersin.",
+"0.2":"Cevabı evet ya da hayır, yani “where” gibi bir kelime yok; yerine “if” oturur. “is” de “the copy machine” arkasına geçer.",
+"0.3":"“why” arkasında artık düz sıra var: önce “the door”, sonra “is locked”. “why is the door locked” yalnız düz soruda olur.",
+"0.4":"“does” gidince -s ekini “cost” alır: “costs”. “the new equipment” tek sayılır, bu yüzden yalın “cost” olmaz.",
+"0.5":"“Did” gider ama geçmişi fiile bırakır: “send” yerine “sent”. Göndermiş mi, göndermemiş mi diye sorduğun için “if” gelir.",
+"1.0":"Işıklar birden çok, yerine “them” gelir. Küçük kelime sona kalamaz: “turn off them” değil “turn them off”.",
+"1.1":"“the form” sonda durabiliyordu ama “it” duramaz. İki parçanın arasına girer: “filled in it” değil “filled it in”.",
+"1.2":"“the papers” gibi bir isim hem sonda hem arada durabilir. Araya girince “up” cümlenin sonuna kalır.",
+"1.3":"“your books” birden çok kitap: “them”. Yeri iki parçanın arası, “put away them” diye sona bırakma.",
+"1.4":"Yazıcı bir tane: “it”. “turn on it” olmaz, küçük kelime “turn” ile “on” arasına girer.",
+"1.5":"“threw” ile “away” yan yana gelir, isim olan “the old chairs” sona geçebilir. Yerinde “them” olsaydı geçemezdi."},
+"alt":{
+"0.3":["Could you tell me how to change this setting?"],
+"0.6":["Could you tell me how much this desk is?"],
+"0.11":["Could you tell me if the director read my email?"],
+"0.24":["Could you tell me if you received my application?"],
+"0.26":["Can you tell me in which drawer the envelopes are?"],
+"0.29":["Could you tell me how far from here the airport is?"],
+"0.31":["The printer isn't working again. Do you know how to fix it?"],
+"1.13":["Did you give the manager the key back?"],
+"1.22":["She wrote the address on an envelope."],
+"1.27":["Have you printed out the chart?","Have you printed the chart out?"]}
+}

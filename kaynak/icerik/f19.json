@@ -1,0 +1,109 @@
+{"n":19,
+ "gloss":{
+  "m":{
+   "going":"go down: batmak (güneş)",
+   "down":"go down: batmak; put down: yere koymak",
+   "little":"küçük",
+   "excuse":"excuse me: affedersiniz",
+   "left":"bırakmak; sol",
+   "who":"kim",
+   "there":"there is: var; orada",
+   "time":"vakit; kez (first time); an (same time)",
+   "doing":"yapmak",
+   "went":"go out: sönmek (ışık)",
+   "out":"go out: sönmek (ışık)",
+   "growing":"uzamak, büyümek",
+   "next":"sıradaki; next to: yanında",
+   "first":"önce; ilk (first time)",
+   "tour":"turne",
+   "working":"çalışmak",
+   "opened":"açılmak",
+   "came":"come in: girmek; come back: geri gelmek",
+   "strangest":"en tuhaf",
+   "puts":"put down: yere koymak, bırakmak",
+   "exactly":"aynen öyle",
+   "louder":"daha yüksek sesle",
+   "back":"come back: geri gelmek",
+   "afraid":"be afraid: korkmak",
+   "quiet":"be quiet: susmak",
+   "that's":"that is: bu, o",
+   "words":"söz, kelime",
+   "what's":"what's wrong?: neyin var?",
+   "wrong":"what's wrong?: neyin var?",
+   "oh":"oh no: eyvah",
+   "coming":"come back: geri gelmek",
+   "rain":"yağmur yağmak"
+  },
+  "z0":{
+   "last":"last night: dün gece; son",
+   "next":"next door: yandaki daire, ev",
+   "door":"kapı; next door: yandaki daire",
+   "doing":"yapmak",
+   "just":"sadece",
+   "good":"good night: iyi geceler"
+  },
+  "z1":{
+   "rain":"yağmur yağmak",
+   "about":"hakkında",
+   "late":"be late: geç kalmak"
+  }
+ },
+ "kur":{
+  "0.10":"“snowing” -ing'li olduğu için soruyu “was” sorar ve “it”in önüne geçer. “did” gelseydi fiil yalın kalırdı: “Did it snow?”",
+  "0.13":"“hiding” süren bir iş, “değil”i “wasn't” söyler. “didn't”tan sonra -ing gelmez: “I didn't hide” ise “saklanmadım” demek.",
+  "1.5":"“while”dan sonra kişi ve fiil gelir: “I was cooking”. “during”den sonra ise yalnız bir isim gelirdi: “during dinner”.",
+  "1.13":"Gitme işi o anda sürüyordu: “were going”. Soruda “were”, “you”nun önüne geçer; “did” ise “going” ile yan yana gelmez."
+ },
+ "bosluk":[
+  [
+   "“nobody” İngilizcede tek kişi sayılır, bu yüzden “was”. “did” ise “sleeping” gibi -ing'li bir fiille gelmez.",
+   "“two dogs” birden çok, yani “they”: “were”. “was” tek köpek için olurdu, “did” de “singing” ile yan yana gelmez.",
+   "“were”den sonra -ing gelir: “were making”. Çorba saat üçte hâlâ pişiyordu; süren işi “made” ya da “make” anlatamaz.",
+   "“He” tek kişi: “wasn't”. “weren't” you, we, they ile gelir; “didn't” ise “sleeping”in önünde duramaz.",
+   "“doing” -ing'li, soruyu “was” sorar: “What was he doing?” “did” olsaydı fiil yalın kalırdı: “What did he do?”",
+   "“want” -ing almaz, önüne “was” da gelmez. Türkçede “istiyordu” desek de İngilizcesi düz geçmiş zaman: “wanted”."
+  ],
+  [
+   "“I” ile “was” gelir, “were” değil. “waiting” -ing'li olduğu için “did” de olmaz: “I was waiting”.",
+   "“it began to rain” bir anda olan kısa olay, yanına “when” gelir. “during”den sonra cümle değil, yalnız isim gelir.",
+   "“we were talking” süren bir iş, kişisi ve fiili var: “While”. “During”in arkasına yalnız isim gelirdi: “During the trip”.",
+   "Otobüs bir anda kaçtı, sürmedi: “missed”. “was missing” işi uzatır, üstelik “we” ile “was” olmaz.",
+   "“the same old man” tek kişi, yani “he”: “was sitting”. “were” çok kişi ister, “did” ise “sitting” ile gelmez.",
+   "Arkada yalnız bir isim var: “the meeting”. “While” ve “When”den sonra kişi ve fiil gerekirdi: “While we were talking”."
+  ]
+ ],
+ "cikan":[],
+ "don":{
+  "0.0":"“am” şimdiyi söyler, geçmişi “was”. “reading” aynı kalır, çünkü işin sürdüğünü -ing anlatıyor.",
+  "0.1":"“Değil” için “not”, “was”a yapışır: “wasn't”. “didn't” gerekmez, “sleeping” de olduğu gibi kalır.",
+  "0.2":"Soruda “were” ile “they” yer değiştirir: “Were they waiting…?” Başa “Did” gelmez, çünkü fiil -ing'li.",
+  "0.3":"“At this time last year” geçmişte bir an, bu yüzden “are” yerine “were” gelir. “building” değişmez.",
+  "0.4":"“was” başa geçer, “she” hemen arkasına gelir. Türkçedeki “muydu” gibi ayrı bir soru kelimesi eklenmez.",
+  "0.5":"“a key” gider, yerine başa “What” gelir. “for” sonda kalır, çünkü “aramak” tek başına “look” değil “look for”.",
+  "1.0":"Yürümek sürüyordu, “While” onun yanına gelir. Yılanı görmek bir anlık: “saw”. “While” baştaysa arada virgül olur.",
+  "1.1":"“the doctor called” kısa olay, “when” onun önüne gelir. Yemek o sırada sürüyordu, “were eating” aynı kalır.",
+  "1.2":"“While” süren işten ayrılmaz: “While she was dancing”. O parça başa geçince arkasına virgül gelir.",
+  "1.3":"Burada “when” kısa olayın, “while” süren işin yanındadır. “While” oyuna takılır: “they were playing”; “when” ise düşer.",
+  "1.4":"Süren iş tabak taşımaktı, “while” onun önüne gelir. Düşmek bir anlık olay olduğu için “fell” kalır.",
+  "1.5":"“during”den sonra isim yeter: “the movie”. “While” ise kişi ve fiil ister, o yüzden “we were watching” eklenir."
+ },
+ "alt":{
+  "0.15":["We were flying to Prague last week at this time."],
+  "0.22":["My parents weren't sleeping at two."],
+  "0.26":["Before the accident the old man wasn't driving fast."],
+  "0.29":["We were climbing a mountain yesterday at this time."],
+  "0.33":["I was cutting the grass. I didn't hear the phone."],
+  "1.21":["When we were walking along the coast, we discovered a secret beach."],
+  "1.26":["When the truck hit us, we weren't driving fast."],
+  "1.30":["The kids were eating all the cake while the adults were talking."],
+  "1.33":["The road was wet. When he fell, he was running across the bridge."]
+ },
+ "trm":{
+  "6":"Bay Burun'u dinlemeyin. Ben ne zaman saklanmak istesem o hep konuşur.",
+  "7":"Sen de konuşma vakti gelince hep saklanırsın!",
+  "19":"Aynen öyle. Gitgide daha yüksek sesle şarkı söyledi. O hanım dinlerken Dolaşık kaçtı.",
+  "23.1":"Sus. Seni kimse dinlemiyor.",
+  "23.2":"Kukla daha iyi. Evinin anahtarlarını ona ver.",
+  "25":"O şarkıyı bana küçükken söylerdi! Unutkan? Neyin var? Çok sıcaksın!"
+ }
+}

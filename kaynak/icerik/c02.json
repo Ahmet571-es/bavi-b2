@@ -72,7 +72,7 @@
 {"b":"Nasıl kurulur?","m":"Tek şey: this is, that is. Birden çok: these are, those are. İsmin hemen önüne de gelebilir: this man, those people.","o":[["These are my students.","Bunlar benim öğrencilerim."],["Those are new doctors.","Şunlar yeni doktorlar."],["This man is a driver.","Bu adam şoför."]]},
 {"b":"Dikkat!","m":"Türkçede “bu insanlar” deriz, “bu” hiç değişmez. İngilizcede birden çok kişi ya da şey varsa this yerine these, that yerine those gelir.","y":"This people are nice.","o":[["These people are nice.","Bu insanlar hoş."]]}],
 "madde":[
-["[This] is my friend Elif.","Bu, arkadaşım Elif.",["These","Those","They"],"Tek kişi ve yakında: this."],
+["[This] is my friend Elif.","Bu, arkadaşım Elif.",["These","Those","They"],"Tek kişi ve yakında: this.",["This is Elif, my friend."]],
 ["[That] is our school.","Şu bizim okulumuz.",["Those","These","They"],"Tek şey ve uzakta: that."],
 ["[These] are my students.","Bunlar benim öğrencilerim.",["This","That","It"],"Birden çok kişi ve yakında: these."],
 ["[Those] are new doctors.","Şunlar yeni doktorlar.",["That","This","It"],"Birden çok kişi ve uzakta: those."],
@@ -87,7 +87,7 @@
 ["Who is [that] man over there?","Şuradaki adam kim?",["those","these","he"],"Tek adam ve uzakta: that man."],
 ["[This isn't] my job.","Bu benim işim değil.",["This aren't","This not","These isn't"],"this tek şeydir; is ile gider: This isn't."],
 ["[Those aren't] my students.","Şunlar benim öğrencilerim değil.",["Those isn't","Those not","That aren't"],"those birden çoktur; are ile gider: Those aren't."],
-["[That's] a really big hospital!","Şu gerçekten büyük bir hastane!",["Those are","Those","These is"],"That's = That is. Tek bir hastane var."]
+["[That's] a really big hospital!","Şu gerçekten büyük bir hastane!",["Those are","Those","These is"],"That's = That is. Tek bir hastane var.",["That's really a big hospital!"]]
 ],
 "don":[["This is my student.","These are my students.","“These” ile söyle"],["That is a hospital.","Is that a hospital?","Soru yap"],["These are my friends.","These are not my friends.","“not” ile olumsuz yap"]]}
 ],

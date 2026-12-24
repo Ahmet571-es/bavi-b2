@@ -55,7 +55,7 @@
 ["The photos [we took] at the reserve are amazing.","Koruma alanında çektiğimiz fotoğraflar harika.",["we took them","who we took","took"],"that atılmış: the photos we took. them eklenmez."],
 ["Is this the key [that opens] the cage?","Kafesi açan anahtar bu mu?",["who opens","opens","that it opens"],"Eşya için that / which; hemen fiil geldiği için atılamaz."],
 ["The guide [who told us] this story used to be a hunter.","Bize bu hikâyeyi anlatan rehber eskiden avcıydı.",["told us","which told us","who he told us"],"İnsan için who; ayrıca he eklenmez."],
-["The animals [I like] most are elephants.","En sevdiğim hayvanlar filler.",["I like them","what I like","that like"],"that atılmış: the animals I like. them eklenmez."],
+["The animals [I like] most are elephants.","En sevdiğim hayvanlar filler.",["I like them","what I like","that like"],"that atılmış: the animals I like. them eklenmez.",["Elephants are the animals I like most.","The animals I most like are elephants."]],
 ["The village [where we stayed] was near a desert.","Kaldığımız köy bir çölün yakınındaydı.",["which we stayed","where we stayed there","whose we stayed"],"Yer için where; there zaten içindedir."],
 ["The child [whose hat] the monkey stole started to laugh.","Maymunun şapkasını çaldığı çocuk gülmeye başladı.",["who hat","that his hat","which hat"],"“Çocuğun şapkası”: whose hat."],
 ["The man [we met] yesterday works with wild horses.","Dün tanıştığımız adam vahşi atlarla çalışıyor.",["we met him","which we met","met"],"who atılmış: the man we met. him eklenmez."],
@@ -63,7 +63,7 @@
 ["She's the scientist [whose discovery] changed the rules.","Keşfi kuralları değiştiren bilim insanı o.",["who discovery","that her discovery","who her discovery"],"“Onun keşfi”: whose discovery."],
 ["The turtle [that we saved] is back in the sea.","Kurtardığımız kaplumbağa yeniden denizde.",["that we saved it","where we saved","what we saved"],"that zaten kaplumbağanın yerini tutar; it eklenmez."],
 ["People [who leave] garbage in the park have to pay.","Parka çöp bırakan insanlar para ödemek zorunda.",["leave","which leave","who they leave"],"İnsan için who; hemen fiil geldiği için atılamaz."],
-["The only sound [I could hear] was the wind.","Duyabildiğim tek ses rüzgârdı.",["I could hear it","who I could hear","where I could hear"],"that atılmış: the only sound I could hear. it eklenmez."]
+["The only sound [I could hear] was the wind.","Duyabildiğim tek ses rüzgârdı.",["I could hear it","who I could hear","where I could hear"],"that atılmış: the only sound I could hear. it eklenmez.",["The wind was the only sound I could hear."]]
 ],
 "don":[
 ["I saw a bird. It had blue eyes.","I saw a bird that had blue eyes.","“that” ile tek cümle yap"],

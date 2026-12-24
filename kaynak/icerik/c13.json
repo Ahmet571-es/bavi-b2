@@ -61,7 +61,7 @@
 ["The students [asked] many questions yesterday.","Öğrenciler dün çok soru sordu.",["ask","asks","were ask"],"yesterday: geçmiş; ask + -ed.",["Yesterday the students asked many questions."]],
 ["What [happened] last night?","Dün gece ne oldu?",["happen","happens","was happen"],"last night: geçmiş; happen + -ed."],
 ["The rain [stopped] ten minutes ago.","Yağmur on dakika önce durdu.",["stops","stop","is stopping"],"ten minutes ago: geçmiş; stopped.",["Ten minutes ago the rain stopped."]],
-["Dad [washed] the car and cleaned the windows.","Babam arabayı yıkadı ve camları temizledi.",["washes","wash","was wash"],"İki iş de geçmişte: washed, cleaned."],
+["Dad [washed] the car and cleaned the windows.","Babam arabayı yıkadı ve camları temizledi.",["washes","wash","was wash"],"İki iş de geçmişte: washed, cleaned.",["Dad cleaned the windows and washed the car."]],
 ["The game [started] an hour ago.","Maç bir saat önce başladı.",["start","starts","was start"],"an hour ago: geçmiş; start + -ed.",["An hour ago the game started."]],
 ["We lived in that house [last year].","Geçen yıl o evde yaşadık.",["in last year","on last year","ago a year"],"last year'ın önüne in ya da on gelmez.",["Last year we lived in that house."]]
 ],
@@ -81,7 +81,7 @@
 ["She [bought] a green umbrella last week.","Geçen hafta yeşil bir şemsiye aldı.",["buyed","buys","was buy"],"buy'ın geçmişi: bought.",["Last week she bought a green umbrella."]],
 ["He [ate] three eggs yesterday morning.","Dün sabah üç yumurta yedi.",["eated","eats","was eat"],"eat'in geçmişi: ate.",["Yesterday morning he ate three eggs."]],
 ["They [saw] a snake in the garden.","Bahçede bir yılan gördüler.",["seed","sees","were see"],"see'nin geçmişi: saw.",["In the garden they saw a snake."]],
-["My brother [lost] his keys again.","Kardeşim anahtarlarını yine kaybetti.",["losed","lose","was lose"],"lose'un geçmişi: lost."],
+["My brother [lost] his keys again.","Kardeşim anahtarlarını yine kaybetti.",["losed","lose","was lose"],"lose'un geçmişi: lost.",["My brother again lost his keys."]],
 ["The boy [fell] and broke his arm.","Çocuk düştü ve kolunu kırdı.",["falled","fall","was fall"],"fall'un geçmişi: fell; broke da geçmiş."],
 ["Who [broke] this plate?","Bu tabağı kim kırdı?",["breaked","break","was break"],"break'in geçmişi: broke."],
 ["I [found] ten dollars in my old coat.","Eski montumda on dolar buldum.",["finded","find","was find"],"find'ın geçmişi: found.",["In my old coat I found ten dollars."]],
@@ -90,7 +90,7 @@
 ["My friends [came] to dinner last Friday.","Arkadaşlarım geçen cuma yemeğe geldi.",["comed","come","were come"],"come'ın geçmişi: came.",["Last Friday my friends came to dinner."]],
 ["He [put] the money in the box yesterday.","Dün parayı kutuya koydu.",["putted","puts","was put"],"put geçmişte de put kalır.",["Yesterday he put the money in the box."]],
 ["I [took] this photo two days ago.","Bu fotoğrafı iki gün önce çektim.",["taked","take","was take"],"take'in geçmişi: took.",["Two days ago I took this photo."]],
-["We sat by the fire and [drank] tea.","Ateşin yanında oturduk ve çay içtik.",["drinked","drink","were drink"],"drink'in geçmişi: drank; sat da geçmiş."],
+["We sat by the fire and [drank] tea.","Ateşin yanında oturduk ve çay içtik.",["drinked","drink","were drink"],"drink'in geçmişi: drank; sat da geçmiş.",["We sat and drank tea by the fire.","By the fire we sat and drank tea.","We drank tea and sat by the fire."]],
 ["Our team [won] the last game.","Takımımız son maçı kazandı.",["winned","win","was win"],"win'in geçmişi: won."]
 ],
 "don":[

@@ -1,0 +1,33 @@
+{
+ "n": 80,
+ "ayir": [
+  [
+   "highly likely: büyük olasılıkla",
+   "deeply hurt: derinden incinmiş, bir duygu",
+   "perfectly safe: tamamen güvenli",
+   "highly successful: son derece başarılı",
+   "deeply ashamed: çok utanmış, bir duygu",
+   "perfectly round: yusyuvarlak, kusursuz daire",
+   "highly skilled: çok becerikli, usta",
+   "deeply moved: çok duygulanmış, bir duygu",
+   "perfectly normal: gayet normal",
+   "highly recommended: çok tavsiye edilir",
+   "deeply grateful: içten minnettar, bir duygu",
+   "perfectly clear: apaçık, tamamen net"
+  ],
+  [
+   "get along well: iyi geçinmek",
+   "fall out with him: onunla bozuşmak",
+   "make up: yemekten sonra barışmak",
+   "let her down: onu hayal kırıklığına uğratmak",
+   "look up to him: ona hayran olmak, örnek almak",
+   "look down on us: bizi küçümsemek",
+   "get along with her: onunla iyi geçinmek",
+   "fall out over money: para yüzünden bozuşmak",
+   "make up with them: onlarla barışmak",
+   "let the team down: takımı yarı yolda bırakmak",
+   "look up to you: sana hayran olmak, örnek almak",
+   "look down on people: insanları küçümsemek"
+  ]
+ ]
+}

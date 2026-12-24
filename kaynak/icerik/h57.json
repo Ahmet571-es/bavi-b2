@@ -1,0 +1,33 @@
+{
+ "n": 57,
+ "ayir": [
+  [
+   "must have: kazanmış olmalı, dedektif emin",
+   "may have: gitmiş olabilirler",
+   "can't have: uyumuş olamaz",
+   "might have: yağmur yağmış olabilir",
+   "must have: ağlamış olmalısın, belli oluyor",
+   "can't have: kar yağmış olamaz",
+   "may have: unutmuş olabilir",
+   "can't have: kaybetmiş olamayız",
+   "must have: koşmuş olmalılar",
+   "might have: aramış olabilir",
+   "can't have: bitirmiş olamazsın",
+   "must have: uyumuş olmalıyım"
+  ],
+  [
+   "would + be, have yok: şimdi zengin olurdum",
+   "would have + fallen: o zaman düşerdi",
+   "would be + sailing: şu an denizde olurlardı",
+   "would have + waited: o zaman beklerdi",
+   "wouldn't + be, have yok: şimdi kaybolmuş olmazdık",
+   "wouldn't have + panicked: o zaman paniklemezdim",
+   "would have + won: o zaman kazanırdın",
+   "would + know, have yok: şimdi bizi tanırdı",
+   "wouldn't be + waiting: şu an bekliyor olmazdı",
+   "would have + jumped: o zaman atlardık",
+   "wouldn't have + broken: o zaman kırılmazdı",
+   "would + live, have yok: şimdi burada otururduk"
+  ]
+ ]
+}

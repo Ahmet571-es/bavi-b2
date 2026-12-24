@@ -1,0 +1,25 @@
+{"n":4,
+ "gloss":{
+  "o":{"there":"there is / there are: var","to":"key to the door: kapının anahtarı"},
+  "s":{"how":"how many: kaç tane","many":"how many: kaç tane","there":"there is / there are: var","there's":"there is: var","isn't":"there isn't: yok","aren't":"there aren't: yok"},
+  "n":{"this":"This is Matteo: ben Matteo","there":"there is / there are: var","one":"apartment one: bir numaralı daire","isn't":"there isn't: yok","aren't":"there aren't: yok","and":"ve; cümle başında: peki, ya"},
+  "r":{"this":"This is …: burası … (telefonda)","there":"Is there …?: … var mı?","excuse":"excuse me: affedersiniz","me":"excuse me: affedersiniz"}
+ },
+ "rolalt":[
+  [],
+  ["Yes, on the floor there's a bag.","There's a bag on the floor, yes."],
+  [],
+  ["Sorry! Yes, it is, and thank you!","Yes, it is! Thank you, and sorry!"]
+ ],
+ "rolyan":{
+  "1":["Welcome! This is my apartment.","It's nice! How many windows are there?"],
+  "3":["Oh. Is there a kitchen?","Oh. How many rooms are there?"],
+  "7":["Really? And how many windows are there?","Really? And who is in the picture?"]
+ },
+ "donalt":{
+  "1.0":["In the room, there are two chairs."],
+  "1.2":["On the table, there aren't any books."],
+  "1.3":["In the picture, there are three lions."],
+  "1.4":["In the garden, are there any children?"],
+  "1.5":["In this kitchen, there isn't a window."]
+ }}

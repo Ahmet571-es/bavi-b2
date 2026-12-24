@@ -1,0 +1,47 @@
+{"n":34,
+"gloss":{
+"m":{"even":"bile, hatta; even better: daha da iyi","living":"living room: salon, oturma odası","room":"living room: salon, oturma odası","hall":"koridor","allowed":"be allowed to: izinli olmak","dear":"my dear: canım; sevgili","oldest":"en eski","made":"make him write: ona yazdırmak","how":"how long: ne kadar uzun","long":"how long: ne kadar uzun","letting":"let in: içeri almak; izin vermek","look":"görünmek; bakmak; look up: sözlükten bakmak","up":"look up: sözlükten bakmak","like":"gibi","there":"there are: var; over there: şurada","over":"over there: şurada, orada","there's":"there is: var","people":"kişi, insanlar","working":"çalışmak","art":"sanat eserleri","permitted":"be permitted to: izinli olmak","excuse":"excuse me: affedersiniz","let":"izin vermek; let it be …: … olsun","play":"(müzik) çalmak","writing":"yazmak","last":"son","make":"make me hungry: karnımı acıktırmak","makes":"acıktırmak; make sense: anlaşılır olmak","sense":"make sense: anlaşılır olmak","just":"az önce","more":"no more: artık yok, bu kadar yeter","may":"-ebilir (izin)","back":"yeniden, geri dönünce","little":"a little: biraz","great":"büyük","quiet":"sessizlik; sessiz","what":"what they're waiting for: bekledikleri şey","cleaning":"temizlik","perfectly":"tamamen, kusursuz biçimde","take":"take notes: not tutmak"},
+"z0":{"allowed":"be allowed to: izinli olmak; izin vermek","host":"host mother: evinde kalınan ailenin annesi","made":"(birine bir şey) yaptırmak","ask":"ask for: istemek","just":"öylece, sadece","left":"(odadan) çıkmak, ayrılmak"},
+"z1":{"looking":"look for: aramak","ran":"run away: kaçmak","away":"run away: kaçmak","practicing":"(çalgıya) çalışmak","about":"worry about: -i dert etmek","looks":"görünmek","like":"like that: öyle, o şekilde","just":"sadece","play":"(müzik) çalmak","closer":"daha yakına","stopped":"bırakmak"}},
+"kur":{
+"0.11":"“let” arkasında kişi, sonra çıplak fiil gelir: “let me enter”. Araya “to” girmez, fiil de “entering” olmaz.",
+"0.13":"İzni kimin verdiği söylenmiyor, bu yüzden “Are we allowed to”. “do” ile “allows” kullanırsan izin veren siz olursunuz.",
+"1.10":"Fiil “waiting” olduğu için soruyu “are” kurar, “do” değil. Beklenen kişi “for” ister; bu “for” soruda en sonda kalır.",
+"1.13":"“used to” arkasında fiil yalın kalır: “belonging” değil “belong”. “Krala ait” derken de “for” değil “to” gelir."},
+"bosluk":[[
+"Yasağı ev sahibi koymuş, yazar yalnız uyuyor: “wasn't allowed”. “didn't allow” deseydi yasağı kendisi koymuş olurdu.",
+"“me” arkasında çıplak “ask” var, bunu “made” ister. “wanted” ya da “allowed” olsaydı “to ask” gelirdi.",
+"“me” arkasında çıplak “have” duruyor, bunu “let” kabul eder. “allowed” ve “permitted” ise “to have” isterdi.",
+"Altı haftada Fransızcası akıcı oldu: “fluent”. “ancient” çok eski, “historic” ise tarihî demek; konuşma için söylenmez.",
+"“allowed me” arkasından gelen fiil “to” ister: “to speak”. Çıplak “speak” ancak “let me” dersen gelir.",
+"“said” geçmişte, köpek de o anda çıkıp gitti: “left”. “leaves” bugüne kayar, “leaving” ise önünde “was” ister."],[
+"Kedi kayıp, onu arıyorlar: “looking for”. “looking at” bakmak demek; kedi karşılarında olsa ilana gerek kalmazdı.",
+"“was” ile -ing birleşir: o sırada çalışıyordu. “was practice” kurulmaz, “was practiced” ise kız için değil, çalışılan keman için söylenirdi.",
+"Kahvaltının parçalarını “of” sayar, “from” değil. “consist” tek başına yürür, bu yüzden önüne “is” de gelmez.",
+"“worry” kelimesinin arkadaşı “about”. “Yüzünden endişelenme” derken -den seni “from” kelimesine çekmesin.",
+"Beklediğin kişi “for” ile söylenir: “wait for him”. Arkadaki “to come” başka bir iş görür, “wait to him” denmez.",
+"Güvendiğin kişiye yaslanırsın: “rely on”. “Komşulara” sözündeki -a yüzünden “to” yazma; “rely” yalnız da kalamaz."]],
+"cikan":[
+"Omar kötü söylediği için yanındaki adam bir adım uzaklaşıyor. Arkadan gelen “a lot of space around Omar” bunun sonucu.",
+"“that rhythm” hemen önceki “one, two, three, push” sayması. “left shoe” da arkadan gelen “his foot went on” ile sürüyor.",
+"“They” önceki cümledeki şarkıcılar. Kâğıtları da şefin ellerini de göremeyince arkadan sesler tek tek susuyor.",
+"“It” karanlıkta duyulan “One, two, three, push” sesi. “near the wall” de Omar'ın durduğu yer; demek ki ses ondan."],
+"don":{
+"0.0":"“can” gider, yerine “are allowed to” gelir. “are” düşerse “You allowed” olur, yani izni sen vermiş olursun.",
+"0.1":"“let” araya “to” almaz: “let me drive”. Geçmişte de aynı kalır, “letted” diye bir kelime yok.",
+"0.2":"Annen istedi, sen yaptın: “made me”. Kişiden sonra fiil çıplak gelir: “to clean” değil “clean”.",
+"0.3":"Yasağı “not” taşır: “are not allowed to”. “You don't allow” deseydin yasağı koyan sen olurdun.",
+"0.4":"“This song” tek şey, bu yüzden “makes”. “me” arkasında çıplak “want” gelir; “to” yalnız “dance” önünde kalır.",
+"0.5":"“let” çıplak fiil alıyordu, “allowed” ise “to” ister. Bu yüzden “enter” önüne “to” eklenir.",
+"1.0":"Cümle müzeyle başlayınca sahibi sona geçer. “belong” sahibini “to” ile söyler ve önüne “is” almaz: “belongs to the city”.",
+"1.1":"“trust” kişiyi doğrudan alıyordu, “rely” ise “on” ister. “Arkadaşlarıma” dediğin için “rely to” yazma.",
+"1.2":"“sent an application” tek fiile iner: “applied”. “İşe” derken “to” gelir sanma, istediğin şey “for” ile söylenir.",
+"1.3":"Aitliği artık “belongs to” anlatıyor. Bu yüzden “my sister's” sonundaki 's düşer: “to my sister”.",
+"1.4":"“The group” tek, bu yüzden -s gelir: “consists”. “-den oluşuyor” derken “from” değil “of” kullan, önüne “is” koyma.",
+"1.5":"Gözlük ortada yok, onu arıyorsun: “looking for”. “looking at my glasses” gözlüğüme bakıyorum demek olurdu."},
+"alt":{
+"0.12":["What makes you think this painting is old?"],
+"1.9":["Don't worry about words you don't know."],
+"1.23":["The artist didn't ask for money for her work."],
+"1.25":["My grandfather believes in hard work, not luck."]}
+}

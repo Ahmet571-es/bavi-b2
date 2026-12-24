@@ -1,0 +1,19 @@
+{"n":20,
+ "gloss":{
+  "o":{"peter": "Peter (erkek adı)", "next": "next to: -in yanına", "come": "come back: geri dönmek", "back": "come back: geri dönmek", "by": "by yourself: tek başına", "yourself": "by yourself: tek başına", "each": "each other: birbirini, birbirine", "other": "each other: birbirini, birbirine", "about": "hakkında, yüzünden", "ninety-one": "doksan bir", "catch": "yakalamak, yetişmek"},
+  "s":{"good": "good morning: günaydın; iyi, güzel", "morning": "good morning: günaydın", "let": "let me check: bir bakayım", "me": "let me check: bir bakayım", "check": "let me check: bir bakayım", "exercise": "egzersiz yapmak", "of": "of course: tabii ki", "course": "of course: tabii ki", "a": "bir; nine hours a day: günde dokuz saat", "leave": "(havuzdan) çıkmak, ayrılmak", "for": "için; for two days: iki gün boyunca", "dry": "dry yourself: kurulanmak", "yourself": "dry yourself: kurulanmak", "take": "take a bath: banyo yapmak"},
+  "n":{"watch": "kol saati", "back": "geri (geldiği yere)", "had": "had an idea: aklına bir fikir geldi", "put": "put … on: -e takmak", "around": "(bahçenin) içinde dolaşarak", "lot": "a lot: çok", "each": "each other: birbirini, birbirine", "other": "each other: birbirini, birbirine"},
+  "r":{"exercise": "egzersiz yapmak", "time": "what time is it?: saat kaç?", "by": "by the way: bu arada", "way": "by the way: bu arada"}},
+ "rolalt":[
+  [],
+  ["Yes! At night, you shouldn't drink coffee."],
+  [],
+  ["It's normal, but now you shouldn't listen to yourself."],
+  ["We should both sleep! It's three in the morning.", "It's three in the morning! We both should sleep."]],
+ "rolyan":{
+  "3":["No, thank you. I exercised at the pool this morning.", "It's at nine o'clock. The swimming pool is near my house."],
+  "5":["Yes, I left my towel there yesterday. It was new.", "No, she doesn't. She likes the water very much."],
+  "7":["Two days? What did I do at home?", "Two days? Why should you rest, Doctor?"]},
+ "donalt":{
+  "1.2":["In the water, I saw myself."],
+  "1.3":["Kids, don't burn yourselves."]}}

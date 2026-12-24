@@ -1,0 +1,33 @@
+{
+ "n": 49,
+ "ayir": [
+  [
+   "it özne, was raining fiil, yani tam cümle: because",
+   "the heavy rain yalnız isim, fiil yok: because of",
+   "my new job yalnız isim, fiil yok: because of",
+   "I özne, was fiil, yani tam cümle: because",
+   "the crowd tek bir isim, “kalabalık”: because of",
+   "the road özne, is fiil, yani tam cümle: because",
+   "your loud music yalnız isim, fiil yok: because of",
+   "we özne, got fiil, yani tam cümle: because",
+   "they özne, were fiil, yani tam cümle: because",
+   "the long commute yalnız isim, “işe gidiş yolu”: because of",
+   "broken burada sıfat, asıl kelime signal isim: because of",
+   "nobody özne, came fiil, yani tam cümle: because"
+  ],
+  [
+   "catch yalın fiil, önünde kişi yok: to catch",
+   "I ve can var, kişi söylenmiş: so that I can rest",
+   "save yalın fiil, önünde kişi yok: to save",
+   "we ve could var, kişi söylenmiş: so that we could",
+   "she ve won't var, kişi söylenmiş: so that she won't",
+   "avoid yalın fiil, önünde kişi yok: to avoid",
+   "find yalın fiil, önünde kişi yok: to find",
+   "nobody ve would var, özne söylenmiş: so that nobody",
+   "learn yalın fiil, önünde kişi yok: to learn",
+   "you ve don't var, kişi söylenmiş: so that you don't",
+   "it ve can var, özne söylenmiş: so that it can dry",
+   "be yalın fiil, önünde kişi yok: to be on time"
+  ]
+ ]
+}

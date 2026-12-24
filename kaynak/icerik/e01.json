@@ -1,0 +1,22 @@
+{"n":1,
+ "gloss":{
+  "o":{"from":"from Istanbul: İstanbullu","old":"yaşlı","one":"one of them: onlardan biri","of":"one of them: onlardan biri","them":"one of them: onlardan biri","so":"peki, öyleyse","who":"kim"},
+  "s":{"morning":"good morning: günaydın","that's":"that is: bu, o","turkish":"in Turkish: Türkçede","in":"in Turkish: Türkçede","excuse":"excuse me: affedersiniz","me":"excuse me: affedersiniz"},
+  "n":{"old":"eski (uzun süredir tanınan)","me":"beni; It's me: benim","oh":"oh no: eyvah, olamaz","no":"oh no: eyvah, olamaz"},
+  "r":{"who":"kim","two":"you two: ikiniz","from":"from London: Londralı"}
+ },
+ "rolalt":[
+  ["Thank you, I'm fine!"],
+  ["Her name is Emma. She's my friend."],
+  [],
+  ["Sorry! I'm Alex. I'm not Sam.","I'm not Sam. I'm Alex. Sorry!","I'm Alex. I'm not Sam. Sorry!","I'm not Sam, sorry! I'm Alex.","I'm Alex. Sorry! I'm not Sam."]
+ ],
+ "rolyan":{
+  "1":["Yes, I am. I'm Ben.","No, he isn't. He's Ben."],
+  "5":["Yes, you are. How do you spell Ben?","Yes, she is. Her name is Elif."],
+  "7":["Thank you! Excuse me, are you Tom?","Thank you! Is that woman your friend?"]
+ },
+ "donalt":{
+  "0.2":["They are happy and old."],
+  "0.3":["I am happy and young."]
+ }}

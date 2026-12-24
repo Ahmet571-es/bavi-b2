@@ -1,0 +1,93 @@
+{"n":23,
+ "gloss":{
+  "m":{
+   "moving":"move in: (yeni eve) taşınmak",
+   "everywhere":"her yerde",
+   "there's":"there is: var",
+   "leave":"bırakmak",
+   "anything":"bir şey; (olumsuzda) hiçbir şey",
+   "there":"there is, there are: var",
+   "mine":"benim, benimki",
+   "come":"come in: içeri girmek",
+   "yours":"senin, seninki",
+   "suits":"suit: yakışmak",
+   "nobody's":"kimsenin",
+   "let's":"hadi, haydi (-elim)",
+   "poor":"zavallı",
+   "grandpa's":"dedemin",
+   "how":"how nice: ne hoş",
+   "mean":"I mean: yani",
+   "ours":"bizim, bizimki",
+   "somebody":"somebody else: başka biri",
+   "else's":"somebody else's: başka birinin",
+   "that's":"that is: bu, o",
+   "falls":"fall off: (üstünden) düşmek",
+   "off":"fall off: (üstünden) düşmek",
+   "opens":"açmak; açılmak",
+   "comes":"come out: (dışarı) çıkmak",
+   "out":"come out: (dışarı) çıkmak",
+   "whatever":"neyse ne, her neyse",
+   "hers":"onun, onunki (kadın)",
+   "back":"geri",
+   "give":"give back: geri vermek",
+   "too":"de, da; too hard: çok, fazla sert",
+   "hard":"sert",
+   "lock":"kilit",
+   "fix":"düzeltmek, halletmek",
+   "afraid":"be afraid of: -den korkmak"
+  },
+  "z0":{
+   "mine":"benim, benimki",
+   "top":"top floor: en üst kat",
+   "floor":"top floor: en üst kat",
+   "ours":"bizim, bizimki",
+   "yours":"senin, seninki"
+  },
+  "z1":{
+   "there":"orada; there was: vardı",
+   "answered":"cevap vermek",
+   "turned":"turn on: (ışığı) açmak",
+   "playing":"(müzik) çalmak",
+   "next":"next to: yanında"
+  }
+ },
+ "kur":{
+  "0.7":"“than”den sonra isim yok, cümle orada bitiyor: “theirs”, yani “onlarınki”. “their” olsaydı “their apartment” demen gerekirdi.",
+  "0.13":"“Kimin?” sorusu “Whose” ile başlar, eşya hemen arkasına gelir. “who” ise “kim” der, sahibini sormaz.",
+  "1.11":"“isn't” zaten “değil” diyor, yanına “anyone” gelir. “nobody” de olumsuz, ikisi birlikte iki “hiç” olur.",
+  "1.13":"“Bir yer” tek kelime: “somewhere”. “warm” Türkçedeki gibi öne değil, onun arkasına geçer. “thing” ise “şey” demek."
+ },
+ "bosluk":[
+  [
+   "Şoför kutunun sahibini soruyor: “kimin kutusu?”, yani “Whose box”. “Who” “kim” demek, “Who's” ise “Who is”in kısası.",
+   "“Benim” tek başına, arkasında isim yok: “mine”. “my”dan sonra isim gerekirdi: “It's my box”.",
+   "“It's mine” dedi ama değildi: “it wasn't”. “it” tek şey, “weren't” olmaz; “didn't” de “is”in geçmişi değil.",
+   "“Bizim” cümlede tek başına duruyor: “ours”. “our” yanına isim isterdi, “us” ise “bizi, bize” demek.",
+   "Eşya başta söylendi: “this old sofa”. Sonda isim yok, o yüzden “yours”; “your” olsaydı “your sofa” gerekirdi.",
+   "Arkada isim var: “plants”. O zaman “my” gelir. “mine” ismi kendi içinde taşır, yanına “plants” almaz."
+  ],
+  [
+   "Düz, olumlu bir cümle: “bir şey duydum”, “something”. “anything” “değil” ya da soru ister, “somewhere” ise yer anlatır.",
+   "Bu bir soru ve kişi aranıyor: “Kimse var mı?”, yani “anyone”. “nowhere” yer içindir, “thing” ise tek başına “şey” demek.",
+   "“answered” olumlu, “hiç”i baştaki kelime söylemeli: “Nobody”. “Anybody” cümlede “değil” ister, “Nowhere” kişi değil yer.",
+   "Masanın altı, kapının arkası, çorba kâsesi… Hepsi yer: “everywhere”. “everything” “her şey” demek, “every” yanına isim ister.",
+   "“was” olumlu, bu yüzden “hiçbir şey” için “nothing”. “anything” olsaydı “There wasn't” gerekirdi; “no” tek başına kalamaz.",
+   "“My phone” tek şey: “was”. Şarkı o anda çalıyordu, iş sürüyordu: “was playing”. “playing” tek başına zamanı söylemez."
+  ]
+ ],
+ "cikan":[],
+ "don":{
+  "0.0":"“bag” öne geçti, sonda isim kalmadı. “my” isimsiz duramaz, yerine “mine” gelir.",
+  "0.1":"“boxes” öne geçince “their” yalnız kalır ve “theirs” olur. “These” ve “are” değişmez, kutular hâlâ birden çok.",
+  "0.2":"“her” gider, sahibini “Whose” sorar. Eşya hemen arkasına gelir: “Whose coat”. Soruda “is”, “this”in önüne geçer.",
+  "0.3":"“room” zaten bir kez söylendi. “my room” yerine tek kelime: “mine”, yani “benimki”. “my” tek başına kalamaz.",
+  "0.4":"“a friend of mine” hazır kalıptır: “arkadaşlarımdan biri”. Bu kalıbın sonuna “me” ya da “my” değil “mine” gelir.",
+  "0.5":"Emma bir kadın ve arkada isim yok: “hers”. “her” olsaydı “her umbrella” gerekirdi. Kesme işareti de konmaz.",
+  "1.0":"“nobody” “hiç”i kendi taşır, bu yüzden “didn't” gider. Geçmişi artık fiil söyler: “see” değil “saw”.",
+  "1.1":"“nothing” olumsuzluğu içinde taşır, “isn't” yerine “is” gelir. “There isn't nothing” dersen iki olumsuz olur.",
+  "1.2":"“Everyone” “herkes” demek ama tek kişi sayılır. Bu yüzden “are” gider, “is” gelir.",
+  "1.3":"“Değil”i artık “didn't” söylüyor, “nowhere” yerine “anywhere” gelir. “didn't”tan sonra da “went” değil “go”.",
+  "1.4":"“A person” “bir kişi” demek, tek kelimesi “Someone”. O da tek kişi sayılır, “is” olduğu gibi kalır.",
+  "1.5":"“All my friends” çok kişi: “have”. “Everyone” ise tek kişi sayılır, bu yüzden fiil “has” olur."
+ }
+}

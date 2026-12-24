@@ -1,0 +1,21 @@
+{"n":12,
+ "dinleme":{"tur":"Öğretmenden sesli mesaj","ad":"A Very Wet Test","adtr":"Sırılsıklam Bir Sınav","kim":[["Mrs. Berg","k"]],
+  "s":[
+   [0,"Good morning, class! This is Mrs. Berg. You have a question: Where are our English tests?","Günaydın çocuklar! Ben Bayan Berg. Bir sorunuz var: İngilizce sınavlarımız nerede?"],
+   [0,"Well, on Monday they were on my table, and the window was open. It was a very wet night!","Şey, pazartesi günü masamın üstündeydiler ve pencere açıktı. Çok yağmurlu bir geceydi!"],
+   [0,"Now the pages are wet, so I can't read your answers.","Şimdi sayfalar ıslak, o yüzden cevaplarınızı okuyamıyorum."],
+   [0,"There was one umbrella, but it was over my cake. My cake is dry!","Bir şemsiye vardı ama o da pastamın üstündeydi. Pastam kupkuru!"],
+   [0,"Don't be sad. The new test is on Friday, and it is short and easy.","Üzülmeyin. Yeni sınav cuma günü; hem kısa hem kolay."]],
+  "soru":[
+   ["Bayan Berg neden mesaj bırakıyor?",["Sınav kâğıtları ıslandığı için","Şemsiyesi odada olmadığı için","Pazartesi günü okul kapalı olduğu için"],"Yağmur içeri girmiş, sayfalar ıslanmış; öğretmen de onları okuyamıyor."],
+   ["O gece odada ne açıktı?",["Pencere","Kapı","Öğretmenin çantası"],"“The window was open. It was a very wet night!” Yağmur pencereden girmiş."],
+   ["Şemsiye neyin üstündeydi?",["Öğretmenin pastasının","Sınav kâğıtlarının","Öğrenci çantalarının"],"“It was over my cake.” Sınavlar ıslak, pasta kuru!"],
+   ["Yeni sınav nasıl olacak?",["Kısa ve kolay","Uzun ama kolay","Kısa ama zor"],"“It is short and easy.” diyor."]],
+  "not":[["On Monday the tests were on Mrs. Berg's ____.","table"],["Mrs. Berg can't read the students' ____.","answers"],["The new test is on ____.","Friday"]]},
+ "rol":{"ad":"Asansörde bir sabah","yer":"Stockholm'de bir ofiste çalışıyorsun. Bu sabah işe geç geldin. İş arkadaşın Erik seni kapıda bekliyor.","kim":["Erik","e"],
+  "s":[
+   ["Good morning! Where were you at nine o'clock?","Günaydın! Saat dokuzda neredeydin?","Asansörde olduğunu söyle.","I was in the elevator.","Asansördeydim.",["was","elevator"]],
+   ["In the elevator? For an hour? Why?","Asansörde mi? Bir saat boyunca mı? Neden?","Nedenini açıkla: Kapı açık değildi.","Because the door wasn't open.","Çünkü kapı açık değildi.",["because","door"]],
+   ["Oh no! Who was with you?","Eyvah! Yanında kim vardı?","Yanında aşçının olduğunu söyle.","The cook was with me.","Aşçı benimleydi.",["cook","me"]],
+   ["The cook? But our lunch was in his bag!","Aşçı mı? Ama öğle yemeğimiz onun çantasındaydı!","Özür dile, ama yemeğin çok güzel olduğunu söyle.","I'm sorry, but it was very good.","Üzgünüm ama çok güzeldi.",["sorry","good"]]]},
+ "kalip":[["On Monday I was at …","Pazartesi günü …daydım / …deydim."],["The day was long, but …","Gün uzundu ama …"],["It was difficult because …","Zordu çünkü …"],["My friends were there, so …","Arkadaşlarım oradaydı, bu yüzden …"],["There was a … in the room.","Odada bir … vardı."]]}

@@ -1,0 +1,50 @@
+{"n":31,
+"gloss":{
+"m":{"new":"New York: şehrin adı","looking":"look for: aramak","you've":"you have: sen (… beri -yorsun)","applied":"apply for: -e başvurmak","floor":"kat","how":"how long: ne zamandır; nasıl","long":"how long: ne zamandır; uzun","taking":"take photos: fotoğraf çekmek","look":"(bir hâlde) görünmek","interviewed":"mülakat yapmak, görüşmek","too":"too much: çok fazla, gereğinden çok","much":"too much: çok fazla, gereğinden çok","then":"o anda; o hâlde","makes":"make a noise: ses çıkarmak","making":"make a noise: ses çıkarmak","just":"az önce","poor":"zavallı","mean":"I mean: yani","walks":"walk in: içeri girmek","feels":"(sıcak, soğuk) gelmek","colder":"daha soğuk","expecting":"(gelecek birini) beklemek","more":"no more: artık yok","given":"give up: vazgeçmek","up":"give up: vazgeçmek","second":"ikinci","left":"sol","dear":"my dear: canım","truest":"en doğru","gray":"gri; Mr. Gray: adamın soyadı","gray's":"Mr. Gray'in (soyadı)","done":"yapmak","before":"daha önce","anything":"(won't ile) hiçbir şey","well":"iyi, sağlığı yerinde","capable":"yetenekli","work":"çalışmak","start":"from the start: en başından beri","from":"-den, -den beri","take":"take the job: işi kabul etmek","inside":"iç taraf, içerisi","let's":"hadi … -elim","ask":"ask … for …: birinden bir şey istemek","asked":"ask for: istemek, sormak","all":"hepsi, bütün; all right: peki, tamam","right":"all right: peki, tamam","mine":"benim, benimki","ever":"hiç, hiçbir zaman"},
+"z0":{"how":"how long: ne zamandır","long":"how long: ne zamandır","looking":"look for: aramak","next":"next to: yanına, yanında","hall":"koridor","looked":"(bir hâlde) görünmek","about":"hakkında","opened":"açılmak","running":"(bir firmayı) yönetmek","love":"(mektup sonunda) sevgiler"},
+"z1":{"dear":"(mektup başında) sayın","brown":"Ms. Brown: kadının soyadı","weekly":"haftalık","working":"çalışmak","lot":"a lot: çok şey","people":"kişi, insanlar","answered":"cevap vermek","interviewed":"mülakat yapmak, görüşmek","looking":"look for: aramak","known":"(birini) tanımak","times":"kez, kere"}},
+"kur":{
+"0.6":"Bekleyiş bu sabah başladı ve sürüyor: “have been waiting”. “are” yalnız şu ana bakar. Başlangıç anını da “from” değil “since” gösterir.",
+"0.13":"“How long” süreyi zaten soruyor, yanına “since” gelmez. İş hâlâ sürdüğü için “do” değil, “have you been working” gerekir.",
+"1.9":"Başvurular tek tek sayılır: “many”. Kaç tanesinin bittiğini soruyorsun: “have you read”. “been” eklersen uğraşı sormuş olursun.",
+"1.13":"“three times” kaç kez olduğunu söylüyor, bu yüzden “have called”. “nobody” tek kişi gibi sayılır ve “has answered” ister; “did” gerekmez."},
+"bosluk":[[
+"“How long” ne zamandır diye soruyor; bekleyiş geçmişte başladı ve sürüyor. “are you waiting” yalnız şu ana bakar.",
+"“since January” aramanın başladığı ayı veriyor. “am looking” ocağa kadar uzanamaz, “have been looking” uzanır.",
+"Hepsi dün oldu ve bitti: “arrived”, “sat”, “looked” ve “gave”. “have given” dün gibi bitmiş bir güne bağlanmaz.",
+"“for thirty years”: otuz yıl önce başladı, adam hâlâ patron. “runs” yalnız bugünü söyler, otuz yılı taşımaz.",
+"Annen haberi duyunca başladı, hâlâ söylüyor: “since I told her”. “is singing” bu başlangıç anını taşıyamaz.",
+"“since six this morning” işin saat altıda başladığını söylüyor. Sandviçler hâlâ yapılıyor: “have been making”."],[
+"İş pazartesi başladı ve sürüyor: “since Monday”. “am working” yalnız bugünü anlatır, pazartesiye uzanmaz.",
+"“two hundred” bir sayı, yani sonucu söylüyorsun: “have sent”. “send” kelimesinin 3. hâli “sent” olur, “have send” denmez.",
+"“for three days” uğraşın süresi ve makine hâlâ bozuk. “have fixed” deseydin tamir bitmiş olurdu.",
+"Birini tanımak uğraş değil, durumdur: “know” süreyle bile -ing almaz. “for only two days” yüzünden yalın “know” da yetmez.",
+"“six times” kaç kez aradığını söylüyor, bu yüzden “has called”. “has been calling” süreyi anlatır, sayıyla kullanılmaz.",
+"Mert daha fazla “sorumluluk” istiyor: “responsibility”. “applicant” aday, “department” bölüm demek; “more” ile tekil kalamazlar."]],
+"cikan":[
+"“So far” bugüne kadar demek ve on beş yıldır yazılan listeye bağlanıyor. “lines” de listedeki satırlar.",
+"“He” dayı, “my letter” derginin ret mektubu, “the notebook” ise bir önceki cümledeki küçük, kirli defter.",
+"Hemen arkadan “The short one” ve “The long one” geliyor. İkisi de bu cümledeki “two pieces of paper” sözünü açıyor.",
+"“them” genç adaylar. Zor sorudan sonra çoğu susuyor; arkadan gelen “The ones who laugh” ise susmayan ötekiler."],
+"don":{
+"0.0":"“two years ago” başladığın andı. Hâlâ çalışıyorsan süreyi söylersin: “for two years”. O zaman “started” ve “ago” gider.",
+"0.1":"“in May” başlangıç ayıydı, yeni cümlede “since May” olur. “is looking” mayısa uzanamaz; “has been looking” uzanır.",
+"0.2":"“How long” zaten süreyi soruyor, “for ten years” düşer. Soruda “has” kişinin önüne geçer: “has she been teaching”.",
+"0.3":"Yağmur pazartesi başladı, hâlâ yağıyor. İki fiilin işini tek başına “has been raining” görür, “on Monday” da “since Monday” olur.",
+"0.4":"“six months ago” bir an, “for six months” ise bir süredir. Hâlâ öğreniyorsun, bu yüzden “began” yerine “have been learning”.",
+"0.5":"Geldikleri saat bekleyişin başladığı an: “since nine o'clock”. Adaylar birden çok kişi, bu yüzden “has” değil “have been waiting”.",
+"1.0":"Ne zamandır yazdığını anlatıyorsun: “have been writing”. Dokuz, başlangıç saati, bu yüzden “since nine”. “for nine” süre gibi okunurdu.",
+"1.1":"Artık “kaç tane?” sorusuna cevap veriyorsun: “forty customers”. Sayı varsa sonuç söylenir: “has called”, “been calling” değil.",
+"1.2":"Arabaya sahip olmak uğraş değil, durumdur; “has been having” denmez. Mayısta aldı, hâlâ onda: “has had … since May”.",
+"1.3":"“fifty people” bir sayı, bu yüzden “have interviewed”. Pazartesi yalnız başlangıç günü; “on Monday” yerine “since Monday” gelir.",
+"1.4":"“meet” ilk tanışma anıdır, beş yıl sürmez. Süren şey tanımaktır: “have known”. “know” bir durumdur, -ing almaz.",
+"1.5":"“two hours ago” başladığı andı, süre olarak “for two hours” dersin. “is fixing” bu iki saati taşıyamaz: “has been fixing”."},
+"alt":{
+"0.0":["I have been waiting for you since nine."],
+"0.3":["It has been raining since six, so take an umbrella."],
+"0.26":["Have you been painting again? Your hands are blue!"],
+"0.30":["I'm so tired. I have been carrying boxes since six."],
+"0.32":["If you have been waiting more than an hour, call my assistant.","Call my assistant if you have been waiting more than an hour."],
+"1.10":["Don't worry, the manager has already read your application.","Don't worry, the manager has read your application already."],
+"1.30":["I've been reading her book since Sunday and have finished half of it."]}
+}

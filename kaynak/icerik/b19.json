@@ -1,0 +1,25 @@
+{"n":19,
+ "dinleme":{"tur":"Radyo röportajı","ad":"Mrs. Novak's Soup","adtr":"Bayan Novak'ın Çorbası","kim":[["Petr","e"],["Mrs. Novak","k"]],
+  "s":[
+   [0,"Mrs. Novak, tell us your story. When did you lose your ring?","Bayan Novak, bize hikâyenizi anlatın. Yüzüğünüzü ne zaman kaybettiniz?"],
+   [1,"Sixteen years ago. I was working in the garden when it fell. I looked for it all day, but I didn't find it.","On altı yıl önce. Bahçede çalışıyordum, o sırada düştü. Bütün gün aradım ama bulamadım."],
+   [0,"Were you angry?","Kızdınız mı?"],
+   [1,"No, I was sad, because it was my mother's ring. My husband bought me a new one, but it wasn't the same.","Hayır, üzüldüm, çünkü annemin yüzüğüydü. Kocam bana yenisini aldı ama aynı şey değildi."],
+   [0,"And what happened last Sunday?","Peki geçen pazar ne oldu?"],
+   [1,"I was making soup. My grandson was washing the carrots when he started to laugh. “Look!” he said. “This carrot is wearing a ring!”","Çorba yapıyordum. Torunum havuçları yıkarken birden gülmeye başladı. “Bak!” dedi. “Bu havuç yüzük takmış!”"],
+   [0,"That's a great story! And what did you do with the carrot?","Ne güzel bir hikâye! Peki havucu ne yaptınız?"],
+   [1,"I took a photo of it, and then we ate it. It was the most expensive soup of my life!","Fotoğrafını çektim, sonra da onu yedik. Hayatımın en pahalı çorbasıydı!"]],
+  "soru":[
+   ["How did Mrs. Novak lose the ring?",["It fell while she was working outside.","It fell while she was making soup.","It fell while she was washing carrots."],"“I was working in the garden when it fell.” Çorba ve havuçlar, yüzüğün bulunduğu güne ait."],
+   ["Why was the ring important to her?",["It came from her mother.","It was very expensive.","Her husband bought it for her."],"“It was my mother's ring.” Kocası sonradan yeni bir yüzük almış."],
+   ["Who saw the ring first?",["Her grandson","Her husband","Petr, the reporter"],"Havuçları yıkayan torunu gülmeye başlamış: “This carrot is wearing a ring!”"],
+   ["Why does she call the soup “expensive”?",["One of its carrots had a ring on it.","She paid a lot for the carrots.","She sold her ring to make it."],"Şaka yapıyor: Yüzük, çorbanın havuçlarından birinin üstündeydi."]],
+  "not":[["Mrs. Novak lost her ring ____ years ago.","sixteen"],["She looked for it ____, but she didn't find it.","all day"],["Before they ate the carrot, she took a ____ of it.","photo"]]},
+ "rol":{"ad":"İşe geç kalınca","yer":"Prag'da bir ofiste çalışıyorsun. Bugün işe iki saat geç kaldın. Müdürün Jana sana nedenini soruyor.","kim":["Jana","k"],
+  "s":[
+   ["Good morning. You are two hours late! What happened?","Günaydın. İki saat geç kaldınız! Ne oldu?","Otobüs beklerken bir kaplumbağanın geldiğini söyle.","I was waiting for the bus when a turtle came.","Otobüs bekliyordum, o sırada bir kaplumbağa geldi.",["waiting","turtle"]],
+   ["A turtle? In the city? What was it doing?","Kaplumbağa mı? Şehrin ortasında mı? Ne yapıyordu?","Çok yavaş bir şekilde karşıdan karşıya geçtiğini söyle.","It was crossing the street very slowly.","Çok yavaş bir şekilde karşıdan karşıya geçiyordu.",["crossing","slowly"]],
+   ["Oh! And what were the drivers doing?","Aa! Peki şoförler ne yapıyordu?","Beklerken güldüklerini söyle.","They were laughing while they were waiting.","Beklerken gülüyorlardı.",["laughing","waiting"]],
+   ["Did you help the poor animal?","Zavallı hayvana yardım ettiniz mi?","Evet de; sen onu taşırken otobüsünün gittiğini söyle.","Yes. While I was carrying it, my bus left.","Evet. Ben onu taşırken otobüsüm gitti.",["carrying","bus"]],
+   ["That's a strange story. Is it really true?","Garip bir hikâye. Gerçekten doğru mu?","Doğru olduğunu söyle; kaplumbağa hâlâ çantanda!","Yes, it's true. The turtle is still in my bag!","Evet, doğru. Kaplumbağa hâlâ çantamda!",["true","bag"]]]},
+ "kalip":[["One day I was walking in … when …","Bir gün …'de yürüyordum, o sırada …"],["It happened … years ago.","Bu olay … yıl önce oldu."],["While I was …, I heard something strange.","Ben …ken garip bir şey duydum."],["Everybody was looking at me.","Herkes bana bakıyordu."],["I still laugh when I think about it.","Aklıma gelince hâlâ gülüyorum."]]}

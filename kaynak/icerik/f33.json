@@ -1,0 +1,50 @@
+{"n":33,
+"gloss":{
+"m":{"falling":"(kar) yağmak","get":"get used to: alışmak","used":"used to: eskiden; get / be used to: alışmak","greatest":"en büyük","great":"büyük","wool":"yün yumağı","good":"iyi; good at: -de başarılı","how":"ne kadar (How kind!: Ne naziksiniz!)","kind":"nazik, kibar","tired":"tired of: -den bıkmış","takes":"(zaman) almak, sürmek","afraid":"afraid of: -den korkan","speak":"konuşmak","there":"there is: var; orada","there's":"there is: var","warm":"sıcacık, ılık","dear":"(seslenirken) canım, yavrum","look":"look after: ilgilenmek; look for: aramak","after":"look after: ilgilenmek, bakmak","use":"did … use to: eskiden … miydi","out":"out there: orada, dışarıda","one":"bir; the one who: … yapan kişi","move":"yerinden kıpırdamak","moving":"(birini) başka yere taşımak","answered":"cevap vermek","gotten":"get used to: alışmak","familiar":"familiar with: -i iyi tanıyan","held":"hold together: bir arada tutmak","together":"hold together: bir arada tutmak","well":"iyi, sağlığı yerinde","that's":"that's all: hepsi bu kadar","all":"that's all: hepsi bu kadar","ends":"bitmek, sona ermek","coming":"come back: geri gelmek","back":"come back: geri gelmek","anything":"(olumsuzda) hiçbir şey","throw":"throw away: çöpe atmak","away":"throw away: çöpe atmak","ever":"şimdiye kadar","sorry":"sorry about that: kusura bakma","about":"sorry about that: kusura bakma","first":"for the first time: ilk kez","time":"for the first time: ilk kez","proud":"proud of: ile gurur duyan","enough":"yeterince","will":"nobody will: kimse (söylemek) istemiyor","made":"örmek, yapmak"},
+"z0":{"used":"used to: eskiden; get / be used to: alışmak","hard":"sert","put":"put on: giymek","market":"market, çarşı","grew":"grow up: büyümek","up":"grow up: büyümek","first":"at first: ilk başta","got":"get used to: alışmak","think":"sanmak, düşünmek"},
+"z1":{"floor":"kat","heating":"ısıtma, kalorifer","next":"next to: yanında, bitişiğinde","cook":"aşçı","smells":"kokmak","afraid":"afraid of: -den korkan","good":"good at: -de iyi, başarılı","there":"there is: var","just":"yalnızca, sadece","tired":"tired of: -den bıkmış","hard":"zor","stop":"bırakmak, durmak","get":"get used to: alışmak","used":"get used to: alışmak","friendly":"cana yakın, dost canlısı"}},
+"kur":{
+"0.10":"Eski günler anlatılıyor: “didn't use to” arkasında fiil yalın kalır, “knowing” olmaz. “are” gelirse konu alışkın olmaya kayar.",
+"0.13":"“are” yanına “get” değil “getting” gelir, çünkü alışma sürüyor. “used” ise bu kalıpta hiç değişmez, “use” olmaz.",
+"1.9":"“interested” kelimesinin eşi “in”. Ondan sonra fiil -ing alır: “meet” değil “meeting”. “-le tanışmak” derken “with” de gerekmez.",
+"1.13":"“Asansörden” sözündeki -den seni “from” kelimesine çekmesin: “responsible” kelimesinin eşi “for”. “Who” soruda en başta durur."},
+"bosluk":[[
+"İzmir'deki eski günler: “used to swim”. Başına “am” gelseydi alışkınım demek olur, arkasına da “swimming” isterdi.",
+"Carol soğuğa alışkın, bunu “is” söyler. “is” olmadan “used to” eskiden demektir ve arkasına “the cold” değil bir fiil ister.",
+"“At first” ilk günleri anlatıyor, o dönem bitti: “fell”. Yanındaki “couldn't walk” da geçmişte duruyor.",
+"“Slowly” yavaş yavaş alıştığını gösteriyor: “got used to”. “got used” içinde “to” eksik, yalın “used to” ise eskiden demek.",
+"“enjoy” arkasından gelen fiil hep -ing alır: “enjoy walking”. “want to walk” kalıbı seni şaşırtmasın.",
+"Eskiden öyle sanırdı, artık kendisi de Carol gibi. “am used to” ya da “got used to” olsaydı “think” değil “thinking” gelirdi."],[
+"“Bahçeden sorumlu” derken -den seni “from” kelimesine çeker. Oysa “responsible” kelimesinin eşi “for”.",
+"“Aşçıyla evli” sözündeki -yla yüzünden “with” gelir sanırsın. Evlilik iki kişiyi “to” ile bağlar: “married to”.",
+"“in” gibi küçük bir kelimeden sonra fiil -ing alır: “interested in playing”. “in play” ya da “in to play” denmez.",
+"“Köpekten” derken “from” kullanma, “afraid” kelimesinin eşi “of”. “afraid to” ise arkasına köpek değil bir fiil ister.",
+"“at” küçük kelimesinden sonra fiil -ing ile isim kılığına girer: “good at sleeping”. “at sleep” ya da “at slept” olmaz.",
+"Komşular yorgun değil, piyanodan bıkmış: “tired of”. Bıkmak anlamında “tired” yanına “with” ya da “to” almaz."]],
+"cikan":[
+"“it” duvardaki vuruş sesi, yani “a knocking sound”. Arkadan gelen “It's only the old heater” da bu korkuyu yatıştırıyor.",
+"“Then” üzüldüğü günlerin sonunu getiriyor. “shoes” sözünü de arkadan gelen “red boots” ve “little green ones” açıyor.",
+"“he” Mr. Novak. Sohbeti sevmediği için iki ay tek bir sesle yetiniyor; arkadaki “Then” ise değişen günü anlatıyor.",
+"“They” listedeki yedi kişi. Önceki cümlede “phone numbers” geçtiği için “expecting your call” tam buraya bağlanıyor."],
+"don":{
+"0.0":"Eskiden öyleydi, artık değil: “used to”. Arkasında fiil yalın kalır: “live”. “now” yarısını yazmana gerek yok, “used to” onu da söyler.",
+"0.1":"“normal for me” yerine “alışkınım” diyorsun: “am used to”. “am” düşerse “eskiden” anlamı çıkar ve cümle yarım kalır.",
+"0.2":"Alışkınım derken “to” arkasında fiil -ing alır: “getting up”. “I used to get up” deseydin eskiden kalkardım demek olurdu.",
+"0.3":"Okul eskiden vardı, artık yok: “There used to be”. “used to” arkasında “was” değil yalın “be” gelir.",
+"0.4":"Alışkın değilim: “am not used to”. Ardından “live” değil “living” gelir. “didn't use to” deseydin eski günleri anlatırdın.",
+"0.5":"Her gün biraz daha alışıyorsunuz, iş sürüyor: “getting used to”. “We are used to” deseydin alışma çoktan bitmiş olurdu.",
+"1.0":"İlginç olan tarih, ilgilenen sensin: “interesting” değil “interested”. “Tarihle” derken de “with” değil “in” gelir.",
+"1.1":"“well” çizme işini anlatıyordu, “good” ise kişiyi anlatır: “She is good”. Beceri “at” ile bağlanır, fiil -ing alır: “at drawing”.",
+"1.2":"“responsibility” sorumluluk, “responsible” sorumlu demek: “I am responsible”. “Çocuklardan” için “from” değil “for” gelir.",
+"1.3":"“can't” gider, yerine “am not good” gelir. “at” arkasında fiil yalın kalmaz: “dance” değil “dancing”.",
+"1.4":"“almost the same” neredeyse aynı, yani “similar”. İki evi birbirine “to” bağlar: “similar with” değil “similar to”.",
+"1.5":"“Pilotla evli” derken -la seni “with” kelimesine çeker. “married” kelimesinin eşi “to”: “married to a pilot”."},
+"alt":{
+"g1.13":["Who in this building is responsible for the elevator?"],
+"0.9":["My neighbors are used to the sound of trains."],
+"0.22":["Did your family use to spend summers in a village?","Did your family use to spend summers in the village?"],
+"0.23":["On this corner there didn't use to be a bank."],
+"0.26":["How long did it take you to get used to snow?"],
+"0.35":["Before I moved here, I used to think snow was fun.","I used to think snow was fun before I moved here."],
+"1.22":["Are you interested in hockey or only the food?","Are you interested in hockey or only in food?"]}
+}

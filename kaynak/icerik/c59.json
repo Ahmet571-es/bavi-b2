@@ -50,7 +50,7 @@
 ],
 "madde":[
 ["Hurry up, because the ceremony [is about to] start.","Acele et, çünkü tören başlamak üzere.",["is about","about to","is about for"],"Tam olmak üzere: is about to + yalın fiil."],
-["You [are supposed to] take off your shoes here.","Burada ayakkabılarını çıkarman gerekiyor.",["suppose to","are suppose","are supposing to"],"Kural ya da beklenti: are supposed to + yalın fiil."],
+["You [are supposed to] take off your shoes here.","Burada ayakkabılarını çıkarman gerekiyor.",["suppose to","are suppose","are supposing to"],"Kural ya da beklenti: are supposed to + yalın fiil.",["You are supposed to take your shoes off here.","Here you are supposed to take off your shoes.","Here you are supposed to take your shoes off."]],
 ["The train [is due to] leave at half past nine.","Trenin dokuz buçukta kalkması planlanıyor.",["is due","due to","is due for"],"Tarifeye göre: is due to + yalın fiil."],
 ["It [is likely to] rain during the festival.","Festival sırasında büyük ihtimalle yağmur yağacak.",["is likely","likely to","is like to"],"Büyük ihtimal: is likely to + yalın fiil.",["During the festival, it is likely to rain."]],
 ["With so many visitors, the old bridge [is bound to] break.","Bu kadar çok ziyaretçiyle eski köprü kesin çökecek.",["is bound","bounds to","is bound for"],"Kaçınılmaz, kesin: is bound to + yalın fiil.",["The old bridge is bound to break with so many visitors."]],
@@ -62,8 +62,8 @@
 ["What time [are we supposed to] meet the guide?","Rehberle saat kaçta buluşmamız gerekiyor?",["do we suppose to","are we suppose","we are supposed to"],"Soruda are, kişinin önüne geçer: are we supposed to."],
 ["The restored palace [is due to] open next spring.","Restore edilen sarayın gelecek bahar açılması planlanıyor.",["is due","is due for","dues to"],"Planlanmış, tarihi belli: is due to + yalın fiil.",["Next spring, the restored palace is due to open."]],
 ["If you never practice, you [are bound to] forget the steps.","Hiç çalışmazsan adımları kesin unutursun.",["are bound","bound to","are binding to"],"Kesin sonuç: are bound to + yalın fiil.",["You are bound to forget the steps if you never practice."]],
-["My grandfather [is about to] tell his favorite story again.","Dedem en sevdiği hikâyeyi yine anlatmak üzere.",["is about","is about of","about to"],"Birazdan başlıyor: is about to + yalın fiil."],
-["They [were due to] arrive yesterday, but the road was closed.","Dün varmaları planlanmıştı ama yol kapalıydı.",["were due","were due for","due to"],"Geçmişteki plan: were due to + yalın fiil."],
+["My grandfather [is about to] tell his favorite story again.","Dedem en sevdiği hikâyeyi yine anlatmak üzere.",["is about","is about of","about to"],"Birazdan başlıyor: is about to + yalın fiil.",["My grandfather is again about to tell his favorite story."]],
+["They [were due to] arrive yesterday, but the road was closed.","Dün varmaları planlanmıştı ama yol kapalıydı.",["were due","were due for","due to"],"Geçmişteki plan: were due to + yalın fiil.",["Yesterday they were due to arrive, but the road was closed."]],
 ["Old traditions [are likely to] change when young people move away.","Gençler taşınıp gidince eski gelenekler büyük ihtimalle değişir.",["are likely","likely to","are like to"],"Büyük ihtimal: are likely to + yalın fiil.",["When young people move away, old traditions are likely to change."]]
 ],
 "don":[
@@ -79,7 +79,7 @@
 ],
 "madde":[
 ["I [had to] wear a strange costume yesterday.","Dün tuhaf bir kostüm giymek zorunda kaldım.",["must","musted","had"],"Geçmişte zorunluluk: had to + yalın fiil.",["Yesterday, I had to wear a strange costume."]],
-["You [needn't have brought] a gift, but thank you.","Hediye getirmene gerek yoktu ama teşekkür ederim.",["needn't brought","needn't had brought","don't need brought"],"Getirdin ama gerek yoktu: needn't have + 3. hâl."],
+["You [needn't have brought] a gift, but thank you.","Hediye getirmene gerek yoktu ama teşekkür ederim.",["needn't brought","needn't had brought","don't need brought"],"Getirdin ama gerek yoktu: needn't have + 3. hâl.",["Thank you, but you needn't have brought a gift."]],
 ["The museum was free, so we [didn't need to] pay.","Müze ücretsizdi, para ödememize gerek kalmadı.",["needn't to","didn't needed to","weren't need to"],"Gerek yoktu, yapmadık: didn't need to + yalın fiil."],
 ["He [had to] sell his carpet because he needed money.","Paraya ihtiyacı olduğu için halısını satmak zorunda kaldı.",["had","musted","must to"],"Mecburdu, yaptı: had to + yalın fiil.",["Because he needed money, he had to sell his carpet."]],
 ["I [needn't have cooked] so much, because only two guests came.","Boşuna bu kadar yemek yapmışım, çünkü yalnız iki misafir geldi.",["needn't cooked","needn't had cooked","needn't have cook"],"Pişirdim ama boşunaymış: needn't have cooked.",["Because only two guests came, I needn't have cooked so much."]],
@@ -93,7 +93,7 @@
 ["Nobody told me about the rule, so I [had to] guess.","Kimse bana kuraldan söz etmedi, tahmin etmek zorunda kaldım.",["had","needed","musted"],"Başka çarem yoktu: had to + yalın fiil."],
 ["[Did you need to] change the fabric, or was it fine?","Kumaşı değiştirmen gerekti mi, yoksa iyi miydi?",["Needed you to","Did you needed to","Did you need"],"Did varsa need yalın kalır: Did you need to …?"],
 ["I [needn't have hurried], because the train was an hour late.","Boşuna acele etmişim, çünkü tren bir saat geç kaldı.",["needn't hurried","needn't had hurried","needn't have hurry"],"Acele ettim ama boşunaymış: needn't have hurried.",["Because the train was an hour late, I needn't have hurried."]],
-["In those days, people [had to] make everything by hand.","O günlerde insanlar her şeyi elle yapmak zorundaydı.",["musted","had","must to"],"Geçmişte zorunluluk herkes için aynıdır: had to.",["People had to make everything by hand in those days."]]
+["In those days, people [had to] make everything by hand.","O günlerde insanlar her şeyi elle yapmak zorundaydı.",["musted","had","must to"],"Geçmişte zorunluluk herkes için aynıdır: had to.",["People had to make everything by hand in those days.","People in those days had to make everything by hand."]]
 ],
 "don":[
 ["I must leave early today.","I had to leave early yesterday.","“today” yerine “yesterday” koy, geçmişe çevir"],

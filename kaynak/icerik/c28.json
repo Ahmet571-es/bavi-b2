@@ -49,7 +49,7 @@
 {"b":"Dikkat!","m":"Türkçede tek bir ek yeter: yap-ıl-ır. İngilizcede is / are unutulursa eşya işi kendisi yapmış gibi olur!","y":"These bags make in Morocco.","o":[["These bags are made in Morocco.","Bu çantalar Fas'ta yapılır."]]}],
 "madde":[
 ["This bag [is made] in Morocco.","Bu çanta Fas'ta yapılır.",["makes","made","is make"],"“Yapılır” = is made. is düşerse cümle bozulur."],
-["Fresh oranges [are sold] here.","Burada taze portakal satılır.",["is sold","are sell","sells"],"oranges çoğul: are + sold."],
+["Fresh oranges [are sold] here.","Burada taze portakal satılır.",["is sold","are sell","sells"],"oranges çoğul: are + sold.",["Here fresh oranges are sold."]],
 ["English [is spoken] in this shop.","Bu dükkânda İngilizce konuşulur.",["speaks","is speak","is speaking"],"İngilizce konuşmaz, konuşulur: is spoken.",["In this shop English is spoken."]],
 ["The streets [are cleaned] every night.","Sokaklar her gece temizlenir.",["is cleaned","clean","are cleaning"],"Sokaklar temizlemez, temizlenir: are cleaned.",["Every night the streets are cleaned."]],
 ["This honey [isn't produced] in the city.","Bu bal şehirde üretilmiyor.",["doesn't produced","isn't produce","aren't produced"],"Olumsuzu: isn't + üçüncü hâl."],
@@ -58,11 +58,11 @@
 ["The price [is written] on the bottom.","Fiyat altta yazılı.",["writes","is write","is writing"],"“Yazılı, yazılır” = is written."],
 ["These shoes [are made] by my father.","Bu ayakkabılar babam tarafından yapılıyor.",["is made","are make","make"],"shoes çoğul: are made. “Tarafından” = by."],
 ["Breakfast [is served] until ten.","Kahvaltı ona kadar servis edilir.",["serves","is serve","is serving"],"Kahvaltı servis etmez, edilir: is served."],
-["Old books [are bought] and sold here.","Burada eski kitap alınır ve satılır.",["are buy","is bought","are buying"],"buy → bought; books çoğul: are bought."],
+["Old books [are bought] and sold here.","Burada eski kitap alınır ve satılır.",["are buy","is bought","are buying"],"buy → bought; books çoğul: are bought.",["Here old books are bought and sold."]],
 ["Credit cards [aren't accepted] in the small shops.","Küçük dükkânlarda kredi kartı kabul edilmez.",["don't accept","isn't accepted","aren't accept"],"Kart kabul etmez, kabul edilir: aren't accepted.",["In the small shops credit cards aren't accepted."]],
 ["The boxes [are carried] to the market by truck.","Kutular pazara kamyonla taşınır.",["carry","are carry","is carried"],"carry → carried; boxes çoğul: are carried.",["The boxes are carried by truck to the market."]],
 ["What [is] this tool used for?","Bu alet ne için kullanılır?",["does","do","has"],"“Kullanılır” = is used; soruda is öne geçer."],
-["This song [isn't played] on the radio anymore.","Bu şarkı artık radyoda çalınmıyor.",["isn't play","doesn't played","aren't played"],"“Çalınmıyor” = isn't + played."],
+["This song [isn't played] on the radio anymore.","Bu şarkı artık radyoda çalınmıyor.",["isn't play","doesn't played","aren't played"],"“Çalınmıyor” = isn't + played.",["This song isn't played anymore on the radio."]],
 ["How many cars [are sold] in this town every month?","Bu kasabada her ay kaç araba satılıyor?",["is sold","do sold","are sell"],"cars çoğul: are + sold.",["How many cars are sold every month in this town?"]]],
 "don":[
 ["They make these bags in this town.","These bags are made in this town.","“These bags” ile başla, kimin yaptığını söyleme"],

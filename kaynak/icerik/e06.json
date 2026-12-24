@@ -1,0 +1,24 @@
+{"n":6,
+ "gloss":{
+  "o":{"go":"gitmek; go to bed: yatmak","bed":"go to bed: yatmak","home":"come home: eve gelmek","have":"have breakfast: kahvaltı etmek","dinner":"have dinner: akşam yemeği yemek","do":"soru yardımcısı; Yes, I do: evet, severim","work":"iş; çalışmak","on":"on Sunday: pazar günü"},
+  "s":{"work":"çalışmak","on":"on Monday: pazartesi günü","do":"soru yardımcısı; Yes, I do: evet, çalışırım","and":"peki, ya","don't":"No, I don't: hayır, yok","when":"ne zaman","does":"my mom does: annem yapar"},
+  "n":{"children's":"children's hospital: çocuk hastanesi","from":"from … to …: -den -e kadar","to":"-e; from … to …: -den -e kadar","usually":"genellikle","home":"come home: eve gelmek","on":"on Fridays: cuma günleri","sleep":"sleep late: geç kalkmak; uyku","late":"sleep late: geç kalkmak"},
+  "r":{"good":"good afternoon: iyi günler","afternoon":"good afternoon: iyi günler","when":"ne zaman","work":"iş; çalışmak","on":"on weekends: hafta sonları","nice":"ne güzel!","that's":"that is: bu"}
+ },
+ "rolalt":[
+  ["At nine, I go to work."],
+  ["No, on weekends I never work.","I never work on weekends, no."],
+  ["Usually, I eat dinner at ten.","I eat dinner at ten, usually.","At ten, I usually eat dinner."],
+  ["I sometimes sleep at the office!","I sleep at the office sometimes!"]
+ ],
+ "rolyan":{
+  "1":["No, I don't. I always work on Mondays.","Yes, he does. He always works on Mondays."],
+  "5":["No, I'm not. I sleep on Saturdays!","Yes, I do. I never have an hour on Saturdays!"],
+  "7":["At home with my mom. Do you cook?","Usually bread and cheese. Do you cook?"]
+ },
+ "donalt":{
+  "0.3":["On Saturday, does your mom work?"],
+  "1.2":["In June, we go to Rome."],
+  "1.3":["In the afternoon, I eat lunch."],
+  "1.4":["Usually, he is early."]
+ }}

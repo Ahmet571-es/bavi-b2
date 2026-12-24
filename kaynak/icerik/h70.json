@@ -1,0 +1,33 @@
+{
+ "n": 70,
+ "ayir": [
+  [
+   "yesterday “dün”: konuştuğu güne göre sayıyor",
+   "“bir gün önce” demek, yesterday aktarılınca bu olur",
+   "tomorrow “yarın”: konuştuğu güne göre sayıyor",
+   "“ertesi gün” demek, tomorrow aktarılınca bu olur",
+   "ago şu andan geriye sayar: iki gün önce",
+   "before o günden geriye sayar: ago aktarılınca bu olur",
+   "next month “gelecek ay”: konuştuğu aya göre",
+   "“ertesi ay” demek, next month aktarılınca bu olur",
+   "tonight “bu gece”: konuştuğu günün gecesi",
+   "“o gece” demek, tonight aktarılınca bu olur",
+   "last week “geçen hafta”: konuştuğu haftaya göre",
+   "“bir hafta önce” demek, last week aktarılınca bu olur"
+  ],
+  [
+   "regret to inform: “üzülerek bildiririz”",
+   "guess what: “bil bakalım ne oldu”",
+   "prior to, before'un ciddi eşi",
+   "be required to, need to'nun ciddi eşi",
+   "Dad diyor: babasına teşekkür ediyor",
+   "regarding, about'un ciddi eşi",
+   "can't wait: I düşmüş, sohbet gibi",
+   "sincerely + ad soyad: iş mektubunun kapanışı",
+   "honey “canım” demek, yakınına yazıyor",
+   "sir or madam: tanımadığı birine sesleniyor",
+   "“yine ben” diyor, onu tanıyan birine yazıyor",
+   "love, Mom: annesinden gelen not"
+  ]
+ ]
+}

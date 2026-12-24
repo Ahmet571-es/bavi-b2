@@ -1,0 +1,53 @@
+{"n":36,
+"gloss":{
+"m":{"left":"(yerden) ayrılmak; (bir şeyi) bırakmak","before":"-den önce; daha önce","came":"come up: (güneş) doğmak","up":"come up: (güneş) doğmak","june":"June: park görevlisinin adı","ranger":"park ranger: park görevlisi","watch":"watch out for: -e dikkat etmek","out":"watch out for: -e dikkat etmek","course":"of course: tabii ki, elbette","looking":"look for: aramak","lost":"kaybetmek","tying":"bağlamak","hurt":"incitmek, yaralamak","sadly":"ne yazık ki","only":"only just: daha yeni; sadece","just":"only just: daha yeni, az önce","purpose":"on purpose: bilerek","by":"(bir saate) kadar, doğru","let":"let me: izin ver de … -eyim","then":"sonra; o hâlde","there's":"there is: var","yours":"a cousin of yours: senin bir kuzenin","looks":"görünmek","running":"koşmak","back":"geri","washed":"wash away: silip süpürmek","away":"wash away: silip süpürmek; run away: kaçmak","getting":"giderek … olmak (küçülmek, uzamak)","gets":"get wet: ıslanmak","end":"uç","ball":"yumak, top","longer":"daha uzun","thinner":"daha ince","too":"fazla, gereğinden çok","break":"kopmak","ran":"run away: kaçmak","sharpest":"en keskin","stopped":"(yağmur) dinmek, durmak","lying":"yatmak, uzanmak","there":"there was: vardı","next":"next to: yanında, yanına","prettier":"daha güzel","rescue":"kurtarma (işi)","last":"son"},
+"z0":{"put":"put up: (çadır) kurmak","up":"put up: (çadır) kurmak","walk":"go for a walk: yürüyüşe çıkmak","back":"come back: geri dönmek","gone":"yok olmuş, gitmiş","such":"böyle, bu kadar","before":"daha önce","anything":"(olumsuzda) hiçbir şey","there":"oraya; there it was: işte oradaydı","little":"küçük"},
+"z1":{"seventy-nine":"yetmiş dokuz","died":"(telefonun) şarjı bitmek","before":"önce; -den önce","just":"sadece","down":"sit down: oturmak","took":"take out: çıkarmak","out":"take out: çıkarmak","stopped":"(rüzgâr) dinmek, durmak","more":"two more hours: iki saat daha","left":"(bir yerde) bırakmak, unutmak"}},
+"kur":{
+"0.10":"“had” herkeste aynıdır, “we” ile de “has” olmaz. Arkasından 3. hâl gelir: “went” değil “been”. “never” ikisinin arasında durur.",
+"0.13":"Ayakkabıyı önce seçtin, ayağın sonra ağrıdı: eski olan “had chosen”. “has” bugünden bakar, “choosing” ise 3. hâl değil.",
+"1.11":"Göle yaklaşmak sürüyordu; “we” ile “was” değil “were” gelir. Sesi bir anda duydunuz, bu yüzden “hear” değil “heard”.",
+"1.13":"Çadır yağmurdan önce kuruldu. Yağmur da geçmişte kaldığı için ondan öncesine “had” bakar; “have” ve “has” bugünden bakar."},
+"bosluk":[[
+"Siz dönmeden önce çantalar açılmıştı: “had opened”. “came back” geçmişte, “has” ona yetişemez; “had open” içinde 3. hâl yok.",
+"Hikâye geçen sonbaharda, ondan öncesine “had” bakar. Dizi “see, saw, seen” diye gider: “had” yanına “saw” değil “seen” gelir.",
+"Nora o gün kızgındı, yemek yememesi daha da eski: “hadn't eaten”. “hasn't” bugünden bakar, “ate” ise 3. hâl değil.",
+"Ses bir şeyin arkasından geliyor: “bushes” çalılar. “injuries” yaralanmalar, “distances” uzaklıklar demek; arkalarına ayı saklanmaz.",
+"Nasıl yürüdünüz? Yavaşça: “slowly”. “slow” bir kişinin ya da şeyin yavaş olduğunu söyler, yürüyüşü anlatmaz.",
+"Ayı uyurken yemek çoktan bitmişti: “had eaten”. “has” geçmişteki hikâyeye uymaz, “had” yanında “ate” de kullanılmaz."],[
+"Rüzgâr sertleştiğinde tırmanış sürüyordu. “Last Sunday” yüzünden “are” olmaz, “we” yüzünden de “was” olmaz.",
+"Şarj sen haritaya bakmadan bir saat önce bitmişti: “had died”. “has” bugünden bakar, “had die” içinde 3. hâl yok.",
+"Endişe o anda, pusulayı almamak ondan önce: “hadn't brought”. “bring” kelimesinin 3. hâli “brought” olur.",
+"Dede sırayla oturdu, çantayı açtı, eşyaları çıkardı: “sat”, “opened”, “took”. Peş peşe işlerin arasına “was taking” girmez.",
+"“While” süren işin önünde durur: çay içiyordunuz. “we” ile “was” değil “were” gelir, “are” ise bugünü anlatır.",
+"Yüzü değişmeden önce anahtarları kayada bırakmıştı: “had left”. “has” bugünden bakar, 3. hâl de “leave” değil “left”."]],
+"cikan":[
+"Önceki cümlede bir eli soğuk ve boş, demek ki eldiven onun. “just like mine” de ilk paragrafta aynen geçiyor.",
+"“the story” yüzyıllardır anlatılan aynı hikâye. Sonraki paragrafın başındaki “They” de bu cümledeki “some scientists”.",
+"“that light in the sky” güneş demek. Önceki cümledeki “cloudy days” güneşi kapatıyor, insanlar döndüğünü fark etmiyor.",
+"“them” önceki cümledeki “mistakes”. Arkadaki “nothing does” ise siste hiçbir şeyin bu hataları düzeltmediğini söylüyor."],
+"don":{
+"0.0":"Otobüs siz varmadan önce gitti, “had” eski olayın yanına gelir: “had left”. “had arrived” dersen sıra tersine döner.",
+"0.1":"İlk geceyse daha önce hiç uyumadın demek: “had never slept”. “never” zaten olumsuz olduğu için “hadn't” yazma.",
+"0.2":"Önce kahvaltı yapmadı, sonra acıktı. Eski olan “hadn't eaten” olur: “didn't” gider, “eat” 3. hâle geçer.",
+"0.3":"Harita siz uyanmadan önce alındı: “had taken”. “take, took, taken” dizisinden “had” yanına “took” değil “taken” gelir.",
+"0.4":"“By the time” siz varana kadar tren çoktan gitmişti demek. Sırayı “had left” anlatır, “nine” ve “ten” gerekmez.",
+"0.5":"“so” sonucun, “because” sebebin önünde durur. Sebep havaya bakmamak ve ıslanmaktan önce: “hadn't checked”.",
+"1.0":"Yemek sürüyordu, alarm bir anda çalıp onu böldü. “when” kısa işin önüne gelir: “when the alarm rang”.",
+"1.1":"Camı neden kırdı? Çünkü anahtar daha önce kaybolmuştu: “had lost”. “because” sebebin önünde durur, sonucun değil.",
+"1.2":"“while” uzun süren işin önünde durur, burada uyku. Ayakkabıyı almak kısa bir iş, bu yüzden “took” olarak kalır.",
+"1.3":"Köprüden geçmek sürüyordu, yılanı ise bir anda gördün. Bu yüzden “saw” kalır, “while” de “I was crossing” önüne gelir.",
+"1.4":"Önce pusula kırıldı, sonra kızdın: eski olan “had” alır. Dizi “break, broke, broken”, yani “had broke” değil “had broken”.",
+"1.5":"“During” arkasına “our walk” gibi bir isim alır. “While” ise kişi ve fiil ister: “while we were walking”."},
+"alt":{
+"g0.10":["We had never before been to this valley."],
+"g1.13":["We had put up the tent already when the rain started."],
+"0.0":["When we reached the camp, the others had eaten already."],
+"0.9":["After they crossed the river, they made a fire."],
+"0.13":["He showed us the photos he had taken in the valley."],
+"0.15":["When I opened my backpack, I saw I had forgotten my helmet."],
+"0.25":["The sand was still warm, but the sun had gone down already."],
+"0.33":["As soon as we turned off the lights, the strange sound started.","As soon as we turned the lights off, the strange sound started."],
+"1.4":["My father opened his backpack and gave us water."],
+"1.7":["He fell into the stream when he was fishing.","When he was fishing, he fell into the stream."]}
+}

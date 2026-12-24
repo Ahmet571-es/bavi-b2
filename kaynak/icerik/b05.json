@@ -1,0 +1,29 @@
+{"n":5,
+"dinleme":{"tur":"Yemek programı","ad":"Old Bananas, New Cake","adtr":"Eski Muz, Yeni Kek","kim":[["Montse","k"]],
+"s":[
+[0,"Good morning from my kitchen! I'm Montse, and this cake is for hungry people.","Mutfağımdan günaydın! Ben Montse, bu kek de karnı aç olanlar için."],
+[0,"I need three bananas, two eggs and some chocolate. I don't want yellow bananas. I want old brown bananas!","Bana üç muz, iki yumurta ve biraz çikolata lazım. Sarı muz istemiyorum. Eski, kahverengi muz istiyorum!"],
+[0,"They have sugar in them, so I don't need any sugar.","İçlerinde şeker var, o yüzden şekere hiç ihtiyacım yok."],
+[0,"My son doesn't like bananas, but he loves this cake. He eats it with milk for breakfast.","Oğlum muz sevmez ama bu keke bayılır. Onu kahvaltıda sütle yer."],
+[0,"And my husband? He doesn't need a plate or a fork!","Ya kocam? Onun tabağa da çatala da ihtiyacı yok!"]],
+"soru":[
+["Montse ne anlatıyor?",["Muzlu bir kek tarifi","Muzlu bir süt tarifi","Ekmekli bir yumurta tarifi"],"Kek için gerekenleri sayıyor: muz, yumurta, çikolata."],
+["Montse nasıl muz istiyor?",["Kahverengi ve eski","Sarı ve yeni","Küçük ve sarı"],"“I want old brown bananas!”"],
+["Montse keke neden şeker koymuyor?",["Muzlar zaten şekerli","Oğlu şeker sevmiyor","Evde şeker kalmamış"],"Eski muzlar için “They have sugar in them” diyor."],
+["Kocası keki nasıl yiyor?",["Eliyle, hemen","Sütle, kahvaltıda","Tabakta, çatalla"],"Tabak da çatal da istemiyor. Sütle yiyen oğlu."]],
+"not":[
+["For the cake: three bananas, two ____ and some chocolate","eggs"],
+["The son eats the cake with ____.","milk"],
+["The husband doesn't need a ____ or a fork.","plate"]]},
+"rol":{"ad":"Seçici misafir","yer":"Arkadaşın Jordi'nin evinde akşam yemeğindesin. Jordi mutfakta, elinde tabaklar. Sen biraz seçicisin!","kim":["Jordi","e"],
+"s":[
+["Welcome! Are you hungry?","Hoş geldin! Aç mısın?","Evet de, çok aç olduğunu söyle.","Yes, I am! I'm very hungry.","Evet, açım! Çok açım.",["yes","hungry"]],
+["Great! This is chicken soup, and that is meat with potatoes.","Harika! Bu tavuk çorbası, şu da patatesli et.","Özür dile, et yemediğini söyle.","Sorry, I don't eat meat.","Üzgünüm, ben et yemem.",["sorry","meat"]],
+["Oh! Okay. I also have some rice with cheese.","Ya! Tamam. Biraz da peynirli pilavım var.","Pilavı sevdiğini ama peyniri sevmediğini söyle.","I like rice, but not cheese.","Pilavı severim ama peyniri sevmem.",["rice","cheese"]],
+["No meat? No cheese? Okay, there is some salad, and there is this big chocolate cake.","Et yok, peynir yok, öyle mi? Tamam, biraz salata var, bir de bu büyük çikolatalı kek.","Çikolatalı keki istediğini söyle.","Great! I want the chocolate cake, please!","Harika! Çikolatalı keki istiyorum, lütfen!",["chocolate","cake"]]]},
+"kalip":[
+["In the morning, I eat …","Sabahları … yerim."],
+["I drink tea with …","Çayı … ile içerim."],
+["I don't like …, but I love …","… sevmem ama …'e bayılırım."],
+["My sister doesn't eat breakfast.","Ablam kahvaltı yapmaz."],
+["I'm very hungry in the morning, so I want …","Sabahları çok aç olurum, o yüzden … isterim."]]}

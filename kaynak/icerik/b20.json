@@ -1,0 +1,22 @@
+{"n":20,
+ "dinleme":{"tur":"Sesli günlük","ad":"My Healthy Week","adtr":"Sağlıklı Haftam","kim":[["Andras","e"]],
+  "s":[
+   [0,"Monday. My doctor says I should walk more. She gave me a special watch. It counts my steps and sends her the numbers.","Pazartesi. Doktorum daha çok yürümem gerektiğini söylüyor. Bana özel bir saat verdi. Saat adımlarımı sayıyor ve sayıları ona gönderiyor."],
+   [0,"Tuesday. I walked to the kitchen and back. Then I was tired, so I gave myself a cookie.","Salı. Mutfağa kadar yürüyüp geri döndüm. Sonra yoruldum, o yüzden kendime bir kurabiye verdim."],
+   [0,"Wednesday. I had a great idea! I put the watch on my dog, Bruno, and rested on the sofa. He ran around the garden all night.","Çarşamba. Aklıma harika bir fikir geldi! Saati köpeğim Bruno'ya taktım ve kanepede dinlendim. O, bütün gece bahçede koştu."],
+   [0,"Thursday. The doctor called. “Twenty thousand steps! Fantastic!” she said. “But you shouldn't run at three in the morning.”","Perşembe. Doktor aradı. “Yirmi bin adım! Muhteşem!” dedi. “Ama gecenin üçünde koşmamalısınız.”"],
+   [0,"Friday. I told her the truth. She laughed a lot. So now Bruno and I walk together and encourage each other. He's a better coach than my watch!","Cuma. Ona gerçeği söyledim. Çok güldü. Artık Bruno'yla birlikte yürüyoruz ve birbirimize destek oluyoruz. O, saatimden daha iyi bir antrenör!"]],
+  "soru":[
+   ["Why did the doctor give Andras a watch?",["She wanted to check his exercise.","He was always late for appointments.","He slept too much in the morning."],"“It counts my steps and sends her the numbers.” Doktor, ne kadar yürüdüğünü görmek istiyor."],
+   ["What did Andras do on Wednesday?",["He rested while his dog was wearing the watch.","He ran around the garden with his dog.","He forgot his watch on the sofa."],"Saati Bruno'ya takmış, kendisi kanepede dinlenmiş. Koşan yalnızca Bruno."],
+   ["On Thursday, what did the doctor think?",["Andras was running at night.","Andras was still too lazy.","Andras was wearing the wrong watch."],"“You shouldn't run at three in the morning.” Koşanın Bruno olduğunu bilmiyordu."],
+   ["How did the story end?",["Andras started walking with Bruno.","The doctor was angry with Andras.","Andras gave the watch back."],"“Now Bruno and I walk together.” Doktor kızmamış, çok gülmüş."]],
+  "not":[["On Tuesday Andras walked to the ____ and back.","kitchen"],["He was tired, so he gave himself a ____.","cookie"],["The watch counted ____ thousand steps.","twenty"]]},
+ "rol":{"ad":"Uykusuz bir gece","yer":"Budapeşte'de evindesin, gece telefonun çalıyor. Arkadaşın Gabor uyuyamıyor ve senden öğüt istiyor.","kim":["Gabor","e"],
+  "s":[
+   ["Hi! I have an important meeting tomorrow, and I can't sleep. What should I do?","Selam! Yarın önemli bir toplantım var ve uyuyamıyorum. Ne yapmalıyım?","Biraz ılık süt içmesini öğütle.","You should drink some warm milk.","Biraz ılık süt içmelisin.",["drink","milk"]],
+   ["I drank three cups of coffee. Was that wrong?","Üç fincan kahve içtim. Yanlış mı yaptım?","Evet de; gece kahve içmemesi gerektiğini söyle.","Yes! You shouldn't drink coffee at night.","Evet! Gece kahve içmemelisin.",["coffee","night"]],
+   ["Oh. Should I exercise now?","Hım. Şimdi egzersiz yapsam mı?","Hayır de; yatakta dinlenmesi gerektiğini söyle.","No, you should rest in your bed.","Hayır, yatağında dinlenmelisin.",["rest","bed"]],
+   ["I'm in bed, but I'm talking to myself. Is that normal?","Yataktayım ama kendi kendime konuşuyorum. Bu normal mi?","Normal olduğunu ama şimdi kendini dinlememesini söyle.","It's normal, but you shouldn't listen to yourself now.","Normal, ama şimdi kendini dinlememelisin.",["normal","listen"]],
+   ["Thank you! That's good advice. What time is it, by the way?","Teşekkürler! İyi bir öğüt. Bu arada saat kaç?","Saatin gece üç olduğunu söyle; ikinizin de uyuması gerektiğini ekle.","It's three in the morning! We should both sleep.","Saat gecenin üçü! İkimiz de uyumalıyız.",["three","sleep"]]]},
+ "kalip":[["You look very tired these days.","Bugünlerde çok yorgun görünüyorsun."],["First, you should …","Önce …melisin / …malısın."],["You shouldn't … so late.","Bu kadar geç saatte …memelisin / …mamalısın."],["Be good to yourself.","Kendine iyi davran."],["We can help each other.","Birbirimize yardım edebiliriz."]]}

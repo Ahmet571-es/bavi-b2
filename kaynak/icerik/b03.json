@@ -1,0 +1,32 @@
+{"n":3,
+"dinleme":{"tur":"Radyo röportajı","ad":"Rosa and Her Family","adtr":"Rosa ve Ailesi","kim":[["Marco","e"],["Rosa","k"]],
+"s":[
+[0,"Good morning, Rosa! How old are you?","Günaydın Rosa Hanım! Kaç yaşındasınız?"],
+[1,"I'm ninety-nine, dear. My sister is one hundred. She's really old!","Doksan dokuz yaşındayım canım. Ablam yüz yaşında. O gerçekten yaşlı!"],
+[0,"Do you have children?","Çocuklarınız var mı?"],
+[1,"Yes, I do. I have four sons and a daughter. My daughter is seventy now, but she's my baby!","Evet, var. Dört oğlum ve bir kızım var. Kızım şimdi yetmiş yaşında ama o benim bebeğim!"],
+[0,"And do you have a cat or a dog?","Peki kediniz ya da köpeğiniz var mı?"],
+[1,"No, I don't. I have a husband. He has a horse!","Hayır, yok. Kocam var. Onun da bir atı var!"],
+[0,"A horse? Here, in Rome?","At mı? Burada, Roma'da mı?"],
+[1,"Yes, dear. And its name is also Rosa!","Evet canım. Üstelik atın adı da Rosa!"]],
+"soru":[
+["Marco kiminle konuşuyor?",["Ailesini anlatan yaşlı bir kadınla","Yeni bebeği olan genç bir anneyle","Evinde kedi ve köpek olan bir adamla"],"Rosa doksan dokuz yaşında; çocuklarını, eşini ve ablasını anlatıyor."],
+["Rosa'nın kaç çocuğu var?",["Beş","Dört","Yedi"],"“Four sons and a daughter”: dört oğul, bir kız, toplam beş."],
+["Rosa kendi yaşı hakkında ne düşünüyor?",["Asıl yaşlı olan ablası","Ailenin en yaşlısı kendisi","Yaşlı olduğu için çok mutsuz"],"Doksan dokuz yaşında ama yüz yaşındaki ablası için “She's really old!” diyor."],
+["Rosa'nın kızı için hangisi doğru?",["Yetmiş yaşında","Henüz bir bebek","Yüz yaşında"],"“My daughter is seventy now.” Annesi için hâlâ “bebek”."]],
+"not":[
+["Rosa doesn't have a ____ or a dog.","cat"],
+["Her husband has a ____.","horse"],
+["The animal's name is also ____.","Rosa"]]},
+"rol":{"ad":"Eve yeni bir dost","yer":"Roma'da, hayvanlara yuva bulan bir yerdesin. Eve bir kedi götürmek istiyorsun. Görevli Chiara önce aileni soruyor.","kim":["Chiara","k"],
+"s":[
+["Good morning! Do you have children?","Günaydın! Çocuklarınız var mı?","Bir oğlun ve bir kızın olduğunu söyle.","I have a son and a daughter.","Bir oğlum ve bir kızım var.",["son","daughter"]],
+["Great! How old are they?","Harika! Kaç yaşındalar?","Oğlunun on, kızının altı yaşında olduğunu söyle.","He's ten, and she's six.","Oğlum on, kızım altı yaşında.",["ten","six"]],
+["Nice! And do you have a dog?","Ne güzel! Peki köpeğiniz var mı?","Hayır de ama bir tavşanınız olduğunu söyle.","No, but we have a rabbit.","Hayır ama bir tavşanımız var.",["no","rabbit"]],
+["Okay! Here is your new cat. He's one, and he's very, very big!","Tamam! İşte yeni kediniz. Bir yaşında ve çok ama çok büyük!","Onun kedi olmadığını, aslan olduğunu söyle!","That isn't a cat! It's a lion!","O kedi değil! O bir aslan!",["cat","lion"]]]},
+"kalip":[
+["I have a … and two …","Bir … ve iki … var"],
+["My mother's name is …, and she's …","Annemin adı …, kendisi … yaşında"],
+["My brother is fifteen, and he has a dog.","Erkek kardeşim on beş yaşında ve bir köpeği var."],
+["We live in …","Biz …'de yaşıyoruz"],
+["We don't have a cat, but we have a …","Kedimiz yok ama bir … var"]]}

@@ -1,0 +1,25 @@
+{"n":33,
+"gloss":{
+"o":{"used": "eskiden …-irdi; be/get used to: alışmak", "there": "there was no: … yoktu", "front": "in front of: önünde", "second": "ikinci", "next": "the next time: bir dahaki sefer", "time": "the next time: bir dahaki sefer", "got": "get up: (yataktan) kalkmak", "up": "get up: (yataktan) kalkmak", "old": "eski; … years old: … yaşında", "seventy-eight": "yetmiş sekiz", "years": "… years old: … yaşında", "get": "get used to: -e alışmak", "getting": "get up: (yataktan) kalkmak", "feel": "feel like: kendini … gibi hissetmek", "like": "gibi"},
+"s":{"moved": "move in: (eve) taşınmak", "in": "move in: (eve) taşınmak", "going": "be going to: -ecek (plan)", "used": "eskiden …-irdi; be/get used to: alışmak", "by": "by the sea: deniz kenarında", "snowed": "kar yağmak", "warm": "sıcak, ılık", "make": "make … feel: hissettirmek", "get": "get used to: -e alışmak", "miss": "özlemek", "about": "… -le ilgili", "well": "eh, doğrusu (söze başlarken)", "good": "iyi; good at: … konusunda iyi", "then": "o zaman, öyleyse", "place": "our place: bizim ev", "we'd": "we'd love to: çok isteriz", "love": "we'd love to: çok isteriz"},
+"n":{"stopped": "durmak", "twentieth": "yirminci", "floor": "kat", "floors": "kat", "takes": "(süre) sürmek", "used": "eskiden …-irdi; get used to: alışmak", "strangers": "yabancı, tanımadık kişi", "bus": "bus stop: otobüs durağı", "stop": "bus stop: otobüs durağı", "getting": "get used to: -e alışmak", "there": "there were: vardı; in there: içeride", "about": "hakkında", "first": "at first: başta, önce; ilk", "well": "ama tabii, gerçi", "any": "didn't get any: hiç alamadı", "got": "get into: (asansöre) binmek", "into": "get into: (asansöre) binmek"},
+"r":{"here": "here we are: işte geldik", "play": "(spor) yapmak, oynamak", "back": "back home: memleketinde", "home": "back home: memleketinde", "then": "o zaman, öyleyse", "fine": "be fine: sorun yaşamamak", "hard": "sert, katı", "warm": "sıcak (üşümeyecek kadar)", "take": "take … hand: elini tutmak", "beginners'": "yeni başlayan (kişi)", "free": "boş", "place": "yer, kontenjan"},
+"ru":{"there": "there won't be: olmayacak, kalmayacak", "any": "hiç", "left": "kalan, artan", "next": "next to: yanında", "used": "be used to: -e alışkın olmak", "first": "at first: başta, ilk zamanlar", "may": "-ebilir (olasılık)", "feel": "(garip) gelmek"},
+"u":{"know": "bilmek, tanımak", "moving": "move out: (evden) taşınmak", "move": "move out: (evden) taşınmak", "out": "move out: (evden) taşınmak", "writing": "yazmak", "letter": "mektup", "left": "sol", "times": "kez, kere", "around": "at around: … civarında, sularında", "get": "get used to: -e alışmak", "used": "get used to: alışmak; eskiden …-irdi", "fall": "fall asleep: uykuya dalmak", "asleep": "fall asleep: uykuya dalmak", "too": "fazla, aşırı", "second": "ikinci", "about": "hakkında", "by": "by their shoes: ayakkabılarından", "leave": "(evden) çıkmak; bırakmak", "little": "küçük", "ones": "… olanlar (botlar)", "looks": "(kızgın) görünmek", "small": "küçük; small talk: havadan sudan sohbet", "talk": "small talk: havadan sudan sohbet", "answered": "cevap vermek", "broke": "kırılmak", "lock": "kilit", "coldest": "en soğuk", "word": "söz", "good": "iyi; good at: … konusunda iyi", "terrible": "terrible at: … konusunda çok kötü", "give": "give up on: -den umudu kesmek", "up": "give up on: -den umudu kesmek", "missed": "(telefonu) kaçırmak", "call": "arama, telefon", "happens": "happen to: başına gelmek", "there": "there is: var", "once": "bir zamanlar", "warm": "warm wishes: en içten dileklerle", "wishes": "warm wishes: en içten dileklerle"}},
+"rolalt":[
+[],
+["Yes, every day I used to swim in the sea.", "Yes, I used to swim every day in the sea."],
+["I'm wearing two pairs of socks, but I'm not used to this cold."],
+["My legs are very tired, but I'm proud of myself."],
+["How old are they? They're really good at skating!"],
+["I'll be the oldest student in the class, but I'd like to join."]],
+"rolyan":{
+"3":["Two? No, I never wear a coat, because I'm used to this cold.", "No, I didn't. We used to climb mountains, but it snowed too much last year."],
+"7":["My neighbors miss me a lot. They call me every evening.", "Last week. We came here by train with all our things."],
+"9":["Then you shouldn't drink tea with us. You're not good at it.", "Thank you! We came to your place last Saturday, too."]},
+"donalt":{
+"0.0":["I used to live by the sea."],
+"0.1":["Now I am used to cold weather.", "I am used to the cold weather now."],
+"0.4":["I am not used to life in a big city."],
+"0.5":["We are getting more used to the noise every day."],
+"1.4":["My house is very similar to your house."]}}

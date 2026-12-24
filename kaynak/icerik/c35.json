@@ -62,7 +62,7 @@
 ["Could you tell me [if the director has] read my email?","Müdür e-postamı okudu mu, söyler misiniz?",["has the director","if has the director","if the director have"],"Evet-hayır sorusu: if + müdür + has."],
 ["Do you know how long [the meeting will take]?","Toplantının ne kadar süreceğini biliyor musun?",["will the meeting take","does the meeting take","the meeting will takes"],"how long'dan sonra düz sıra: the meeting will take."],
 ["Could you tell me what [this word means]?","Bu kelimenin ne demek olduğunu söyler misiniz?",["does this word mean","means this word","is this word mean"],"does kaybolur, -s fiile döner: means."],
-["I don't know where [she works] now.","Şimdi nerede çalıştığını bilmiyorum.",["does she work","works she","she work"],"I don't know'dan sonra da düz sıra: she works."],
+["I don't know where [she works] now.","Şimdi nerede çalıştığını bilmiyorum.",["does she work","works she","she work"],"I don't know'dan sonra da düz sıra: she works.",["I don't know where she now works."]],
 ["Do you know [what his job is]?","İşinin ne olduğunu biliyor musun?",["what is his job","what does his job","what his job"],"what + his job + is: fiil sona gider."]
 ],
 "don":[
@@ -78,19 +78,19 @@
 ["This form is important, so [fill it in] today.","Bu form önemli, o yüzden bugün doldur.",["fill in it","fills it in","fill them in"],"it iki parçanın arasında durur: fill it in."],
 ["The lights are still on. Can you [turn them off]?","Işıklar hâlâ açık. Kapatır mısın?",["turn off them","turn it off","turn them"],"Işıklar çoğul: them, iki parçanın arasında."],
 ["Your pen fell on the floor, so I [picked it up].","Kalemin yere düştü, ben de aldım.",["picked up it","picked it","picked them up"],"it araya girer: picked it up."],
-["Please [turn off your phones] before the session.","Lütfen oturumdan önce telefonlarınızı kapatın.",["turn your off phones","turn your phones","off turn your phones"],"turn off + isim; isim araya da girebilir.",["Please turn your phones off before the session.","Before the session, please turn off your phones.","Before the session, please turn your phones off."]],
+["Please [turn off your phones] before the session.","Lütfen oturumdan önce telefonlarınızı kapatın.",["turn your off phones","turn your phones","off turn your phones"],"turn off + isim; isim araya da girebilir.",["Please turn your phones off before the session.","Before the session, please turn off your phones.","Before the session, please turn your phones off.","Before the session, turn off your phones, please.","Before the session, turn your phones off, please."]],
 ["These files are old. We should [throw them away].","Bu dosyalar eski. Onları çöpe atmalıyız.",["throw away them","throwing them away","throw it away"],"them araya girer: throw them away."],
 ["Your books are on my desk. Can you [put them away]?","Kitapların benim masamda. Onları kaldırır mısın?",["put away them","put it away","put them"],"them araya girer: put them away."],
-["I can't remember her number because I didn't [write it down].","Numarasını hatırlayamıyorum, çünkü bir yere yazmadım.",["write down it","wrote it down","write them down"],"write down: not etmek; it araya girer.",["Because I didn't write it down, I can't remember her number."]],
+["I can't remember her number because I didn't [write it down].","Numarasını hatırlayamıyorum, çünkü bir yere yazmadım.",["write down it","wrote it down","write them down"],"write down: not etmek; it araya girer.",["Because I didn't write it down, I can't remember her number.","Because I didn't write her number down, I can't remember it.","Because I didn't write down her number, I can't remember it."]],
 ["He [turned on the computer] and started the recording.","Bilgisayarı açıp kaydı başlattı.",["turned the on computer","turn the computer on","on turned the computer"],"turn on: açmak, geçmişi turned on; isim sonda ya da arada durur.",["He turned the computer on and started the recording."]],
 ["It's cold outside, so [put your coat on].","Dışarısı soğuk, montunu giy.",["put your on coat","put your coat","on put your coat"],"put on: giymek; isim arada ya da sonda durur.",["It's cold outside, so put on your coat."]],
 ["The meeting was on Monday, but they [put it off].","Toplantı pazartesiydi ama ertelediler.",["put off it","putted it off","put them off"],"put off: ertelemek; it araya girer."],
 ["The boss needed the report, so I [printed it out].","Patrona rapor lazımdı, ben de çıktısını aldım.",["printed out it","print it out","printed them out"],"print out: çıktısını almak; it araya girer."],
-["If you don't know a word, [look it up] online.","Bir kelimeyi bilmiyorsan internetten bak.",["look up it","look it","looks it up"],"look up: (sözlükten) bakmak; it araya girer.",["Look it up online if you don't know a word."]],
+["If you don't know a word, [look it up] online.","Bir kelimeyi bilmiyorsan internetten bak.",["look up it","look it","looks it up"],"look up: (sözlükten) bakmak; it araya girer.",["Look it up online if you don't know a word.","Look up a word online if you don't know it.","Look a word up online if you don't know it."]],
 ["My neighbor will [pick me up] at the airport.","Komşum beni havaalanından alacak.",["pick up me","pick me","picks me up"],"pick up: gelip almak; me araya girer."],
 ["Did you [give the key back] to the manager?","Anahtarı müdüre geri verdin mi?",["gave the key back","give the key to back","back give the key"],"give back: geri vermek; isim araya girebilir.",["Did you give back the key to the manager?"]],
 ["These shoes are nice. Can I [try them on]?","Bu ayakkabılar güzel. Deneyebilir miyim?",["try on them","try it on","trying them on"],"try on: giyip denemek; them araya girer."],
-["The machine isn't working because someone [turned it off].","Makine çalışmıyor, çünkü biri onu kapatmış.",["turned off it","turn it off","turned them off"],"it araya girer: turned it off.",["Because someone turned it off, the machine isn't working."]]
+["The machine isn't working because someone [turned it off].","Makine çalışmıyor, çünkü biri onu kapatmış.",["turned off it","turn it off","turned them off"],"it araya girer: turned it off.",["Because someone turned it off, the machine isn't working.","Because someone turned the machine off, it isn't working.","Because someone turned off the machine, it isn't working."]]
 ],
 "don":[
 ["Please turn off the lights.","Please turn them off.","“the lights” yerine “them” kullan"],

@@ -1,0 +1,20 @@
+{"n":23,
+ "gloss":{
+  "o":{"into": "move into: -e taşınmak", "moved": "move into: -e taşınmak", "rent": "kira", "work": "onarım, iş", "floor": "yer, zemin; top floor: en üst kat", "there": "there was / were: vardı", "leave": "bırakmak", "below": "altında", "back": "put back: yerine geri koymak", "put": "put back: yerine geri koymak"},
+  "s":{"good": "good morning: günaydın", "morning": "good morning: günaydın", "there": "is there …?: … var mı?", "says": "it says …: … yazıyor", "know": "tanımak, bilmek", "anyone": "herhangi biri, kimse", "with": "with that name: o isimde", "of": "of course: tabii ki; -in, -nin", "course": "of course: tabii ki", "below": "alttaki, aşağıdaki", "oh": "oh no: eyvah", "no": "oh no: eyvah", "then": "o zaman, öyleyse", "so": "peki, o zaman", "things": "eşya, şey", "anything": "not … anything: hiçbir şey", "have": "have to: -mek zorunda olmak", "carry": "carry back: geri taşımak", "back": "carry back: geri taşımak"},
+  "n":{"this": "(telefonda) this is Marek: ben Marek", "first": "ilk olarak, önce", "second": "ikinci (the second key: yedek anahtar)", "looks": "look for: aramak", "for": "look for: aramak", "there": "there is: var; orada", "next": "sırada, sonra; next to: yanında", "move": "yerini değiştirmek, taşımak", "anywhere": "don't … anywhere: hiçbir yere", "shopping": "alışverişte alınan şeyler", "last": "son"},
+  "r":{"there's": "there is: var", "going": "be going to: -ecek, -acak", "fine": "that's fine: sorun değil", "already": "zaten, çoktan", "so": "peki, öyleyse"}},
+ "rolalt":[
+  ["In the kitchen, does everything work?"],
+  [],
+  [],
+  ["It isn't mine, no. Whose cat is it?"],
+  ["My cat needs a friend. Yes, please!"]],
+ "rolyan":{
+  "5":["Great! Then the turtle is yours. Let's go!", "Oh no. Then this sofa is mine, too. And the plant."],
+  "7":["They're my things. I bought them here last year.", "They're all here in the truck. This sofa is yours!"],
+  "9":["Nothing, except the sofa. And it isn't very heavy!", "Yes, somebody helped him. And he was very fast!"]},
+ "donalt":{
+  "1.1":["In the bag, there is nothing."],
+  "1.2":["Everyone is happy here.", "Here, everyone is happy."],
+  "1.3":["On Sunday, we didn't go anywhere."]}}

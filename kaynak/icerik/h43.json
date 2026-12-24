@@ -1,0 +1,33 @@
+{
+ "n": 43,
+ "ayir": [
+  [
+   "fast yalın sıfat, sonunda -er yok: very fast",
+   "faster sonunda -er taşıyor, kıyas var: much faster",
+   "more exciting içinde more var, kıyas: much more exciting",
+   "exciting önünde more yok, kıyas değil: very exciting",
+   "good yalın hâl, kıyası better olurdu: very good",
+   "better, good kelimesinin kıyas hâli: much better",
+   "worse, bad kelimesinin kıyas hâli: much worse",
+   "slowly yalın zarf, önünde more yok: very slowly",
+   "less “daha az” der, bu da kıyas: much less expensive",
+   "tired yalın sıfat, önünde more yok: very tired",
+   "stronger, strong + -er, kıyas var: much stronger",
+   "important uzun ama more almamış: very important"
+  ],
+  [
+   "both hep iki tanedir: iki takım da",
+   "all “hepsi” der; iki takım olsa both denirdi",
+   "neither “ikisinden hiçbiri” der: iki oyuncu",
+   "none “hiçbiri” der; iki oyuncu olsa neither denirdi",
+   "most “çoğu” der, bunun için kalabalık gerekir",
+   "either “ikisinden biri” der, el de iki tanedir",
+   "both of us “ikimiz de” demek",
+   "most of my friends: bir arkadaş grubunun çoğu",
+   "either of you “ikinizden biri” demek",
+   "all of us “hepimiz” demek; ikimiz olsak both of us olurdu",
+   "none of them: ikiden çok kişinin hiçbiri",
+   "neither of them: o iki kişinin hiçbiri"
+  ]
+ ]
+}
