@@ -1,0 +1,597 @@
+{
+"64": {
+"immigrant": [
+"refugee"
+],
+"refugee": [
+"immigrant"
+],
+"ethnic": [
+"racial"
+],
+"racial": [
+"ethnic",
+"racist"
+],
+"racist": [
+"racial"
+],
+"discrimination": [
+"racism"
+],
+"racism": [
+"discrimination"
+],
+"citizenship": [
+"residence"
+],
+"territory": [
+"province"
+],
+"put down roots": [
+"feel at home"
+],
+"feel at home": [
+"put down roots"
+],
+"horrible": [
+"bitter"
+]
+},
+"65": {
+"scholar": [
+"genius"
+],
+"genius": [
+"scholar"
+],
+"observation": [
+"measurement"
+],
+"measurement": [
+"observation"
+],
+"wisdom": [
+"insight"
+],
+"remarkable": [
+"extraordinary",
+"striking"
+],
+"extraordinary": [
+"remarkable",
+"striking"
+],
+"striking": [
+"remarkable",
+"extraordinary"
+]
+},
+"66": {
+"energy": [
+"electricity"
+],
+"electricity": [
+"energy"
+],
+"radiation": [
+"emission"
+],
+"renewable": [
+"sustainable"
+],
+"sustainable": [
+"renewable"
+],
+"extract": [
+"drill"
+],
+"plug": [
+"cable"
+]
+},
+"67": {
+"poetry": [
+"verse"
+],
+"lyric": [
+"verse"
+],
+"verse": [
+"lyric"
+],
+"narrative": [
+"plot"
+],
+"plot": [
+"narrative"
+],
+"theme": [
+"plot"
+],
+"portrait": [
+"sketch"
+],
+"sketch": [
+"outline",
+"portrait"
+],
+"translation": [
+"interpretation"
+],
+"interpretation": [
+"translation"
+],
+"legend": [
+"myth"
+],
+"myth": [
+"legend",
+"fiction"
+],
+"imagination": [
+"inspiration"
+],
+"fiction": [
+"imagination",
+"myth"
+],
+"outline": [
+"summary",
+"sketch"
+],
+"summary": [
+"outline"
+]
+},
+"68": {
+"happiness": [
+"delight"
+],
+"delight": [
+"happiness"
+],
+"relief": [
+"delight"
+],
+"peaceful": [
+"pleasant"
+],
+"pleasant": [
+"peaceful"
+],
+"annoying": [
+"awful",
+"stressful"
+],
+"boring": [
+"annoying",
+"awful"
+],
+"cheer up": [
+"take it easy"
+],
+"wind down": [
+"take it easy"
+],
+"take it easy": [
+"wind down"
+],
+"outfit": [
+"jacket"
+]
+},
+"69": {
+"alliance": [
+"coalition",
+"commonwealth"
+],
+"coalition": [
+"alliance",
+"commonwealth"
+],
+"commonwealth": [
+"alliance",
+"coalition"
+],
+"treaty": [
+"convention",
+"declaration",
+"resolution"
+],
+"convention": [
+"treaty",
+"declaration"
+],
+"resolution": [
+"motion",
+"declaration"
+],
+"motion": [
+"resolution"
+],
+"declaration": [
+"treaty",
+"convention",
+"resolution"
+],
+"summit": [
+"convention"
+]
+},
+"70": {
+"prohibit": [
+"forbid"
+],
+"forbid": [
+"prohibit"
+],
+"trial": [
+"lawsuit"
+],
+"lawsuit": [
+"trial"
+],
+"detective": [
+"inspector"
+],
+"corruption": [
+"fraud"
+],
+"suspend": [
+"punish"
+]
+},
+"71": {
+"hypothesis": [
+"thesis"
+],
+"draft": [
+"version"
+],
+"version": [
+"draft"
+],
+"consistent": [
+"valid"
+],
+"comprehensive": [
+"extensive"
+],
+"extensive": [
+"comprehensive"
+],
+"relevant": [
+"suitable"
+],
+"suitable": [
+"relevant"
+],
+"in conclusion": [
+"on the whole"
+],
+"on the whole": [
+"in conclusion"
+],
+"to some extent": [
+"on the whole"
+],
+"emphasize": [
+"specify"
+],
+"continuous": [
+"consistent"
+]
+},
+"72": {
+"laboratory": [
+"lab"
+],
+"lab": [
+"laboratory"
+],
+"genetic": [
+"biological"
+],
+"biological": [
+"genetic"
+],
+"substance": [
+"compound",
+"liquid",
+"fluid"
+],
+"liquid": [
+"fluid"
+],
+"fluid": [
+"liquid"
+]
+},
+"73": {
+"dock": [
+"harbor"
+],
+"harbor": [
+"dock"
+],
+"thread": [
+"cotton"
+],
+"nut": [
+"bolt"
+],
+"bolt": [
+"nut"
+]
+},
+"74": {
+"memorial": [
+"statue"
+],
+"statue": [
+"memorial"
+],
+"fascinate": [
+"amaze"
+],
+"amaze": [
+"fascinate"
+]
+},
+"75": {
+"remark": [
+"insult"
+],
+"offend": [
+"embarrass"
+],
+"embarrass": [
+"offend"
+],
+"awkward": [
+"uncomfortable",
+"unusual"
+],
+"uncomfortable": [
+"awkward"
+],
+"unusual": [
+"awkward"
+],
+"correspond": [
+"communicate"
+],
+"get across": [
+"put into words"
+],
+"put into words": [
+"get across"
+]
+},
+"76": {
+"bureau": [
+"division"
+],
+"division": [
+"bureau"
+],
+"have a say": [
+"speak up"
+],
+"speak up": [
+"have a say"
+],
+"participation": [
+"involvement"
+],
+"involvement": [
+"participation"
+],
+"controversy": [
+"dispute"
+],
+"dispute": [
+"controversy"
+]
+},
+"77": {
+"aircraft": [
+"spacecraft"
+],
+"spacecraft": [
+"aircraft"
+],
+"cruise": [
+"expedition"
+],
+"exploration": [
+"expedition"
+],
+"expedition": [
+"cruise",
+"exploration"
+],
+"spark": [
+"flame"
+]
+},
+"78": {
+"electronics": [
+"hardware"
+],
+"prompt": [
+"input"
+],
+"input": [
+"prompt"
+]
+},
+"79": {
+"biodiversity": [
+"wildlife"
+],
+"ecosystem": [
+"environment"
+],
+"wildlife": [
+"biodiversity",
+"ecosystem",
+"environment"
+],
+"environment": [
+"ecosystem",
+"wildlife"
+],
+"drain": [
+"sweep"
+],
+"disturb": [
+"threaten"
+]
+},
+"80": {
+"awareness": [
+"perception"
+],
+"perception": [
+"awareness"
+],
+"behave": [
+"react"
+],
+"react": [
+"behave"
+],
+"nervous": [
+"shy"
+],
+"shy": [
+"nervous"
+],
+"tension": [
+"strain"
+],
+"strain": [
+"tension"
+],
+"disorder": [
+"syndrome"
+],
+"syndrome": [
+"disorder"
+]
+},
+"81": {
+"back down": [
+"meet halfway"
+],
+"compromise": [
+"consensus",
+"concession"
+],
+"consensus": [
+"compromise"
+],
+"concession": [
+"compromise"
+],
+"dismiss": [
+"resist",
+"exclude"
+],
+"exclude": [
+"dismiss"
+],
+"tough": [
+"aggressive"
+],
+"aggressive": [
+"tough"
+],
+"painful": [
+"tough"
+],
+"barrier": [
+"restriction",
+"limitation"
+],
+"restriction": [
+"limitation"
+],
+"limitation": [
+"restriction"
+]
+},
+"82": {
+"ward": [
+"clinic"
+],
+"pill": [
+"medication",
+"supplement"
+],
+"medication": [
+"pill",
+"supplement"
+],
+"supplement": [
+"pill"
+]
+},
+"83": {
+"resistance": [
+"objection",
+"criticism"
+],
+"differ": [
+"contradict"
+],
+"notion": [
+"judgment"
+],
+"guidance": [
+"guideline"
+],
+"guideline": [
+"guidance"
+],
+"steady": [
+"decent",
+"reliable"
+],
+"reliable": [
+"steady"
+],
+"bias": [
+"preference"
+],
+"eligible": [
+"worthy"
+]
+},
+"84": {
+"accomplish": [
+"fulfill"
+],
+"fulfill": [
+"accomplish"
+],
+"recognition": [
+"fame"
+],
+"fame": [
+"recognition"
+],
+"move on to": [
+"go over"
+],
+"sum up": [
+"go over"
+],
+"go over": [
+"sum up",
+"look back on"
+]
+}
+}

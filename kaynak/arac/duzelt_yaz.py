@@ -1,0 +1,93 @@
+"""Eş yazımlı kelimelerin her geçişine olması gereken okunuşu kurallarla verir; ses motorununkinden farklıysa duzelt.json'a yazar. Elle kararlar ELLE'de."""
+import json,re,sys; sys.path.insert(0,'/home/claude/b2/arac')
+import fonem as F
+ELLE=json.load(open('/home/claude/b2/arac/elle.json')) if __import__('os').path.exists('/home/claude/b2/arac/elle.json') else {}
+L={}
+for l in open('/home/claude/b2/uretim/liste.jsonl',encoding='utf8'):
+    c=json.loads(l)
+    if not c['w']: L[c['t']]=c
+NB=r"(?:a|an|the|this|that|my|your|his|her|its|our|their|no|any|some|every|each|new|old|big|first|last|good|bad|great|of|in|for|with|full|special|more|many|two|three|whole|own|same|public|local|heavy|careful|clear|sharp|sudden|steady|slight|small|large|huge|strange|birthday|current|world|school|science|group|environmental|conservation|online|game|singing|video|social|quiet|peaceful|year|home|email)"
+def karar(w,o,s,t):
+    """w kelime, o önceki metin, s sonraki metin"""
+    o=o.lower().rstrip(); s=s.lower().lstrip(' '); b=re.search(r"([a-z']+)[,]?$",o); b=b[1] if b else ''; a=re.match(r"[ ]*([a-z']+)",s); a=a[1] if a else ''
+    ad=bool(re.fullmatch(NB,b)); to=b=='to'; mod=b in("to can could will would shall should may might must don't doesn't didn't can't won't couldn't wouldn't shouldn't not i we you they and please let's never always often usually ever cannot mustn't".split())
+    if w=='live':
+        if b in('play','plays','played','concert','sing','sings','broadcast','perform','music','show','it','watch') and a in('','here','on','in','every','at') and b!='it': return 'live.s'
+        if a in('music','jazz','concert','concerts','show','shows','broadcast','transmission','performance','stream','band','television','tv','report'): return 'live.s'
+        return 'live.f'
+    if w=='lives': return 'lives.i' if (ad or b in('our','their','save','saves','saved','saving','change','changed','changes','human','people','daily','thousands','easier','lose','lost')) and b not in('that',) else 'lives.f'
+    if w=='living': return 'living.f'
+    if w=='close':
+        if a in('to','together','friend','friends','relationship','family','enough','by','look','eye','behind') and not (b in('to','will','would','bound') and a!='to'): 
+            if a=='to' or b not in('to','will'): return 'close.s'
+        if b in('too','so','very','how','quite','stand','stay','get','really','pretty','as','come','came','sit','sat','surprisingly','is','are','was','were') : return 'close.s'
+        return 'close.f'
+    if w in('closer','closest'): return w+'.s'
+    if w=='closed': return 'closed.f'
+    if w=='closes': return 'closes.f'
+    if w=='use' and a=='to' and re.search(r'\b(did|didn\'t)\b',o): return 'use.i'
+    if w=='use': return 'use.i' if (b in('the','of','no','in','any','its','commercial','some','daily','much','great','personal','good','a','energy','water','their','it\'s','further') and not (b in('it',) )) and a not in('it','them','this','these') else 'use.f'
+    if w=='uses': return 'uses.i' if ad or b in('many','different','several','other') else 'uses.f'
+    if w=='excuse': return 'excuse.f' if a in('me','my','us','him','her','the') else 'excuse.i'
+    if w in('record','present','object','subject','project','conduct','contract','contrast','conflict','permit','progress','protest','rebel','refund','transfer','transport','upgrade','update','insult','extract','suspect','decrease','increase','import','export','discount','impact','address','decline','attribute','estimate','graduate','research'):
+        fiil=mod and not ad
+        if b in('to','from') and a in('','.') : fiil=b=='to'
+        k=w+('.f' if fiil else '.i'); 
+        return k if k in F.A else None
+    if w in('records','presents','projects','objects','estimates','graduates','contracts','excuses','houses'):
+        k=w+('.i' if ad or b not in('he','she','it','who','which') else '.f'); return k if k in F.A else None
+    if w=='wind': return 'wind.f' if a in('down','up') else 'wind.i'
+    if w=='bow': return 'bow.f'
+    if w=='tear': return 'tear.i' if ad and b!='to' else 'tear.f'
+    if w=='perfect': return 'perfect.s'
+    if w=='content': return 'content.i'
+    if w=='minute': return 'minute.i'
+    if w=='separate': return 'separate.f' if mod or a in('the','your','them') else 'separate.s'
+    if w=='house': return 'house.i'
+    if w=='reads': return None
+    if w=='read':
+        if re.search(r"\b(have|has|had|'ve|'s|haven't|hasn't|hadn't|been|was|were)( (just|already|ever|never|also|only|not))?( you| she| he| they| i| we)?$",o) and not re.search(r'\b(did|do) was$',o): return 'read.g'
+        if re.search(r"\b(is|do is|did was)$",o): return 'read.f'
+        if re.search(r"\b(did|do|does|can|could|will|would|should|didn't|don't)( \w+){0,2}$",o) and b not in('and','that'): return 'read.f'
+        if mod and b not in('i','you','we','they','and','usually','always','often','that'): return 'read.f'
+        tr=TR.get(t,''); g=bool(re.search(r'oku(du|muş)(m|k|n|nuz|lar)?\b',tr))
+        if b in('he','she','officer','teacher','who') or any(q in o+' read '+s for q in GECMIS): return 'read.g'
+        return 'read.g' if g and b in('i','we','they','you','people','finally','and') else 'read.f'
+    return None
+GECMIS=['finally read the sign','i read eight hundred','that i read it','read the whole book last night','read the introduction and almost']
+TR={}
+import glob
+for f in glob.glob('/home/claude/b2/icerik/c*.json'):
+    c=json.load(open(f,encoding='utf8')); q=lambda a,b:TR.__setitem__(a.replace('[','').replace(']','').replace('’',"'").replace('“','"').replace('”','"').strip(),b)
+    for k in c['kelime']: q(k[4],k[5])
+    for d in c['dugum']:
+        for m in d['madde']: q(m[0],m[1])
+        for e in d['kart']:
+            for o in e['o']: q(o[0],o[1])
+    for l in c['konusma']['s']: q(l[1],l[2])
+D={}; R=[]; OKU=[]
+sd=lambda p:re.sub(r'[ˈˌ]','',p)
+for t,c in L.items():
+    dil='en-gb' if c['v'][0]=='b' else 'en-us'; f=F.ham(t,dil); say={}
+    for m in re.finditer(r"[A-Za-z']+",t):
+        w=m[0].lower().strip("'")
+        if w not in F.KEL: continue
+        n=say.get(w,0); say[w]=n+1; k=ELLE.get(t,{}).get(f'{w}{n}') or karar(w,t[:m.start()],t[m.end():],t)
+        DD=[F.A[q] for q in F.A if q.split('.')[0]==w]+F.EKS.get(w,[]); P='|'.join(sorted({re.escape(sd(d)) for d in DD},key=len,reverse=True)); M=re.findall(r'(?:(?<=^)|(?<=[ "]))(?:'+P+r')(?=[ .,!?;:"]|$)',sd(f)); su=M[n] if len(M)>n else '??'
+        kisa=t if len(t)<130 else '…'+t[max(0,m.start()-50):m.end()+45]+'…'
+        if w=='read': OKU.append((k,su,kisa,TR.get(t,'')[:70]))
+        if k is None: continue
+        if su=='??': 
+            if dil=='en-us': R.append((w,su,k,kisa,t,n))
+            continue
+        if sd(F.A[k])!=su:
+            e=lambda x:x.replace('ᵻ','ɪ').replace('ː','').replace('ɹə','ə')
+            if e(sd(F.A[k]))==e(su): continue
+            if w in('estimate','graduate','perfect','attribute','research','transfer','refund','closest','discount','transport','address','import','impact','decline','update','increase') and k.split('.')[1] in('i','s','f') and not (w in('estimate','graduate') and k.endswith('.i')) and w not in('decrease',): continue
+            D.setdefault(t,[]).append([w,k,n]); R.append((w,su,k,kisa,t,n))
+json.dump(D,open('/home/claude/b2/arac/duzelt.json','w'),ensure_ascii=False,indent=0)
+json.dump([(t,w,n) for w,_,_,_,t,n in R],open('/tmp/r.json','w'),ensure_ascii=False)
+for i,(w,su,k,q,t,n) in enumerate(sorted(R)): print(f'{w}: motor {su} -> {k} | {q}')
+print('düzeltilecek cümle',len(D))
+
+if 'oku' in sys.argv: [print(*o,sep=' | ') for o in sorted(OKU)]

@@ -1,0 +1,969 @@
+{
+ "43": {
+  "championship": [
+   "tournament",
+   "contest",
+   "league"
+  ],
+  "tournament": [
+   "championship",
+   "contest",
+   "league"
+  ],
+  "league": [
+   "championship",
+   "tournament",
+   "contest"
+  ],
+  "contest": [
+   "championship",
+   "tournament"
+  ],
+  "victory": [
+   "championship"
+  ],
+  "defeat": [
+   "loss"
+  ],
+  "loss": [
+   "defeat"
+  ],
+  "athlete": [
+   "champion",
+   "participant"
+  ],
+  "medal": [
+   "prize"
+  ],
+  "participant": [
+   "athlete"
+  ],
+  "participate": [
+   "compete"
+  ],
+  "compete": [
+   "participate"
+  ],
+  "outstanding": [
+   "superior"
+  ]
+ },
+ "44": {
+  "disease": [
+   "infection",
+   "virus"
+  ],
+  "treatment": [
+   "cure"
+  ],
+  "treat": [
+   "heal"
+  ],
+  "surgery": [
+   "treatment"
+  ],
+  "cure": [
+   "treatment"
+  ],
+  "infection": [
+   "disease",
+   "virus"
+  ],
+  "virus": [
+   "disease",
+   "infection"
+  ],
+  "depression": [
+   "anxiety"
+  ],
+  "anxiety": [
+   "depression"
+  ]
+ },
+ "45": {
+  "habitat": [
+   "region",
+   "reserve"
+  ],
+  "hunt": [
+   "feed"
+  ],
+  "capture": [
+   "grab"
+  ],
+  "existence": [
+   "discovery"
+  ],
+  "category": [
+   "variety"
+  ],
+  "region": [
+   "habitat",
+   "reserve"
+  ],
+  "reserve": [
+   "habitat",
+   "region"
+  ],
+  "origin": [
+   "root"
+  ],
+  "observe": [
+   "photograph",
+   "capture"
+  ],
+  "photograph": [
+   "capture",
+   "observe"
+  ],
+  "discovery": [
+   "existence"
+  ],
+  "pool": [
+   "tank"
+  ],
+  "grab": [
+   "capture"
+  ]
+ },
+ "46": {
+  "charity": [
+   "foundation",
+   "organization"
+  ],
+  "organization": [
+   "foundation",
+   "charity",
+   "union"
+  ],
+  "foundation": [
+   "charity",
+   "organization",
+   "union"
+  ],
+  "union": [
+   "organization",
+   "council",
+   "foundation"
+  ],
+  "movement": [
+   "mission",
+   "organization"
+  ],
+  "mission": [
+   "commitment",
+   "intention"
+  ],
+  "commitment": [
+   "mission"
+  ],
+  "commit": [
+   "contribute",
+   "dedicate"
+  ],
+  "dedicate": [
+   "contribute",
+   "commit"
+  ],
+  "contribute": [
+   "commit",
+   "dedicate"
+  ],
+  "contribution": [
+   "aid",
+   "commitment"
+  ],
+  "childhood": [
+   "youth"
+  ],
+  "gather": [
+   "unite"
+  ],
+  "unite": [
+   "gather"
+  ],
+  "intention": [
+   "desire"
+  ],
+  "passion": [
+   "desire"
+  ],
+  "desire": [
+   "passion",
+   "intention",
+   "commitment"
+  ],
+  "bond": [
+   "union",
+   "commitment"
+  ]
+ },
+ "47": {
+  "journey": [
+   "transfer",
+   "transportation"
+  ],
+  "transportation": [
+   "transfer"
+  ],
+  "vehicle": [
+   "van"
+  ],
+  "engine": [
+   "motor"
+  ],
+  "motor": [
+   "engine"
+  ],
+  "wheel": [
+   "tire"
+  ],
+  "tire": [
+   "wheel"
+  ],
+  "transfer": [
+   "journey",
+   "transportation"
+  ],
+  "van": [
+   "vehicle"
+  ]
+ },
+ "48": {
+  "relative": [
+   "cousin",
+   "uncle"
+  ],
+  "cousin": [
+   "relative"
+  ],
+  "twin": [
+   "sibling"
+  ],
+  "ancestor": [
+   "relative"
+  ],
+  "sibling": [
+   "twin",
+   "relative"
+  ],
+  "behavior": [
+   "attitude"
+  ],
+  "attitude": [
+   "personality",
+   "behavior"
+  ],
+  "principle": [
+   "moral"
+  ],
+  "moral": [
+   "principle"
+  ],
+  "personality": [
+   "attitude",
+   "behavior"
+  ],
+  "pride": [
+   "affection"
+  ],
+  "affection": [
+   "emotion"
+  ],
+  "emotion": [
+   "affection"
+  ]
+ },
+ "49": {
+  "crowded": [
+   "busy"
+  ],
+  "highway": [
+   "avenue"
+  ],
+  "avenue": [
+   "highway",
+   "lane"
+  ],
+  "railway": [
+   "highway"
+  ],
+  "commute": [
+   "rush"
+  ],
+  "county": [
+   "district"
+  ],
+  "district": [
+   "county"
+  ]
+ },
+ "50": {
+  "factory": [
+   "industry"
+  ],
+  "industry": [
+   "factory"
+  ],
+  "industrial": [
+   "commercial"
+  ],
+  "steel": [
+   "iron"
+  ],
+  "iron": [
+   "steel"
+  ],
+  "commercial": [
+   "industrial"
+  ],
+  "warehouse": [
+   "storage"
+  ],
+  "storage": [
+   "warehouse"
+  ],
+  "economy": [
+   "industry"
+  ],
+  "economic": [
+   "financial",
+   "commercial",
+   "industrial"
+  ],
+  "finance": [
+   "economy"
+  ],
+  "financial": [
+   "economic",
+   "commercial"
+  ],
+  "expense": [
+   "debt"
+  ],
+  "amount": [
+   "sum",
+   "volume"
+  ],
+  "total": [
+   "sum",
+   "amount",
+   "expense"
+  ],
+  "promotion": [
+   "bonus"
+  ],
+  "sum": [
+   "amount",
+   "total"
+  ],
+  "bonus": [
+   "promotion"
+  ],
+  "craft": [
+   "industry"
+  ]
+ },
+ "51": {
+  "policy": [
+   "regulation"
+  ],
+  "regulation": [
+   "policy"
+  ],
+  "authority": [
+   "approval",
+   "duty"
+  ],
+  "prison": [
+   "jail"
+  ],
+  "jail": [
+   "prison"
+  ],
+  "arrest": [
+   "accuse",
+   "charge"
+  ],
+  "accuse": [
+   "charge"
+  ],
+  "refuse": [
+   "reject"
+  ],
+  "reject": [
+   "refuse"
+  ],
+  "approval": [
+   "agreement",
+   "authority"
+  ],
+  "civil": [
+   "legal",
+   "equal"
+  ],
+  "equal": [
+   "legal",
+   "civil"
+  ],
+  "duty": [
+   "policy"
+  ],
+  "oppose": [
+   "reject",
+   "refuse"
+  ]
+ },
+ "52": {
+  "retail": [
+   "shopping"
+  ],
+  "damaged": [
+   "faulty"
+  ],
+  "faulty": [
+   "damaged"
+  ],
+  "reasonable": [
+   "proper"
+  ],
+  "pay back": [
+   "take back"
+  ],
+  "fault": [
+   "error"
+  ],
+  "recognize": [
+   "acknowledge"
+  ],
+  "error": [
+   "fault"
+  ],
+  "proper": [
+   "reasonable"
+  ],
+  "useful": [
+   "valuable"
+  ],
+  "absolute": [
+   "proper"
+  ],
+  "casual": [
+   "loose"
+  ],
+  "acknowledge": [
+   "recognize"
+  ],
+  "exact": [
+   "proper",
+   "absolute"
+  ]
+ },
+ "53": {
+  "ideal": [
+   "attractive"
+  ],
+  "paradise": [
+   "heaven"
+  ],
+  "attractive": [
+   "ideal"
+  ],
+  "tone": [
+   "tune"
+  ],
+  "instruction": [
+   "suggestion",
+   "explanation"
+  ],
+  "tune": [
+   "tone"
+  ],
+  "heaven": [
+   "paradise",
+   "pleasure"
+  ]
+ },
+ "54": {
+  "journalist": [
+   "reporter",
+   "press"
+  ],
+  "reporter": [
+   "journalist"
+  ],
+  "press": [
+   "media",
+   "journalist",
+   "reporter"
+  ],
+  "announce": [
+   "determine"
+  ],
+  "deny": [
+   "ignore"
+  ],
+  "ignore": [
+   "deny"
+  ],
+  "comparison": [
+   "contrast"
+  ],
+  "contrast": [
+   "comparison"
+  ],
+  "prove": [
+   "determine",
+   "conclude"
+  ],
+  "aim": [
+   "vision"
+  ],
+  "appeal": [
+   "relate"
+  ],
+  "determine": [
+   "prove",
+   "conclude"
+  ],
+  "vision": [
+   "aim"
+  ],
+  "conclude": [
+   "prove",
+   "determine"
+  ]
+ },
+ "55": {
+  "employee": [
+   "colleague",
+   "personnel"
+  ],
+  "colleague": [
+   "employee"
+  ],
+  "salary": [
+   "wage",
+   "commission"
+  ],
+  "wage": [
+   "salary"
+  ],
+  "pension": [
+   "salary",
+   "wage"
+  ],
+  "priority": [
+   "motivation",
+   "expectation"
+  ],
+  "expectation": [
+   "priority"
+  ],
+  "motivation": [
+   "priority",
+   "expectation"
+  ],
+  "assess": [
+   "identify"
+  ],
+  "identify": [
+   "assess"
+  ],
+  "climb the ladder": [
+   "work your way up"
+  ],
+  "work your way up": [
+   "climb the ladder"
+  ],
+  "personnel": [
+   "employee"
+  ],
+  "particular": [
+   "actual"
+  ],
+  "prior": [
+   "particular",
+   "actual"
+  ]
+ },
+ "56": {
+  "assignment": [
+   "assessment"
+  ],
+  "admission": [
+   "registration"
+  ],
+  "registration": [
+   "admission"
+  ],
+  "examination": [
+   "exam",
+   "assessment"
+  ],
+  "exam": [
+   "examination",
+   "assessment"
+  ],
+  "assessment": [
+   "examination",
+   "exam"
+  ],
+  "revise": [
+   "evaluate"
+  ],
+  "punishment": [
+   "discipline"
+  ],
+  "live up to": [
+   "keep up with"
+  ],
+  "elementary": [
+   "primary"
+  ],
+  "primary": [
+   "elementary"
+  ]
+ },
+ "57": {
+  "cliff": [
+   "ridge",
+   "slope"
+  ],
+  "ridge": [
+   "cliff",
+   "slope"
+  ],
+  "slope": [
+   "ridge",
+   "cliff"
+  ],
+  "cabin": [
+   "shelter"
+  ],
+  "tent": [
+   "shelter"
+  ],
+  "brave": [
+   "bold"
+  ],
+  "bold": [
+   "brave"
+  ],
+  "thrill": [
+   "excitement"
+  ],
+  "excitement": [
+   "thrill"
+  ],
+  "rapid": [
+   "sudden",
+   "instant"
+  ],
+  "sudden": [
+   "unexpected"
+  ],
+  "unexpected": [
+   "sudden"
+  ],
+  "instant": [
+   "sudden",
+   "rapid"
+  ]
+ },
+ "58": {
+  "automatic": [
+   "mechanical"
+  ],
+  "evolution": [
+   "transformation"
+  ],
+  "prediction": [
+   "forecast"
+  ],
+  "forecast": [
+   "prediction"
+  ],
+  "destiny": [
+   "fate"
+  ],
+  "fate": [
+   "destiny"
+  ],
+  "revolution": [
+   "transformation",
+   "evolution",
+   "innovation"
+  ],
+  "sooner or later": [
+   "in the long run"
+  ],
+  "innovation": [
+   "creation"
+  ],
+  "transformation": [
+   "evolution",
+   "revolution"
+  ],
+  "creation": [
+   "innovation"
+  ]
+ },
+ "59": {
+  "spiritual": [
+   "sacred"
+  ],
+  "sacred": [
+   "spiritual"
+  ],
+  "faith": [
+   "philosophy"
+  ],
+  "celebration": [
+   "ritual"
+  ],
+  "alter": [
+   "modify",
+   "adapt"
+  ],
+  "modify": [
+   "alter",
+   "adapt"
+  ],
+  "convert": [
+   "adapt",
+   "alter",
+   "modify"
+  ],
+  "hand down": [
+   "stick to"
+  ],
+  "loyal": [
+   "noble"
+  ],
+  "philosophy": [
+   "faith"
+  ]
+ },
+ "60": {
+  "logo": [
+   "icon"
+  ],
+  "rumor": [
+   "buzz"
+  ],
+  "outlet": [
+   "mall"
+  ],
+  "mall": [
+   "outlet"
+  ],
+  "fall for": [
+   "be taken in by"
+  ],
+  "be taken in by": [
+   "fall for"
+  ],
+  "icon": [
+   "logo"
+  ],
+  "gorgeous": [
+   "fancy"
+  ],
+  "fancy": [
+   "gorgeous"
+  ],
+  "buzz": [
+   "popularity",
+   "attraction"
+  ]
+ },
+ "61": {
+  "stock": [
+   "quantity"
+  ],
+  "merchant": [
+   "supplier"
+  ],
+  "output": [
+   "quantity"
+  ],
+  "supplier": [
+   "merchant"
+  ],
+  "boom": [
+   "expansion"
+  ],
+  "percentage": [
+   "proportion",
+   "portion"
+  ],
+  "proportion": [
+   "percentage",
+   "portion",
+   "segment"
+  ],
+  "segment": [
+   "sector",
+   "portion",
+   "proportion"
+  ],
+  "sector": [
+   "segment"
+  ],
+  "statistics": [
+   "graph"
+  ],
+  "graph": [
+   "statistics"
+  ],
+  "gross": [
+   "overall"
+  ],
+  "overall": [
+   "gross"
+  ],
+  "considerable": [
+   "substantial",
+   "enormous"
+  ],
+  "substantial": [
+   "considerable",
+   "enormous",
+   "overall"
+  ],
+  "enormous": [
+   "substantial"
+  ],
+  "grain": [
+   "crop",
+   "harvest"
+  ],
+  "crop": [
+   "grain",
+   "harvest"
+  ],
+  "harvest": [
+   "crop",
+   "grain"
+  ],
+  "quantity": [
+   "portion"
+  ],
+  "portion": [
+   "percentage",
+   "proportion",
+   "segment",
+   "quantity"
+  ]
+ },
+ "62": {
+  "enterprise": [
+   "corporation",
+   "venture",
+   "startup"
+  ],
+  "entrepreneur": [
+   "creator"
+  ],
+  "startup": [
+   "enterprise",
+   "venture",
+   "corporation"
+  ],
+  "venture": [
+   "enterprise",
+   "project",
+   "scheme",
+   "partnership",
+   "startup"
+  ],
+  "corporation": [
+   "enterprise"
+  ],
+  "partnership": [
+   "venture"
+  ],
+  "rival": [
+   "competitor"
+  ],
+  "competitor": [
+   "rival"
+  ],
+  "implement": [
+   "undertake"
+  ],
+  "productive": [
+   "efficient"
+  ],
+  "efficient": [
+   "productive"
+  ],
+  "carry out": [
+   "set up",
+   "come up with"
+  ],
+  "consultant": [
+   "specialist"
+  ],
+  "specialist": [
+   "consultant"
+  ],
+  "undertake": [
+   "implement"
+  ],
+  "project": [
+   "scheme"
+  ],
+  "scheme": [
+   "project",
+   "venture"
+  ]
+ },
+ "63": {
+  "loan": [
+   "mortgage"
+  ],
+  "mortgage": [
+   "loan"
+  ],
+  "equity": [
+   "stake",
+   "estate"
+  ],
+  "revenue": [
+   "earnings",
+   "profit"
+  ],
+  "earnings": [
+   "revenue",
+   "profit"
+  ],
+  "profit": [
+   "fortune",
+   "revenue"
+  ],
+  "yield": [
+   "profit",
+   "earnings",
+   "revenue"
+  ],
+  "break even": [
+   "pay off"
+  ],
+  "compute": [
+   "calculate"
+  ],
+  "calculate": [
+   "compute"
+  ],
+  "stake": [
+   "investment",
+   "equity"
+  ],
+  "fortune": [
+   "profit",
+   "billion"
+  ]
+ }
+}

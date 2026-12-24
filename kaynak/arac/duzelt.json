@@ -1,0 +1,735 @@
+{
+"Does he live here?": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Where does she live?": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Where does he live?": [
+[
+"live",
+"live.f",
+0
+]
+],
+"We heard the door close.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Did you use to have a cat?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Excuse me, are you Ali?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Did you use to have a dog?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"I didn't use to like tea.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"I didn't use to like snow.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Did they use to travel alone?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Excuse me, are you a doctor?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"A young couple lives in this house.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"I read your post about Tallinn.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"She didn't use to like camping.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"What did you use to play here?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"My best friend lives in Turkey.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Did you use to share a bedroom?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"He didn't use to play football.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Excuse me, where is the bathroom?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"I read a book written by a child.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"I read a long article about bees.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"My goal is to read one book a week.": [
+[
+"read",
+"read.f",
+0
+]
+],
+"What she did was read the last page.": [
+[
+"read",
+"read.f",
+0
+]
+],
+"Nobody lives on this small island.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Nobody lives in that house anymore.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"She didn't use to like cold water.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"The royal family lives in this building.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Excuse me, are you the new monster?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Excuse me, which way is the station?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Excuse me, where is the Park Hotel?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Close your eyes and listen to the music.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"I didn't use to notice small flowers.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"I read a magazine while I was waiting.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"What time did the bank close yesterday?": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Thank you! Excuse me, is that man Tom?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"She read us a short poem about the sea.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"The book was so good that I read it twice.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"Three generations of my family live here.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Did you use to walk to school as a child?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Learn one new phrase every day and use it.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Nobody lives there, but everything is clean.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"I read a good review of this hotel online.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"It was such a good book that I read it twice.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"A habitat is the place where an animal lives.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"What you have to do is read between the lines.": [
+[
+"read",
+"read.f",
+0
+]
+],
+"Please use the rear door of the bus to get off.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Excuse me, is there a toilet on this floor?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Use a filter to see only the cheap hotels.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"What games did you use to play as a child?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"In Japan, people bow when they meet each other.": [
+[
+"bow",
+"bow.f",
+0
+]
+],
+"Foreign guests didn't use to come here in winter.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"The doors close in a minute, so get on the train!": [
+[
+"close",
+"close.f",
+0
+]
+],
+"I didn't use to like my twin brother's jokes.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"It was not until Monday that she read the letter.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"The children think a ghost lives in the old house.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"The book was so good that I read it in one night.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"The orphans live together in a warm, happy home.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Did you use to visit your relatives every summer?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Our hybrid car uses gas only on the highway.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Her motorcycle uses less fuel than my car.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"The queen lives in a palace with two hundred rooms.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Excuse me, what time does the bank close today?": [
+[
+"excuse",
+"excuse.f",
+0
+],
+[
+"close",
+"close.f",
+0
+]
+],
+"People here didn't use to lock their doors at night.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"People of every religion live together in this city.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Please don't litter; use the garbage can over there.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"The other shop is my brother's. His bags tear in a week!": [
+[
+"tear",
+"tear.f",
+0
+]
+],
+"I read both studies, but neither gives a clear answer.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"It's annoying when people use their phones during a film.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"My parents didn't use to worry so much about us.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"The new machine is more efficient and uses less power.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"We didn't use to have a car in our old neighborhood.": [
+[
+"use",
+"use.i",
+0
+]
+],
+"Excuse me, could you tell me where the meeting room is?": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"The number of cars in the center will decrease next year.": [
+[
+"decrease",
+"decrease.f",
+0
+]
+],
+"A large proportion of the workers live outside the city.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"Excuse me, could you help me? I can't find the food.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"In a fire, use the emergency exit, not the elevator.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"The plot was so confusing that I read the ending first.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"Excuse me, sir! You mustn't cross now. The light is red.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"Use your imagination and finish the story in your own words.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"Good teachers use visual materials like pictures and charts.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"The baby is finally asleep, so please close the door quietly.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Then let's use word of mouth. What is special about your recipe?": [
+[
+"use",
+"use.f",
+0
+]
+],
+"You turn the cup, drink the tea and bow to the person who made it.": [
+[
+"bow",
+"bow.f",
+0
+]
+],
+"While my old car used gas, my new car uses electricity.": [
+[
+"uses",
+"uses.f",
+0
+]
+],
+"Monkeys are so intelligent that some of them use stones as tools.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"My grandmother lives on a small pension and grows her own vegetables.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"Doctors use the word syndrome for a group of symptoms that appear together.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"We can pay for some new clothes. However, the shops close in ten minutes.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Excuse me, I'm looking for a novel. I've forgotten the title. And the writer.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"He read the essay three times; nevertheless, he missed the mistake in the title.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"Yes, thanks. Excuse my old shirt. I'm having my jacket cleaned at the hotel.": [
+[
+"excuse",
+"excuse.f",
+0
+]
+],
+"I wish I had. I read eight hundred pages about painting, and they asked me about cricket.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"In nineteen ninety, from about six billion kilometers away, one of the spacecraft turned its camera toward home. In the picture, Earth is a tiny dot in a beam of sunlight. Everyone you have ever met lives on that dot.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"So what can you do with a new expression? First, look at the context. The meaning often depends on the situation. Second, ask! Most people love talking about their language. Third, write it down and use it the same week.": [
+[
+"use",
+"use.f",
+0
+]
+],
+"My grandfather isn't with us anymore, but the box is still on my table. Last week, my son, who is seven, left a piece of paper in it: \"Dad, what did you use to do before the internet?\" It's my turn to write now, isn't it?": [
+[
+"use",
+"use.i",
+0
+]
+],
+"She was right. Rule twenty-six says that whoever lives in the town may speak at a council meeting. It says nothing about age. Neither the council members nor the reporters remembered the rule. Nina had found it by accident while she was doing her homework.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"The essay was the hard part. The topic was \"something important to you.\" First, I wrote about freedom and the future of the world. My teacher read the introduction and almost fell asleep. \"Everybody writes about that,\" she said. \"Write about something that only you know.\"": [
+[
+"read",
+"read.g",
+0
+]
+],
+"When you think of penguins, you probably imagine ice and snow. But near Cape Town, there is a sunny beach where penguins walk between the rocks and sometimes even cross the road. African penguins, which are much smaller than the giant ones in films, live only on the coasts of southern Africa.": [
+[
+"live",
+"live.f",
+0
+]
+],
+"The explanation turned out to be beautiful. A young plant lives for a while on the food inside the bean. In the dark, it uses that energy to grow taller as fast as it can, because in nature the light is usually above the soil. It is not getting stronger; it is searching. If it finds no light, the food runs out and it dies.": [
+[
+"lives",
+"lives.f",
+0
+]
+],
+"After twenty minutes, I finally read the sign behind her: Harbor Animal Rescue. I should have apologized and run upstairs. I could have been there in one minute. But nobody had ever listened to me with so much interest, so I stayed on my chair and admitted my mistake. She laughed until she cried. Then she offered me a three-month internship.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"She leafed through the first pages, as she always did, and then she slowed down. The main character was a woman who read other people's stories all day. She drank her coffee from a green cup, and she hit her lamp whenever it stopped working. Salome looked at her own green cup, and then at her lamp. It was as if somebody had been sitting in the room with her.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"In conclusion, music is neither a magic tool nor an enemy. On the whole, silence seems to be the safest choice for reading, while quiet music without words is arguably suitable for simpler work. The most sensible advice is to test yourself. Read one page with music and one without, close the book, and see which page is still in your head.": [
+[
+"close",
+"close.f",
+0
+]
+],
+"Shortly before midnight, an officer read the description aloud once more. Helen listened carefully and then slowly raised her hand. \"I have dark hair,\" she said, \"and my coat is red on the other side.\" She had spilled tea on it during the stop, so she had simply turned it inside out. Nobody had recognized her, and she had never realized that the team was looking for her.": [
+[
+"read",
+"read.g",
+0
+]
+],
+"Years ago, scientists asked a simple question. If there is water in the fog, why can't people use it? So they put up huge nets on the hills. The wind pushes the fog through the net, and tiny drops of water stay on it. The drops come together, get heavier and fall into a pipe. Then the water flows down the hill to a tank. The nets need no electricity, and they work while everyone is sleeping.": [
+[
+"use",
+"use.f",
+0
+]
+]
+}

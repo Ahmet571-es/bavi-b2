@@ -1,0 +1,480 @@
+{
+"1": {
+"fine": [
+"good"
+],
+"good": [
+"fine"
+],
+"man": [
+"guy"
+],
+"guy": [
+"man"
+],
+"boy": [
+"girl"
+]
+},
+"2": {
+"job": [
+"work"
+],
+"work": [
+"job"
+],
+"company": [
+"office"
+],
+"nice": [
+"great"
+],
+"great": [
+"nice"
+],
+"big": [
+"great"
+],
+"there": [
+"here"
+],
+"too": [
+"also"
+],
+"also": [
+"too"
+]
+},
+"3": {
+"mother": [
+"mom",
+"parent"
+],
+"father": [
+"dad",
+"parent"
+],
+"mom": [
+"mother",
+"parent"
+],
+"dad": [
+"father",
+"parent"
+],
+"son": [
+"child",
+"kid"
+],
+"daughter": [
+"child",
+"kid"
+],
+"child": [
+"kid"
+],
+"kid": [
+"child"
+]
+},
+"4": {
+"house": [
+"home",
+"apartment"
+],
+"home": [
+"house"
+],
+"apartment": [
+"house",
+"home"
+]
+},
+"5": {
+"need": [
+"want"
+]
+},
+"6": {
+"tonight": [
+"today"
+]
+},
+"7": {
+"street": [
+"road"
+],
+"road": [
+"street",
+"way"
+],
+"city": [
+"place"
+],
+"near": [
+"around"
+],
+"stop": [
+"wait"
+],
+"way": [
+"side",
+"road"
+]
+},
+"8": {
+"store": [
+"market"
+],
+"market": [
+"store"
+],
+"money": [
+"cash"
+],
+"cash": [
+"money"
+],
+"expensive": [
+"much"
+],
+"much": [
+"many"
+],
+"many": [
+"much"
+],
+"buy": [
+"take"
+],
+"take": [
+"buy"
+],
+"sale": [
+"discount"
+],
+"discount": [
+"sale"
+]
+},
+"9": {
+"draw": [
+"paint"
+],
+"paint": [
+"make"
+],
+"music": [
+"song"
+],
+"movie": [
+"video"
+],
+"video": [
+"movie"
+],
+"sport": [
+"game"
+],
+"team": [
+"club"
+],
+"club": [
+"team"
+]
+},
+"10": {
+"hot": [
+"warm"
+],
+"warm": [
+"hot"
+],
+"storm": [
+"wind"
+],
+"wind": [
+"storm"
+],
+"beach": [
+"sea"
+]
+},
+"11": {
+"laugh": [
+"smile"
+],
+"smile": [
+"laugh"
+]
+},
+"12": {
+"study": [
+"learn"
+],
+"learn": [
+"study"
+],
+"say": [
+"tell"
+],
+"tell": [
+"say"
+],
+"hard": [
+"dry"
+],
+"issue": [
+"concern"
+],
+"concern": [
+"issue"
+],
+"certainly": [
+"absolutely",
+"obviously"
+],
+"absolutely": [
+"certainly",
+"obviously"
+],
+"obviously": [
+"certainly",
+"absolutely"
+]
+},
+"13": {
+"put": [
+"leave"
+],
+"bring": [
+"get"
+],
+"leave": [
+"start",
+"move"
+],
+"hold": [
+"keep"
+],
+"keep": [
+"hold"
+],
+"pick": [
+"get"
+],
+"cover": [
+"fill"
+],
+"begin": [
+"start"
+],
+"start": [
+"begin"
+],
+"see": [
+"watch"
+],
+"watch": [
+"see"
+],
+"visit": [
+"see"
+],
+"cause": [
+"bring"
+]
+},
+"14": {
+"trip": [
+"tour",
+"holiday"
+],
+"holiday": [
+"trip"
+],
+"tour": [
+"trip"
+],
+"away": [
+"fast"
+],
+"something": [
+"anything"
+],
+"anything": [
+"something"
+],
+"someone": [
+"anybody"
+],
+"anybody": [
+"someone"
+]
+},
+"15": {
+"hope": [
+"wish",
+"expect"
+],
+"wish": [
+"hope"
+],
+"suppose": [
+"guess",
+"believe",
+"expect"
+],
+"maybe": [
+"perhaps",
+"probably"
+],
+"perhaps": [
+"maybe",
+"probably"
+],
+"probably": [
+"maybe",
+"perhaps"
+],
+"chance": [
+"attempt"
+],
+"attempt": [
+"chance"
+],
+"expect": [
+"guess"
+],
+"worry": [
+"mind"
+],
+"mind": [
+"care"
+],
+"care": [
+"mind",
+"worry"
+]
+},
+"16": {
+"true": [
+"real"
+],
+"real": [
+"true"
+],
+"all": [
+"every"
+],
+"every": [
+"all",
+"any"
+],
+"similar": [
+"same"
+],
+"common": [
+"normal"
+],
+"normal": [
+"common"
+],
+"average": [
+"normal"
+],
+"basic": [
+"simple",
+"common"
+],
+"simple": [
+"basic"
+]
+},
+"17": {
+"pass": [
+"cross"
+],
+"cross": [
+"pass"
+],
+"zone": [
+"site"
+],
+"site": [
+"zone"
+]
+},
+"18": {
+"cup": [
+"glass"
+],
+"glass": [
+"cup"
+],
+"only": [
+"just"
+],
+"boss": [
+"manager"
+],
+"manager": [
+"boss"
+]
+},
+"19": {
+"although": [
+"though"
+],
+"though": [
+"although"
+],
+"surprise": [
+"secret"
+]
+},
+"20": {
+"consider": [
+"check"
+]
+},
+"21": {
+"stage": [
+"scene"
+],
+"scene": [
+"stage"
+],
+"character": [
+"role"
+],
+"role": [
+"character"
+],
+"sound": [
+"voice"
+],
+"voice": [
+"sound"
+],
+"style": [
+"fashion"
+],
+"beautiful": [
+"wonderful"
+],
+"wonderful": [
+"beautiful",
+"perfect"
+],
+"popular": [
+"famous"
+],
+"famous": [
+"popular"
+],
+"traditional": [
+"classic"
+]
+}
+}

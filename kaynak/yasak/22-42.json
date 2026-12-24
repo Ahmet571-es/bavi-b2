@@ -1,0 +1,711 @@
+{
+"22": {
+"fee": [
+"rate"
+],
+"rate": [
+"figure"
+],
+"trade": [
+"business"
+],
+"business": [
+"trade"
+],
+"figure": [
+"value",
+"rate"
+],
+"piece": [
+"bit",
+"part"
+],
+"part": [
+"piece",
+"bit"
+]
+},
+"23": {
+"either": [
+"whatever"
+],
+"shape": [
+"structure"
+],
+"tool": [
+"material"
+],
+"material": [
+"tool"
+],
+"indicate": [
+"display"
+]
+},
+"24": {
+"information": [
+"news"
+],
+"system": [
+"program"
+],
+"email": [
+"message",
+"mail"
+],
+"message": [
+"email",
+"mail"
+],
+"mail": [
+"post",
+"email"
+],
+"text": [
+"contact"
+],
+"computer": [
+"machine"
+],
+"copy": [
+"download"
+],
+"contact": [
+"text"
+],
+"post": [
+"article",
+"message",
+"email",
+"review",
+"mail"
+],
+"news": [
+"information"
+],
+"article": [
+"report",
+"post",
+"review"
+],
+"report": [
+"review"
+],
+"set": [
+"change"
+],
+"change": [
+"set"
+],
+"review": [
+"report",
+"post",
+"article"
+]
+},
+"25": {
+"group": [
+"party"
+],
+"personal": [
+"private"
+],
+"private": [
+"personal"
+],
+"argue": [
+"discuss"
+],
+"discuss": [
+"argue"
+]
+},
+"26": {
+"meaning": [
+"sense"
+],
+"sense": [
+"meaning"
+],
+"correct": [
+"improve",
+"mark"
+],
+"explain": [
+"describe"
+],
+"describe": [
+"explain"
+],
+"communication": [
+"conversation",
+"discussion"
+],
+"conversation": [
+"discussion",
+"communication"
+],
+"discussion": [
+"conversation"
+],
+"idea": [
+"point",
+"opinion"
+],
+"opinion": [
+"idea"
+],
+"point": [
+"idea",
+"opinion"
+],
+"subject": [
+"course"
+],
+"detail": [
+"point",
+"fact"
+],
+"level": [
+"grade",
+"degree"
+],
+"university": [
+"college"
+],
+"college": [
+"university"
+],
+"degree": [
+"grade"
+],
+"course": [
+"subject"
+],
+"feeling": [
+"sense"
+]
+},
+"27": {
+"land": [
+"ground",
+"earth"
+],
+"ground": [
+"earth",
+"land"
+],
+"wild": [
+"dangerous"
+]
+},
+"28": {
+"product": [
+"item",
+"brand"
+],
+"item": [
+"product"
+],
+"offer": [
+"provide"
+],
+"produce": [
+"provide"
+],
+"brand": [
+"type"
+],
+"model": [
+"type"
+],
+"type": [
+"brand"
+],
+"sort": [
+"choose"
+],
+"return": [
+"exchange"
+],
+"exchange": [
+"replace",
+"return"
+],
+"replace": [
+"exchange"
+],
+"provide": [
+"offer"
+],
+"special": [
+"super"
+],
+"establish": [
+"operate"
+],
+"album": [
+"collection"
+],
+"super": [
+"special"
+]
+},
+"29": {
+"association": [
+"committee"
+],
+"committee": [
+"association"
+],
+"handle": [
+"prepare"
+],
+"express": [
+"reveal"
+],
+"reveal": [
+"express"
+]
+},
+"30": {
+"leader": [
+"chairman"
+],
+"chairman": [
+"leader"
+],
+"guard": [
+"officer"
+],
+"officer": [
+"guard"
+],
+"control": [
+"manage"
+],
+"manage": [
+"control",
+"lead"
+],
+"argument": [
+"debate"
+],
+"debate": [
+"argument"
+],
+"statement": [
+"description"
+]
+},
+"31": {
+"career": [
+"employment"
+],
+"hire": [
+"appoint"
+],
+"appoint": [
+"hire"
+],
+"administration": [
+"management"
+],
+"management": [
+"administration",
+"leadership"
+],
+"leadership": [
+"management",
+"administration"
+],
+"leading": [
+"main",
+"chief"
+],
+"main": [
+"chief",
+"leading"
+],
+"chief": [
+"main",
+"leading"
+],
+"retire": [
+"quit"
+],
+"possibility": [
+"potential"
+]
+},
+"32": {
+"academic": [
+"educational"
+],
+"scientific": [
+"academic"
+],
+"grant": [
+"fund"
+],
+"fund": [
+"grant"
+],
+"proof": [
+"document"
+],
+"aspect": [
+"instance"
+]
+},
+"33": {
+"neighbor": [
+"resident"
+],
+"resident": [
+"neighbor"
+],
+"neighborhood": [
+"settlement"
+],
+"settlement": [
+"neighborhood"
+],
+"typical": [
+"usual"
+],
+"usual": [
+"typical",
+"familiar",
+"everyday"
+],
+"everyday": [
+"typical",
+"usual"
+],
+"habit": [
+"custom"
+],
+"custom": [
+"habit"
+],
+"adjust": [
+"settle"
+],
+"confused": [
+"surprised"
+],
+"surprised": [
+"confused"
+],
+"somehow": [
+"eventually"
+],
+"eventually": [
+"somehow"
+],
+"fit in": [
+"settle down"
+]
+},
+"34": {
+"expression": [
+"phrase"
+],
+"phrase": [
+"expression"
+],
+"ancient": [
+"historic",
+"historical"
+],
+"historical": [
+"historic"
+],
+"historic": [
+"historical"
+],
+"festival": [
+"ceremony"
+],
+"ceremony": [
+"festival"
+],
+"museum": [
+"gallery"
+],
+"gallery": [
+"museum"
+],
+"palace": [
+"castle"
+],
+"castle": [
+"palace",
+"tower"
+],
+"tower": [
+"castle"
+],
+"religion": [
+"belief"
+],
+"painting": [
+"drawing"
+],
+"drawing": [
+"painting"
+],
+"singer": [
+"artist"
+]
+},
+"35": {
+"organize": [
+"arrange"
+],
+"arrange": [
+"organize"
+],
+"deliver": [
+"supply"
+],
+"supply": [
+"deliver"
+],
+"inform": [
+"update"
+],
+"update": [
+"organize"
+],
+"pick up": [
+"put away"
+],
+"effective": [
+"practical"
+],
+"setting": [
+"format"
+]
+},
+"36": {
+"safety": [
+"protection",
+"security"
+],
+"danger": [
+"risk"
+],
+"risk": [
+"danger"
+],
+"protection": [
+"safety",
+"security"
+],
+"security": [
+"safety"
+],
+"warning": [
+"alarm"
+],
+"alarm": [
+"warning"
+],
+"soil": [
+"sand"
+],
+"sand": [
+"soil"
+],
+"tight": [
+"narrow"
+],
+"narrow": [
+"tight"
+]
+},
+"37": {
+"access": [
+"connection"
+],
+"network": [
+"connection",
+"server",
+"web"
+],
+"connection": [
+"network",
+"access"
+],
+"digital": [
+"electronic"
+],
+"electronic": [
+"digital"
+],
+"device": [
+"monitor"
+],
+"monitor": [
+"device"
+],
+"web": [
+"network"
+],
+"install": [
+"launch"
+],
+"visual": [
+"graphic"
+],
+"graphic": [
+"visual"
+],
+"link": [
+"connection"
+],
+"interaction": [
+"connection"
+],
+"progress": [
+"development"
+]
+},
+"38": {
+"monster": [
+"creature"
+],
+"creature": [
+"monster"
+],
+"series": [
+"season",
+"drama"
+],
+"season": [
+"series"
+],
+"fantasy": [
+"magic"
+],
+"amazing": [
+"incredible",
+"fantastic",
+"impressive",
+"excellent"
+],
+"fantastic": [
+"amazing",
+"excellent",
+"incredible",
+"impressive"
+],
+"excellent": [
+"amazing",
+"fantastic",
+"incredible",
+"impressive"
+],
+"incredible": [
+"amazing",
+"fantastic",
+"excellent",
+"impressive"
+],
+"impressive": [
+"amazing",
+"fantastic",
+"excellent",
+"incredible"
+],
+"exciting": [
+"amazing",
+"fantastic",
+"incredible"
+]
+},
+"39": {
+"waste": [
+"garbage"
+],
+"garbage": [
+"waste"
+],
+"ruin": [
+"affect"
+],
+"reduce": [
+"decrease"
+],
+"decrease": [
+"reduce"
+],
+"affect": [
+"harm"
+],
+"harm": [
+"affect"
+]
+},
+"40": {
+"meal": [
+"dish"
+],
+"dish": [
+"meal"
+],
+"diet": [
+"meal"
+],
+"pan": [
+"pot"
+],
+"pot": [
+"pan"
+],
+"soft": [
+"smooth"
+],
+"smooth": [
+"soft"
+],
+"smell": [
+"flavor"
+]
+},
+"41": {
+"solve": [
+"resolve"
+],
+"resolve": [
+"solve"
+]
+},
+"42": {
+"crisis": [
+"disaster"
+],
+"extreme": [
+"severe"
+],
+"severe": [
+"extreme",
+"massive",
+"huge"
+],
+"massive": [
+"huge",
+"vast"
+],
+"huge": [
+"massive",
+"vast"
+],
+"vast": [
+"huge",
+"massive"
+]
+}
+}

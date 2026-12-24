@@ -1,0 +1,6 @@
+# Which other words would also fit?
+In a vocabulary game each word has one gap sentence with its Turkish translation shown. The game takes two of the four options from the OTHER 39 words of the same city (same word type). A question is broken if one of those other words is also acceptable in that gap to a careful teacher who sees the Turkish.
+
+Print the material with `python3 /home/claude/b2/arac/yasak_liste.py A B` (cities A–B, one line per word: word (type) = Turkish | sentence with [target] | Turkish sentence). For every word, compare its gap with the other words of the same city that have the same type (f, i, s, z, b, k), and list every one that a player could reasonably defend: synonyms, near-synonyms, words whose Turkish could match the translated sentence, or words that make an equally natural sentence with nearly the same meaning. Be generous: when in doubt, list it. Words that fit grammatically but clearly mean something else than the Turkish sentence need not be listed.
+
+Write one JSON file `/home/claude/b2/yasak/A-B.json`: {"31":{"main":["chief","leading"],"gain":["benefit"]}, …}; leave out words with nothing to list. Check it loads as JSON and that all words exist in that city. Reply with just the number of listed pairs.

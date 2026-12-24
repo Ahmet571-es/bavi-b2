@@ -1,0 +1,114 @@
+#!/usr/bin/env python3
+"""İçerikten (icerik/cNN.json) yayın klasörünü (site/) kurar. Eksik şehir varsa --taslak ile yalnız hazır olanlarla kurar."""
+import json,os,re,sys,glob,hashlib,shutil,subprocess,collections
+B='/home/claude/b2/'; sys.path.insert(0,B+'arac'); sys.path.insert(0,'/home/claude/kb-src/kaynak')
+from mufredat import hepsi
+URL='https://ahmet571-es.github.io/bavi-b2/'
+SITE=B+'site/'; H=hepsi(); taslak='--taslak' in sys.argv
+os.makedirs(SITE,exist_ok=True)
+for d in 'vsfhi': os.makedirs(SITE+d,exist_ok=True)
+var=[x for x in H if os.path.exists(B+f"icerik/c{x['n']:02d}.json")]
+if len(var)<84 and not taslak: sys.exit('eksik şehir var')
+# okunus onbellegi
+OP=B+'veri_okunus2.json'; OK=json.load(open(OP)) if os.path.exists(OP) else {}
+import fonem as FN
+def okunus(w,tip=''):
+    a=f'{w}|{tip}'
+    if a in OK: return OK[a]
+    import okunus as o
+    r=[]
+    for p in FN.fonem(w,tip,1).split(' '):
+        h,v=o.tr_from_espeak(p)[:2]; r.append(''.join(f'<u>{x}</u>' if (i==v and len(h)>1) else x for i,x in enumerate(h)))
+    OK[a]=' '.join(r); return OK[a]
+EN={}
+def emoji_dosya(e):
+    k='-'.join(f'{ord(c):x}' for c in e); D='/home/claude/npm/node_modules/@lobehub/fluent-emoji-3d/assets/'
+    for a in (k,k.replace('-fe0f',''),k+'-fe0f'):
+        if os.path.exists(D+a+'.webp'): return D+a+'.webp',a
+    return None,None
+YAS={}
+for f in glob.glob(B+'yasak/*.json'): YAS.update(json.load(open(f,encoding='utf8')))
+SEH=[];SOZ={};mid=collections.Counter();low=collections.Counter()
+def tum(c):
+    for k in c['kelime']: yield k[4]
+    for d in c['dugum']:
+        for m in d['madde']: yield m[0]
+        for a,b,_ in d['don']: yield a; yield b
+    for l in c['konusma']['s']: yield l[1]
+    for p in c['okuma']['p']: yield p[0]
+from PIL import Image
+VN=[v['n'] for v in var]
+for x in H:
+    n=x['n']; m0=n if n in VN else min(VN,key=lambda v:abs(v-n)); c=json.load(open(B+f'icerik/c{m0:02d}.json',encoding='utf8')); i=n-1
+    for s in tum(c):
+        t=s.replace('[','').replace(']',''); 
+        for m in re.finditer(r"(?<![.!?:“\"] )(?<!^)\b([A-Z][a-zçğıöşü]+)",t): mid[m[1]]+=1
+        for m in re.finditer(r"\b([a-z]+)\b",t): low[m[1]]+=1
+    K=[]
+    for k in c['kelime']:
+        K.append([k[0],k[1],k[2],k[3],okunus(k[0],k[2]),k[4],k[5],k[6]]+([YAS[str(n)][k[0]]] if YAS.get(str(n),{}).get(k[0]) else [])); SOZ.setdefault(k[0].lower(),k[1])
+    D=[{'a':d['ad'],'q':d['soru'],'c':[{q:z for q,z in(('b',e['b']),('m',e['m']),('o',e['o']),('y',e.get('y'))) if z} for e in d['kart']],'m':d['madde'],'x':d['don']} for d in c['dugum']]
+    s=c['konusma']; o=c['okuma']; y=c['yazma']; h=c['hatira']
+    dosya,ad=emoji_dosya(h['e'])
+    if not dosya: print('simge yok:',n,h['e']); dosya,ad=emoji_dosya('🧳')
+    im=Image.open(dosya).convert('RGBA'); im.thumbnail((132,132)); im.save(SITE+f'h/{ad}.webp',quality=82,method=6)
+    ixf=B+f'ses/ix{i}.json'; ix=json.load(open(ixf)) if os.path.exists(ixf) else {'k':[0]*80,'d':[]}
+    R={'k':K,'d':D,'s':{'a':s['ad'],'y':s['yer'],'w':s['kim'],'s':s['s'],'r':s['rol'],'q':s['soru']},'o':{'a':o['ad'],'t':o['adtr'],'p':o['p'],'q':o['soru'],'g':o.get('sozluk',{})},'y':{'g':y['g'],'s':y['sart'],'n':y['en_az'],'o':y['ornek']},'h':{'e':h['e'],'a':h['ad'],'b':h['bilgi']},'ix':ix}
+    json.dump(R,open(SITE+f'v/c{i}.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+    SEH.append({'lv':x['lv'],'ad':x['ad'],'tema':x['tema'],'r':ad,'d':[d['ad'] for d in c['dugum']]})
+json.dump(OK,open(OP,'w'),ensure_ascii=False)
+# ozel adlar: cumle icinde hep buyuk harfle gecenler
+SOZEL=sorted(w for w,k in mid.items() if low[w.lower()]==0 or w in('May','March','Turkish','English'))
+# temel kelimeler sozlugu (islev kelimeleri, zamirler ...)
+TEMEL=json.load(open(B+'arac/temel.json'))
+for k,v in TEMEL.items(): SOZ.setdefault(k,v)
+from lemminflect import getAllInflections
+BIC={}
+for w in list(SOZ):
+    if ' ' in w: continue
+    for v in getAllInflections(w).values():
+        for f in v:
+            if f!=w and f not in SOZ and not re.search(r'(s|ed|ing)$',f): BIC.setdefault(f,w)
+json.dump({'k':SOZ,'b':BIC},open(SITE+'v/sozluk.json','w',encoding='utf8'),ensure_ascii=False,separators=(',',':'))
+for a,e in(('kapi','🚪'),('kale','🏰')):
+    f,_=emoji_dosya(e); im=Image.open(f).convert('RGBA'); im.thumbnail((132,132)); im.save(SITE+f'h/{a}.webp',quality=82,method=6)
+for r in '_fire _coin h1 h2 h3 h4 h5 h6 g1 g2'.split(): shutil.copy(f'/home/claude/kb-pages/oyun/i/{r}.webp',SITE+f'i/{r}.webp')
+# yazi tipleri (yalniz gereken harfler)
+if not os.path.exists(SITE+'f/andika-400.woff2'):
+    from fontTools.ttLib import TTFont
+    from fontTools.merge import Merger
+    N='/home/claude/npm/node_modules/@fontsource/'; U='U+20-7E,U+A0-FF,U+11E,U+11F,U+130,U+131,U+15E,U+15F,U+2013,U+2014,U+2018-201D,U+2022,U+2026'
+    for ad,p,w in(('baloo','baloo-2',800),('baloo','baloo-2',600),('andika','andika',400),('andika','andika',700)):
+        P=[]
+        for s in('latin','latin-ext'):
+            q=f'/tmp/{ad}{w}{s}.ttf'; subprocess.run(['pyftsubset',N+f'{p}/files/{p}-{s}-{w}-normal.woff2',f'--unicodes={U}',f'--output-file={q}','--layout-features=kern,liga,mark,ccmp,locl'],check=True); P.append(q)
+        m=Merger().merge(P); m.flavor='woff2'; m.save(SITE+f'f/{ad}-{w}.woff2')
+# ses paketleri
+SESV={}; MB=[0,0,0,0]
+for i in range(len(SEH)):
+    for t in 'kd':
+        f=B+f'ses/{t}{i}.bin'
+        if os.path.exists(f):
+            b=open(f,'rb').read(); SESV[t+str(i)]=hashlib.sha256(b).hexdigest()[:6]; g=SITE+f's/{t}{i}.bin'
+            if not os.path.exists(g) or open(g,'rb').read()!=b: open(g,'wb').write(b)
+            MB[['A1','A2','B1','B2'].index(SEH[i]['lv'])]+=len(b)/1e6
+vh=hashlib.sha256(b''.join(open(f,'rb').read() for f in sorted(glob.glob(SITE+'v/*.json')))+b''.join(open(B+'oyun/'+f,'rb').read() for f in('stil.css','cizim.js','motor.js','oyunlar.js','ekran.js','index.html'))+json.dumps(SESV).encode()).hexdigest()[:10]
+open(SITE+'sehirler.js','w',encoding='utf8').write('/* yap.py yazar */\nconst SURUM="'+vh+'",SEHIR='+json.dumps(SEH,ensure_ascii=False,separators=(',',':'))+',SOZEL='+json.dumps(SOZEL,ensure_ascii=False,separators=(',',':'))+',SESV='+json.dumps(SESV,separators=(',',':'))+',MB='+json.dumps([round(m,1) for m in MB])+';\n')
+for f in('stil.css','cizim.js','motor.js','oyunlar.js','ekran.js'): shutil.copy(B+'oyun/'+f,SITE+f)
+open(SITE+'index.html','w',encoding='utf8').write(open(B+'oyun/index.html',encoding='utf8').read().replace('{URL}',URL).replace('{SURUM}',vh))
+json.dump({'name':'Bavi ve Dolaşık','short_name':'Dolaşık','description':"Sıfırdan B2'ye İngilizce oyunu",'lang':'tr','id':'./','start_url':'./','scope':'./','display':'standalone','orientation':'portrait','background_color':'#a9dccb','theme_color':'#a9dccb','icons':[{'src':'icon-192.png','sizes':'192x192','type':'image/png','purpose':'any'},{'src':'icon-512.png','sizes':'512x512','type':'image/png','purpose':'any'},{'src':'icon-maske.png','sizes':'512x512','type':'image/png','purpose':'maskable'}]},open(SITE+'manifest.json','w'),ensure_ascii=False,indent=1)
+core=['./','index.html','manifest.json','icon-192.png','apple-touch-icon.png']+[f'{f}?{vh}' for f in('stil.css','sehirler.js','cizim.js','motor.js','oyunlar.js','ekran.js')]+['f/'+f for f in sorted(os.listdir(SITE+'f'))]+['h/'+f for f in sorted(os.listdir(SITE+'h'))]+['i/'+f for f in sorted(os.listdir(SITE+'i'))]
+open(SITE+'sw.js','w').write('const V="b2-'+vh+'",C='+json.dumps(core)+''';
+/* Çevrimdışı dosyası (yap.py yazar). Çekirdek kurulumda iner. Şehir içerikleri (v/) sürümle, sesler (s/) kendi parmak iziyle saklanır;
+   ses paketi değişmedikçe yeni sürümde yeniden inmez. Yalnız b2- ile başlayan önbelleklere dokunur. */
+const SES="b2-ses",ICR="b2-ic";
+self.addEventListener("install",e=>e.waitUntil(caches.open(V).then(c=>Promise.all(C.map(u=>fetch(new Request(u,{cache:"reload"})).then(r=>{if(!r.ok)throw u;return c.put(u,r)})))).then(()=>self.skipWaiting())));
+self.addEventListener("activate",e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith("b2-")&&x!==V&&x!==SES&&x!==ICR).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
+const eski=(c,u)=>c.keys().then(k=>Promise.all(k.filter(r=>new URL(r.url).pathname===u.pathname&&r.url!==u.href).map(r=>c.delete(r))));
+self.addEventListener("fetch",e=>{const u=new URL(e.request.url);if(e.request.method!=="GET"||u.origin!==location.origin)return;
+ const m=/\\/(s|v)\\/[^/]+$/.exec(u.pathname);
+ if(m)return e.respondWith(caches.open(m[1]==="s"?SES:ICR).then(async c=>{const h=await c.match(u.href);if(h)return h;try{const r=await fetch(e.request);if(r.ok){c.put(u.href,r.clone()).then(()=>eski(c,u)).catch(()=>{})}return r}catch(x){const y=(await c.keys()).find(r=>new URL(r.url).pathname===u.pathname);if(y)return c.match(y);throw x}}));
+ if(e.request.mode==="navigate")return e.respondWith(caches.open(V).then(async c=>{try{const r=await Promise.race([fetch(e.request),new Promise((_,x)=>setTimeout(x,3500))]);if(r.ok)return r;throw 0}catch(x){return(await c.match("index.html"))||fetch(e.request)}}));
+ e.respondWith(caches.match(e.request).then(r=>r||fetch(e.request).catch(()=>caches.open(V).then(c=>c.match(e.request,{ignoreSearch:true})).then(r=>r||Response.error()))))});
+''')
+print('site hazır',len(SEH),'şehir, sürüm',vh,'ses MB',[round(m,1) for m in MB],'özel ad',len(SOZEL))
