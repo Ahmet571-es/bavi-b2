@@ -58,14 +58,20 @@ async function qHarf(k, dinle) {
 /* ----- cümle dizme ----- */
 const OZEL = new Set(SOZEL);
 const parcala = s => { const t = cipla(s).replace(/\s+/g, ' ').trim().split(' '); return t.map((w, i) => { let x = w.replace(/[.!?;:]+$/, '').replace(/,$/, ''); if (i === 0 && !/^I('|$)/.test(x) && !OZEL.has(x.replace(/'s$/, ''))) x = x[0].toLowerCase() + x.slice(1); return x; }).filter(Boolean); };
-async function dizme({ yon, ust, en, alt = [], ek = [], ses, acilis, tr, neden, esnek }) {
-  const T = parcala(en), H = new Set(T.map(x => x.toLowerCase())), E2 = kar(ek).filter(x => !H.has(x.toLowerCase())).slice(0, T.length > 9 ? 1 : 2);
-  const E = kap(`<p class="yon">${yon}</p>${ust}<div class="dizi bosken" data-b="Kelimelere dokun, ipe dizilsin"></div><div class="torba">${kar([...T, ...E2]).map((w, i) => `<button class="bon en" data-n="${i}">${kac(w)}</button>`).join('')}</div><div class="altd"><button class="dgm" id="bak" disabled>Kontrol et</button></div>`);
+async function dizme({ yon, ust, en, alt = [], ek = [], ses, acilis, tr, neden, esnek, yan = [] }) {
+  const T = parcala(en), H = new Set(T.map(x => x.toLowerCase())), E2 = SINAV && !acilis ? [] : kar(ek).filter(x => !H.has(x.toLowerCase())).slice(0, T.length > 9 ? 1 : 2);
+  const E = kap(`<p class="yon">${yon}</p>${ust}<div class="dizi bosken" data-b="${T.length} kelimelik cümle. Kelimelere dokun, ipe dizilsin."></div><div class="torba">${kar([...T, ...E2]).map((w, i) => `<button class="bon en" data-n="${i}">${kac(w)}</button>`).join('')}</div><div class="altd"><button class="dgm" id="bak" disabled>Kontrol et</button></div>`);
   const D = $('.dizi', E), bak = $('#bak', E); if (acilis) setTimeout(() => soyle(acilis), 250);
   const koy = b => { const c = document.createElement('button'); c.className = 'bon en'; c.textContent = b.textContent; c.onclick = () => { fxs.geri(); c.remove(); b.classList.remove('gitti'); b.disabled = false; gun(); }; D.append(c); b.classList.add('gitti'); b.disabled = true; fxs.tik(D.children.length); gun(); }, gun = () => { D.classList.toggle('bosken', !D.children.length); bak.disabled = D.children.length < Math.min(2, T.length); };
   $$('.torba .bon', E).forEach(b => b.onclick = () => koy(b));
-  await bekle(t => { bak.onclick = t; botla(() => { const L = botY() ? kar(T) : T; L.forEach(w => { const b = $$('.torba .bon:not(.gitti)', E).find(b => b.textContent === w); if (b) koy(b); }); setTimeout(t, 5); }); });
-  const y = $$('.bon', D).map(b => b.textContent).join(' '), ok = [en, ...alt].some(a => duz(cipla(a)) === duz(y)) || (esnek && [en, ...alt].some(a => dondur(cipla(a), y))); $$('.bon', D).forEach((b, i) => { b.onclick = null; if (!SINAV) b.classList.add(ok || (T[i] || '').toLowerCase() === b.textContent.toLowerCase() ? 'd' : 'y'); }); bak.disabled = true;
+  /* Türkçesinden dizerken fazladan verilen kelimeyle başka bir doğru cümle de kurulabilir; bilinen bir hata değilse bir kez yumuşak uyarı verilir */
+  let y, ok; for (let k = 0; ; k++) {
+    await bekle(t => { bak.onclick = t; botla(() => { $$('.bon', D).forEach(b => b.click()); const L = botY() ? kar(T) : T; L.forEach(w => { const b = $$('.torba .bon:not(.gitti)', E).find(b => b.textContent === w); if (b) koy(b); }); setTimeout(t, 5); }); });
+    y = $$('.bon', D).map(b => b.textContent).join(' '); ok = [en, ...alt].some(a => duz(cipla(a)) === duz(y)) || (esnek && [en, ...alt].some(a => dondur(cipla(a), y))); if (ok || k || SINAV || acilis || BOT || yan.some(q => duz(q) === duz(y))) break;
+    const fz = $$('.bon', D).map(b => b.textContent).filter(w => !H.has(w.toLowerCase())), n = $$('.bon', D).length; if (!fz.length && n === T.length) break;
+    fxs.geri(); D.classList.add('titre'); setTimeout(() => D.classList.remove('titre'), 350); tost(fz.length ? `Bu cümlede “${fz[0]}” kelimesine gerek yok. Bir daha bak.` : `Cümle ${T.length} kelimelik, sen ${n} kelime dizdin.`);
+  }
+  $$('.bon', D).forEach((b, i) => { b.onclick = null; if (!SINAV) b.classList.add(ok || (T[i] || '').toLowerCase() === b.textContent.toLowerCase() ? 'd' : 'y'); }); bak.disabled = true;
   sonra(ok, D); if (ses && !SINAV) soyle(ses); await bant(ok, { cevap: boya(en), tr, ses, neden }); return { ok };
 }
 /* düğüm maddesi: {i şehir, k düğüm, j sıra, s, tr, w, n, alt} */
@@ -74,7 +80,7 @@ const mSes = m => `${m.i}.m${m.k}.${m.j}`, mP = m => `<div class="pano"><p class
 const mBasi = m => /^\[/.test(m.s), mSecenek = m => { const d = hedef(m.s); return [d, ...m.w.map(w => mBasi(m) ? w[0].toUpperCase() + w.slice(1) : w)]; };
 const mSec = m => { const L = mSecenek(m), d = L[0]; return secmeli({ yon: 'Düğümü doğru ilmekle bağla', ust: mP(m), sec: L, d, iki: Math.max(...L.map(x => x.length)) < 17, ses: mSes(m), bant: { cevap: boya(m.s), tr: m.tr, neden: m.n, ses: mSes(m), doldur: bosl(m.s, d) } }); };
 const ekler = m => [...new Set(m.w.flatMap(w => w.split(' ')))].filter(x => x.length > 1);
-const mDiz = m => dizme({ yon: 'Türkçesine bak, cümleyi diz', ust: `<div class="pano"><p class="cm">${kac(m.tr)}</p></div>`, en: m.s, alt: m.alt, ek: ekler(m), ses: mSes(m), tr: m.tr, neden: m.n, esnek: 1 });
+const mDiz = m => dizme({ yon: 'Türkçesine bak, cümleyi diz', ust: `<div class="pano"><p class="cm">${kac(m.tr)}</p></div>`, en: m.s, alt: m.alt, ek: ekler(m), ses: mSes(m), tr: m.tr, neden: m.n, esnek: 1, yan: m.w.map(w => m.s.replace(/\[[^\]]+\]/, w)) });
 const mDikte = m => dizme({ yon: 'Dinle, duyduğun cümleyi diz', ust: `<div class="pano">${sesD(mSes(m), 'buyuk')}<div class="sesd">${yavasD(mSes(m))}</div></div>`, en: m.s, ek: ekler(m), ses: mSes(m), acilis: mSes(m), tr: m.tr, neden: m.n });
 const kDikte = k => dizme({ yon: 'Dinle, duyduğun cümleyi diz', ust: `<div class="pano">${sesD(wC(k), 'buyuk')}<div class="sesd">${yavasD(wC(k))}</div></div>`, en: k.c, ek: k.y, ses: wC(k), acilis: wC(k), tr: k.ct });
 
@@ -101,7 +107,7 @@ async function yazdir({ yon, ust, d, alt = [], ses, acilis, tr, neden, tam, ceva
   const ok = dg(); g.blur(); g.disabled = true; g.style.boxShadow = `inset 0 0 0 3px var(--${SINAV ? 'vurgu' : ok ? 'dogru' : 'yanlis'})`; sonra(ok, g); if (ses && !SINAV) soyle(ses); await bant(ok, { cevap: cevap || kac(d), tr, neden, ses }); return { ok };
 }
 const mYaz = m => yazdir({ yon: 'Dinle, eksik parçayı yaz', ust: `<div class="pano"><p class="cm en">${bosl(m.s)}</p><p class="kt">${kac(m.tr)}</p><div class="sesd">${sesD(mSes(m))}${yavasD(mSes(m))}</div></div>`, d: hedef(m.s), ses: mSes(m), acilis: mSes(m), tr: m.tr, neden: m.n, cevap: boya(m.s) });
-const kYaz = k => yazdir({ yon: 'Eksik kelimeyi yaz', ust: `<div class="pano"><p class="cm en">${bosl(k.c)}</p><p class="kt">${kac(k.ct)}</p></div>`, d: hedef(k.c), ses: wC(k), tr: `${k.en}: ${k.tr}`, cevap: boya(k.c) });
+const kYaz = k => yazdir({ yon: 'Eksik kelimeyi yaz', ust: `<div class="pano"><p class="cm en">${bosl(k.c)}</p><p class="kt">${kac(k.ct)}</p><p class="ok">“${kac(hedef(k.c)[0])}” ile başlıyor, ${hedef(k.c).replace(/[^a-z]/gi, '').length} harf</p></div>`, d: hedef(k.c), ses: wC(k), tr: `${k.en}: ${k.tr}`, cevap: boya(k.c) });
 /* dönüştürme: B1 ve üstünde yazarak (istenirse dizerek), öncesinde dizerek */
 function donustur(c, k, j) {
   const [a, b, y] = c.d[k].x[j], ses = `${c.no}.t${k}.${j}`, ust = `<div class="pano"><p class="cm en">${kac(a)}</p><p class="kt"><b>${kac(y)}</b></p></div>`, diz = () => dizme({ yon: 'Cümleyi istenen biçimde yeniden diz', ust, en: b, ek: parcala(a), ses, tr: y, esnek: 1 });
@@ -138,7 +144,7 @@ const hizliBant = async (ok, x) => { if (ok) return; tost(x.son); await dur(1500
 async function kosu(L, o = {}) {
   alan.classList.add('tam'); alan.innerHTML = `<div class="kosu"><canvas></canvas><div class="bavk">${bavi('uz', takim())}</div><div class="seritler"><button aria-label="Sol"></button><button aria-label="Orta"></button><button aria-label="Sağ"></button></div><div class="hedef"><div class="pano"></div></div>${o.skor ? '<div class="skor">0</div>' : ''}</div>`;
   const kt = $('.kosu'), cv = $('canvas', kt), c = cv.getContext('2d'), bv = $('.bavk', kt), pn = $('.pano', kt); let G, Y; const bo = () => { const d = Math.min(2, devicePixelRatio || 1); G = kt.clientWidth; Y = kt.clientHeight; cv.width = G * d; cv.height = Y * d; c.setTransform(d, 0, 0, d, 0, 0); }; bo();
-  const st = getComputedStyle(document.body), R = { k: st.getPropertyValue('--kumas'), k2: st.getPropertyValue('--kumas2'), ip: st.getPropertyValue('--ip'), v: st.getPropertyValue('--vurgu') }, KR = ['#12a594', '#e08a00', '#8a3fa0'];
+  const st = getComputedStyle(document.body), R = { k: st.getPropertyValue('--kumas'), k2: st.getPropertyValue('--kumas2'), ip: st.getPropertyValue('--ip'), v: st.getPropertyValue('--vurgu') }, KR = ['#0b7d70', '#b05f00', '#8a3fa0'];
   let serit = 1, bx = 1, t = 0, z = -1, kapi = null, hiz = 1, sars = 0, acik2 = 0; const HY = () => Math.max(150, Y * .33), YG = () => Math.min(G * .94, 520), yy = z => HY() + (Y * 1.02 - HY()) * Math.pow(z, 2.1), ol = z => .1 + .9 * Math.pow(z, 2.1);
   const git = i => { if (i < 0 || i > 2 || i === serit) return; serit = i; fxs.gec(); }; $$('.seritler button', kt).forEach((b, i) => b.onclick = () => git(i));
   let dx = null; kt.addEventListener('touchstart', e => dx = e.touches[0].clientX, { passive: true }); kt.addEventListener('touchend', e => { if (dx === null) return; const f = e.changedTouches[0].clientX - dx; if (Math.abs(f) > 46) { git(serit + (f > 0 ? 1 : -1)); e.preventDefault(); } dx = null; });
@@ -160,7 +166,7 @@ async function kosu(L, o = {}) {
   };
   const biter = dongu(ciz), q = [...L], S1 = []; let can = o.can || 99, sk = 0; if (!o.skor) ilmek(o.bas || 0); const n = L.length; let bt = 0; addEventListener('resize', bo);
   try {
-    while (q.length && can > 0) { const x = q.shift(), y3 = kar([x.d, ...x.y.slice(0, 2)]); kapi = { x, L: y3, T: Math.max(x.uzun ? 4.2 : 2.7, (x.uzun ? 7 : 4.6) / hiz) * (S.sure ? 1 : 1.7) * (BOT ? .05 : 1) }; z = 0; pn.innerHTML = x.ust; oyna(pn, [{ transform: 'translateY(-16px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 180 }); if (x.ses) soyle(x.ses);
+    while (q.length && can > 0) { const x = q.shift(), y3 = kar([x.d, ...x.y.slice(0, 2)]); kapi = { x, L: y3, T: Math.max(x.uzun ? 4.2 : 2.7, (x.uzun ? 7 : 4.6) / hiz) * (S.sure ? 1 : 1.7) * (BOT ? .05 : 1) }; z = 0; pn.innerHTML = x.ust + `<div class="kapilar">${y3.map((m, i) => `<span class="${x.ses ? '' : 'en'}" style="background:${KR[i]}">${kac(m)}</span>`).join('')}</div>`; oyna(pn, [{ transform: 'translateY(-16px)', opacity: 0 }, { transform: 'none', opacity: 1 }], { duration: 180 }); if (x.ses) soyle(x.ses);
       if (BOT) serit = botY() ? (y3.indexOf(x.d) + 1) % 3 : y3.indexOf(x.d);
       await bekle(t => { const g = setInterval(() => { if (z >= .84 || !kt.isConnected) { clearInterval(g); t(); } }, 12); });
       const ok = y3[serit] === x.d; kapi.sonuc = ok; kapi.sec = serit; kombo(ok); if (x.i2 === undefined) { x.i2 = 1; S1.push({ id: x.id, ok }); }
