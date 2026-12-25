@@ -4,14 +4,14 @@ const $ = (s, e = document) => e.querySelector(s), $$ = (s, e = document) => [..
 const RM = matchMedia('(prefers-reduced-motion:reduce)').matches, BOT = /bot/.test(location.hash);
 const kar = a => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.random() * (i + 1) | 0; [a[i], a[j]] = [a[j], a[i]]; } return a; };
 const sec1 = a => a[Math.random() * a.length | 0], kac = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
-const NS = SEHIR.length, LV = ['A1', 'A2', 'B1', 'B2'], BOL = LV.map(l => SEHIR.map((x, i) => [x, i]).filter(([x]) => x.lv === l).map(([, i]) => i));
-const bol = i => LV.indexOf(SEHIR[i].lv), SONU = BOL.map(b => b[b.length - 1]);
-const BAD = ['Keten Kıyısı', 'Pamuk Ovası', 'Yün Yaylası', 'İpek Yolu'];
+const NS = SEHIR.length, LV = ['A1', 'A2', 'B1', 'B2.1', 'B2.2', 'B2.3'], NB = LV.length, BOL = LV.map((_, b) => SEHIR.map((x, i) => [x, i]).filter(([x]) => x.bl === b).map(([, i]) => i));
+const bol = i => SEHIR[i].bl, SONU = BOL.map(b => b[b.length - 1]);
+const BAD = ['Keten Kıyısı', 'Pamuk Ovası', 'Yün Yaylası', 'İpek Yolu', 'Kaşmir Dağları', 'Sırma Yolu'];
 const bugun = () => { const d = new Date(); return Math.floor((d.getTime() - d.getTimezoneOffset() * 6e4) / 864e5); };
 
 /* ===== kayıt ===== */
 const KEY = 'bavi-b2-1';
-const BOS = { v: 1, w: {}, g: {}, s: {}, kp: {}, atla: 0, para: 0, sapka: '', gozluk: '', renk: '', mal: [], gun: 0, seri: 0, enseri: 0, ses: true, sure: true, mikrofon: true, yazi: 1, hik: 0, ad: '', gv: null, ktr: 0, not: {}, rek: { kosu: 0, ucan: 0, bagla: 0, balik: 0, kule: 0 }, oto: true, ipuc: {}, yar: {}, tk: null, sn: null, pt: null, dr: {}, bs: {}, koy: null, say: { dogru: 0, soru: 0, dk: 0 }, son: 0, konus: 0, gorulen: 0 };
+const BOS = { v: 1, w: {}, g: {}, s: {}, kp: {}, atla: 0, para: 0, sapka: '', gozluk: '', renk: '', mal: [], gun: 0, seri: 0, enseri: 0, ses: true, sure: true, mikrofon: true, yazi: 1, hik: 0, ad: '', gv: null, ktr: 0, not: {}, rek: { kosu: 0, ucan: 0, bagla: 0, balik: 0, kule: 0 }, oto: true, ipuc: {}, yar: {}, tk: null, sn: null, pt: null, dr: {}, bs: {}, koy: null, mt: {}, yr: null, lig: null, den: {}, say: { dogru: 0, soru: 0, dk: 0 }, son: 0, konus: 0, gorulen: 0 };
 let S = JSON.parse(JSON.stringify(BOS)), kayitVar = true;
 const birlesik = x => { const r = { ...JSON.parse(JSON.stringify(BOS)), ...x }; r.rek = { ...BOS.rek, ...x.rek }; r.say = { ...BOS.say, ...x.say }; const y = x.yar; r.yar = !y ? {} : y.k && Array.isArray(y.s) ? (y.s.length ? { [y.k]: { s: y.s } } : {}) : y; return r; };
 try { const x = JSON.parse(localStorage.getItem(KEY) || 'null'); if (x && x.v) S = birlesik(x); } catch (e) { kayitVar = false; }
@@ -32,13 +32,18 @@ function gunIsle() { const b = bugun(); if (S.gun === b) return; S.seri = S.gun 
 /* şehir durakları */
 /* durak sırası şehirden şehre değişir: ders düğümden, düğüm antrenmandan önce gelir; hikâye iki dersten sonra */
 const AKIS = [['k1 l1 d1 k2 a1 n k3 l2 d2 m k4 a2 s r o y p', 'k1 l1 d1 k2 l2 d2 m k3 a1 s k4 a2 n r o y p', 'k1 k2 l1 d1 n a1 l2 d2 k3 o m k4 a2 s r y p', 'l1 d1 k1 a1 k2 l2 d2 k3 m a2 s k4 n o r y p'], ['k1 l1 d1 k2 a1 k5 l2 d2 m k3 n a2 k6 s r u k4 o k7 w y p', 'k1 l1 d1 k5 l2 d2 m k2 a1 u k3 a2 n k6 s r k4 k7 o y w p', 'k1 k2 l1 d1 n a1 k5 l2 d2 k3 m a2 u k6 s k4 r o k7 w y p', 'l1 d1 k1 a1 k2 l2 d2 k5 m k3 n a2 k4 s k6 u r o k7 y w p']].map(L => L.map(x => x.split(' ')));
-const AKIS2 = AKIS[1].map(L => [...L.slice(0, -1), 'e', 'p']), durakl = i => (bol(i) === 3 ? AKIS2 : AKIS[bol(i) > 1 ? 1 : 0])[i % 4];
-const DAD = { k1: 'İlk on kelime', k2: 'İkinci on kelime', k3: 'Üçüncü on kelime', k4: 'Son on kelime', d1: 'Birinci düğüm', d2: 'İkinci düğüm', s: 'Konuşma', o: 'Okuma', y: 'Bavi\'nin günlüğü', p: 'Halat çekme', l1: 'Bavi\'nin dersi', l2: 'Bavi\'nin ikinci dersi', a1: 'Ustalık antrenmanı', a2: 'İkinci antrenman', m: 'Macera', n: 'Kulak ver', r: 'Sahne senin', u: 'Uzun okuma', w: 'Uzun yazı', k5: 'Ek kelimeler', k6: 'Ek kelimeler, ikinci', k7: 'Ek kelimeler, son', e: 'Sınav provası' };
-const DIK = { k: 'kelime', d: 'dugum', s: 'konusma', o: 'okuma', y: 'yazma', p: 'duello', l: 'ders', a: 'guc', m: 'macera', n: 'kulak', r: 'mik', u: 'okuma', w: 'yazma', e: 'tamam' };
+const AKIS2 = AKIS[1].map(L => [...L.slice(0, -1), 'e', 'p']), 
+  /* 85 ve sonrası: kırk kelime, daha çok dinleme ve okuma; her üçüncü şehirde hikâyenin ardından kaçış odası. Son şehirde hikâye ve oda en sona kalır */
+  AKIS3 = ['k1 l1 d1 k2 n a1 l2 d2 k3 m u q k4 a2 s f r o e w y p', 'k1 l1 d1 k2 l2 d2 m q k3 a1 u r k4 n a2 o f s e y w p', 'k1 k2 l1 d1 q a1 l2 d2 k3 m n u a2 k4 r f s w o e y p', 'l1 d1 k1 u k2 l2 d2 k3 m a1 n k4 f a2 q r s y o e w p'].map(x => x.split(' ')), AKSON = 'k1 l1 d1 k2 n a1 l2 d2 k3 u q k4 a2 s f r o e w y m x p'.split(' '),
+  durakl = i => bol(i) < 4 ? (bol(i) === 3 ? AKIS2 : AKIS[bol(i) > 1 ? 1 : 0])[i % 4] : i === NS - 1 && SEHIR[i].x ? AKSON : SEHIR[i].x ? AKIS3[i % 4].flatMap(d => d === 'm' ? ['m', 'x'] : [d]) : AKIS3[i % 4];
+const DAD = { k1: 'İlk on kelime', k2: 'İkinci on kelime', k3: 'Üçüncü on kelime', k4: 'Son on kelime', d1: 'Birinci düğüm', d2: 'İkinci düğüm', s: 'Konuşma', o: 'Okuma', y: 'Bavi\'nin günlüğü', p: 'Halat çekme', l1: 'Bavi\'nin dersi', l2: 'Bavi\'nin ikinci dersi', a1: 'Ustalık antrenmanı', a2: 'İkinci antrenman', m: 'Macera', n: 'Kulak ver', r: 'Sahne senin', u: 'Uzun okuma', w: 'Uzun yazı', k5: 'Ek kelimeler', k6: 'Ek kelimeler, ikinci', k7: 'Ek kelimeler, son', e: 'Sınav provası', q: 'Kalabalık sohbet', f: 'Dört metin', x: 'Kaçış odası' };
+const DIK = { k: 'kelime', d: 'dugum', s: 'konusma', o: 'okuma', y: 'yazma', p: 'duello', l: 'ders', a: 'guc', m: 'macera', n: 'kulak', r: 'mik', u: 'okuma', w: 'yazma', e: 'tamam', q: 'kulak', f: 'okuma', x: 'kilit' };
 const sd = i => S.s[i] || {}, bitti = i => !!sd(i).p, siradaki = i => durakl(i).find(d => !sd(i)[d]);
-const kapiVar = b => !!S.kp[b] || (b < 3 && S.atla > SONU[b]);
+const kapiVar = b => !!S.kp[b] || (b < NB - 1 && S.atla > SONU[b]);
 /* açık olan en ileri şehir: öncekiler bitmiş (ya da seviye testiyle atlanmış) ve bölge kapıları geçilmiş olmalı */
 function konum() { for (let i = 0; i < NS; i++) { if (i >= S.atla && !bitti(i)) return { sehir: i }; const b = bol(i); if (i === SONU[b] && !kapiVar(b)) return { kapi: b }; } return { son: 1 }; }
+/* oyuncunun bulunduğu şehir; kapıda bekliyorsa o bölgenin son şehri */
+const nerede = () => { const k = konum(); return k.sehir !== undefined ? k.sehir : k.kapi !== undefined ? SONU[k.kapi] : NS - 1; };
 const acik = i => { if (i <= S.atla || bitti(i)) return true; const k = konum(); return k.son || (k.sehir !== undefined ? i <= k.sehir : i <= SONU[k.kapi]); };
 
 /* ===== içerik ===== */
@@ -63,15 +68,18 @@ function anlam(w, ek = {}) {
 let AC = null, calan = null; const BUF = new Map(), PK = {};
 function ac() { if (!AC) { try { if (navigator.audioSession) navigator.audioSession.type = 'playback'; AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (AC.state !== 'running') AC.resume().catch(() => {}); return AC; }
 addEventListener('pointerdown', ac, true); addEventListener('keydown', ac, true);
-const paket = (t, i) => PK[t + i] || (PK[t + i] = Promise.all([sehir(i), al(`s/${t}${i}.bin?${SESV[t + i] || ''}`).then(r => r.arrayBuffer())]).then(([c, b]) => { const o = [0]; (t === 'e' ? c.ix.el : c.ix[t]).forEach(x => o.push(o[o.length - 1] + x)); return { b, o }; }).catch(e => { delete PK[t + i]; throw e; }));
+const paket = (t, i) => PK[t + i] || (PK[t + i] = Promise.all([sehir(i), al(`s/${t}${i}.bin?${SESV[t + i] || ''}`).then(r => r.arrayBuffer())]).then(([c, b]) => { const o = [0]; (t === 'e' ? c.ix.el : t === 'q' ? c.ix.ql : c.ix[t]).forEach(x => o.push(o[o.length - 1] + x)); return { b, o }; }).catch(e => { delete PK[t + i]; throw e; }));
 /* ses adı: "31.w5" kelime, "31.c5" cümle, "31.m0.4" düğüm maddesi, "31.x0.2" kart örneği, "31.t0.1" dönüştürme, "31.s3" konuşma satırı, "31.o1" paragraf */
 function yer(c, a) {
-  if (c.ix.e && c.ix.e[a] !== undefined) return ['e', c.ix.e[a]];
+  if (c.ix.e && c.ix.e[a] !== undefined) return ['e', c.ix.e[a]]; if (c.ix.q && c.ix.q[a] !== undefined) return ['q', c.ix.q[a]];
   const m = /^([a-z])(\d+)(?:\.(\d+))?$/.exec(a), x = +m[2], y = +(m[3] || 0); if (m[1] === 'w') return ['k', x]; if (m[1] === 'c') return ['k', 40 + x];
   let n = 0; for (let k = 0; k < 2; k++) { const d = c.d[k], ko = d.c.reduce((s, q) => s + q.o.length, 0); if (m[1] === 'x' && k === x) return ['d', n + y]; n += ko; if (m[1] === 'm' && k === x) return ['d', n + y]; n += 16; if (m[1] === 't' && k === x) return ['d', n + y]; n += 3; }
   if (m[1] === 's') return ['d', n + x]; n += c.s.s.length; return ['d', n + x];
 }
-async function sesHam(ad) { const k = ad.indexOf('.'), i = +ad.slice(0, k), c = await sehir(i), [t, n] = yer(c, ad.slice(k + 1)), p = await paket(t, i); return p.b.slice(p.o[n], p.o[n + 1]); }
+/* deneme sınavlarının sesleri: "T2.a3.1" ikinci denemenin klibi */
+const DNM = {}; const denemeAl = z => DNM[z] || (DNM[z] = al(`v/t${z}.json?${SURUM}`).then(r => r.json()).catch(e => { delete DNM[z]; throw e; }));
+const denPaket = z => PK['T' + z] || (PK['T' + z] = Promise.all([denemeAl(z), al(`s/t${z}.bin?${SESV['t' + z] || ''}`).then(r => r.arrayBuffer())]).then(([c, b]) => { const o = [0]; c.ix.el.forEach(x => o.push(o[o.length - 1] + x)); return { b, o, e: c.ix.e }; }).catch(e => { delete PK['T' + z]; throw e; }));
+async function sesHam(ad) { if (ad[0] === 'T') { const n = ad.indexOf('.'), p = await denPaket(+ad.slice(1, n)), j = p.e[ad.slice(n + 1)]; return p.b.slice(p.o[j], p.o[j + 1]); } const k = ad.indexOf('.'), i = +ad.slice(0, k), c = await sehir(i), [t, n] = yer(c, ad.slice(k + 1)), p = await paket(t, i); return p.b.slice(p.o[n], p.o[n + 1]); }
 async function sesAl(ad) { if (BUF.has(ad)) return BUF.get(ad); const a = ac(); if (!a) throw 0; const h = await sesHam(ad), b = await new Promise((t, x) => a.decodeAudioData(h, t, x)); BUF.set(ad, b); if (BUF.size > 60) BUF.delete(BUF.keys().next().value); return b; }
 /* SNX: son istenen ses; yüklenirken vazgeçilen ses sonradan çalmasın. YUK: yüklenmekte olan ses sayısı */
 let SNX = 0, YUK = 0; const sus = () => { SNX++; kes2(); }, kes2 = () => { if (calan) { const c = calan; calan = null; try { c.stop ? c.stop() : (c.pause(), c.bitir && c.bitir()); } catch (e) {} } };
@@ -84,7 +92,7 @@ async function soyle(ad, yavas) {
   } catch (e) {} finally { if (benim && calan === benim) calan = null; isa.forEach(x => x.classList.remove('cal')); }
 }
 const sesD = (ad, s = '') => `<button class="ses ${s}" data-ses="${ad}" aria-label="Dinle">${IK.ses}</button>`, yavasD = ad => `<button class="ses ikinci" data-yavas="${ad}" aria-label="Yavaş dinle">${IK.yavas}</button>`;
-document.addEventListener('click', e => { const b = e.target.closest('[data-ses],[data-yavas]'); if (b) { e.stopPropagation(); soyle(b.dataset.ses || b.dataset.yavas, !b.dataset.ses); } });
+document.addEventListener('click', e => { const b = e.target.closest('[data-ses],[data-yavas]'); if (b) { e.stopPropagation(); if (!S.ses) return tost('Ses kapalı. Ayarlar\'dan açabilirsin.'); soyle(b.dataset.ses || b.dataset.yavas, !b.dataset.ses); } });
 function ton(f, t = 0, d = .12, tip = 'triangle', v = .13, f2 = 0) { if (!S.ses || !AC || AC.state !== 'running') return; const z = AC.currentTime + t, o = AC.createOscillator(), g = AC.createGain(); o.type = tip; o.frequency.setValueAtTime(f, z); if (f2) o.frequency.exponentialRampToValueAtTime(f2, z + d); g.gain.setValueAtTime(.0001, z); g.gain.exponentialRampToValueAtTime(v, z + .012); g.gain.exponentialRampToValueAtTime(.0001, z + d); o.connect(g).connect(AC.destination); o.start(z); o.stop(z + d + .02); }
 const NOTA = [523, 587, 659, 784, 880, 1047, 1175, 1319];
 const fxs = {
@@ -110,7 +118,7 @@ function fxBas() { if (fxA) return; fxA = true; let o = performance.now(); const
   for (const p of P) { p.x += p.u * d; p.y += p.v * d; if (!p.hafif) p.v += 620 * d; p.k += d * 6; cx.save(); cx.globalAlpha = Math.min(1, p.o); cx.translate(p.x, p.y); cx.rotate(p.k); cx.strokeStyle = p.c; cx.beginPath(); cx.arc(0, 0, p.r, 0, 2.3); cx.stroke(); cx.restore(); }
   if (P.length) requestAnimationFrame(g); else { fxA = false; cx.clearRect(0, 0, innerWidth, innerHeight); } }; requestAnimationFrame(g); }
 const orta = e => { const r = e.getBoundingClientRect(); return [r.left + r.width / 2, r.top + r.height / 2]; };
-let tostZ; function tost(m) { const t = $('#tost'); t.textContent = m; t.hidden = false; clearTimeout(tostZ); tostZ = setTimeout(() => t.hidden = true, 2800); }
+let tostZ; function tost(m, ms = 2800) { const t = $('#tost'); t.textContent = m; t.hidden = false; clearTimeout(tostZ); tostZ = setTimeout(() => t.hidden = true, ms); }
 
 /* ===== İngilizce cevap karşılaştırma ===== */
 const duz = s => s.replace(/İ/g, 'I').replace(/ı/g, 'i').toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.,!?;:"“”…]/g, ' ').replace(/\s+-\s+/g, ' ').replace(/\s+/g, ' ').trim();
@@ -118,23 +126,30 @@ const ACIK = [[/\bcan't\b/g, 'can not'], [/\bcannot\b/g, 'can not'], [/\bwon't\b
 const ac1 = s => { s = duz(s); for (const [a, b] of ACIK) s = s.replace(a, b); return s; };
 /* İngiltere yazımı, eş sözcükler ve saat yazımı tek biçime iner; iki yana da uygulandığı için doğru cevabı bozmaz */
 const TEKB = [[/\b(col|fav|neighb|behavi|hon|lab|hum|flav|rum|harb|endeav|sav|glam|arm|od|vap|sple?nd)our/g, '$1or'], [/\b(real|organ|recogn|apolog|critic|memor|emphas|summar|special|minim|maxim|general|modern|civil|author|util|symbol|final|visual|normal|local|global|priorit|stabil|energ|fertil|character|social|standard|custom|optim|hospital|ideal|harmon|categor|theor|popular|revolution|jeopard|immun|vandal|digit|monopol|privat|industrial|formal|equal|familiar|sympath|fantas|central|neutral|capital|mobil|polar|computer|moral|material)is(e[sdr]?|ers|ing|ation|ations)\b/g, '$1iz$2'], [/\b(disorgan|unrecogn|reorgan)is(e[sd]?|ing|able)\b/g, '$1iz$2'], [/\b(anal|paral|catal)ys(e[sd]?|ing)\b/g, '$1yz$2'], [/\b(cent|theat|lit|met|kilomet|centimet|millimet|fib|calib|spect|somb)re(s?)\b/g, '$1er$2'], [/\b(travel|cancel|model|label|signal|level|marvel|quarrel|fuel|dial|counsel|channel)l(ed|ing|er|ers)\b/g, '$1$2'], [/\b(def|off|lic|pret)ence(s?)\b/g, '$1ense$2'], [/\bpractis(e[sd]?|ing)\b/g, 'practic$1'], [/\b(catal|dial|anal|monol)ogue(s?)\b/g, '$1og$2'], [/\bjewellery\b/g, 'jewelry'], [/\bgrey/g, 'gray'], [/\bprogrammes?\b/g, x => x.replace('mme', 'm')], [/\b(learn|dream|burn|spell|spoil|lean|leap|spill|kneel)t\b/g, '$1ed'], [/\bspelt\b/g, 'spelled'], [/\bspilt\b/g, 'spilled'], [/\b(skil|wil)ful\b/g, '$1lful'], [/\bfulfil\b/g, 'fulfill'], [/\benrol\b/g, 'enroll'], [/\b(toward|afterward|backward|forward|upward|downward)s\b/g, '$1'], [/\bwhilst\b/g, 'while'], [/\bamongst\b/g, 'among'], [/\bjudgement/g, 'judgment'], [/\bageing\b/g, 'aging'], [/\bmum(my)?\b/g, 'mom$1'], [/\bpyjamas\b/g, 'pajamas'], [/\bsceptic/g, 'skeptic'], [/\bcosy\b/g, 'cozy'], [/\bcheques?\b/g, x => x.replace('que', 'ck')], [/\btyre/g, 'tire'], [/\baeroplane/g, 'airplane'], [/\bmoustache/g, 'mustache'],
-  [/\bgot to\b/g, 'got to'], [/\beverybody\b/g, 'everyone'], [/\bsomebody\b/g, 'someone'], [/\banybody\b/g, 'anyone'], [/\bno one\b/g, 'nobody'], [/\bfilm(s?)\b/g, 'movie$1'], [/\bo'clock\b/g, ''], [/\b(\w+) ([ap]) m\b/g, (x, a, b) => /^(\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirty|fifteen|forty|fifty)$/.test(a) ? `${a} ${b}m` : x], [/\bok\b/g, 'okay'], [/\s+/g, ' ']];
+  [/\bgot to\b/g, 'got to'], [/\beverybody\b/g, 'everyone'], [/\bsomebody\b/g, 'someone'], [/\banybody\b/g, 'anyone'], [/\bno one\b/g, 'nobody'], [/\bfilm(s?)\b/g, 'movie$1'], [/\bo'clock\b/g, ''], [/\b(\w+) ([ap]) m\b/g, (x, a, b) => /^(\d+|one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirty|fifteen|forty|fifty)$/.test(a) ? `${a} ${b}m` : x], [/\bok\b/g, 'okay'], [/-/g, ' '], [/\s+/g, ' ']];
 const tekBic = s => { for (const [a, b] of TEKB) s = s.replace(a, b); return s.trim(); };
 /* 's is/has, 'd would/had olabilir: iki açılım da denenir; soru devrikliği (isn't she = is she not) kısaltılmış haliyle zaten eşleşir */
-const cok = s => { const a = tekBic(ac1(s)); return new Set([tekBic(duz(s)), a, a.replace(/\b(it|he|she|that|there|who|what|where) is (been|got|\w+ed|gone|done|had|made|taken|written|seen|become|begun|come|given|known|left|lost|met|paid|put|read|run|said|sent|set|sold|told|thought|won)\b/g, '$1 has $2'), a.replace(/\b([a-z]+)'s (?=(been|got|gone|had)\b)/g, '$1 has '), a.replace(/\b([a-z]+)'s (?=(a|an|the|not|very|so|too|going|here|there|my|your|his|her|our|\w+ing|\w+ed|said|thought|known|made|done|born|late|good|bad|happy|sad|great|important|difficult|easy)\b)/g, '$1 is '), a.replace(/'d\b/g, ' would'), a.replace(/'d\b/g, ' had')]); };
-const ayni = (a, b) => { const x = cok(a); for (const y of cok(b)) if (x.has(y)) return true; return false; };
+const cok = (s, yaz) => { const a = tekBic(ac1(s)); return new Set([tekBic(duz(s)), a, a.replace(/\b(it|he|she|that|there|who|what|where) is (been|got|\w+ed|gone|done|had|made|taken|written|seen|become|begun|come|given|known|left|lost|met|paid|put|read|run|said|sent|set|sold|told|thought|won)\b/g, '$1 has $2'), a.replace(/\b([a-z]+)'s (?=(been|got|gone|had)\b)/g, '$1 has '), a.replace(/\b([a-z]+)'s (?=(a|an|the|not|very|so|too|going|here|there|my|your|his|her|our|\w+ing|\w+ed|said|thought|known|made|done|born|late|good|bad|happy|sad|great|important|difficult|easy)\b)/g, '$1 is '), a.replace(/'d\b/g, ' would'), a.replace(/'d\b/g, ' had'), a.replace(/^'s\b/, 'is'), a.replace(/^'s\b/, 'has'), ...(yaz ? [a.replace(/'s\b/g, ' is'), a.replace(/'s\b/g, ' has')] : [])].map(x => x.trim())); };
+/* a doğru cevap, b yazılan */
+const ayni = (a, b) => { const x = cok(a); for (const y of cok(b, 1)) if (x.has(y)) return true; return false; };
+/* “that” düşebilir: say (that), sure (that), so hot (that)… özne olan “that” (that is, that makes) düşmez */
+const THATO = /(?:\b(?:say|says|said|think|thinks|thought|know|knows|knew|known|believe[sd]?|argue[sd]?|claim(?:s|ed)?|hope[sd]?|feels?|felt|sure|afraid|sorry|glad|happy|certain|clear|true|means?|meant|is|was|be|seems?|appears?|(?:tell|told|inform(?:ed)?|remind(?:s|ed)?|warn(?:s|ed)?|show(?:s|ed)?|convince[sd]?|promise[sd]?) \w+|notice[sd]?|reali[sz]e[sd]?|explain(?:s|ed)?|suggest(?:s|ed)?|insist(?:s|ed)?|agree[sd]?|admit(?:s|ted)?|den(?:y|ies|ied)|warn(?:s|ed)?|remember(?:s|ed)?|forg[eo]ts?|see|saw|hears?|heard|guess(?:ed)?|doubts?|imagine[sd]?|wish(?:es)?|recommend(?:s|ed)?|so [a-z]+|such an? [a-z]+(?: [a-z]+)?|assum(?:e|ed|ing)|provided|providing|surprised|convinced|worried|proud|possible|likely|obvious|the moment|the way|the first time|the last time|the only \w+|the \w+est \w+) )that (?!is\b|are\b|was\b|were\b|has\b|have\b|had\b|can\b|could\b|will\b|would\b|may\b|might\b|must\b|should\b|does\b|do\b|did\b)/gi;
+const thatsiz = s => { const r = []; let m; const x = duz(s); THATO.lastIndex = 0; while ((m = THATO.exec(x))) r.push(x.slice(0, m.index + m[0].length - 5) + x.slice(m.index + m[0].length)); return r; };
 /* zaman, yer ya da yan cümle parçasının başa (sondan) alınması da doğru sayılır: "I went home at six" = "At six I went home" */
-const TASI = new Set('in on at by from after before during since for until every last next this yesterday today tomorrow tonight now when while whenever if unless because although though even as once with without despite sometimes usually near behind under whereas beside between across inside outside above below around through against among'.split(' ')), VAKIT = new Set('morning afternoon evening night week month year summer winter spring autumn fall time weekend day moment monday tuesday wednesday thursday friday saturday sunday january february march april may june july august september october november december hour minute century season'.split(' ')),
+const TASI = new Set('throughout in on at by from after before during since for until every last next this yesterday today tomorrow tonight now when while whenever if unless because although though even as once with without despite sometimes usually near behind under whereas beside between across inside outside above below around through against among'.split(' ')), VAKIT = new Set('morning afternoon evening night week month year summer winter spring autumn fall time weekend day moment monday tuesday wednesday thursday friday saturday sunday january february march april may june july august september october november december hour minute century season'.split(' ')),
   /* taşınan parça gerçekten bir zaman, yer ya da yan cümle mi? “this job”, “when does” değildir */
-  TASIM = L => { const [a, b] = L; if (/^(this|every|last|next)$/.test(a)) return VAKIT.has(b) || /^(two|three|four|five|ten|other|single|few)$/.test(b || ''); if (/^(when|while|whenever|if|unless|because|although|though|as|once|whereas|even|since|until|before|after)$/.test(a) && L.length > 1) return !/^(do|does|did|is|are|was|were|can|could|will|would|should|has|have|had)$/.test(b); return true; }, TASO = /^(much as|no matter|so that|as soon|as long|rather than|instead of|due to|thanks to|according to|just as|the moment|by the) /;
+  TASIM = L => { const [a, b] = L; if (/^(this|every|last|next)$/.test(a)) return VAKIT.has(b) || /^(two|three|four|five|ten|other|single|few)$/.test(b || ''); if (/^(when|while|whenever|if|unless|because|although|though|as|once|whereas|even|since|until|before|after)$/.test(a) && L.length > 1) return !/^(do|does|did|is|are|was|were|can|could|will|would|should|has|have|had)$/.test(b); return true; }, TASO = /^(owing to|because of|on account of|much as|no matter|so that|as soon|as long|rather than|instead of|due to|thanks to|according to|just as|the moment|by the) /;
 const ZARF = new Set('yesterday today tomorrow tonight now sometimes usually'.split(' ')), OZNE = new Set("i you he she it we they the a an my your his her our their its this that these those there i'm i've i'd i'll you're you've he's she's it's we're we've they're they've there's let's nobody everybody somebody everyone someone no both all many most some people children do does did is are was were am will can could would should may might must have has had don't doesn't didn't isn't aren't wasn't weren't won't can't couldn't wouldn't shouldn't haven't hasn't hadn't what where who when why how which whose please never always not only".split(' '));
 const ISIM0 = new Set('it them me him her us you this that then so not up down in out on off to do does did is are was were be been go come went came'.split(' '));
+const IKIC = /[;:.!?]["”’)]*\s+\S|,\s+(so|but|yet)\s|,\s+(and|or)\s+(i|you|he|she|it|we|they|the|a|an|my|your|his|her|our|their|there|nobody|somebody|everybody|no|this|that|these|those)\b/i;
 /* zaman, yer ya da bağlaç öbeği bütün hâlde başa veya sona taşınmışsa aynı cümle sayılır */
 function dondur(a, b) {
   const x = tekBic(ac1(a)).split(' '), y = tekBic(ac1(b)).split(' '), n = x.length; if (n !== y.length || n < 4) return false;
   /* “sad and surprised” = “surprised and sad”: yalnız cümle ya da parça sonunda, tek kelimelik iki sıfat ya da isim */
   for (let i = 1; i < n - 1; i++) if ((x[i] === 'and' || x[i] === 'or') && (i + 2 === n || new RegExp(`\\b${x[i + 1]}[.,!?;]`, 'i').test(a)) && !ISIM0.has(x[i - 1]) && !ISIM0.has(x[i + 1])) { const z = [...x]; z[i - 1] = x[i + 1]; z[i + 1] = x[i - 1]; if (z.join(' ') === y.join(' ')) return true; }
   const vir = []; { let t = 0; const P = a.split(','); for (let i = 0; i < P.length - 1; i++) { const q = ac1(P[i]); t += q ? q.split(' ').length : 0; vir.push(t); } }
+  /* iki ayrı cümleden oluşuyorsa parça bir yarıdan öbürüne taşınamaz; yarı içindeki taşımaya dondurY bakar */
+  if (ikiC(a)) return false;
   const tek = (w, m) => m > 1 || ZARF.has(w);
   const soru = /\?\s*$/.test(a);
   for (let k = 1; k < n; k++) {
@@ -142,6 +157,17 @@ function dondur(a, b) {
     if (/^(am|is|are|was|were|be|isn't|aren't|wasn't|weren't|not|i'm|he's|she's|it's|we're|you're|they're)$/.test(x[k - 1])) continue; if (!soru && k >= 2 && n - k <= 9 && (TASI.has(x[k]) && tek(x[k], n - k) && TASIM(x.slice(k)) || TASO.test(x.slice(k).join(' ')))) return true;
     if (n - k >= 2 && (!soru || vir.includes(k)) && (TASI.has(x[0]) && tek(x[0], k) && TASIM(x.slice(0, k)) || TASO.test(x.join(' '))) && (vir.length ? vir.includes(k) : OZNE.has(x[k]) || /[A-Z]/.test((a.replace(/[,]/g, ' ').trim().split(/\s+/)[k] || '')[0] || ''))) return true;
   }
+  return false;
+}
+/* iki yarısı olan cümlede (; : . ya da “, so / but / and”) taşınan öbek kendi yarısında kalmışsa da doğrudur */
+/* iki ayrı cümle mi? “a, b, and c” sıralaması değilse virgüllü and da cümle ayırır */
+const ikiC = s => { s = s.replace(/\b(Mr|Mrs|Ms|Dr|St)\./g, '$1'); if (IKIC.test(s)) return true; const i = s.search(/,\s+(and|or)\s/i); return i > 0 && !s.slice(0, i).includes(','); };
+/* “Please sit down” = “Sit down, please”: please başta, sonda ya da “could you”dan sonra durabilir */
+const lutfen = (a, b) => { if (ikiC(a)) return null; const p = /(^| )please(?= |$)/g, x = duz(a), y = duz(b); if ((x.match(p) || []).length !== 1 || (y.match(p) || []).length !== 1 || !/^please | please$|^(could|can|would|will|may) (you|i|we) please /.test(y)) return null; return [cipla(a).replace(/,?\s*\bplease\b,?/i, '').trim(), y.replace(/(^| )please(?= |$)/, '').trim()]; };
+function dondurY(a, b) {
+  { const l = lutfen(a, b); if (l && (ayni(l[0], l[1]) || dondurY(l[0], l[1]))) return true; }
+  if (dondur(a, b)) return true; const say = s => { const q = tekBic(ac1(s)); return q ? q.split(' ') : []; }, Y = say(b), r = /[;:.!?]["”’]?\s+|,\s+(?=(?:so|but|and|or|because|while|whereas)\b)/g; let m;
+  while ((m = r.exec(a))) { const p = a.slice(0, m.index + 1), q = a.slice(m.index + m[0].length), n = say(p).length, bg = /^(so|but|and|or)\s+/i.exec(q); if (!n || Y.length !== n + say(q).length) continue; let y1 = Y.slice(0, n).join(' '), y2 = Y.slice(n).join(' '), q2 = q; if (bg) { if (!y2.startsWith(bg[1].toLowerCase() + ' ')) continue; y2 = y2.slice(bg[0].length); q2 = q.slice(bg[0].length); } const u = (k, y) => say(k).join(' ') === y || dondur(k.replace(/[,;:]$/, '.'), y); if (u(p, y1) && u(q2, y2)) return true; }
   return false;
 }
 const katla = s => s.toLocaleLowerCase('tr').replace(/ı/g, 'i').replace(/[âà]/g, 'a').replace(/î/g, 'i').replace(/û/g, 'u').replace(/i̇/g, 'i').replace(/[’‘]/g, "'").replace(/\s+/g, ' ').trim();
