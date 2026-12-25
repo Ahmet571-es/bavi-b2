@@ -1,0 +1,40 @@
+{"n":87,
+"kur":{
+"0.11":"“-meyi düşünmek” bir niyettir: “thinking of”. “Of” ardından “move” değil “moving” gelir, “are” ile de “thinking” gider.",
+"0.12":"Çantanın ağırlığı hep öyle, kimse bir şey tartmıyor. Hâl olduğu için “is weighing” değil “weighs” dersin.",
+"1.12":"“Lead” geçmişte “led” olur, “leaded” yok. Yol “to” ile sonuca varır, “with” burada işe yaramaz.",
+"1.13":"“-den kaynaklanmak” derken “-den” İngilizcede “from” olur: “stems from”. “With” ya da “in” kaynağı gösteremez."
+},
+"bosluk":[[
+"Tatil şu anda sürüyor ve iyi vakit geçirmek yapılan bir iştir: “am having”. “Have” genel bir alışkanlık anlatırdı.",
+"“Must” ardından yalın fiil gelir: “must admit”. “Ought” ve “have” araya “to” isterdi.",
+"İnanmak lamba gibi hep yanan bir hâldir, -ing almaz. Adam tek kişi olduğu için “believes”.",
+"Şemsiyenin ağırlığı bu, kimse onu tartmıyor: “weighs”. “Is weighing” deseydin şemsiye eline terazi alırdı.",
+"“At the moment” işin şu an sürdüğünü söylüyor; çocukların kaşığı çorbada: “are tasting”.",
+"Çorbanın tadı kendiliğinden öyle, çorba bir şey yapmıyor. Hâl olduğu için “tastes of fish”.",
+"Otelin on bir lokantası “var”: “has”. “Var” anlamındaki “have” hiçbir zaman -ing almaz.",
+"“-meyi düşünüyorum” bir niyet ve şu sıralar sürüyor: “am thinking of moving”. “I think” ise “bence” demek olurdu."
+],[
+"Her şeyin kökü o hataya uzanıyor: “stemmed from”. “Cause” ardından “from” gelmez, “contribute” ise “to” ister.",
+"Ardından “in” geliyor: “resulted in”. “Caused” edatsız kullanılır, “led” ise “to” isterdi.",
+"“Yol açmak” kalıbı “lead to”, geçmişi “led to”. “Into” bir yerin içine sokmak, burada ise bir sonuca varılıyor.",
+"“-den dolayı” kalıbı “owing to”. Türkçedeki “-den” seni “of”a götürmesin, “owing” yanında hep “to” durur.",
+"“Suçlusu olmak” kalıbı “be to blame for”. “Guilty” bir sıfattır ve “was guilty of” diye gelir, önünde “to” durmaz.",
+"Bir değişimi, bir mucizeyi getirmek: “bring about”. “Bring up” ise konu açmak ya da çocuk büyütmek demek.",
+"Temiz su sebeplerden yalnız biri olabilir: “contributed to”. “Resulted” ardından “in”, “caused” ardından ise doğrudan sonuç gelirdi.",
+"Kadının nasıl biri olduğunu söyleyen sıfat gerekir: “responsible for”, -den sorumlu. “Responsibility” ise sorumluluk demek."
+]],
+"don":{
+"0.0":"Görüşün bir hâl olduğu için “I am thinking” değil “I think” dersin. “My opinion is that” ile aynı işi görür.",
+"0.1":"Karar yok, niyet var, bu yüzden “am thinking of”. “-meyi” eki seni “to move” yazmaya itmesin, ardından “moving” gelir.",
+"0.2":"“Weight” isim, “weigh” fiildir. Ağırlık bir hâl olduğu için “is weighing” değil “weighs” gerekir.",
+"0.3":"“Plan to” yalın fiil alır, “think of” ise -ing: “selling”. Niyet sürdüğü için “are you thinking” dersin.",
+"0.4":"“Saymak” anlamındaki “consider” araya “as” ya da “that” koymadan kurulur: önce “this”, sonra ne saydığın.",
+"0.5":"“Have” burada “sahip olmak” değil “yemek” demek. Yapılan bir iş olduğu için -ing alabilir: “are having”.",
+"1.0":"“Cause” sonucu doğrudan alır, “result” ise araya “in” ister. Türkçedeki “-le sonuçlandı” seni “with”e götürmesin.",
+"1.1":"Cümle bu kez sonuçla başlıyor, yani kaynağa çıkıyorsun: “stemmed from”. “Led to” deseydin yön ters dönerdi.",
+"1.2":"“Because” tam cümle ister, “owing to” yalnız isim. Bu yüzden “the wind was strong” kısalıp “the strong wind” olur.",
+"1.3":"Gecikmeler sonuç, grev sebep. Sonuçla başlayınca “result from” gerekir; “result in” gecikmeleri suçlu yapardı.",
+"1.4":"“Lead to” içindeki “to” bir edattır. Bu yüzden “hotels opened” cümlesi “hotels opening” olur.",
+"1.5":"“Sebeplerden biri” demek “payı var” demektir: “contributes to”. Tek suçlu o olmadığı için “causes” fazla kaçardı."
+}}

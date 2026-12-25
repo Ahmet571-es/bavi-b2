@@ -1,0 +1,43 @@
+{"n":138,
+"kur":{
+"0.12":"“Light” iki “as” arasına düz hâliyle girer: “as light as”. “Lighter” olsaydı yanına “than” gerekirdi.",
+"0.13":"“As though” ardından bütün bir cümle gelir. Geçiş geçmişte olduğu için “didn't know”, “doesn't” değil.",
+"1.12":"“It was then that” ardından sıra bozulmaz: “I realized”. “Did” ancak “Only then” ile başlasaydın gelirdi.",
+"1.13":"Kalıp “to” ile açılır ve duygu isim olarak gelir: “surprise”. “At” Türkçedeki “şaşkınlıkla” sözünden sızıyor."
+},
+"bosluk":[
+[
+"Baştaki “as deep” ikinci bir “as” bekliyor. “Than” ancak “deeper” ile gelirdi, “like” ise çifti bozar.",
+"“Moves” bir fiil ve kız kedi değil, kediye benziyor: “like a cat”. “As though” ardından bütün bir cümle isterdi.",
+"Bakış geçmişte, sözde kırma işi ondan da önce: “had broken”. “Have broken” bugünden bakan bir göz olurdu.",
+"Parıltının neyden olduğunu “of” söyler: “a flash of inspiration”. Türkçedeki ilham parıltısı da böyle iki isimdir.",
+"Çalışkanlığın hazır resmi arıdır: “as busy as a bee”. Tüy hafifliği anlatır, balık ise yüzmeyi.",
+"“As though they were” yani sanki öyleymiş gibi. “As like” ve “as so” ardından cümle kurulmaz.",
+"Dalga neyin dalgası? Burada bir isim gerekir: “sympathy”. “Sympathetic” sıfat, “sympathize” fiil.",
+"Kız gerçekten tesisatçı, işini “as a plumber” ile söyler. “Like” olsaydı yalnızca tesisatçıya benzerdi, şaka da kaçardı."
+],
+[
+"Hikâye geçmişte ve sahne ağır ağır kuruluyor: “was getting late”. “Is” ve “has” bizi bugüne çekerdi.",
+"Yağmur o sırada sürekli cama vuruyordu: “was tapping”. “Was tapped” dersen yağmura biri dokunmuş olur.",
+"Akla gelmek “come to mind” diye donmuştur. Türkçedeki “akla” sözünün -a eki burada işine yarar.",
+"Kalıbın başı hep “all”: “all of a sudden”. “Whole” ya da “every” ile böyle bir söz yok.",
+"Duygu “to” ile gelir: “to my surprise”. “For my” ve “at my” Türkçeden taşınan yanlışlardır.",
+"Duvar onlara eşlik ediyor: “play along with us”. “At us” olsaydı ses üstlerine fırlatılmış gibi olurdu.",
+"“It was then” sözünü cümleye “that” bağlar. “Did” gelseydi ardından “was born” duramazdı.",
+"“Beg” kişiden sonra “to” ister: “begging us to be quiet”. Ricanın içindeki iş hep “to” ile bağlanır."
+]
+],
+"don":{
+"0.0":"Neredeyse hiç ağırlığı yok demenin hazır resmi tüydür. “Light” iki “as” arasına girer, “a” da düşmez.",
+"0.1":"“Hundreds of” yerine “a flood of” gelince sayı gider, art arda gelme duygusu kalır. Baştaki “a” düşmez.",
+"0.2":"Artık sen üzülmüyorsun, dalga senin üstüne geliyor: Özne “a wave of sadness”. “Sad” da isme döner: “sadness”.",
+"0.3":"“Work like a dream” hiç aksamadan çalışmak demek. “As a dream” deseydin motor gerçekten bir rüya olurdu.",
+"0.4":"“Extremely cold” gider, yerine buzun resmi gelir. “Cold” iki “as” arasında düz kalır, “colder” olmaz.",
+"0.5":"Yargıç değil, bu yüzden fiil bir adım geriye gider: “as though he were”. “Like” isim alırdı, “as though” cümle ister.",
+"1.0":"“Suddenly” tek kelimedir, “all of a sudden” dört. İçindeki “a” küçük ama kalıp onsuz dağılır.",
+"1.1":"“Surprised” sıfatı “surprise” ismine döner ve başa “to my” gelir. Artık “that” gerekmez, virgül yeter.",
+"1.2":"“At that moment” yerine “it was then that” gelince ışık o ana döner. Ardındaki cümle hiç değişmez.",
+"1.3":"Beklemediğini uzun uzun anlatmana gerek kalmaz, “out of the blue” hepsini söyler. İçindeki “the” düşmez.",
+"1.4":"“Relieved” sıfatı “relief” ismine döner. Rahatlayan “we” olduğu için de “our” gelir: “to our relief”.",
+"1.5":"“Until” yerine ışığı oturma anına tutuyorsun. “Not” gider, çünkü “only when” notu ancak o zaman gördüğünü zaten söyler."
+}}

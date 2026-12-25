@@ -1,0 +1,45 @@
+{
+ "n": 106,
+ "kur": {
+  "0.12": "Işık da televizyon da akımla çalışır: “turn off” ve “turn on”. “Closed” ile “opened” kapağı olan şeyler içindir.",
+  "0.13": "Kendi fikrin “in my opinion” ister, “according to me” olmaz. Kızılan oyuncular da “to” değil “with” alır: “angry with”.",
+  "1.12": "“Sonunda” uzun bir süreden sonra demek: “eventually”. Mantıklı ayakkabı “sensible” olur; “sensitive” deseydin ayakkabı alıngan çıkardı.",
+  "1.13": "Tartıya bakıp yoklamak “check”. “Did” geçmişi zaten taşıdığı için fiil yalın kalır, “checked” olmaz."
+ },
+ "bosluk": [
+  [
+   "Arkada “it on” duruyor: “turn it on”. “Open” kapak içindir, “light” ise ateş yakmak demek.",
+   "“Them” rüyaların yerini tutuyor. Rüya “have” ister: “have a dream”. “Do” deseydin rüya ev ödevi gibi yapılan bir iş olurdu.",
+   "Kızdığın kişi “with” ile gelir: “angry with them”. Türkçedeki “onlardan” ya da “onlara” ekini çevirme.",
+   "Spor yapmak “do sports”. “Make” ortaya yeni bir şey çıkarmaktır, “give” ise vermek; ikisi de sporla gezmez.",
+   "Kendi fikrini söylüyor: “in my opinion”. “According” başkasının sözü içindir, hem de yanına “to” ister.",
+   "“Tell the difference” ayırt etmek demek ve kalıptır. “Say” ile “speak” farkı ağızla söylemeye çalışır, bu anlamı vermez.",
+   "“Enter” doğrudan evi alır, “to” istemez. Önde “as soon as” olduğu için “will” de gelmez, geniş zaman yeter.",
+   "“Kelimesi kelimesine” bir kalıp: “word for word”. Ortadaki kelimeyi “to” ya da “with” yaparsan kalıp bozulur."
+  ],
+  [
+   "Broşürde yazanla söylemek istediği farklı; yanlışı düzelten söz “actually”. “Currently” şu sıralar, “eventually” sonunda demek.",
+   "Odalara bakıp yoklayacaktı: “check”. “Control” zaten broşürdeki hataydı, “attend” ise bir toplantıya katılmaktır.",
+   "Çevirmene para vermek akıllıca olurdu: “sensible”. “Sensitive” hassas demek, “sympathy” ise isim olduğu için “be” ardından uymaz.",
+   "Bir hafta küsmesine bak: Bu konuda çabuk kırılıyor, yani “sensitive”. “Sensible” olsaydı küsmez, çevirmen bulurdu.",
+   "İki ay kimse gelmedi, sonra biri geldi: “eventually”. “Currently” şu anı, “occasionally” ara sırayı anlatır; konuk ise bir kez geldi.",
+   "Boş odaları görüp amcanın hâlinden anladı: “sympathetic”. “Pathetic” dersen acınacak durumda olan konuk olur.",
+   "“Assist” yardım etmek demek ve kişiyi doğrudan alır: “assist my uncle”. “Attend” ise katılmaktır.",
+   "“On special occasions” özel günlerde demek. “Opportunities” fırsat, “bargains” kelepir; broşür fırsat günlerinde okunmaz."
+  ]
+ ],
+ "don": {
+  "0.0": "Eşinin kim olduğunu “to” söyler: “married to a chef”. Türkçedeki “aşçıyla” seni “with” yazmaya itmesin.",
+  "0.1": "“I think” gidince yerine “in my opinion” gelir ve virgülle ayrılır. “According to me” yalnız Türkçeden çeviridir.",
+  "0.2": "“Talk” konuyu “about” ile alır, “discuss” ise doğrudan: “discussed the new rules”. “About” eklersen aynı şeyi iki kez söylersin.",
+  "0.3": "“See” yerine “tell” gelince “any” de “the” olur, çünkü kalıp hep “tell the difference between” diye kurulur.",
+  "0.4": "“Finish” okulu doğrudan alıyordu, “graduate” ise arada “from” ister: okuldan çıkıp gidiyorsun.",
+  "0.5": "Kaynak harita: “according to the map”. Fiil “says” düştü, bu yüzden “that” de gerekmez; ardından virgül koy.",
+  "1.0": "“Derdini anlayan” demek için “sympathetic” yeter. “Was” yerinde kalır, iki sıfatın yerine tek sıfat geçer.",
+  "1.1": "“In the end” ile “eventually” aynı işi görür: uzun bir süreden sonra. Başta durunca ardından virgül gelir.",
+  "1.2": "Çantaya bakıp yoklamak “check”. “Control every bag” deseydin görevliler çantaları uzaktan yönetirdi.",
+  "1.3": "“Sense” akıl, mantık demek; sıfatı “sensible”. Önüne “is” gelir. “Sensitive” dersen plan alıngan olur.",
+  "1.4": "“Assist” ile “help” burada aynı kalıbı kullanır: kişi, sonra “with”. “Assist to the old man” deme, araya “to” girmez.",
+  "1.5": "Özel gün “special occasion”, çoğulu “-s” alır. Türkçedeki okazyon gibi görünür ama kelepirle hiç ilgisi yok."
+ }
+}

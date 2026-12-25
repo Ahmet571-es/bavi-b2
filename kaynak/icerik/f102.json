@@ -1,0 +1,43 @@
+{"n":102,
+"kur":{
+"0.12":"“The majority of fishermen” derken göz “fishermen” kelimesine bakar, o da çoğul: “get”. “Gets” ancak “water” gibi sayılmayan bir isimle olurdu.",
+"0.13":"Artan şey balıklar değil, sayıları: “the number … is”. “Are” çoğul özne isterdi, “fish” kelimesi seni kandırmasın.",
+"1.12":"“Or so” süreyi söyledikten sonra gelir: “an hour or so”. “Until” bir bitiş saati isterdi, burada ise süre var.",
+"1.13":"“Sekiz kişiye kadar” bir sayı tavanı: “up to eight people”. “Until” yalnız saat ve tarih için kullanılır."
+},
+"bosluk":[
+[
+"Azalan şey “the number”, yani tek bir sayı: “was falling”. Arkadaki “boxes” çoğul olsa da fiili o seçmez.",
+"“A number of fishermen” birkaç balıkçı demek, çoğul: “were blaming”. Baştaki “a” ile “the” farkına dikkat et.",
+"“The majority of” ardında “neighbors” var ve o çoğul: “were ready”. Arkadaki isim ne ise fiil de o.",
+"“The police” bütün bir ekiptir, fiili çoğul olur: “were called”. Türkçedeki tekil “polis” seni “was” yazmaya itmesin.",
+"“One in five” ardından isim çoğul gelir: “boxes”. Biri, beş kutuluk bir grubun içinden seçiliyor.",
+"Tereyağı sayılmaz, bu yüzden “a large amount of butter was”. “Were” ancak “a number of boxes” gibi bir özneyle olurdu.",
+"“Four hours or so” bir süre, sürenin önüne “for” gelir. “Since” bir başlangıç anı isterdi, gece yarısı gibi.",
+"“News” sonundaki “-s” çoğul eki değil, kelimenin kendisi. Haber hep tekildir: “the news was all over town”."
+],
+[
+"“Half a kilo” önüne “aşağı yukarı” anlamında “roughly” gelir. “Rough” bir sıfattır, pürüzlü demek olur.",
+"“Or so” kalıbı “falan” demek ve miktarın arkasında durur: “a cup or so”. “And so” burada cümleyi başka yere götürür.",
+"Yüz gramın hemen altı: “just under”. “Good under” ve “near under” diye kalıplar yok.",
+"Kalıbın tamamı “in the region of”: yirmi dakika civarında. Baştaki “in” değişmez, “at” ya da “on” olmaz.",
+"“No fewer than nine” “daha azı değil, tam dokuz kez” diye vurgular. “None” isimsiz kullanılır, “any” ise olumsuz bir fiil ister.",
+"“Something” tek bir şeydir, fiili de tekil olur: “was missing”. Hikâye geçmişte geçtiği için “are” hiç uymaz.",
+"Üç kaşık bir tavan: en çok üç. Sayının tavanı “up to” ile söylenir, “until” yalnız zaman içindir.",
+"Bir dakikayı epey aşmış: “well over”. Türkçedeki “iyice” sözüne bakıp “good” deme, bu işi “well” yapar."
+]
+],
+"don":{
+"0.0":"“Several” gider, “a number of” gelir. Söz ettiğimiz yine turistler, bu yüzden fiil çoğul kalır: “visit”.",
+"0.1":"“Most of” yerine “the majority of” gelir, fiil değişmez. Arkadaki “fishermen” çoğul olduğu için yine “are” dersin.",
+"0.2":"Azalan artık “the number”, tek bir sayı: “is falling”. “Fewer” kelimesi gider, azalmayı “fall” anlatır.",
+"0.3":"“A number of shops” birkaç dükkân demek, yani çoğul: “have closed”. “A number” tekil görünüp seni “has” yazmaya itmesin.",
+"0.4":"“Who visit” turistleri anlatır ve çoğuldur, “is growing” ise sayıyı anlatır ve tekildir. Tek cümlede iki ayrı özne var.",
+"0.5":"Yüzde yirmi beşte bir eder. “Houses” çoğul kalır; özne “one” olduğu için özenli yazıda fiil “is” olur.",
+"1.0":"“A maximum of” yerine “up to” gelir, ikisi de tavanı söyler. “Until twelve people” dersen saat bekliyor gibi olursun.",
+"1.1":"“About” sayıdan önce, “or so” sayıdan ve isimden sonra durur: “two hours or so”. İkisini birden yazmana gerek yok.",
+"1.2":"“A little less than” uzun yoldu, “just under” iki kelimeyle bitirir. Ardından “than” gelmez, sayı hemen bağlanır.",
+"1.3":"“At least” düz bilgi verir, “no fewer than” buna “ne kadar çok!” duygusunu katar. “Fewer” yanında “than” durur.",
+"1.4":"“Much more than” yerine “well over” gelir. “Over” zaten “-den fazla” demek, bu yüzden “than” düşer.",
+"1.5":"“About” tek kelimeydi, “in the region of” dört kelimelik bir kalıp. “The” ve “of” düşerse kalıp bozulur."
+}}

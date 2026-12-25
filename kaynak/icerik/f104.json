@@ -1,0 +1,43 @@
+{"n":104,
+"kur":{
+"0.12":"Gün biterken son çizgi var, iş en geç o anda bitecek: “by the end of the day”. “Until” deseydin raporu gün boyu durmadan bitirirdin.",
+"0.13":"Çalma baştan sona sürdü: “throughout the meeting”. “While” bir cümle ister, “within” ise süreye sınır koyar.",
+"1.12":"“That” kısa bir söz, “run” ile “by” arasına oturur; danışılan kişi “by” arkasına gelir. Araya “to” girmez.",
+"1.13":"“Size dönerim” derken kendin değil cevabın döner: “get back to you”. “Return you” karşıdakini iade etmek olurdu."
+},
+"bosluk":[
+[
+"“Exactly” ipucu: tam söylenen saatte ulaşmışlar, “on time”. “In time” bir şeye yetişmeyi anlatırdı.",
+"“A week” bir süre ve dolmadan gelmesi bekleniyor: “within a week”. “Until” bir süreyi değil, bir anı ister.",
+"Bekleyiş nisan sonuna dek hiç bitmedi: “until”. “By” olsa o tarihte olup biten tek bir iş gerekirdi.",
+"Görüşmelerden birinin ortasında öğrendiler: “during”. “While” ardından bir cümle gelirdi, “throughout” ise baştan sona demek.",
+"Neye yetişecekti? İndirime: “in time for our sale”. “On time” arkasına “to our sale” almaz.",
+"Hafta boyunca, hiç ara vermeden gergindiler: “throughout the week”. “While” yanına yalnız bir isim gelmez.",
+"“At the latest” yani “en geç” yazıyor, demek bu bir bitiş çizgisi: “by June”.",
+"Bütün bu bekleyişin sonucu söyleniyor: “in the end”. “At the end” bir şeyin son bölümünü gösterirdi."
+],
+[
+"Müdür sabır istiyor: “bear with him”. Taşımak anlamındaki “bear” burada sabır taşır, “bring” ise eşya getirir.",
+"Sohbetten işe inersin: “get down to business”. Bu kalıpta yön hep aşağı, “up” ya da “over” gelmez.",
+"Hatta ses parçalanınca “break up” denir. “Cut up” doğramak demek, “fall up” diye bir söz ise yok.",
+"Konu birinin yanından geçirilir: “run that by her”. Türkçedeki “ona” seni “to” yazmaya itmesin.",
+"Telefonda bekletilmek hep “on hold” diye söylenir. “In” ve “at” bu kalıba girmez.",
+"Yeni soruya ilerliyorlar: “move on to”. “Move over” kenara çekil, yer aç demektir.",
+"Cevapla dönmek: “get back to us”. “Again” yalnızca “yine” demek, “return” ise zaten bir fiil.",
+"Eskiden ahize duvara asılırdı, telefonu kapatmak da bu yüzden “hang up”, geçmişte “hung up”."
+]
+],
+"don":{
+"0.0":"“Or earlier” diyor, yani pazartesi en son gün: “by Monday”. “Until Monday” raporun pazartesiye dek hazır durduğunu söylerdi.",
+"0.1":"“Less than a week” süre dolmadan demek: “within a week”. “We found” gelince “it took us” tamamen kalkar.",
+"0.2":"“Doesn't open until ten” kapının saat ona dek kapalı kaldığını söyler. “By ten” dersen en geç onda açılmış olması gerekir.",
+"0.3":"İlk günden son güne kadar, yani baştan sona: “throughout the trip”. “During the trip” deseydin bir ara yağmış olurdu.",
+"0.4":"“Not too late for” ile “in time for” aynı kapıya çıkar: yetiştik. “On time” ise vapurun tarifesine uymak olurdu.",
+"0.5":"“Before today is over” gün bitmeden demek: “by the end of the day”. “In the end of” diye bir kalıp yok.",
+"1.0":"“Wait” yerine “bear with me” gelince karşındakinden sabır istemiş olursun. Süreyi “for a moment” ile söyle.",
+"1.1":"“Who are you?” sorguya çeker, “May I ask” izin ister. Arkasından düz sıra gelir: “who's calling”.",
+"1.2":"“Call you” yerine “get back to you” gelir, “with the answer” yerinde kalır. “To” düşmez, “return you” da olmaz.",
+"1.3":"Toplantının asıl bölümüne inmek “get down to business” demek. “Business” önüne “the” ya da “our” almaz.",
+"1.4":"Emir “could you” ile ricaya döner. “That” kalıbın ortasına oturur: “run that by me”, “again” de sona gider.",
+"1.5":"“Connect you to” yerine “put you through to” gelir. “You” ortada durur, “through” ondan sonra söylenir."
+}}

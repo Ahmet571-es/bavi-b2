@@ -1,0 +1,43 @@
+{"n":98,
+"kur":{
+"0.12":"“Would love” ardından “to” ister: “I'd love to help”. İkinci yarıda “help you” tekrar edilmez, “can't” tek başına yeter; “it” ya da “not” eklenmez.",
+"0.13":"“Never” olumsuz olduğu için “neither” gerekir, “so” değil. Yardımcı da “has flown” sözünden gelir ve kişinin önüne geçer: “neither have I”.",
+"1.12":"“Sorry to” ardından yalın fiil gelir: “sorry to interrupt”. “Getting cold” ise soğumakta olduğunu anlatır; “is” yanında “gets” duramaz.",
+"1.13":"Kafe hatırlamaz, hatırlatır: “reminds me”. Neyi hatırlattığı da “to” ile değil “of” ile bağlanır."
+},
+"bosluk":[
+[
+"Eskiden korkuyormuş, artık korkmuyor: “used to be”. “Was used to” ise “alışkındı” demektir ve ardından “be” gelmez.",
+"“Had never been stuck” olumsuz bir söz. Ona “ben de” derken “neither had he” dersin; “so” yalnızca olumluya katılır.",
+"“To” sözünden sonra “have half of it” saklı. “He'd love” deyip bırakırsan ne istediği havada kalır.",
+"“Talked” yerine geçen yardımcı “did”. Soruda “was” ya da “had” yoktu, bu yüzden cevapta da onlara yer yok.",
+"Hikâyenin sonunu dinlemek istiyor, demek ki yardım gelmesin diyor: “he hoped not”. “So” olsaydı kurtulmak isterdi.",
+"“If so” burada “çıkmak istiyorsanız” demek. “If not” olsaydı çıkmak istemeyenlere acele edin demiş olurdu.",
+"Kibarca “çıkmasak daha iyi” demek “we'd rather not”. “Rather” ardından “don't” ya da “no” gelmez.",
+"“Find it strange” olumlu bir söz, ona “so does my wife” diye katılırsın. “Neither” için cümlenin olumsuz olması gerekirdi."
+],
+[
+"“Speaking of” araba kelimesinden yeni soruya köprü kurar. Kalıp donmuştur, “speak of” ya da “spoken of” bu işi görmez.",
+"Bir şey birine başka bir şeyi hatırlatıyorsa arada “of” olur: “reminded her of the soup”. Türkçedeki “-yı” seni şaşırtmasın.",
+"Annesi “Where was I?” diye sormuş, yani lafın neresinde kaldığını. Aktarınca “where she had been” olur.",
+"“As she was saying” yarım kalan söze dönüş kalıbı: ne diyordu. “As she was said” burada hiçbir anlam vermez.",
+"Sözünü nasıl kesmeye çalıştı? Kibarca. Bir işin nasıl yapıldığını “politely” anlatır, “polite” ise kişiyi anlatır.",
+"“Anyway” sohbeti nazikçe kapatır: neyse. “Speaking of” ardından isim isterdi, “if so” ise bir soruya bağlanırdı.",
+"“By all means” kalıbı “tabii, buyur” demek ve hep “-s” ile söylenir. “Ways” yol demek ama kalıbın içine girmez.",
+"“Sorry to” ardından yalın fiil gelir: “sorry to bother me”. “Bothering” için önünde “for” olması gerekirdi."
+]
+],
+"don":{
+"0.0":"“Meet them” az önce söylendi, tekrar etmene gerek yok. Ama “to” yerinde kalır, yoksa “I'd love” yarım cümle olur.",
+"0.1":"“Either” gider, onun yerine öne “neither” gelir. “Has” kişinin önüne geçer ve “not” almaz: “neither has my brother”.",
+"0.2":"“You are hungry” sözünün hepsini tek bir “so” taşır: “if so”. Türkçesi de kısacık: öyleyse.",
+"0.3":"“They'll win” yerine “so” gelir: “I hope so”. “I hope it” denmez, çünkü burada “öyle” demek istiyorsun.",
+"0.4":"“Apologized” geçmişte bir fiil, onun yerine “did” yeter. Türkçede “diledi de” dediğin gibi, “he did” sözünü tuttu demek.",
+"0.5":"Eskiden yapıp şimdi yapmadığın şey “used to” ile anlatılır. “Play” atılır ama “to” kalır; “I used” tek başına yarımdır.",
+"1.0":"Köprü kelime “food”. “Speaking of” onu alır, virgülden sonra asıl soru gelir; “let me ask” demeye gerek kalmaz.",
+"1.1":"Artık işi yapan resim: O sana hatırlatıyor, “reminds me”. Neyi hatırlattığı “of” ile gelir, “to” ile değil.",
+"1.2":"“Of course” yerine daha cömert bir izin: “by all means”. “Mean” değil “means”, “-s” kalıbın parçası.",
+"1.3":"Araya girmeden önce özür: “sorry to interrupt”. Hemen ardından gelen “but” asıl haberi getirir.",
+"1.4":"Yarım kalan söze “as I was saying” ile dönülür. “As I said” olsaydı söz bölünmemiş, sen yalnızca tekrarlıyor olurdun.",
+"1.5":"Yeni konunun eskisiyle hiç ilgisi yok; “on a different note” bunu haber verir. “In” ya da “with” değil, hep “on”."
+}}

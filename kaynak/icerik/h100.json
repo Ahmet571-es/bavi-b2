@@ -1,0 +1,30 @@
+{"n":100,"ayir":[
+[
+"show kişiyi hemen yanına alır: show me",
+"explain kişiyi almaz: explain the plan to me",
+"lend kişiye sarılır: lend me",
+"suggest kişiyi almaz: suggest an idea to me",
+"send kişiye sarılır: send us",
+"describe kişiyi almaz: describe the boat to us",
+"promise uzun ama kişiyi hemen alır: promise her",
+"say kişiyi almaz: ya say to him ya tell him",
+"teach kişiye sarılır: teach them",
+"tanıştırırken to gerekir: introduce her to the team",
+"offer kişiyi hemen yanına alır: offer him",
+"mention kişiyi almaz: mention the price to us"
+],
+[
+"Hedef önüne dikilir: set a goal",
+"Söz bozulmadan saklanır: keep a promise",
+"Seçim yapılır: hold an election",
+"Davranışınla örnek olursun: set an example",
+"Sır herkesten saklanır: keep a secret",
+"Görüşme yapılır: hold talks",
+"Tarih takvime dikilir: set a date",
+"Sözünü tutmak: keep your word",
+"Basın toplantısı yapılır: hold a press conference",
+"Alarm altıya kurulur: set an alarm",
+"Günlük tutmak, zamanla sürdürmektir: keep a diary",
+"Tören insanları bir araya toplar: hold a ceremony"
+]
+]}

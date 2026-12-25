@@ -1,0 +1,475 @@
+{
+ "n": 114,
+ "ad": "Tea for One Too Many",
+ "adtr": "Bir Bardak Fazla Çay",
+ "motif": {
+  "ad": "The Detour",
+  "adtr": "Dolambaç",
+  "e": "🌀",
+  "soz": "Sometimes the long way round is the only way in.",
+  "tr": "Bazen içeri girmenin tek yolu, dolaşıp gelmektir."
+ },
+ "duvar": "cini",
+ "giris": [
+  [
+   "anlat",
+   "The door closes behind you as gently as a book. A lamp is burning. The table is set, and the tea is still hot.",
+   "Kapı arkanızdan bir kitap kadar usulca kapanıyor. Bir lamba yanıyor. Masa kurulmuş, çay da hâlâ sıcak."
+  ],
+  [
+   "flatt",
+   "Good evening, Captain. Good evening, Bavi. Good evening, Tangle. I have been expecting you since noon.",
+   "İyi akşamlar Kaptan. İyi akşamlar Bavi. İyi akşamlar Dolaşık. Sizi öğleden beri bekliyorum."
+  ],
+  [
+   "bavi",
+   "I know I should be surprised, Captain. I'm trying. But since Lyon, nothing comes out.",
+   "Şaşırmam gerektiğini biliyorum Kaptan. Uğraşıyorum. Ama Lyon'dan beri hiçbir şey çıkmıyor."
+  ],
+  [
+   "tangle",
+   "It's a trap. One door, one iron, and he's sitting closer to the door than we are.",
+   "Bu bir tuzak. Bir kapı, bir ütü var, o da kapıya bizden yakın oturuyor.",
+   "kork"
+  ],
+  [
+   "flatt",
+   "Do look around. I shall not stop you, and I shall not lie to you. I never do.",
+   "Rahatça etrafa bakın. Size engel olmayacağım, yalan da söylemeyeceğim. Hiç söylemem."
+  ]
+ ],
+ "esya": [
+  {
+   "id": "flatt",
+   "e": "♨️",
+   "ad": "Mr. Flatt, pouring tea",
+   "adtr": "çay dolduran Ütü Bey",
+   "x": 50,
+   "y": 48,
+   "tip": "ses",
+   "kim": "flatt",
+   "m": "Mint tea. Careful, it is hot. So am I. I arrived at noon, and I have opened nothing. This house walks around every subject like a cat, and I only walk straight. You are looking at the extra glass. It is for nobody. I always set one too many. The table then looks as if somebody were late. My sign says Smooth and Sons. There are no sons. The sign painter asked, and I did not care for the silence that followed. On Sundays I polish both armchairs. One of them is as good as new. These are facts. I am not hinting at anything. The sugar is on your left.",
+   "tr": "Nane çayı. Dikkat, sıcaktır. Ben de öyleyim. Öğlen geldim ve hiçbir şey açmadım. Bu ev her konunun etrafında kedi gibi dolanıyor, bense yalnızca düz yürürüm. Fazladan bardağa bakıyorsunuz. O kimse için değil. Her zaman bir tane fazla koyarım. O zaman masa, sanki biri gecikmiş gibi görünür. Tabelamda Pürüzsüz ve Oğulları yazar. Oğul falan yok. Tabelacı sordu, ardından gelen sessizlik de hoşuma gitmedi. Pazar günleri iki koltuğu da parlatırım. Biri hâlâ yeni gibi. Bunlar gerçekler. Hiçbir şey ima etmiyorum. Şeker solunuzda."
+  },
+  {
+   "id": "kart",
+   "e": "💌",
+   "ad": "Ada's card for guests",
+   "adtr": "Ada'nın misafirler için kartı",
+   "x": 12,
+   "y": 18,
+   "tip": "not",
+   "m": "I would never dream of telling a guest where to sit.\nI only mention that the cat is very fond of the red cushion, and that the cat was here first.\nThe striped one has the finest view in the house, and the roof above it will certainly be repaired one day.\nThe green one has seen better days.\nPeople who choose the leather one speak highly of it, usually from the floor.\nAs for the blue one, I have been trying for years to find something wrong with it.",
+   "tr": "Bir misafire nereye oturacağını söylemek aklımın ucundan geçmez.\nYalnızca şunu belirteyim: Kedi kırmızı minderi çok sever, kedi buraya herkesten önce geldi.\nÇizgili olandan evin en güzel manzarası görünür, üstündeki çatı da bir gün mutlaka onarılacak.\nYeşil olan daha iyi günler görmüştür.\nDeri olanı seçenler onu çok över, genellikle yerden.\nMaviye gelince, yıllardır onda bir kusur bulmaya çalışıyorum."
+  },
+  {
+   "id": "minder",
+   "e": "🛋️",
+   "ad": "five empty cushions",
+   "adtr": "beş boş minder",
+   "x": 12,
+   "y": 74,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "pencere",
+   "e": "🪟",
+   "ad": "the tea boy at the window",
+   "adtr": "pencerede çaycı çocuk",
+   "x": 88,
+   "y": 20,
+   "tip": "ses",
+   "kim": "e",
+   "m": "You want the man who sells the mint? It isn't far, but I'd better explain it properly. Leave this house and go straight ahead until there's a fountain right in front of you. Turn right. Walk past the baker's and stop when you're standing exactly between the lamp maker and the weaver. Now turn to the weaver. Go right through his shop, out at the back, and straight on until the city wall stops you. Turn right and walk along the wall. When one more step would take you back to where you started, stop. A shorter way? Sure. But then who'd say good morning to the baker?",
+   "tr": "Nane satan adamı mı arıyorsunuz? Uzak değil ama ben en iyisi düzgünce anlatayım. Bu evden çıkın ve tam önünüze bir çeşme gelene kadar dümdüz gidin. Sağa dönün. Fırının önünden geçin, lambacı ile dokumacının tam arasına gelince durun. Şimdi dokumacıya dönün. Dükkânının içinden geçin, arkadan çıkın ve şehir duvarı sizi durdurana kadar dümdüz devam edin. Sağa dönün ve duvar boyunca yürüyün. Bir adım daha atsanız başladığınız yere döneceğiniz noktada durun. Daha kısa bir yol mu? Tabii var. Ama o zaman fırıncıya kim günaydın diyecek?"
+  },
+  {
+   "id": "ortu",
+   "e": "🗺️",
+   "ad": "a tablecloth full of lanes",
+   "adtr": "sokaklarla dolu bir masa örtüsü",
+   "x": 50,
+   "y": 64,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "sozluk",
+   "e": "📕",
+   "ad": "Mr. Flatt's dictionary",
+   "adtr": "Ütü Bey'in sözlüğü",
+   "x": 69,
+   "y": 76,
+   "tip": "not",
+   "m": "Smooth and Sons: A Dictionary of Plain Speech, page one.\nPeople build long sentences in order to hide short ones inside. I have ironed some of them flat.\nAn example: “I wonder whether this bus might by any chance go to the station.”\nIn other words: “Does it go to the station?”\nTo put it simply, seven words saved. Unfortunately, the short sentences fell out of the book on the journey.\nF.",
+   "tr": "Pürüzsüz ve Oğulları: Düz Konuşma Sözlüğü, birinci sayfa.\nİnsanlar kısa cümleleri içine saklamak için uzun cümleler kurar. Bazılarını ütüleyip düzleştirdim.\nBir örnek: “Acaba bu otobüs, küçük bir ihtimal, istasyona gidiyor olabilir mi?”\nBaşka bir deyişle: “İstasyona gidiyor mu?”\nBasitçe söylersek, yedi kelime tasarruf. Ne yazık ki kısa cümleler yolculukta kitaptan düştü.\nÜ."
+  },
+  {
+   "id": "kisa",
+   "e": "🃏",
+   "ad": "short sentences on the floor",
+   "adtr": "yere dökülmüş kısa cümleler",
+   "x": 88,
+   "y": 62,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "seker",
+   "e": "🍬",
+   "ad": "the sugar bowl",
+   "adtr": "şekerlik",
+   "x": 69,
+   "y": 52,
+   "tip": "bak",
+   "m": "The label once said “Sweet Things.” Now it only says “Things,” and there are tiny bite marks where the other word used to be. Behind the bowl, somebody very small is trying not to chew.",
+   "tr": "Etikette bir zamanlar “Tatlı Şeyler” yazıyormuş. Şimdi yalnızca “Şeyler” yazıyor, öteki kelimenin olduğu yerde de minicik ısırık izleri var. Şekerliğin arkasında çok küçük biri çiğnememeye çalışıyor."
+  },
+  {
+   "id": "bilmece",
+   "e": "📜",
+   "ad": "a riddle about the cedar box",
+   "adtr": "sedir kutu üstüne bir bilmece",
+   "x": 31,
+   "y": 32,
+   "gizli": true,
+   "tip": "not",
+   "m": "The cedar box opens for a word that I would rather not name, so let us walk around it. You can be it in the middle of a crowd, and you may not be it at all on an empty island with a good book. It is not the same as being by yourself. Hardly anybody admits it. People say instead that they are busy, or that the house is rather big. Another chair will not cure it. Somebody on the chair might.",
+   "tr": "Sedir kutu, adını söylemeyi pek istemediğim bir kelimeyle açılır; o yüzden gelin etrafından dolaşalım. Bir kalabalığın tam ortasında öyle olabilirsin, iyi bir kitapla ıssız bir adada ise hiç olmayabilirsin. Kendi başına olmakla aynı şey değildir. Bunu neredeyse hiç kimse itiraf etmez. İnsanlar onun yerine çok meşgul olduklarını ya da evin biraz büyük olduğunu söyler. Bir sandalye daha buna çare olmaz. Sandalyede oturan biri belki olur."
+  },
+  {
+   "id": "kutu",
+   "e": "🗃️",
+   "ad": "a small cedar box",
+   "adtr": "küçük bir sedir kutu",
+   "x": 31,
+   "y": 60,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "sayfa",
+   "e": "📖",
+   "ad": "a page from Ada's own book",
+   "adtr": "Ada'nın kendi kitabından bir sayfa",
+   "x": 31,
+   "y": 80,
+   "gizli": true,
+   "tip": "not",
+   "m": "For the twentieth room I have kept the most dangerous thing in the world: the Misunderstanding. It has separated brothers, emptied houses and started quarrels that have outlived everybody who began them. I have tied it with my strongest knot. Paper is expensive, so I am using every inch of it. Whoever opens that door should know what he is doing.\n(Below, in very straight handwriting:)\nI do know. Only this one. Then no sentence will ever hurt anybody again.\nF.",
+   "tr": "Yirminci odaya dünyanın en tehlikeli şeyini sakladım: Yanlış Anlama'yı. Kardeşleri ayırdı, evleri boşalttı, başlatan herkesten uzun yaşayan kavgalar çıkardı. Onu en sağlam düğümümle bağladım. Kâğıt pahalı, o yüzden her santimini kullanıyorum. O kapıyı açan, ne yaptığını bilmeli.\n(Altında, dümdüz bir el yazısıyla:)\nBiliyorum. Yalnızca bunu. Ondan sonra hiçbir cümle bir daha kimseyi incitmeyecek.\nÜ."
+  },
+  {
+   "id": "ayrac",
+   "e": "🔖",
+   "ad": "a bookmark in Ada's handwriting",
+   "adtr": "Ada'nın el yazısıyla bir kitap ayracı",
+   "x": 88,
+   "y": 80,
+   "gizli": true,
+   "tip": "not",
+   "m": "On leaving this house.\nNo guest here has ever said that he wants to go. It would sound as if the evening had been too long for him. A good guest does not mention himself at all, and certainly not the door. He worries about his host instead: how late it must be for the poor man, and how selfish it is of the visitors to take up even more of his time.",
+   "tr": "Bu evden ayrılmak üzerine.\nBurada hiçbir misafir gitmek istediğini söylememiştir. Akşam ona fazla uzun gelmiş gibi olurdu. İyi bir misafir kendi isteğinden hiç söz etmez, kapıdan ise hiç mi hiç. Onun yerine ev sahibi için kaygılanır: Zavallı adam için saat ne kadar geç olmuştur ve misafirlerin onun vaktini daha da fazla alması ne büyük bencilliktir."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "a door without a handle",
+   "adtr": "kolu olmayan bir kapı",
+   "x": 12,
+   "y": 44,
+   "tip": "kilit",
+   "k": 4
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "sec",
+   "yon": "Ada would never tell you where to sit. Sit down all the same, and in the right place.",
+   "yontr": "Ada nereye oturacağını asla söylemez. Sen yine de otur, hem de doğru yere.",
+   "k": [
+    [
+     "🔴",
+     "the red cushion",
+     "kırmızı minder"
+    ],
+    [
+     "🔵",
+     "the blue cushion",
+     "mavi minder"
+    ],
+    [
+     "🟠",
+     "the striped cushion",
+     "çizgili minder"
+    ],
+    [
+     "🟢",
+     "the green cushion",
+     "yeşil minder"
+    ],
+    [
+     "🟤",
+     "the leather cushion",
+     "deri minder"
+    ]
+   ],
+   "c": 1,
+   "gerek": [
+    "kart"
+   ],
+   "ipucu": [
+    "Ada bir şeyi beğenmediğinde bunu açıkça söylemiyor.",
+    "Her övgünün arkasında bir “ama” ara: çatı, kedi, eski günler, yer. Hangi minderin arkasında hiçbir şey saklı değil?",
+    "Ada bir minderde yıllardır kusur arıyor. Arıyor ve bulamıyor."
+   ],
+   "tuzak": {
+    "2": "Manzara güzel, ama “the roof will certainly be repaired one day”: çatı hâlâ akıyor. Övgünün arkasında bir uyarı var.",
+    "4": "Bu minderi övenler “usually from the floor” övüyor: yani yerden, minderden düştükten sonra.",
+    "3": "“It has seen better days” iyi günler gördü diye övgü değil; artık eskimiş, yıpranmış demektir.",
+    "0": "“The cat was here first”: Kedi kırmızı minderi çok seviyor ve oraya senden önce yerleşmiş. Ada kibarca “orası onun yeri” diyor."
+   },
+   "neden": "Kedi kırmızıya sahip çıkmış, çizgilinin üstünde çatı akıyor, yeşil eskimiş, deri minderden herkes düşüyor. Mavi için ise Ada “I have been trying for years to find something wrong with it” diyor: Yıllardır kusur arıyor, bulamıyor.",
+   "ac": [
+    "ortu"
+   ],
+   "cikti": [
+    "The blue cushion holds. From down here you can see it: the pattern on the tablecloth is not a pattern. It is the city.",
+    "Mavi minder sağlam çıkıyor. Buradan bakınca görülüyor: Masa örtüsündeki desen desen değil. Şehrin kendisi."
+   ]
+  },
+  {
+   "tur": "yol",
+   "yon": "Follow the tea boy through the embroidered lanes. Where does the mint seller live? The edge of the cloth is the city wall.",
+   "yontr": "İşlemeli sokaklarda çaycı çocuğun tarifini izle. Nane satıcısı nerede oturuyor? Örtünün kenarı şehir duvarıdır.",
+   "g": [
+    6,
+    6
+   ],
+   "nesne": [
+    [
+     "⛲",
+     0,
+     1
+    ],
+    [
+     "🥖",
+     2,
+     1
+    ],
+    [
+     "🪔",
+     4,
+     1
+    ],
+    [
+     "🧶",
+     4,
+     3
+    ],
+    [
+     "🫏",
+     2,
+     4
+    ],
+    [
+     "🌴",
+     1,
+     3
+    ],
+    [
+     "🧺",
+     5,
+     2
+    ]
+   ],
+   "bas": [
+    0,
+    5
+   ],
+   "yuz": "n",
+   "c": [
+    1,
+    5
+   ],
+   "gerek": [
+    "pencere"
+   ],
+   "ipucu": [
+    "Çocuk pencerede. Onu bir kez dinlemek yetmeyebilir.",
+    "“Until” nerede duracağını söylüyor: çeşmenin önünde, lambacı ile dokumacının arasında. “Through” ise dokumacının yanından değil, içinden geçmek demek.",
+    "Dokumacının içinden geçip en alt kenara kadar in, sağa dön ve duvar boyunca yürü. Evin kapısına tek adım kala dur."
+   ],
+   "tuzak": {
+    "0,5": "Burası başladığın yer. “One more step would take you back”: Bir adım daha atsan buraya varırdın, yani bir kare önce durmalısın.",
+    "5,5": "Duvarda sola dönmüşsün. Haritada aşağı doğru yürürken sağın, haritanın sol tarafıdır.",
+    "4,5": "Şehir duvarına vardın ama tarif bitmedi: “Turn right and walk along the wall.”"
+   },
+   "neden": "“Past the baker's” fırının önünden, “between” lambacı ile dokumacının arasında, “through his shop” dükkânın içinden, “along the wall” duvar boyunca demek. “One more step would take you back”: başlangıca bir adım kala duruyorsun.",
+   "ac": [
+    "bilmece"
+   ],
+   "cikti": [
+    "A pocket in the cloth opens. The mint seller lives next door. He always has. In the pocket there is a riddle.",
+    "Örtüde bir cep açılıyor. Nane satıcısı yan evde oturuyor. Hep orada oturuyormuş. Cepte bir bilmece var."
+   ]
+  },
+  {
+   "tur": "esle",
+   "yon": "Mr. Flatt's short sentences belong to the long ones. What do people really mean? Put them together.",
+   "yontr": "Ütü Bey'in kısa cümleleri uzunlara ait. İnsanlar aslında ne demek istiyor? Onları birleştir.",
+   "k": [
+    [
+     "It's a bit cold in here, isn't it?",
+     "Close the window."
+    ],
+    [
+     "Is anybody going to eat that last cookie?",
+     "I want it."
+    ],
+    [
+     "Well, that's a brave color for a hat!",
+     "I don't like it."
+    ],
+    [
+     "I'm not sure I see it quite that way.",
+     "You're wrong."
+    ],
+    [
+     "Thank you for coming. We'll let you know.",
+     "You didn't get the job."
+    ],
+    [
+     "I'd love to, but my cat isn't well.",
+     "I'm not coming."
+    ]
+   ],
+   "gerek": [
+    "sozluk"
+   ],
+   "ipucu": [
+    "Önce Ütü Bey'in sözlüğündeki örneğe bak: uzun cümle, kısa anlam.",
+    "Her uzun cümleyi birinin sana söylediğini düşün. Karşındaki senden ne istiyor ya da sana neyi söylemekten çekiniyor?",
+    "“Brave” burada cesaret övgüsü değil. “We'll let you know” ise iş görüşmesinden sonra söylenir ve çoğu zaman iyi haber değildir."
+   ],
+   "neden": "Nazik İngilizce asıl anlamı uzun yoldan söyler: “I'm not sure I see it that way” yanılıyorsun, “a brave color” beğenmedim, “We'll let you know” ise çoğu zaman işi alamadın demektir. Cümle soru gibi görünse de bir istek olabilir.",
+   "ac": [
+    "ayrac"
+   ],
+   "cikti": [
+    "The dictionary closes with a satisfied click. Mr. Flatt's bookmark falls out. “By Ada,” he says. “I have read it eleven times. It does not say how to leave.”",
+    "Sözlük hoşnut bir tık sesiyle kapanıyor. Ütü Bey'in ayracı düşüyor. “Ada yazmış,” diyor. “On bir kez okudum. Nasıl gidileceği yazmıyor.”"
+   ]
+  },
+  {
+   "tur": "kelime",
+   "yon": "Ada's riddle and Mr. Flatt's story walk around the same word. How does he feel? He will never say it himself.",
+   "yontr": "Ada'nın bilmecesi ile Ütü Bey'in anlattıkları aynı kelimenin etrafında dolaşıyor. O kendini nasıl hissediyor? Kendisi asla söylemez.",
+   "c": [
+    "lonely",
+    "lonesome"
+   ],
+   "gerek": [
+    "bilmece",
+    "flatt"
+   ],
+   "ipucu": [
+    "Ütü Bey yalnızca gerçekleri anlatıyor. Bir bardak, bir tabela, bir koltuk. Hangi gerçekleri seçtiğine dikkat et.",
+    "Fazla konan bardak, olmayan oğullar, yeni kalmış ikinci koltuk. Bilmecedeki sandalyeyle karşılaştır.",
+    "Türkçede ikisine de “yalnız” deriz, ama İngilizcede iki kelime var: biri kendi başına olmak, öteki bunun acısını duymak. Ada ikincisini istiyor."
+   ],
+   "tuzak": {
+    "alone": "“Alone” yalnızca kendi başına olmaktır, üzücü olması gerekmez. Ada tam da bunu dışarıda bırakıyor: “not the same as being by yourself.” Aradığın, bunun duygusu.",
+    "sad": "Yakınsın, ama daha belirli bir duygu aranıyor: insanın kalabalığın ortasında bile duyabildiği ve sandalyede oturan birinin iyileştirebileceği duygu.",
+    "busy": "“Busy” insanların onun yerine söylediği bahane: “People say instead that they are busy.” Bahanenin arkasındaki duygu ne?",
+    "loneliness": "Duyguyu buldun! Ama soru “How does he feel?”: İsim değil, sıfat gerekiyor. Bilmece de “You can be it” diyor.",
+    "yalnız": "Duyguyu buldun, ama Türkçede bu tek kelime iki ayrı şeyi anlatır. İngilizcede hangisi duyguyu söyler?"
+   },
+   "neden": "Fazladan bardak, olmayan oğullar, hiç kullanılmamış koltuk: Ütü Bey farkında olmadan hep aynı kelimenin etrafında dolaşıyor. “Alone” tek başına, “lonely” ise kendini yalnız hisseden demektir; Türkçede ikisi de “yalnız”.",
+   "ac": [
+    "sayfa"
+   ],
+   "cikti": [
+    "The box opens. Mr. Flatt puts down his glass. “That was not necessary,” he says quietly. He takes the Detour out of the box and leaves a page instead.",
+    "Kutu açılıyor. Ütü Bey bardağını bırakıyor. “Buna gerek yoktu,” diyor alçak sesle. Kutudan Dolambaç'ı alıyor, yerine bir sayfa bırakıyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "You would like to leave. Tell Mr. Flatt so in six words, but in the manner of this house.",
+   "yontr": "Artık gitmek istiyorsun. Bunu Ütü Bey'e altı kelimeyle söyle, ama bu evin usulünce.",
+   "c": "We mustn't keep you any longer.",
+   "ek": [
+    "us",
+    "want",
+    "leave"
+   ],
+   "gerek": [
+    "ayrac"
+   ],
+   "ipucu": [
+    "Bu evde kimse gitmek istediğini söylemez. Kimden söz etmen gerekiyor?",
+    "Kitap ayracına göre iyi misafir, ev sahibinin vaktini aldığı için kaygılanır. Alıkoyan kim, alıkonan kim?",
+    "Türkçedeki “Sizi daha fazla tutmayalım” sözünü düşün. “Want” ve “leave” kelimelerine ihtiyacın yok."
+   ],
+   "tuzak": {
+    "You mustn't keep us any longer.": "Kelimeler doğru, kişiler ters. Bu, “bizi daha fazla tutmayın” demek ve ev sahibini suçluyor. Vakti alınan kişi kim?",
+    "We mustn't leave you any longer.": "“Leave you” sizi bırakmak, yanınızdan gitmek demektir. Bu cümleyle “sizi daha fazla yalnız bırakmayalım” diyorsun, yani kalıyorsun!",
+    "We want leave.": "Dil bakımından “want” ile fiil arasında “to” eksik. Üstelik bu evde hiçbir misafir gitmek istediğini açıkça söylemez.",
+    "We mustn't keep you.": "Güzel, gerçekten böyle de denir! Ama kapı altı kelime istiyor. “Daha fazla” kısmını da söyle."
+   },
+   "neden": "“We mustn't keep you any longer” sizi daha fazla tutmayalım demektir. Aslında “gitmek istiyoruz” deniyor, ama ev sahibini düşünerek, uzun yoldan. “You mustn't keep us” deseydik suçlama olurdu: sıra bütün anlamı değiştiriyor.",
+   "cikti": [
+    "The door swings open at once. It has always had a weakness for good manners.",
+    "Kapı hemen açılıyor. İyi terbiyeye karşı hep bir zaafı olmuştur."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "flatt",
+   "That was elegant, and quite unnecessary. The door has a second lock. I have had the key since noon. I did not turn it.",
+   "Zarifti ve tamamen gereksizdi. Kapının ikinci bir kilidi var. Anahtarı öğleden beri bende. Çevirmedim."
+  ],
+  [
+   "anlat",
+   "He sets the Detour down beside Bavi's glass. It is round and still warm. He has not pressed it.",
+   "Dolambaç'ı Bavi'nin bardağının yanına bırakıyor. Yuvarlak ve hâlâ sıcak. Onu ütüleyip düzleştirmemiş."
+  ],
+  [
+   "flatt",
+   "A present. I only want room twenty. After that, no sentence will hurt anybody. Tell me honestly, Captain, that you would not want this.",
+   "Bir hediye. Ben yalnızca yirminci odayı istiyorum. Ondan sonra hiçbir cümle kimseyi incitmeyecek. Bunu istemediğinizi bana dürüstçe söyleyin Kaptan."
+  ],
+  [
+   "anlat",
+   "You look for an answer until the tea is cold. He nods, folds his napkin into a perfect square and walks out.",
+   "Çay soğuyana kadar bir cevap arıyorsunuz. O başını sallıyor, peçetesini kusursuz bir kare olacak şekilde katlıyor ve çıkıp gidiyor.",
+   "uz"
+  ],
+  [
+   "tangle",
+   "He's wrong. Of course he's wrong. He is wrong, isn't he? Would somebody please say it?",
+   "Yanılıyor. Tabii ki yanılıyor. Yanılıyor, değil mi? Biri şunu söyleyebilir mi lütfen?",
+   "kork"
+  ],
+  [
+   "crumb",
+   "Excuse me. That extra glass, is it for anybody? He forgot me behind the sugar. I'll come with you. Only until lunch.",
+   "Affedersiniz. Şu fazladan bardak birinin mi? Beni şekerliğin arkasında unuttu. Sizinle geleyim. Yalnızca öğle yemeğine kadar."
+  ],
+  [
+   "bavi",
+   "It's ten o'clock at night, Crumb. Which lunch?",
+   "Saat gecenin onu Kırıntı. Hangi öğle yemeği?"
+  ],
+  [
+   "mina",
+   "Hello? It's Mina. I'm holding tomorrow's newspaper from Casablanca, and Bavi is on the front page. I think you'd better sit down again.",
+   "Alo? Ben Mina. Elimde Kazablanka'nın yarınki gazetesi var, Bavi de ilk sayfada. Bence yeniden otursanız iyi olur."
+  ]
+ ],
+ "sure": 15
+}

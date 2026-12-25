@@ -1,0 +1,43 @@
+{"n":90,
+"kur":{
+"0.12":"Peynir bir iş yapmıyor, taze durumda kalıyor: “stays fresh”. “Freshly” ancak “freshly baked” gibi bir işin yanında gelir.",
+"0.13":"Öğüt sonradan yararlı çıktı: “proved useful”. “The advice was useful” diyebildiğin için “usefully” değil, çıplak sıfat gerekir.",
+"1.12":"“Furious” zaten “çok kızgın” demek, bu yüzden önüne “very” değil “absolutely” gelir. “Anger” ise isim, “was” ardına sıfat lazım.",
+"1.13":"“Exhausted” yorgunluğun en ucu, yanına “absolutely” yakışır. “Exhaust” ise “yormak” fiilidir, “were” ardında tek başına duramaz."
+},
+"bosluk":[
+[
+"“Looked” burada “görünmek” demek. Peynir masumdu, yani “it was innocent”; bu yüzden “-ly” yok, “like” da yok.",
+"Renk değişince “turn green” denir. “Come” iyiye giden değişimlerde, “fall” ise “fall asleep” gibi ani geçişlerde kullanılır.",
+"“Had gone” burada “olmuştu” anlamında, ardından sıfat ister: “gone sour”, yani ekşimişti.",
+"“Grow” sıfatla “giderek …leşmek” olur. Yaşlandıkça güçleniyor: “grows stronger”, “strongly” değil.",
+"“We were silent” diyebiliyorsun, o hâlde “remained silent”. “Silently” bir işi nasıl yaptığını anlatırdı.",
+"Bu kez “looked at” var, yani müdür gerçekten bakıyor. İş yapılınca nasıl yaptığını “carefully” anlatır.",
+"Peynirin tadı kusursuzdu: “it was perfect”. “Perfectly” bir işi, “perfection” ise bir ismi anlatır, buraya sığmaz.",
+"Hava değişmiyor, temiz kalıyor: “stays fresh”. “Goes” ve “falls” bir değişim anlatırdı, hem de çoğu kez kötüye."
+],
+[
+"“Magnificent” zaten “çok, çok iyi” demek. Onu “very” ya da “a bit” ile ölçemezsin, “absolutely” ile vurgularsın.",
+"“Wasn't just hungry” bir üst basamağı haber veriyor: “starving”. “Hungry” dersen aynı yerde sayarsın.",
+"“Göz ziyafeti” kalıbı “a feast for the eyes” diye kurulur. Ziyafet gözler için, bu yüzden “for”.",
+"“Man” isminin önüne sıfat gelir: “a very calm man”. “Furious” ise uçta olduğu için “very” almaz.",
+"“Politely” bir zarf, onu ancak “extremely” gibi başka bir zarf güçlendirir. “Absolute” ve “utter” isim önünde durur.",
+"Garson bu sözü eğlenceli bulmadı: “amused”. “Amusing” dersen eğlendiren kişi garson olurdu.",
+"Arkada “of” var: “consisted of”, yani “-den ibaretti”. “Included” ve “contained” de içindekini anlatır ama ardından “of” almaz.",
+"“Absolutely” en uçtaki sıfatı ister: “enormous”. “Big” olsaydı önünde “very” görürdük."
+]
+],
+"don":{
+"0.0":"“Bitter taste” içindeki “taste” isimdi, şimdi fiil oluyor: “tastes”. “Has a” gider, sıfat olduğu gibi kalır.",
+"0.1":"“Was useful” yerine “proved useful” dersen yararlı olduğu sonradan anlaşılmış olur. “Proved” ardına “usefully” koyma.",
+"0.2":"“Nobody said anything” demek herkes sustu demek. “Remained” bir hâli sürdürür, bu yüzden “silently” değil “silent”.",
+"0.3":"Türkçede “bozuldu” deriz ama peynir kırılmaz, kötüye gider: “has gone bad”. “Gone” ardından “badly” gelmez.",
+"0.4":"“Smell” isimden fiile döner: “smells”. Ekmek harika olduğu için “wonderful” kalır, “wonderfully” olmaz.",
+"0.5":"Renk değişiminde “turn” fiili “become” yerine geçer. Sıfat “yellow” hiç değişmez, araya “to” da girmez.",
+"1.0":"“Very hungry” tek kelimeye sığar: “starving”. İçinde “very” zaten olduğu için önüne “absolutely” gelir.",
+"1.1":"“Angry” merdivenin tepesinde “furious” olur. “Very furious” deme, tepedeki sıfatın eşi “absolutely”.",
+"1.2":"“Exhausted” bir kat inince “tired” olur. “Absolutely” de yerini “very” sözüne bırakır, çünkü “tired” azı çoğu olan bir sıfat.",
+"1.3":"“Freezing” bir kat inince “cold” olur. “Absolutely cold” denmediği için “absolutely” de “very” olur.",
+"1.4":"“Pleased” tepede “delighted” olur. Memnun olunan şey yine “with” ile gelir, “from” değil.",
+"1.5":"“Very bad” yerine tek bir uç sıfat koy: “dreadful”. Yanına da onu vurgulayan “absolutely” gelir."
+}}

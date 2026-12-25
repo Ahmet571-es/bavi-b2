@@ -1,0 +1,43 @@
+{"n":89,
+"kur":{
+"0.12":"Irmağın önüne “the” gelir: “the Red River”. İş bitti, bu yüzden tek başına “flew” yeter; “has flying” diye bir çift yok.",
+"0.13":"“Mount” unvan gibi önde, “the” istemez. Sıradağ “the Alps” ise ister. “Than” varsa “high” değil “higher” gelir.",
+"1.12":"“Once” içine “will” giremez, kuruması bitince “has dried” dersin. Kil kendini pişirmez, pişirilir: “is baked”, “baking” değil.",
+"1.13":"“Rocks” çoğul, bu yüzden “are”. Aşındıran rüzgâr, aşınan kaya: “worn away by the wind”. “Wearing” dersen aşındıran kaya olur."
+},
+"bosluk":[
+[
+"“The Nile” içinde gizli bir “River” vardır, bu yüzden “the” düşmez. Dünyada tek Nil olduğu için “a” da olmaz.",
+"“Lake” adın önünde unvan gibi durur ve “the” istemez. Sıra da değişmez: “Van Lake” değil “Lake Van”.",
+"Tek bir dağ: “Mount” ve adı, önünde hiçbir şey yok. “The” ancak sıradağlarda gelir, “the Alps” gibi.",
+"“Sahara” bir çöl, arkasında “Desert” saklı. Hangi çöl olduğu belli, bu yüzden “the”.",
+"Hastanede yattı: “in the hospital”. “On” binanın üstünde, “to” ise yolda demek olurdu.",
+"“Part of the world” yanına “hangi” anlamında “which” gelir. “Where” tek başına durur, ardından isim almaz.",
+"“Bir süre” demek için kalıp hep “for a while” olur. “The while” ve “one while” bu anlamda kullanılmaz.",
+"“Eastern” bir sıfat, doğrudan “Turkey” sözüne yapışır. “East of Turkey” ise Türkiye'nin dışında kalan yer demek."
+],
+[
+"Kil sıkıştırmaz, sıkıştırılır: “is pressed”. Ardındaki “by hand” da işi yapanın el olduğunu gösteriyor.",
+"Önce yumuşuyor, sonra çarka konuyor: “once it has become”. “Unless” “yumuşamadıkça” derdi, sıra tersine dönerdi.",
+"“Adım adım” kalıbının ortasında hep “by” durur: “step by step”. “Little by little” da aynı aileden.",
+"Çömlek kurumaya bırakılır, yani edilgen: “is left”. “Has left” dersen çömlek çekip gitmiş olur.",
+"“After which” önceki cümleyi virgülle bağlar: “ardından”. “What” ve “where” bir önceki cümlenin yerini tutamaz.",
+"“Tam o noktada” derken edat “at” olur: “at which point”. Nokta içine girilen değil, üstünde durulan bir yerdir.",
+"Vazo satmadı, satıldı: “was sold”. “Had sold” dersen satıcı vazonun kendisi olur.",
+"“Onunla ne yapıyordu” derken “do” ile “with” birlikte gider: “what she was doing with it”."
+]
+],
+"don":{
+"0.0":"“In the center of Turkey” derken “center” bir isim. Sıfatı “central” olunca “the” ve “of” düşer: “in central Turkey”.",
+"0.1":"Mahkûm olarak oradaysa “the” gelmez: “in prison”. “In the prison” deseydin yalnızca binada olduğunu söylerdin.",
+"0.2":"Göl adıyla birlikte gelince “lake” unvan olur, öne geçer ve “the” çekilir: “Lake Van”.",
+"0.3":"“Southern” sıfattı, çıplak gelirdi. “South” isim olunca iki yanına “the” ve “of” ister: “the south of Italy”.",
+"0.4":"Uzun açıklama gider, geriye nehrin adı kalır. “The” ise gitmez, çünkü nehir adının bir parçasıdır.",
+"0.5":"Öğrenci olarak orada, dersinin başında: “at school”. “At the school” deseydin yalnızca binada olurdu.",
+"1.0":"Kuleler başa geçince fiil “are formed” olur, rüzgâr ile su “by” ardına iner. “These towers form” dersen yapanı yitirirsin.",
+"1.1":"“Once” iki cümleyi bağlar: önce kuruma biter, sonra boyama gelir. “Once” içine “will” koyma, “then” de artık gereksiz.",
+"1.2":"“At that point” yeni cümle açar, “at which point” ise virgülle önceki cümleye bağlanır. Değişen tek kelime: “that” yerine “which”.",
+"1.3":"Tepe başa geçince “is worn away” gerekir: “wear, wore, worn”. Aşındıran yağmur da “by” ile sona gider.",
+"1.4":"Yol başa geçer: “was built”. “It took” gider, süre ise “over the course of” ile sona bağlanır.",
+"1.5":"“Eventually” uzun bir bekleyişin sonunu tek kelimeyle söyler. “After a very long time” onun içinde saklı, ikisini birden söyleme."
+}}

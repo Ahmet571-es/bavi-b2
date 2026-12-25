@@ -1,0 +1,43 @@
+{"n":95,
+"kur":{
+"0.12":"“Yaralanmak” bir olay: “got hurt”. “Hurt” 3. hâlde de aynı kalır, “hurted” diye bir kelime yok. “Nobody” zaten olumsuz, “did” gerekmez.",
+"0.13":"Geçmişi “did” taşıdı, bu yüzden “got” değil “get” kaldı. Para sana verildi: “paid”. “Pay” deseydin ödeyen sen olurdun.",
+"1.12":"Bir yeri işletmek “run” ile söylenir. “Works” orada çalıştığını anlatırdı, otelin sahibini değil; “walks” ise yalnız yürür.",
+"1.13":"Niyet “mean to” ile anlatılır. Geçmişi “didn't” taşıdığı için “meant” olmaz; “mind” ise “sakınca görmek” demek, niyet anlatmaz."
+},
+"bosluk":[
+[
+"“Giyinmek” iki kelime: “get dressed”. Geçmişi “got” gösterir, “dressed” 3. hâl kalır; önüne bir de “was” gelmez.",
+"Parayı ona başkaları veriyor: “got paid”. “Pay” 3. hâl değil, “was” ile “get” de yan yana durmaz.",
+"“By Friday” başında bir yuva vardı, yani bir hâl: “there was”. “There” ile “got” ya da “had” bu işi yapmaz.",
+"Daveti eden belediye, davet edilen o: “got invited”. Yalnız “invited” kalsaydı davet eden kendisi olurdu.",
+"Başkanın espriyle bilinmesi süren bir hâl: “is known for”. “Knows” deseydin bilen o olurdu, bilinen değil.",
+"“Could not” ardından yalın fiil ister: “get fired”. “Be” ile “get” aynı işi görür, birini seçersin.",
+"“Without” bir edat, ardından gelen fiil “-ing” alır: “without moving”. Türkçedeki “oynatmadan” tam bu.",
+"“Last week” bir değişim oldu: heykeldi, ağaç oldu. Bu ani değişimi “got promoted” anlatır; “am” ve “was” burada fazla."
+],
+[
+"Dergi çıkarmak da işletmektir: “runs a magazine”. “Works a magazine” denmez, “work” ancak “for a magazine” diye gelirdi.",
+"Derginin her çıkan sayısı bir “issue”. Türkçedeki “sayı” rakamı da anlatır ama burada elindeki dergi kastediliyor.",
+"Masayı verenler ondan para istiyor: “charged him”. “Paid” deseydin para amcanın cebine girerdi, haksızlık da kalmazdı.",
+"Tuvalet yanındaki masaya elli euro: Amca bunu haksız buluyor. “Fair” adil demek; “light” ve “mean” burada anlam taşımaz.",
+"Mum “light” ile yakılır, geçmişi “lit”. “Drew” deseydin mumun resmini çizerdi, salon da karanlık kalırdı.",
+"Elektrik gitmiş, salonda yalnız onun mumu yanıyor: tek ışık. Kelimenin isim hâli bu, az önceki “lit” ile akraba.",
+"O sırada gülme sürüyordu, olay da geçmişte: “were laughing”. “Are” bugünü anlatır, “had” ise ardından 3. hâl isterdi.",
+"Komik olmaya niyeti yokmuş: “didn't mean to be funny”. “Mean to” burada “demek” değil, “niyet etmek”."
+]
+],
+"don":{
+"0.0":"Kovan patron gidiyor, kovulan sen başa geçiyorsun: “I got fired”. “Fired” olduğu gibi kalır, geçmişi “got” gösterir.",
+"0.1":"“Yolu bulamadık” kısaca “kaybolduk” demek: “got lost”. “Got” unutulursa “We lost” kalır, o da “yenildik” olur.",
+"0.2":"Ödeyen “they” gitti, parayı alan “you” özne oldu. “Did” geçmişi aldığı için “get” yalın, “paid” ise 3. hâl.",
+"0.3":"Hırsızın kim olduğu bilinmiyor, bisiklet başa geçiyor: “got stolen”. “Got stole” olmaz, 3. hâl gerekir.",
+"0.4":"Davet etmeyen “they” kayboluyor, davetsiz kalan “we” konuşuyor. “Didn't” aynı kalır, araya “get” girer: “didn't get invited”.",
+"0.5":"“Yakalanmak” ardından “ne yaparken” sorusu “-ing” ile cevaplanır: “caught eating”. “Caught to eat” denmez.",
+"1.0":"“Manage” yerine “run” geçer: iş yeriyle gelince “işletmek” demek. “My uncle” tek kişi, bu yüzden “runs”.",
+"1.1":"Kimse kazanmadıysa maç berabere bitmiştir: “ended in a draw”. “Draw” burada isim, önüne “a” gelir.",
+"1.2":"“On purpose” bilerek demek, bu işi “mean to” yapar: “didn't mean to break it”. “Didn't” varken “meant” olmaz.",
+"1.3":"“I have to pay” derken ödeyen bendim, şimdi ücreti isteyen “you”: “How much do you charge”. Yön değişti, fiil de değişti.",
+"1.4":"“Takes place” yerine “is set” geçer. Hikâye kendini bir yere koymaz, konur; o yüzden “sets” değil “is set”.",
+"1.5":"“Unkind” ile sıfat olan “mean” aynı kapıya çıkar: kaba, kötü. “To me” yerinde kalır, “with me” olmaz."
+}}

@@ -1,0 +1,492 @@
+{
+ "n": 120,
+ "ad": "The Corridor of Two Opinions",
+ "adtr": "İki Fikirli Koridor",
+ "motif": {
+  "ad": "The Proverb",
+  "adtr": "Atasözü",
+  "e": "📜",
+  "soz": "Two proverbs can disagree and both be right. Just not on the same day.",
+  "tr": "İki atasözü birbirine karşı çıkıp yine de haklı olabilir. Yalnızca aynı gün değil."
+ },
+ "duvar": "ahsap",
+ "giris": [
+  [
+   "anlat",
+   "The carved door has closed. You are standing in a long corridor in Zanzibar that smells of cloves, old wood and an argument.",
+   "Oymalı kapı kapandı. Zanzibar'da uzun bir koridorda duruyorsunuz; karanfil, eski ahşap ve tartışma kokuyor."
+  ],
+  [
+   "bavi",
+   "Can you really smell an argument?",
+   "Tartışmanın kokusu gerçekten alınır mı?"
+  ],
+  [
+   "tangle",
+   "This one is forty years old, Bavi. It has had time to ripen.",
+   "Bu kırk yıllık, Bavi. Olgunlaşacak zamanı olmuş."
+  ],
+  [
+   "crumb",
+   "Proverbs! Whole ones, with the ends still on! Tangle, pull the knot tighter, please! I haven't touched anything. Would somebody write that down?",
+   "Atasözleri! Bütün bütün, sonları bile üstünde! Dolaşık, düğümü biraz daha sık lütfen! Hiçbir şeye dokunmadım. Biri bunu bir yere yazsın!",
+   "sas"
+  ],
+  [
+   "bavi",
+   "The left wall says one thing and the right wall says the opposite. So one of them must be wrong, Captain. Right?",
+   "Sol duvar bir şey söylüyor, sağ duvar tersini. Demek ki biri yanılıyor Kaptan. Değil mi?"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "kural",
+   "e": "📌",
+   "ad": "a note for visitors",
+   "adtr": "ziyaretçiler için bir not",
+   "x": 50,
+   "y": 16,
+   "tip": "not",
+   "m": "This corridor belongs to two sisters. Every morning Salma hangs a proverb on her board. By noon Asha has hung the exact opposite on hers. Visitors always ask which of us is right.\nWrong question! Ask yourself what would happen if you waited a little.\nIf waiting would do harm, listen to Asha and switch on.\nIf hurrying would do harm, listen to Salma and switch off.\nWe are both out. Asha has been gone since breakfast. Salma is still looking for her umbrella.",
+   "tr": "Bu koridor iki kız kardeşe ait. Salma her sabah kendi panosuna bir atasözü asar. Asha en geç öğlen, kendi panosuna onun tam tersini asmış olur. Ziyaretçiler hep hangimizin haklı olduğunu sorar.\nYanlış soru! Kendine biraz beklersen ne olacağını sor.\nBeklemek zarar verecekse Asha'yı dinle ve aç.\nAcele etmek zarar verecekse Salma'yı dinle ve kapat.\nİkimiz de dışarıdayız. Asha kahvaltıdan beri yok. Salma hâlâ şemsiyesini arıyor."
+  },
+  {
+   "id": "pano",
+   "e": "🪵",
+   "ad": "two boards full of proverbs",
+   "adtr": "atasözü dolu iki pano",
+   "x": 12,
+   "y": 32,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "liste",
+   "e": "🌶️",
+   "ad": "a page from the spice shop",
+   "adtr": "baharat dükkânından bir sayfa",
+   "x": 69,
+   "y": 44,
+   "tip": "not",
+   "m": "From our shop book.\nEvery ship of ours came home safe and ….\nBefore we bought anything, we weighed the pros and ….\nThe back room was full of odds and ….\nWith Asha it was always all or ….\nBut even sisters have to learn to give and ….\nMany years ago, a moth ate the last word of every sentence. Find all five and read their first letters in order. They tell you what we really sold. It was never just spices.",
+   "tr": "Dükkân defterimizden.\nHer gemimiz eve sağ … döndü.\nBir şey almadan önce artılarını ve … tarttık.\nArka oda ıvır … doluydu.\nAsha için her şey ya hep ya … idi.\nAma kız kardeşler bile alıp … öğrenmek zorunda.\nYıllar önce bir güve her cümlenin son kelimesini yemiş. Beşini de bul ve ilk harflerini sırayla oku. Sana aslında ne sattığımızı söylerler. Hiçbir zaman yalnızca baharat değildi."
+  },
+  {
+   "id": "kavanoz",
+   "e": "🫙",
+   "ad": "a sealed jar",
+   "adtr": "mühürlü bir kavanoz",
+   "x": 88,
+   "y": 62,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "rehber",
+   "e": "🪧",
+   "ad": "how to read our doors",
+   "adtr": "kapılarımız nasıl okunur",
+   "x": 31,
+   "y": 46,
+   "tip": "not",
+   "m": "How to read the doors of this street. (The next street has its own ideas.)\nThe fish says that the sea feeds the family.\nThe chain belongs to merchants, who like things to stay where they are.\nFlowers are for musicians, so never knock before noon.\nBrass points are for the wealthy, and for those who wish to be taken for wealthy.\nThe young want a high doorstep to sit on.\nThe elderly have had theirs taken out.",
+   "tr": "Bu sokağın kapıları nasıl okunur? (Yan sokağın kendi fikirleri var.)\nBalık, aileyi denizin beslediğini söyler.\nZincir, her şeyin yerli yerinde kalmasını seven tüccarlarındır.\nÇiçekler müzisyenler içindir, o yüzden öğleden önce asla kapıyı çalmayın.\nPirinç çiviler zenginler içindir, bir de zengin sanılmak isteyenler için.\nGençler oturmak için yüksek bir eşik ister.\nYaşlılar kendi eşiklerini söktürmüştür."
+  },
+  {
+   "id": "evler",
+   "e": "🏘️",
+   "ad": "five carved front doors",
+   "adtr": "beş oymalı sokak kapısı",
+   "x": 12,
+   "y": 60,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "tablo",
+   "e": "🖼️",
+   "ad": "a painting of two ladies",
+   "adtr": "iki hanımın tablosu",
+   "x": 88,
+   "y": 30,
+   "gizli": true,
+   "tip": "bak",
+   "m": "Two very old ladies are laughing in an open doorway. Behind them you can see sacks and a pair of scales, but not a net anywhere. On the frame it says: “We had plenty, and we told nobody.”",
+   "tr": "Çok yaşlı iki hanım açık bir kapının önünde gülüyor. Arkalarında çuvallar ve bir terazi görünüyor, ama hiçbir yerde ağ yok. Çerçevede şöyle yazıyor: “Çok şeyimiz vardı ve kimseye söylemedik.”"
+  },
+  {
+   "id": "salter",
+   "e": "🎚️",
+   "ad": "six switches and two names",
+   "adtr": "altı şalter ve iki isim",
+   "x": 50,
+   "y": 38,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kaset",
+   "e": "📼",
+   "ad": "a tape with a young voice",
+   "adtr": "genç bir sesin olduğu kaset",
+   "x": 31,
+   "y": 18,
+   "gizli": true,
+   "tip": "ses",
+   "kim": "k",
+   "m": "Everybody thinks the proverbs came first and the quarrel later. Wrong! When my great-aunts moved in, there was one board on the wall, for shopping lists. What separated them was business. Salma let the best ship of the year sail away because she was still thinking. Why so careful? Because in their first month here Asha had bought a cargo of sand, thinking it was cloves. After Salma's ship they spoke only to a carpenter, who made a second board. Not until it was up did the proverbs begin. And not until they were over seventy did they cross this corridor, both at once, to say the same three words.",
+   "tr": "Herkes önce atasözlerinin, sonra kavganın geldiğini sanır. Yanlış! Büyük halalarım buraya taşındığında duvarda alışveriş listeleri için tek bir pano vardı. Onları ayıran şey ticaretti. Salma yılın en iyi gemisini kaçırdı, çünkü hâlâ düşünüyordu. Neden bu kadar temkinliydi? Çünkü buradaki ilk aylarında Asha, karanfil sanarak bir gemi dolusu kum almıştı. Salma'nın gemisinden sonra yalnızca bir marangozla konuştular, o da ikinci bir pano yaptı. Atasözleri ancak o pano asıldıktan sonra başladı. Yetmişlerini geçene kadar da bu koridorun karşısına geçmediler; sonra ikisi de aynı anda, aynı üç kelimeyi söylemek için geçti."
+  },
+  {
+   "id": "sahne",
+   "e": "🧩",
+   "ad": "six carved scenes",
+   "adtr": "altı oyma sahne",
+   "x": 31,
+   "y": 74,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 4
+  },
+  {
+   "id": "anahtar",
+   "e": "🗝️",
+   "ad": "a heavy golden key",
+   "adtr": "ağır bir altın anahtar",
+   "x": 69,
+   "y": 76,
+   "tip": "bak",
+   "m": "A golden key on a velvet cushion, with a little card: “This key opens nothing. We had it made because visitors were so disappointed when they couldn't find one.”",
+   "tr": "Kadife bir yastığın üstünde altın bir anahtar, yanında küçük bir kart: “Bu anahtar hiçbir şeyi açmaz. Ziyaretçiler anahtar bulamayınca öyle üzülüyordu ki bir tane yaptırdık.”"
+  },
+  {
+   "id": "notlar",
+   "e": "💌",
+   "ad": "two notes from the same evening",
+   "adtr": "aynı akşamdan iki not",
+   "x": 50,
+   "y": 84,
+   "gizli": true,
+   "tip": "not",
+   "m": "On blue paper: “Dear Salma, I once bought sand because I could not wait. Since then I have opened every sack, and each time I have heard your voice.”\nOn yellow paper: “Dear Asha, I once lost a ship because I could not stop waiting. Since then I have sometimes jumped, and each time I have heard yours.”\nAnd on both, at the very bottom: “I am not taking back a single proverb. But there is something I should have told you long ago.”",
+   "tr": "Mavi kâğıtta: “Sevgili Salma, bir zamanlar bekleyemediğim için kum almıştım. O günden beri her çuvalı açtım ve her seferinde senin sesini duydum.”\nSarı kâğıtta: “Sevgili Asha, bir zamanlar beklemeyi bırakamadığım için bir gemi kaçırmıştım. O günden beri bazen atladım ve her seferinde seninkini duydum.”\nİkisinin de en altında: “Tek bir atasözümü bile geri almıyorum. Ama sana çok önce söylemem gereken bir şey var.”"
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "a door with two halves",
+   "adtr": "iki kanatlı bir kapı",
+   "x": 50,
+   "y": 58,
+   "tip": "kilit",
+   "k": 5
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "esle",
+   "yon": "On the left are Salma's proverbs. Find the opposite one that Asha hung up before noon.",
+   "yontr": "Solda Salma'nın atasözleri var. Asha'nın öğleden önce astığı ters atasözünü bul.",
+   "k": [
+    [
+     "Look before you leap.",
+     "He who hesitates is lost."
+    ],
+    [
+     "Too many cooks spoil the broth.",
+     "Many hands make light work."
+    ],
+    [
+     "Out of sight, out of mind.",
+     "Absence makes the heart grow fonder."
+    ],
+    [
+     "You can't teach an old dog new tricks.",
+     "You're never too old to learn."
+    ],
+    [
+     "Clothes make the man.",
+     "Don't judge a book by its cover."
+    ]
+   ],
+   "gerek": [
+    "kural"
+   ],
+   "ipucu": [
+    "Her atasözünün tek bir konusu var. Önce konuyu bul, sonra aynı konuda tersini söyleyeni ara.",
+    "Konular: acele etmek, birlikte çalışmak, uzakta olmak, yaşlanınca öğrenmek, dış görünüş.",
+    "“Leap” atlamak, “hesitate” duraksamak demek. “Broth” çorba suyu, “absence” yokluk, “fonder” daha düşkün."
+   ],
+   "neden": "Her çift aynı konuda birbirinin tersini söyler: atlamadan önce bak / duraksayan kaybeder; çok aşçı çorbayı bozar / çok el işi hafifletir; gözden ırak gönülden ırak / ayrılık sevgiyi büyütür. İkisi de yerine göre doğrudur.",
+   "ac": [
+    "kaset"
+   ],
+   "cikti": [
+    "The two boards swing open like shutters. Behind them lies a tape that has been waiting for its turn to speak.",
+    "İki pano panjur gibi açılıyor. Arkalarında, konuşma sırasını bekleyen bir kaset duruyor."
+   ]
+  },
+  {
+   "tur": "kelime",
+   "yon": "What did the sisters really sell? The moth has left you five gaps and one word.",
+   "yontr": "Kız kardeşler aslında ne satıyordu? Güve sana beş boşluk ve bir kelime bırakmış.",
+   "c": [
+    "scent"
+   ],
+   "gerek": [
+    "liste"
+   ],
+   "ipucu": [
+    "İngilizcede bazı kelimeler hep çift gezer ve sıraları hiç değişmez.",
+    "Türkçeleri: sağ salim, artılar ve eksiler, ıvır zıvır, ya hep ya hiç, alıp vermek. İngilizcedeki ikinci kelimelerin baş harflerini topla.",
+    "sound, cons, ends, … Son ikisini sen bul: hiçbir şey ve almak."
+   ],
+   "tuzak": {
+    "smell": "Anlamca çok yakın! Ama boşlukların ilk harfleri başka bir kelime veriyor; daha hoş kokan bir kelime.",
+    "spice": "“It was never just spices” deniyor. Boşlukları doldur ve ilk harflerini sırayla oku.",
+    "cloves": "Karanfil de satıyorlardı, ama aranan kelime boşluklarda saklı: beş boşluk, beş harf.",
+    "perfume": "Anlamca çok yakın! Ama aranan kelime beş harfli ve boşluklarda saklı: İlk harfleri sırayla oku."
+   },
+   "neden": "Kalıplaşmış çiftler: safe and sound (sağ salim), pros and cons (artılar eksiler), odds and ends (ıvır zıvır), all or nothing (ya hep ya hiç), give and take (karşılıklı fedakârlık). Baş harfleri: “scent”, güzel koku.",
+   "ac": [
+    "tablo"
+   ],
+   "cikti": [
+    "The jar opens, and the whole corridor smells of cloves. A cloth slides off a painting. Crumb breathes in very, very slowly.",
+    "Kavanoz açılıyor ve bütün koridor karanfil kokuyor. Bir tablonun üstündeki örtü kayıyor. Kırıntı çok, çok yavaş nefes alıyor."
+   ]
+  },
+  {
+   "tur": "sec",
+   "yon": "Which front door belongs to the two ladies in the painting? Read the wood, not the paint.",
+   "yontr": "Tablodaki iki hanımın sokak kapısı hangisi? Boyayı değil, ahşabı oku.",
+   "k": [
+    [
+     "🔵",
+     "the blue door: a fish, no brass, no doorstep",
+     "mavi kapı: balık var, pirinç çivi yok, eşik yok"
+    ],
+    [
+     "🟢",
+     "the green door: a chain, rows of brass, no doorstep",
+     "yeşil kapı: zincir var, sıra sıra pirinç çivi, eşik yok"
+    ],
+    [
+     "🔴",
+     "the red door: a chain, no brass, a high doorstep",
+     "kırmızı kapı: zincir var, pirinç çivi yok, yüksek eşik"
+    ],
+    [
+     "🟤",
+     "the brown door: a chain, no brass, no doorstep",
+     "kahverengi kapı: zincir var, pirinç çivi yok, eşik yok"
+    ],
+    [
+     "🟡",
+     "the yellow door: flowers, no brass, no doorstep",
+     "sarı kapı: çiçekler var, pirinç çivi yok, eşik yok"
+    ]
+   ],
+   "c": 3,
+   "gerek": [
+    "rehber",
+    "tablo"
+   ],
+   "ipucu": [
+    "Tabloda üç bilgi saklı: ne iş yaptıkları, paraları hakkında ne düşündükleri ve yaşları.",
+    "Çuval ve terazi var, ağ yok. Paraları vardı ama kimseye söylemediler. İkisi de çok yaşlı. Kapı rehberinde bunların karşılığını bul.",
+    "Tüccarın işareti zincir. Zengin olduklarını belli etmek istemeyenler ve “the elderly” ne yapmış?"
+   ],
+   "tuzak": {
+    "1": "Zenginlerdi, ama “we told nobody”: bunu kimseye belli etmediler. Pirinç çiviler ise tam da göstermek isteyenler için.",
+    "2": "“The elderly” yaşlılar demektir, bütün bir grup. Onlar eşiği söktürmüş: “have had theirs taken out”.",
+    "0": "“Not a net anywhere”: hiç ağ yok. Bu aileyi deniz beslemiyor.",
+    "4": "“Flowers are for musicians”: Çiçekli kapı müzisyenlerin. Tablodaki çuvallar ve terazi ise hanımların tüccar olduğunu gösteriyor."
+   },
+   "neden": "Çuval ve terazi tüccarı gösterir: zincir. “We told nobody”: zenginliklerini göstermiyorlar, pirinç çivi yok. “The elderly” yaşlıların hepsi demektir; “have had theirs taken out”, eşiklerini başkasına söktürmüşler.",
+   "ac": [
+    "sahne"
+   ],
+   "cikti": [
+    "The brown door opens just an inch. That is enough to see six carved scenes, all hanging in the wrong order.",
+    "Kahverengi kapı yalnızca bir parmak aralanıyor. Bu, hepsi yanlış sırada asılı altı oyma sahneyi görmeye yetiyor."
+   ]
+  },
+  {
+   "tur": "salter",
+   "yon": "On means “Listen to Asha.” Off means “Listen to Salma.” Who is right this time?",
+   "yontr": "Açık “Asha'yı dinle”, kapalı “Salma'yı dinle” demek. Bu sefer kim haklı?",
+   "k": [
+    [
+     "The milk is boiling over.",
+     "Süt taşıyor.",
+     1
+    ],
+    [
+     "A stranger wants to sell you an island, very cheap, and asks you not to ask questions.",
+     "Bir yabancı sana çok ucuza bir ada satmak istiyor ve soru sormamanı rica ediyor.",
+     0
+    ],
+    [
+     "Your ferry is leaving, and you are still on the pier.",
+     "Vapurun kalkıyor, sen hâlâ iskeledesin.",
+     1
+    ],
+    [
+     "You have written a furious letter, and there is a mailbox right here.",
+     "Öfke dolu bir mektup yazdın ve hemen şurada bir posta kutusu var.",
+     0
+    ],
+    [
+     "The cake has been in the oven for five minutes, and you are hungry.",
+     "Kek beş dakikadır fırında ve karnın aç.",
+     0
+    ],
+    [
+     "The tide is coming in, and your shoes are on the beach.",
+     "Deniz yükseliyor, ayakkabıların da kumsalda.",
+     1
+    ]
+   ],
+   "gerek": [
+    "kural"
+   ],
+   "ipucu": [
+    "Hiçbir kardeş her zaman haklı değil. Ziyaretçi notu doğru soruyu veriyor.",
+    "Her durum için sor: Biraz beklersem bir şey kaybeder miyim? Evet ise Asha, acele zarar verecekse Salma.",
+    "Üç durumda beklemek zarar verir, üç durumda acele etmek. Süt beklemez, ama öfkeli bir mektup bekleyebilir."
+   ],
+   "neden": "Taşan süt, kalkan vapur ve yükselen deniz beklemez: Asha haklı. Ucuz ada, öfkeli mektup ve yarı pişmiş kek ise acele edeni pişman eder: Salma haklı. Ters iki atasözünden hangisinin doğru olduğunu durum belirler.",
+   "cikti": [
+    "Both sides of the corridor light up together, which has not happened for years. One of the two bolts on the door slides back.",
+    "Koridorun iki yanı birlikte aydınlanıyor, bu yıllardır olmamıştı. Kapıdaki iki sürgüden biri geri çekiliyor."
+   ]
+  },
+  {
+   "tur": "sira",
+   "yon": "Put the six scenes in the order in which they really happened. The voice on the tape knows.",
+   "yontr": "Altı sahneyi gerçekte oldukları sıraya koy. Kasetteki ses biliyor.",
+   "k": [
+    [
+     "Two sisters move into a house with a single board on the wall.",
+     "İki kız kardeş, duvarında tek pano olan bir eve taşınıyor."
+    ],
+    [
+     "Asha pays for a ship full of sand.",
+     "Asha bir gemi dolusu kuma para ödüyor."
+    ],
+    [
+     "Salma watches the best ship of the year sail away.",
+     "Salma yılın en iyi gemisinin uzaklaşmasını izliyor."
+    ],
+    [
+     "A carpenter puts up a second board.",
+     "Bir marangoz ikinci bir pano asıyor."
+    ],
+    [
+     "The first proverb appears on the wall.",
+     "Duvarda ilk atasözü beliriyor."
+    ],
+    [
+     "Two old women meet in the middle of the corridor.",
+     "İki yaşlı kadın koridorun ortasında buluşuyor."
+    ]
+   ],
+   "gerek": [
+    "kaset"
+   ],
+   "ipucu": [
+    "Kasetteki ses olayları oldukları sırayla anlatmıyor. Arada geriye dönüyor.",
+    "“Asha had bought” geçmişten de önceki bir geçmişi anlatır: Bu, Salma'nın gemisinden önce mi oldu, sonra mı?",
+    "“Not until it was up did the proverbs begin”: Atasözleri ancak pano asıldıktan sonra başladı."
+   ],
+   "neden": "“Had bought” Salma'nın gemisinden önceyi anlatır: Önce kum alındı, sonra gemi kaçtı. “Not until it was up did the proverbs begin” ise önce ikinci panonun asıldığını, atasözlerinin ancak ondan sonra başladığını söyler.",
+   "ac": [
+    "notlar"
+   ],
+   "cikti": [
+    "The scenes click into place. Out of the last one fall two notes, folded into each other like hands.",
+    "Sahneler yerlerine oturuyor. Sonuncunun içinden, eller gibi iç içe katlanmış iki not düşüyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "One half of the door is Salma's, the other is Asha's. Say in seven words what each has understood about her sister, and about herself.",
+   "yontr": "Kapının bir yarısı Salma'nın, öteki Asha'nın. Her birinin kardeşi ve kendisi hakkında ne anladığını yedi kelimeyle söyle.",
+   "c": "You were right, and so was I.",
+   "ek": [
+    "neither",
+    "did"
+   ],
+   "alt": [
+    "I was right, and so were you."
+   ],
+   "gerek": [
+    "notlar",
+    "kaset"
+   ],
+   "ipucu": [
+    "İki not birbirine çok benziyor. İkisi de aynı itirafla ve aynı inatla bitiyor.",
+    "Kasetteki “the same three words” ne olabilir? Kardeşinin sesini her seferinde duyan biri ona ne borçludur? Kendi atasözlerinden de vazgeçmiyor.",
+    "Önce kardeşine hak ver: “You were …”. Sonra “ben de öyleydim” de: “so” ile başlar, fiil özneden önce gelir."
+   ],
+   "tuzak": {
+    "You were right, and so I was.": "“Ben de öyleydim” derken “so” sözünden sonra fiil öznenin önüne geçer. “So I was” ise “gerçekten de öyleymişim” gibi bir anlam verir.",
+    "You were right, and so did I.": "İlk yarıdaki fiil “were”, yani “be”. İkinci yarıda da aynı fiil gerekir; “did” yalnızca “I agreed, and so did you” gibi cümlelerde olur.",
+    "You were right, and neither was I.": "“Neither” olumsuz cümleye eklenir: “ben de değildim”. Oysa ilk yarı olumlu: “You were right”.",
+    "You and I were right.": "Doğru bir cümle, ama kapı yedi kelime ve iki yarı istiyor: Önce kardeşine hak ver, sonra “ben de öyleydim” de."
+   },
+   "neden": "Asha çuvalları açarken Salma'ya, Salma atlarken Asha'ya hak vermiş: “You were right.” Ama ikisi de tek bir atasözünü geri almıyor: “and so was I.” Olumlu cümleye “ben de” demek için “so was I” deriz, fiil özneden önce gelir.",
+   "cikti": [
+    "The second bolt slides back. It sounds a little like two old ladies laughing.",
+    "İkinci sürgü de çekiliyor. Sesi biraz gülen iki yaşlı hanıma benziyor."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "anlat",
+   "Both halves of the door open, and neither goes first. Between them hangs the Proverb: whole, golden brown and still warm.",
+   "Kapının iki kanadı da açılıyor ve hiçbiri ötekinden önce davranmıyor. Aralarında Atasözü asılı: bütün, altın sarısı ve hâlâ sıcak."
+  ],
+  [
+   "crumb",
+   "Butter. Cloves. A little pepper at the end. Would you all look the other way, please? No! Don't! Look at me. Very hard.",
+   "Tereyağı. Karanfil. En sonunda biraz karabiber. Hepiniz öbür yana bakar mısınız lütfen? Hayır! Bakmayın! Bana bakın. Gözünüzü hiç ayırmadan."
+  ],
+  [
+   "anlat",
+   "Crumb opens her mouth. Crumb closes her mouth. In all of Zanzibar there has never been a longer minute.",
+   "Kırıntı ağzını açıyor. Kırıntı ağzını kapatıyor. Bütün Zanzibar'da bundan uzun bir dakika yaşanmamıştır."
+  ],
+  [
+   "crumb",
+   "There. That was the best meal I've never had. Now somebody take it away. Quickly. Please.",
+   "İşte. Bu, hayatımda yemediğim en güzel yemekti. Şimdi biri onu alıp götürsün. Çabuk. Lütfen.",
+   "uz"
+  ],
+  [
+   "tangle",
+   "Crumb? My knot came undone at the very first lock. You've been holding the thread yourself all this time.",
+   "Kırıntı? Düğümüm daha ilk kilitte çözülmüş. Bunca zamandır ipi kendin tutuyormuşsun.",
+   "sas"
+  ],
+  [
+   "bavi",
+   "Here, Crumb. My sandwich. The whole thing. Don't ask me how I feel about it.",
+   "Al Kırıntı. Sandviçim. Tamamı. Bu konuda ne hissettiğimi sorma."
+  ],
+  [
+   "tangle",
+   "The plane to Antananarivo leaves in ten minutes, Captain. So what do we do? Do we look, or do we leap?",
+   "Antananarivo uçağı on dakika sonra kalkıyor Kaptan. Ne yapıyoruz? Önce bakıyor muyuz, yoksa atlıyor muyuz?"
+  ],
+  [
+   "bavi",
+   "Both! We look while we're leaping!",
+   "İkisini de! Atlarken bakarız!",
+   "gul"
+  ]
+ ],
+ "sure": 16
+}

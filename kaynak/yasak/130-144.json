@@ -1,0 +1,585 @@
+{
+"130": {
+"loneliness": [
+"sadness",
+"misery"
+],
+"separation": [
+"loneliness"
+],
+"tearful": [
+"heartbroken"
+],
+"misery": [
+"sadness"
+],
+"heartbroken": [
+"tearful"
+],
+"sadness": [
+"loneliness",
+"misery"
+]
+},
+"131": {
+"glacier": [
+"iceberg"
+],
+"iceberg": [
+"glacier"
+],
+"unlikely": [
+"uncertain"
+],
+"be dealt with": [
+"be taken care of"
+],
+"be taken care of": [
+"be dealt with"
+],
+"ice sheet": [
+"melting ice"
+],
+"bitterly cold": [
+"below freezing"
+],
+"below freezing": [
+"bitterly cold"
+],
+"frozen solid": [
+"bitterly cold",
+"below freezing"
+],
+"collect samples": [
+"gather data"
+],
+"gather data": [
+"collect samples"
+],
+"in harsh conditions": [
+"below freezing"
+]
+},
+"132": {
+"hospitable": [
+"gracious",
+"delightful",
+"appreciative"
+],
+"gracious": [
+"delightful"
+],
+"etiquette": [
+"politeness"
+],
+"politeness": [
+"etiquette"
+],
+"festive": [
+"delightful"
+],
+"attentively": [
+"enthusiastically"
+],
+"warmly": [
+"enthusiastically",
+"gladly"
+],
+"gladly": [
+"enthusiastically"
+],
+"enthusiastically": [
+"warmly",
+"gladly"
+],
+"appreciative": [
+"gracious"
+],
+"delightful": [
+"festive"
+],
+"be my guest": [
+"feel free to",
+"make yourself at home",
+"more than welcome",
+"if you insist"
+],
+"that is very kind of you": [
+"thanks for having me"
+],
+"thanks for having me": [
+"that is very kind of you"
+],
+"make yourself at home": [
+"be my guest"
+],
+"drop by": [
+"pay a visit"
+],
+"pay a visit": [
+"drop by"
+]
+},
+"133": {
+"tsunami": [
+"cyclone"
+],
+"destructive": [
+"disastrous"
+],
+"disastrous": [
+"destructive"
+],
+"cyclone": [
+"tsunami"
+],
+"shrink": [
+"diminish"
+],
+"diminish": [
+"stabilize"
+],
+"sharply": [
+"dramatically"
+],
+"dramatically": [
+"sharply"
+]
+},
+"134": {
+"shadowy": [
+"faint"
+],
+"insomnia": [
+"tiredness"
+],
+"drowsy": [
+"faint"
+],
+"oversleep": [
+"doze"
+],
+"unusually": [
+"exceptionally"
+],
+"exceptionally": [
+"unusually"
+],
+"faint": [
+"shadowy"
+],
+"alertness": [
+"tiredness"
+],
+"tiredness": [
+"insomnia"
+],
+"a good night's sleep": [
+"deep sleep"
+],
+"toss and turn": [
+"lie awake"
+],
+"lie awake": [
+"toss and turn"
+],
+"sleep like a log": [
+"drift off"
+],
+"drift off": [
+"sleep like a log"
+]
+},
+"135": {
+"dialect": [
+"pronunciation"
+],
+"fluently": [
+"effortlessly"
+],
+"effortlessly": [
+"fluently"
+],
+"sweatshirt": [
+"jumper"
+],
+"jumper": [
+"sweatshirt"
+],
+"lorry": [
+"trolley"
+],
+"needless to say": [
+"so to speak"
+],
+"so to speak": [
+"needless to say"
+],
+"mix up": [
+"switch between"
+],
+"switch between": [
+"mix up"
+]
+},
+"136": {
+"lifeboat": [
+"coast guard",
+"rescuer"
+],
+"survivor": [
+"casualty"
+],
+"stranded": [
+"helpless"
+],
+"casualty": [
+"survivor"
+],
+"unconscious": [
+"helpless"
+],
+"helpless": [
+"stranded"
+],
+"coast guard": [
+"rescuer"
+],
+"distress signal": [
+"a cry for help"
+],
+"a cry for help": [
+"distress signal"
+],
+"be in good hands": [
+"out of danger"
+],
+"out of danger": [
+"be in good hands"
+],
+"raise the alarm": [
+"come to the rescue"
+]
+},
+"137": {
+"shatter": [
+"demolish"
+],
+"demolish": [
+"shatter"
+],
+"tragic": [
+"hopeless"
+],
+"despair": [
+"adversity"
+],
+"powerless": [
+"hopeless"
+],
+"adversity": [
+"despair"
+],
+"rejoin": [
+"rebuild"
+],
+"hopeless": [
+"tragic"
+],
+"storm damage": [
+"hurricane"
+],
+"come up against": [
+"face up to"
+],
+"go along with": [
+"fall back on"
+],
+"face up to": [
+"make up for",
+"come up against"
+],
+"stand in for": [
+"make up for"
+],
+"get back on your feet": [
+"pick up the pieces",
+"weather the storm",
+"pull through"
+],
+"pick up the pieces": [
+"get back on your feet",
+"pull through",
+"weather the storm"
+],
+"weather the storm": [
+"pull through",
+"get back on your feet",
+"pick up the pieces"
+],
+"pull through": [
+"get back on your feet",
+"weather the storm"
+]
+},
+"138": {
+"songwriter": [
+"composer"
+],
+"composer": [
+"songwriter"
+],
+"ballad": [
+"hit song",
+"chorus"
+],
+"artistic": [
+"imaginative",
+"poetic"
+],
+"poetic": [
+"dreamy",
+"artistic",
+"imaginative",
+"descriptive"
+],
+"imaginative": [
+"artistic",
+"inspirational"
+],
+"descriptive": [
+"poetic",
+"imaginative"
+],
+"dreamy": [
+"poetic",
+"delicate",
+"inspirational"
+],
+"inspirational": [
+"poetic",
+"imaginative"
+],
+"hit song": [
+"ballad",
+"chorus"
+],
+"like a dream": [
+"as light as a feather"
+],
+"a flood of": [
+"a wave of"
+],
+"a wave of": [
+"a flood of"
+],
+"to my surprise": [
+"out of the blue"
+],
+"out of the blue": [
+"to my surprise"
+],
+"in the blink of an eye": [
+"out of the blue",
+"like a dream"
+],
+"play around with": [
+"draw inspiration from"
+]
+},
+"139": {
+"reuse": [
+"salvage"
+],
+"salvage": [
+"reuse"
+],
+"makeshift": [
+"shabby"
+],
+"shabby": [
+"worn"
+],
+"worn": [
+"shabby",
+"bent"
+],
+"bent": [
+"worn"
+],
+"give it a try": [
+"do it yourself"
+],
+"do it yourself": [
+"give it a try"
+],
+"on the basis of": [
+"for the sake of"
+],
+"in response to": [
+"on the basis of"
+],
+"as good as new": [
+"in working order"
+],
+"in working order": [
+"as good as new"
+],
+"a jack of all trades": [
+"be good with your hands"
+],
+"be good with your hands": [
+"a jack of all trades"
+]
+},
+"140": {
+"readily": [
+"publicly"
+],
+"publicly": [
+"readily"
+],
+"picture this": [
+"just imagine"
+],
+"just imagine": [
+"picture this"
+],
+"at your disposal": [
+"be open to all"
+]
+},
+"141": {
+"precision": [
+"calculation"
+],
+"calculation": [
+"calculator"
+],
+"measurable": [
+"definite"
+],
+"calculator": [
+"calculation"
+],
+"how come": [
+"how on earth",
+"what makes you think that"
+],
+"how on earth": [
+"how come"
+],
+"what for": [
+"how come"
+],
+"what was it like": [
+"how come"
+],
+"to what extent": [
+"how on earth"
+],
+"take measurements": [
+"do the math"
+]
+},
+"142": {
+"strand": [
+"cord"
+],
+"cord": [
+"strand"
+],
+"coherence": [
+"persuasion"
+],
+"secret code": [
+"hidden meaning"
+],
+"hidden meaning": [
+"secret code"
+],
+"this brings me to": [
+"let us not forget"
+],
+"keep records": [
+"store information"
+],
+"store information": [
+"keep records"
+],
+"in the right order": [
+"in the same way"
+]
+},
+"143": {
+"finale": [
+"closure"
+],
+"acknowledgment": [
+"appreciation"
+],
+"heartfelt": [
+"bittersweet"
+],
+"dearly": [
+"affectionately"
+],
+"appreciation": [
+"admiration",
+"acknowledgment"
+],
+"admiration": [
+"appreciation"
+],
+"affectionately": [
+"dearly"
+],
+"bittersweet": [
+"heartfelt"
+],
+"safe travels": [
+"until we meet again"
+]
+},
+"144": {
+"apprentice": [
+"learner"
+],
+"accomplishment": [
+"excellence"
+],
+"learner": [
+"apprentice"
+],
+"excellence": [
+"proficiency",
+"accomplishment"
+],
+"proficiency": [
+"excellence"
+],
+"as long as": [
+"provided that"
+],
+"provided that": [
+"as long as"
+],
+"it is high time": [
+"at long last"
+],
+"keep at it": [
+"set your mind to"
+],
+"make a habit of": [
+"set your mind to"
+],
+"set your mind to": [
+"keep at it",
+"make a habit of"
+],
+"the fruits of your labor": [
+"a job well done",
+"a sense of achievement"
+]
+}
+}

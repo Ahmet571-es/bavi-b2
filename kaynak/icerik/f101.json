@@ -1,0 +1,43 @@
+{"n":101,
+"kur":{
+"0.12":"“Bari” diyen kalıp “might as well” ve ardından yalın “ask” gelir. Araya “to” girmez; “well” yerine “good” da koyamazsın.",
+"0.13":"“Pekâlâ” sözünü “may well” taşır ve ardından yalın “snow” gelir. “Good” kelimesi bu kalıpta hiç yer almaz.",
+"1.12":"“Stop” ardından “-ing” gelir: “showing off”. “Stop to show off” dersen hava atmak için durmasını istemiş olursun.",
+"1.13":"Soruda “did” geçmişi taşır, fiil yalın kalır: “call off”. “Called” ikinci kez geçmiş olurdu, “down” ise iptal anlatmaz."
+},
+"bosluk":[
+[
+"Daha iyi seçenek kalmamış, kaptan “bari” diyor: “might as well”. “Should” ve “would” bu kalıba girmez.",
+"Antrenör kaptana hak veriyor, yani kazanma ihtimali yok: “can't possibly”. “May well” tam tersini, büyük ihtimali söylerdi.",
+"“Could do with” “iyi gelirdi” demek. “Do without” dersen spora gerek yok olur, oysa sonra sahaya çıkıyorlar.",
+"“We'll” içindeki “will” yanına “must” gelemez. Gelecekteki mecburiyeti “have to” taşır: “we'll just have to play”.",
+"Gerginliğin etkisi kopup gitmiş: “worn off”. “Worn out” eskiyen ayakkabı ya da bitkin insan için söylenir.",
+"Hakem “pekâlâ olabilirsiniz” diyor: “may well be”. “Must well” ve “should well” diye kalıplar yok.",
+"“Can only” ardından yalın fiil gelir: “can only hope”. Antrenörün elinden ummaktan başka bir şey gelmiyor.",
+"Gözyaşlarına boğulmak “break down in tears” demek. “Let down” birini yüzüstü bırakmaktır ve bir kişi isterdi."
+],
+[
+"Arkadaşlarının önünde hava atmak istiyor: “show off”. “Call off” iptal etmek, “wear off” ise etkinin geçmesi.",
+"Heyecan kendiliğinden geçti: “wore off”. “Called off” deseydin birinin heyecanı iptal etmesi gerekirdi.",
+"Hızın aşağı inmesi gerekiyor: “slow down”. “Slow” yanına “off” ya da “out” almaz.",
+"Süslü ayakkabıyı azaltmasını söylüyor: “cut down on”. Arkadaki “on” sana kalıbın tamamını haber veriyor.",
+"Antrenörü yüzüstü bırakmak istemiyor: “let the trainer down”. Kişi iki parçanın arasında durabilir.",
+"Fırtına yüzünden yarış iptal edildi: “called off”. Edilgen olduğu için “be” ardından 3. hâl gelir.",
+"Kadın ona sakinleşmesini söylüyor: “calm down”. “Tone down” bir sözü ya da rengi yumuşatır, koşan birini değil.",
+"Emek karşılığını verdi: “has paid off”. Burada para yok, borcunu ödeyen antrenmanın kendisi."
+]
+],
+"don":{
+"0.0":"“Probably” gider, ihtimali “may well” taşır. Ardından “will” gelmez, fiil yalın kalır: “may well break”.",
+"0.1":"“Let's” hevesle çağırır, “we might as well” ise “bari” der. Daha iyi bir şey olmadığı için bu ton buraya daha çok uyar.",
+"0.2":"“Need” düz ihtiyaç söyler, “could do with” ise “iyi gelirdi” diye mırıldanır. “With” düşerse anlam bozulur.",
+"0.3":"Otobüs gelmeyince geriye taksi kalıyor: “bari binelim”. “Might as well” ardından yalın “take” gelir, “to take” değil.",
+"0.4":"Eşya da ihtiyaç duyabilir: “the room could do with”. Üç kelimenin hepsi lazım, yalnız “could with” olmaz.",
+"0.5":"“A good chance” uzun uzun ihtimal anlatıyordu, “may well” iki kelimeyle bitirir. “Is” de yalın hâline döner: “be”.",
+"1.0":"“Cancel” yerine “call off” gelir, geçmişi “called off”. “Call” tek başına kalırsa partiyi aramış gibi olursun.",
+"1.1":"Hayal kırıklığını yaratan kişi başa geçer: “you”. “Me” kısa olduğu için araya girer: “let me down”.",
+"1.2":"“Eat less” yerine “cut down” gelir, neyin azalacağını “on” söyler. “On” düşerse kalıp yarım kalır.",
+"1.3":"Çalışmayı bırakan araba çöker: “broke down”. “Was broken down” deme, arabayı kimse bozmadı, kendisi bozuldu.",
+"1.4":"“Impress everybody” hava atmak demek. “Stop” ardından “-ing” gelir: “showing off”; “off” tek başına bütün işi görür.",
+"1.5":"Ağrı kendiliğinden geçti: “has worn off”. “Wear” düzensizdir: wear, wore, worn; “has” yanında “worn” durur."
+}}

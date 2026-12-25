@@ -1,0 +1,43 @@
+{"n":97,
+"kur":{
+"0.12":"“-meden” için “without” yeter; ardından “to” değil “saying” gelir. “Not” da fazla, çünkü olumsuzluğu “without” zaten taşıyor.",
+"0.13":"“On” edatının ardından “arriving” gelir, “arrived” değil. “Home” da önüne “to” almaz: “arriving home”. Eve varan, virgülden sonraki yönetmen.",
+"1.12":"“Can't” ile “enough” birlikte “ne kadar … -sem az” der. “Can” koyarsan övgü dağılır, “very” ise bu kalıba hiç girmez.",
+"1.13":"Nasıl çekilmiş? “Beautifully”; sıfat olan “beautiful” buraya uymaz. “Fall flat” ise donmuş bir kalıptır, sonuna “-ly” takılmaz."
+},
+"bosluk":[
+[
+"“Arriving” önünde “-ınca” anlamını “on” verir: “on arriving”. Yer söylerken “at” gelirdi ama o, “arriving” sözünün arkasında durur.",
+"“Without” edatından sonra fiil “-ing” alır: “without touching”. Türkçedeki “dokunmadan” sözü seni “to touch” yazmaya itmesin.",
+"Soruyu asistan sormadı, ona soruldu: “when asked why”. “Was asked” diyeceksen kişiyi de söylemen gerekirdi: “when he was asked”.",
+"Bekleyen de balığı ısıran da benim, o yüzden “while waiting” yeter. “Was” kalsaydı önüne “I” isterdi.",
+"“By” yöntemi, yani burada balığı ısırmayı gösterir ve “-ing” ister: “by doing so”, böyle yaparak.",
+"“Before” ardından fiil “going” olur. Olay geçmişte diye “went” yazma; geçmişi “signed” zaten anlatıyor.",
+"“Mixed reviews” karışık eleştiriler demek: kimi beğenmiş, kimi beğenmemiş. “Mixing” karıştırma işini yapan, “mixture” ise karışım olurdu.",
+"“Once seen” “bir kez görülünce” demek. “Unless” “görülmedikçe” derdi; “during” ise yanına “seen” alamaz, isim ister."
+],
+[
+"Konu geniş zamanla ve kendi kendine döner: “the plot revolves”. “Is revolved” desen onu biri döndürüyor olurdu.",
+"Kardeşi replikleri önceden biliyor, demek ki sürpriz yok: “predictable”. “Gripping” olsaydı film onu koltuğa yapıştırırdı.",
+"Tutmayan espri için kalıp donmuştur: “fall flat”. “Drop” da düşmek demek ama “flat” ile bu anlama gelmez.",
+"“Leaves a lot to be” ardından 3. hâl gelir: “desired”. Kelime kelime “istenecek çok şey bırakıyor”, yani hiç iç açıcı değil.",
+"“Shoot” fiilinin 3. hâli “shot”: yağmur çok güzel çekilmiş. “Shooting” dersen kamerayı yağmur tutar.",
+"“Without a single mistake” tek bir hata bile yok demek; bunun karşılığı “flawless”. “Lousy” ve “mediocre” bu övgüyle çelişir.",
+"Herkes övüyor ama yazar beğenmemiş: “overrated”. “Underrated” tam tersi, yani değeri bilinmemiş bir film olurdu.",
+"“Can't recommend” ile “enough” birlikte en büyük övgüdür. Şaka da burada: Filmi değil, koltukları övüyor!"
+]
+],
+"don":{
+"0.0":"“He was” birlikte düşer, geriye “when asked” kalır. “Asking” yazarsan soruyu oyuncu sormuş olur.",
+"0.1":"İki cümle “-meden” ile birleşir: “without thanking”. “Didn't” gider, çünkü olumsuzluk “without” sözünün içinde.",
+"0.2":"“As soon as she arrived” yerine “on arriving” gelir. “On” cümle almaz, bu yüzden “she” de geçmiş eki de düşer.",
+"0.3":"Erken yer ayırtmak para biriktirmenin yolu: “by booking”. Fiille anlatılan bir yöntemde “with” ya da “to” kullanılmaz.",
+"0.4":"Stüdyo bitirilir, kendisi bitirmez: “once finished”. “It is” birlikte düşer; “is” tek başına kalamaz.",
+"0.5":"“But she didn't laugh” yerine “without laughing” gelir. İçinde olumsuzluk var, “not” eklersen iki kez “değil” demiş olursun.",
+"1.0":"“Is about” yerine “revolves around”. Konu tek olduğu için “-s” unutulmaz, merkezdeki kişiler de “around” ardından gelir.",
+"1.1":"“Can't … enough” ne kadar tavsiye etsem az demek. “Enough” düşerse övgü bir anda “tavsiye edemem” olur.",
+"1.2":"“Fall flat” geçmişte “fell flat” olur. Espri düşüp yere yapışır, kimse gülmez; “flatly” diye bir hâli bu kalıpta yok.",
+"1.3":"“Camera work” artık fiille anlatılıyor: çekilmiş, “shot”. Nasıl çekilmiş sorusuna “beautiful” değil “beautifully” cevap verir.",
+"1.4":"Doğrudan “bad” demek yerine “leaves a lot to be desired”. Kelimeler nazik ama anlamı açık: Hiç iç açıcı değil.",
+"1.5":"“Hak ettiğinden çok övülen” tek kelimede: “overrated”. “Over” fazlalığı gösterir; “underrated” ise tam tersini söylerdi."
+}}

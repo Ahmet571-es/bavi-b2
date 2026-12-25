@@ -1,0 +1,39 @@
+{"n":140,
+"kur":{
+"0.12":"“Aradığın” derken önce kitap, sonra “you are looking for” gelir. Kitap başta söylendi, sona “it” eklersen iki kez söylemiş olursun.",
+"0.13":"“Başlayınca” tek bir anı gösterir: “when the rain started”. “Until” dersen kitapları yağmur başlayana kadar taşımış olursunuz.",
+"1.12":"Soruyu baştaki “Have you ever wondered” sordu. Bu yüzden içeride düz sıra var: “why old books smell”, “do” gerekmez.",
+"1.13":"“Next time you” ardından geniş zaman gelir: “you are bored”. Gelecekten söz etsen de “will be” demezsin."
+},
+"bosluk":[
+["“Oturan adam” derken önce adam, sonra “who sits” gelir. İnsan için “which” olmaz; “he” koyarsan iki özne yan yana düşer.",
+"Nedenini soruyor: “asked him why”. “Because” cevabı başlatır, soruyu değil; “what” ise neyi sorduğunu havada bırakır.",
+"Arkada tam cümle var: “it was raining”. “Because of” isim isterdi: “because of the rain”. “So that” ise amaç anlatır.",
+"“The fact that” önüne “despite” gelir. “Although” ile “however” bu ismi taşıyamaz, “although he was ashamed” derdin.",
+"“Gördüğü kelimeler”: önce “the words”, sonra “that he saw”. “What” önünde isim istemez, “who” ise insan içindir.",
+"Hikâye geçmişte geçiyor, bu yüzden “could read”. “As soon as” ardına “will” gelmez, “can” ise bugünde kalır.",
+"Ne dediğini aktarıyor: “told me that he hadn't cried”. “If” emin olmadığını anlatırdı, “what” ise burada boşta kalır.",
+"“Beni fısıldatan ilk kart”: “the first one that”. Kart insan değil, “who” olmaz; “what” da isimden sonra gelmez."],
+["Soruyu “Have you ever wondered” sordu bile. İçeride düz sıra kalır: “where lost umbrellas go”, araya “do” girmez.",
+"“Picture this” gözünde canlandır demek, ardından sahne gelir. “Look” ise “at” olmadan “this” kelimesine bağlanamaz.",
+"“Few people” çoğuldur, fiil ek almaz: “realize”. “Realizes” tek kişi içindir, “realizing” ise tek başına fiil olamaz.",
+"“The … is” arasında isim gerekir: “the truth”. “True” ve “right” sıfattır, bu kalıpta tek başlarına duramazlar.",
+"“Yağar yağmaz” kalıbı “as soon as”. “Quick” ve “early” aynı yere otursa da böyle bir bağlaç kurmaz.",
+"“Chances” çoğul olduğu için “are” gelir. Kalıp “olasılıklar bu yönde” der, kimsenin bir şeye sahip olduğunu değil.",
+"“No” isim ister: “no surprise”. “Surprising” demek istesen cümleyi “it is not surprising that” diye kurardın.",
+"“Next time you” ardından geniş zaman gelir: “leave”. Olay gelecekte ama “will” istemez, “left” de geçmişe götürür."]
+],
+"don":{
+"0.0":"“He” gider, yerine “who” geçer ve adamı ikinci cümleye bağlar. “Who he collects” dersen adamı iki kez saymış olursun.",
+"0.1":"“Although” başa gelince “but” düşer; ikisi aynı işi görür. İki yarıyı yalnızca virgül ayırır.",
+"0.2":"“Eve varır varmaz” demek: “as soon as I get home”. Fiil geniş zamanda kalır, araya “will” girmez.",
+"0.3":"Kitap başa geçer, onu anlatan parça hemen arkasına takılır: “that you lent me”. İkinci cümledeki “it” artık gereksiz.",
+"0.4":"Soru cümlenin içine girince “did” gider, geçmişi fiil taşır: “they hid”. Sıra da düzelir: önce kişi, sonra fiil.",
+"0.5":"“So” sonucu, “because” nedeni getirir. Bu yüzden yarılar yer değiştirir: önce kapanan kitap, sonra yorgunluk.",
+"1.0":"Soru başta sorulunca içerideki “do” düşer: “why we forget”. “Why do we” kalırsa iki soru üst üste biner.",
+"1.1":"“Probably” gider, işini “chances are” yapar. Ardından cümle hiç bozulmadan gelir: “you own a book”.",
+"1.2":"“Few” zaten olumsuz, bu yüzden “don't” gider. “Few people don't realize” dersen neredeyse herkes biliyor demiş olursun.",
+"1.3":"İçerideki “did” düşer, geçmişi “told” üstlenir: “how sailors told the time”. “How did sailors” ikinci bir soru olurdu.",
+"1.4":"Şaşırmayan kişi gider, “surprise” ismi gelir. “As no” ile birlikte kalıp: “it comes as no surprise that”.",
+"1.5":"“When” yerine “so next time” okura seslenen bir kapanış kurar. Fiil değişmez: “you see”, “you will see” değil."
+}}

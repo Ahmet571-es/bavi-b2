@@ -1,0 +1,43 @@
+{"n":99,
+"kur":{
+"0.12":"“Only then” başa geçince sıra hemen döner: “did we understand”. Geçmişi “did” taşıdığı için fiil yalın kalır, “understands” olmaz.",
+"0.13":"“No circumstances” zaten olumsuz, “not” fazla. Kapı döner: önce “should”, sonra “you”; ardından da “opening” değil yalın “open” gelir.",
+"1.12":"“Did” varken fiil yalın kalır: “find out”, “found” değil. “Turn out” ise olayın ortaya çıkmasıdır, öğrenen kişiyi anlatmaz.",
+"1.13":"Hayalet bir şey öğrenmedi, kedi çıktı: “turned out to be”. “That” koyacak olsaydın cümle “it turned out” diye başlardı."
+},
+"bosluk":[
+[
+"“Little” başa geçince soru sırası gelir ve “know” yalın durur; bunu yapan “did”. “Had” olsaydı “known” gerekirdi.",
+"“Under no circumstances” donmuş bir kalıp: hiçbir koşulda. “Account” sözü “on no account” içinde yaşar, bu kalıba girmez.",
+"Birini bir iş yaparken duyuyorsan “hear somebody whispering” dersin. “Hear” ile kişiden sonra “to” kullanılmaz.",
+"“Not until the voice stopped” anahtarı bitti, kapı dönüyor: “did I dare”. Yalın “dare” yanında “was” ya da “had” duramaz.",
+"Arkada 3. hâl olan “seen” var, ona “had” gerekir: “never before had I seen”. “Did” olsaydı “see” derdik.",
+"“Only when the story was over” bitti, sıra döndü: “did the light go out”. Yalın “go” yalnızca “did” ile yaşar.",
+"“Only by breaking the rule” yolu gösteriyor: ancak böyle öğrenebilirdim. Yalın “learn” önüne “could” gelir, “had” ya da “was” gelmez.",
+"“Only then” ancak o zaman demek ve tek başına yeter. “Only when” ya da “not until” ardından bir cümle ya da zaman bekler."
+],
+[
+"Fırıncı kimsenin görmediği bir şeyi söyledi: “pointed out that”. “Turned out” öyle çıkmak demek, konuşan kişiyi anlatmaz.",
+"Aşçının unu bitmiş: “run out of flour”. Arkadaki “of” zaten bunu haber veriyor; “carried” ve “turned” bu anlama gelmez.",
+"Söz verip son dakikada vazgeçmek “back out”. “Rule out” bir ihtimali elemek, “carry out” ise yapmak demek, tam tersi.",
+"Düşünerek bir yol bulmaya çalışıyorlar: “work out what to do”. “Run out” bitmek, “stand out” göze çarpmak olurdu.",
+"“Feel left out” kendini dışlanmış hissetmek demek. “Left over” ise yemekten artan şeyler için söylenir.",
+"Akşam beklenmedik biçimde çok güzel çıktı: “it turned out to be”. “Found out” için bir şeyi öğrenen biri gerekirdi.",
+"Hiçbir ayrıntıyı hikâyenin dışında bırakmadı: “leave out”. “Sell out” tükenmek, “back out” sözünden dönmek demek.",
+"“Spread like wildfire” kuru otlardaki yangın gibi hızla yayılmak. Kalıp donmuştur, yerine “forest” ya da “water” konmaz."
+]
+],
+"don":{
+"0.0":"“Little” “hiç haberim yoktu” dediği için “didn't” gider. Öne geçtiği için de sıra döner: “did I know”.",
+"0.1":"“Only when I got home” düz kalır, “understood” ise açılıp “did I understand” olur. Dönen hep asıl cümledir.",
+"0.2":"“Never” yerine “under no circumstances” gelir ve olumsuzluğu taşır. “Must” kişinin önüne geçer: “must you open”.",
+"0.3":"Başta “not” var, “didn't” sözündeki “n't” düşer; yoksa iki kez olumsuz olur. Geriye “did we find” kalır.",
+"0.4":"“Had” zaten cümlede, yalnızca “I” ile yer değiştirir: “had I seen”. “Did” çağırmana gerek yok.",
+"0.5":"“After he had read the last page” düz durur. “Smiled” ise “did he smile” olur, geçmişi artık “did” taşır.",
+"1.0":"Mum bitti, bitiren biziz: “run out of candles”. “Of” düşerse cümle “dışarı koştuk” gibi anlaşılır.",
+"1.1":"“Meğer bahçıvanmış” demek “turned out to be”. Başta kişi varsa “that” değil “to be” gelir.",
+"1.2":"“Solve” burada düşünüp bulmak: “work out”. “Puzzle” uzun bir isim olduğu için “out” önünde de ardında da durabilir.",
+"1.3":"“Including” dahil etmek demek; tersini yasaklayınca aynı anlam çıkar: “don't leave out”, yani atlama.",
+"1.4":"“Learn” burada bir bilgiyi öğrenmek: “find out”. Yalnızca “find” dersen kaybolan bir adresi bulmuş gibi olursun.",
+"1.5":"Son bilete kadar satılmış: “sold out”. “Out” düşerse biletler satılmış olur ama bittiği anlaşılmaz."
+}}

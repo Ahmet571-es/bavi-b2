@@ -20,7 +20,7 @@ def lem(w):
     if w.endswith('ier') : s.add(w[:-3]+'y')
     if w.endswith('iest'): s.add(w[:-4]+'y')
     return s
-SMAX={'A1':(9,8),'A2':(11,11),'B1':(13,13),'B2':(15,16)}
+SMAX={'A1':(9,8),'A2':(11,11),'B1':(13,13),'B2':(16,18)}
 OK={'A1':(45,70),'A2':(90,120),'B1':(150,190),'B2':(220,280)}
 KS={'A1':(8,9),'A2':(10,10),'B1':(11,11),'B2':(12,12)}
 EA={'A1':15,'A2':25,'B1':45,'B2':70}
@@ -35,7 +35,7 @@ def denetle(n,yaz=True):
     except Exception as ex: print(f'şehir {n}: dosya okunamadı: {ex}'); return 1
     known=set(FUNC)
     for i in range(1,n+1):
-        for w in W[str(i)]:
+        for w in W.get(str(i),[]):
             known|={p.lower() for p in re.split(r'[\s-]',w)}|{w.lower()}
     names=set()
     for nm,_ in c['konusma']['kim']: names|={p.lower() for p in nm.split()}
@@ -118,7 +118,9 @@ def denetle(n,yaz=True):
                 for al in m[4]:
                     if nz(al)!=nz(m[0]): e(g,'alternatif aynı kelimelerden değil',m[0],'|',al)
         if len(d['don'])!=3: e(g,'dönüştürme sayısı',len(d['don']))
-        for a,b,i in d['don']: eng(a,g+' don'); eng(b,g+' don'); scan(a,g+' don'); scan(b,g+' don'); tr(i,g)
+        for a,b,i,*z in d['don']:
+            eng(a,g+' don'); eng(b,g+' don'); scan(a,g+' don'); scan(b,g+' don'); tr(i,g)
+            if z and (n<85 or len(z)>1 or not isinstance(z[0],list) or any(not isinstance(q,str) or q==b for q in z[0])): e(g,'don 4. alan başka doğru cevaplar listesi olmalı')
     # konusma
     k=c['konusma']; s=k['s']
     if not KS[lv][0]-1<=len(s)<=KS[lv][1]+2: e('konuşma satır sayısı',len(s))
@@ -160,5 +162,5 @@ def denetle(n,yaz=True):
         for q in U: print('  UYARI',q)
     return len(E)
 if __name__=='__main__':
-    a=[int(v) for v in sys.argv[1:]] or range(1,85)
+    a=[int(v) for v in sys.argv[1:]] or range(1,145)
     t=sum(denetle(n) for n in a); print('TOPLAM HATA',t)

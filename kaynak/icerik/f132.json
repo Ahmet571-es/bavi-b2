@@ -1,0 +1,43 @@
+{"n":132,
+"kur":{
+"0.12":"Gelecek olan başkası, bu yüzden araya “you” girer ve fiil geçmişe çekilir: “came”. Yarından söz etsen de “to” ya da “coming” gelmez.",
+"0.13":"Işığı kapatan sensin: “if I turned off”. “Turning” deseydin “if” gerekmezdi ve işi karşındaki yapardı.",
+"1.12":"“I'd love to” sondaki “to” ile biter, gelme işi onun içinde saklıdır. “Have to” ardından yalın “get up” gelir.",
+"1.13":"Kalıp “more than welcome to” diye gider, “most” olmaz. “To” ardından yalın “stay” gelir, “staying” değil."
+},
+"bosluk":[
+[
+"Beslemeyecek olan misafir: “we'd rather you didn't”. Kişi araya girince “won't” ya da “not to” gelmez, fiil bir adım geri gider.",
+"Arkada yalın “sleep” ve “than” var, ikisi de “rather” ile yaşar. “Prefer” ise “to sleep” isterdi.",
+"“Would you mind” ardından “if” yoksa fiil “-ing” alır: “closing”. Kapıyı kapatacak olan misafir.",
+"“Prefer” ile “if” arasında boş sandalye gibi bir “it” durur. “That” ya da “so” bu yere oturamaz.",
+"Fotoğrafı büyükanne çekecek ve kibarca izin istiyor: “if I took”. “If” ardından “taking” gelmez.",
+"“Çekinmeden yap” demenin kalıbı “feel free to”. “Get” ve “make” bu sözü kurmaz.",
+"“It's time you” ardından fiil geçmişe çekilir: “went”. “To go” isteseydin araya “for” girmeliydi: “time for you to go”.",
+"Kalmasını istedikleri kişi misafir: “we'd rather you stayed”. Anlam gelecek ama fiil bir adım geride durur."
+],
+[
+"“Buyurun” demenin kalıbı “be my guest”. “Host” ev sahibidir, o zaman adam ona yanlış bir rol vermiş olur.",
+"“Olur mu öyle şey” rüyayla anlatılır: “I wouldn't dream of it”. “Sleep of” ya da “hope of” diye bir söz yok.",
+"“Are you” ardından bir sıfat gelir: “sure”. “Surely” ve “certainly” zarftır, tek başına bu soruyu kuramaz.",
+"Israr eden “I insist” der. “Resist” direnmek demek, “am insist” ise iki fiili üst üste koyar.",
+"İncelik karşıdaki kişiden gelse de edat “from” değil: “kind of you”. “To” olsaydı kadın ona iyi davranmış olurdu.",
+"Davetin kibar kapısı “would you like to”. “Do you like to” ise alışkanlığını sorar: İçeri girmeyi sever misin?",
+"“I'd love to” sondaki “to” ile “içeri gelmeyi” sözünün yerini tutar. Araya “it” girmez, “for” da o işi göremez.",
+"İkram kalıbı “help yourself to”: Kendin al. “Help you” dersen ona yardım eden başka biri aranır."
+]
+],
+"don":{
+"0.0":"“Don't open” bir emir, “I'd rather you didn't open” ise bir tercih. “You” araya girince “don't” değil “didn't” gelir.",
+"0.1":"“Can I” yerine “would you mind if I” gelince kapı bir kat daha kibar çalınır ve “close” “closed” olur.",
+"0.2":"“Should” düşer, yerine “it's time we” gelir. Kimse daha gitmedi ama kalıp “went” ister.",
+"0.3":"Kapıyı kapatacak olan karşındaki, bu yüzden “if” yok: “would you mind closing”. “Mind” ardından “to” gelmez.",
+"0.4":"“Like that better” ile “prefer” aynı istek. “It” ile “if” yan yana durur, “arrive” da “arrived” olur.",
+"0.5":"Fotoğraf gösterildi, iş bitti: “hadn't shown” yerinde kalır. “I wish” yerine “I'd rather” pişmanlığı daha sakin söyler.",
+"1.0":"“Can't come” yalnız haber verir, “I'd love to” ise isteğini de gösterir. Sebep “but” ile gelir, “because” gereksiz kalır.",
+"1.1":"“We would be very happy” yerine misafir öne geçer: “You're more than welcome”. Ardından “to stay” gelir.",
+"1.2":"Ev sahibi seni ağırladı, yani “had you”. “For” ardından bu fiil “having” olur, ağırlanan da “me”.",
+"1.3":"“Never” gider, yerine rüyada bile yapmamak gelir. “Dream of” bir edatla biter, bu yüzden “let” “letting” olur.",
+"1.4":"“Don't be shy” sözünü “feel free” içine sığdırırsın. Ardından “to use” gelir, “can” gerekmez.",
+"1.5":"“Take” yerine “help yourself” dersen kendi evindeymiş gibi almasını söylersin. Yiyecek “to” ile bağlanır."
+}}

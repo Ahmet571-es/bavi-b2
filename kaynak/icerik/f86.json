@@ -1,0 +1,40 @@
+{"n":86,
+"kur":{
+"0.12":"“-ip duruyorsun” “keep” ile kurulur ve ardından “leaving” gelir. Araya “to” girmez, “leave” yalın kalmaz.",
+"0.13":"Ünlemden belli: kız kardeşinin huyundan bıkmışsın. Tek kişi olduğu için “is”, abartı için “always wearing”.",
+"1.12":"Planda pizza yoktu ama iş oraya vardı: “ended up”. Varılan yer “ordering” ile söylenir, “to order” gidilecek hedef olurdu.",
+"1.13":"“This” küçük bir kelime, “bring” ile “up” arasına girer. Konu “open” ile değil, “bring up” ile açılır."
+},
+"bosluk":[[
+"“He” tek kişi, bu yüzden “keeps”. “Always leaving” demek için önüne bir de “is” gerekirdi.",
+"“Practicing” önünde “is” ister: “is always practicing”. “Does” yalın fiil, “has” ise 3. hâl beklerdi.",
+"Pazar günlerinin tipik sahnesi: “will cook”, yani “yapar, o böyledir”. “Is” ya da “has” yalın “cook” ile durmaz.",
+"“Habit” huyun ne olduğunu “of” ile söyler: “a habit of putting”. “A habit to put” ya da “for putting” denmez.",
+"Duş inat ediyor: “won't work”. “Isn't” olsaydı “working”, “hasn't” olsaydı “worked” gerekirdi.",
+"Ev arkadaşı gitti, huyu geçmişte kaldı: “would read”. “Will” onu hâlâ o evde yaşatırdı.",
+"Faturayı paylaşmak “split the bill” diye söylenir. “Break” ve “cut” bölmek gibi dursa da bu anlamda kullanılmaz.",
+"“Get used to” içindeki “to” ardından -ing gelir: “singing”. “Alışmak” derken yalın fiil kullanılmaz."
+],[
+"“Apartment” toplanacak şey: “tidy up”. “End up” bir yere varmak, “catch up” ise arayı kapatmaktır.",
+"Tabaklar üst üste yığılmış: “piled up”. “Split up” ayrılmak demek, tabaklar küsüp ayrılmaz.",
+"Bir tane bile temiz fincan kalmamış: “used up”. “Son damlasına kadar” anlamını “off” ya da “over” değil, “up” verir.",
+"Anne beklenmeden çıkageldi: “turned up”. “Brought up” deseydin bir konuyu açması ya da birini büyütmesi gerekirdi.",
+"Bozuk makine hikâyesi yalan, yani uydurma: “made up”. Türkçedeki “anlattı” seni “told” demeye itmesin, “told up” yok.",
+"Arkadaşının arkasında durmak “back him up” demektir. “Bring him up” onu büyütmek olurdu, Carlos ise koca adam.",
+"“Ended up” ardından vardığın iş -ing ile gelir: “cleaning”. “To clean” henüz yapılmamış bir hedef gibi dururdu.",
+"Konuyu yüzeye çıkaran anne: “brought up something”. “Use up” bitirmek, “catch up” ise yetişmek demek."
+]],
+"don":{
+"0.0":"“Always” ile geniş zaman yalnız bilgi verir. Bıktığını göstermek için “is always interrupting” dersin, “is” düşmez.",
+"0.1":"“Again and again” anlamı “keeps” içinde zaten var. Ardından “to call” değil “calling” gelir.",
+"0.2":"“Refuses to” reddetmek demek; kapının inadını kısacık “won't” anlatır. Ardından yalın “open” gelir, “to” düşer.",
+"0.3":"Çocukluğun tekrarlanan işi “would” ile anlatılır ve fiil yalın kalır: “would tell”. “Would told” iki kez geçmiş olurdu.",
+"0.4":"“All the time” yerini “constantly” alır, bıkkınlığı da “are” ile “arguing” taşır. “Are” olmadan “arguing” ayakta duramaz.",
+"0.5":"Kaybetme işi üst üste oldu: “kept losing”. “Kept” zaten geçmiş, bu yüzden “lost” yerine “losing” gelir.",
+"1.0":"“Hiç kalmadı” demek “sonuna kadar kullandın” demektir: “used up”. Etkisi hâlâ sürüyor, bu yüzden “have”.",
+"1.1":"“End up” zaten “sonunda” demek, bu yüzden “in the end” gider. Ardından “slept” değil “sleeping” gelir.",
+"1.2":"Uydurmak “make up”, geçmişte “made up”. “It” küçük kelime olduğu için ortada durur: “made it up”.",
+"1.3":"“End up” içinde “in the end” saklı, ikisini birden söyleme. “Ate” de “eating” olur: “ended up eating”.",
+"1.4":"Çocuk büyütmek “bring up”, geçmişte “brought up”. “Grew up” deseydin anne babanın kendisi büyümüş olurdu.",
+"1.5":"Arkanda durmak “back up” demektir. “Me” iki parçanın arasına girer: “backed me up”, “backed up me” olmaz."
+}}

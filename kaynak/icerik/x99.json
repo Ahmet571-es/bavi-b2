@@ -1,0 +1,497 @@
+{
+ "n": 99,
+ "ad": "The Cellar of Half Jokes",
+ "adtr": "Yarım Şakalar Mahzeni",
+ "motif": {
+  "ad": "The Joke",
+  "adtr": "Şaka",
+  "e": "🃏",
+  "soz": "A joke has two doors. You walk in through one and fall out of the other.",
+  "tr": "Şakanın iki kapısı vardır. Birinden yürüyerek girer, ötekinden yuvarlanarak çıkarsın."
+ },
+ "duvar": "mahzen",
+ "giris": [
+  [
+   "anlat",
+   "The heavy door falls shut. It smells of wet stone, old smoke and, very faintly, of sandwich.",
+   "Ağır kapı gümbürtüyle kapandı. Islak taş, eski duman ve çok hafiften de sandviç kokuyor."
+  ],
+  [
+   "bavi",
+   "There's a sign on the door! A P, a U, and then somebody has bitten off the rest. PUSH! It must say PUSH!",
+   "Kapıda bir tabela var! Bir P, bir U, gerisini biri ısırıp koparmış. PUSH, yani İTİNİZ! Kesin PUSH yazıyordu!",
+   "sas"
+  ],
+  [
+   "anlat",
+   "Bavi pushes. Then he pushes harder. The door seems to enjoy it.",
+   "Bavi itiyor. Sonra daha da kuvvetli itiyor. Kapı hâlinden memnun görünüyor."
+  ],
+  [
+   "tangle",
+   "You look ridiculous. I'd put it more kindly, but politeness was pressed flat in Venice.",
+   "Gülünç görünüyorsun. Bunu daha nazik söylerdim ama nezaketi Venedik'te dümdüz ettiler."
+  ],
+  [
+   "bavi",
+   "Look, everything in here has bite marks. Somebody has eaten the best parts of the jokes!",
+   "Bak, buradaki her şeyde ısırık izi var. Biri şakaların en güzel yerlerini yemiş!",
+   "kork"
+  ],
+  [
+   "tangle",
+   "Then we'll have to work them out ourselves. A dragon lived here once, and nobody ever beat him by force.",
+   "O zaman kendimiz çözeceğiz. Burada bir zamanlar bir ejderha yaşarmış ve kimse onu zorla yenememiş."
+  ]
+ ],
+ "esya": [
+  {
+   "id": "menu",
+   "e": "📜",
+   "ad": "a menu with bite marks",
+   "adtr": "ısırılmış bir menü",
+   "x": 14,
+   "y": 28,
+   "tip": "not",
+   "m": "TODAY'S MENU, by Crumb.\nStarter: the edge of this page.\nMain course: six jokes. I only bit them in half, and then I put the halves back in the box, more or less anywhere.\nFor your information: every ending has a little OUT in it and tastes of two things at once. One taste is ordinary. The other belongs to whoever the joke is about, and that's what makes it so juicy.\nDessert: something from the door. It was delicious. Don't ask.",
+   "tr": "GÜNÜN MENÜSÜ, hazırlayan: Kırıntı.\nBaşlangıç: bu sayfanın kenarı.\nAna yemek: altı şaka. Onları sadece ortadan ikiye ısırdım, sonra yarımları aşağı yukarı rastgele kutuya geri koydum.\nBilginize: Her sonun içinde küçük bir OUT var ve her son aynı anda iki şeyin tadını veriyor. Tatlardan biri sıradan. Öteki ise şaka kimin hakkındaysa ona ait, onu bu kadar lezzetli yapan da bu.\nTatlı: kapıdan bir şey. Nefisti. Sormayın."
+  },
+  {
+   "id": "rehber",
+   "e": "🎧",
+   "ad": "an old audio guide",
+   "adtr": "eski bir sesli rehber",
+   "x": 36,
+   "y": 46,
+   "tip": "ses",
+   "kim": "e",
+   "m": "Welcome to the dragon's cave. It's wet, dark and overpriced. One night, a shoemaker's boy left a present outside this cave: a sheepskin full of sulfur. By the time he came up with that plan, the strongest men in the country had tried their luck and lost. Even so, everybody had laughed when he told them about it the day before. The dragon swallowed the present in one bite. Not until his stomach began to burn did he work out that it was a trick. He ran to the river, and only when he had drunk half of it did the fire go out. Please leave. Nobody ever tips me.",
+   "tr": "Ejderhanın mağarasına hoş geldiniz. Islak, karanlık ve fazla pahalı. Bir gece bir ayakkabıcı çırağı bu mağaranın önüne bir hediye bıraktı: içi kükürt dolu bir koyun postu. O bu planı bulana kadar ülkenin en güçlü adamları şanslarını çoktan denemiş ve kaybetmişti. Buna rağmen bir gün önce planını anlattığında herkes ona gülmüştü. Ejderha hediyeyi tek lokmada yuttu. Bunun bir oyun olduğunu ancak midesi yanmaya başlayınca anladı. Irmağa koştu ve ateş ancak ırmağın yarısını içtikten sonra söndü. Lütfen çıkın. Bana kimse bahşiş vermiyor."
+  },
+  {
+   "id": "muz",
+   "e": "🍌",
+   "ad": "a banana skin on a cushion",
+   "adtr": "minderin üstünde bir muz kabuğu",
+   "x": 14,
+   "y": 84,
+   "tip": "bak",
+   "m": "A banana skin on a red cushion, with a museum label: “Under no circumstances step on this before the end of the show.” It opens nothing. It's simply waiting.",
+   "tr": "Kırmızı bir minderin üstünde bir muz kabuğu ve bir müze etiketi: “Gösteri bitmeden buna hiçbir koşulda basmayınız.” Hiçbir şeyi açmıyor. Sadece bekliyor."
+  },
+  {
+   "id": "kutu",
+   "e": "🎁",
+   "ad": "a box of broken jokes",
+   "adtr": "kırık şakalar kutusu",
+   "x": 14,
+   "y": 65,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "dolap",
+   "e": "🗄️",
+   "ad": "the dragon's stage cupboard",
+   "adtr": "ejderhanın sahne dolabı",
+   "x": 60,
+   "y": 62,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "sandik",
+   "e": "🧰",
+   "ad": "a chest that sounds full",
+   "adtr": "içinden tok sesler gelen bir sandık",
+   "x": 36,
+   "y": 69,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "resim",
+   "e": "🖼️",
+   "ad": "six loose pictures",
+   "adtr": "yerinden oynamış altı resim",
+   "x": 37,
+   "y": 20,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kurallar",
+   "e": "📋",
+   "ad": "a sheet with burn marks",
+   "adtr": "yanık izli bir kâğıt",
+   "x": 14,
+   "y": 46,
+   "tip": "not",
+   "gizli": true,
+   "m": "RULES FOR THE STAGE, by the Dragon, in show business since that story with the sheep.\nUnder no circumstances may a comedian bring anything that can be eaten. I know myself.\nNot since the evening with the trumpet have I allowed anything that makes a noise.\nThings that are worn on the head have been ruled out as well; that joke is older than I am.\nRemember: only when a thing is anything but useful does it become funny.\nWhoever breaks a rule will be carried out. By me, personally.",
+   "tr": "SAHNE KURALLARI, hazırlayan: o koyun hikâyesinden beri gösteri dünyasında olan Ejderha.\nBir komedyen hiçbir koşulda yenebilen bir şey getiremez. Kendimi bilirim.\nTrompetli geceden beri gürültü çıkaran hiçbir şeye izin vermedim.\nBaşa takılan şeyler de elendi; o şaka benden bile yaşlı.\nUnutmayın: Bir şey ancak hiç de yararlı değilse komik olur.\nKuralı bozan dışarı taşınır. Bizzat benim tarafımdan."
+  },
+  {
+   "id": "skor",
+   "e": "📒",
+   "ad": "the dragon's score book",
+   "adtr": "ejderhanın puan defteri",
+   "x": 58,
+   "y": 81,
+   "tip": "not",
+   "gizli": true,
+   "m": "This year I was told three hundred and forty-two jokes. I got all but a dozen. Don't clap yet! Of the ones I got, a third made me laugh on the spot. The rest I didn't work out until the next morning, alone, in bed.\nP.S. Ada has given me a door for my birthday. It's her best joke, she says, and one day I'll get it. I'm the strongest creature in the country, and I've been pushing since March. My guests come and go; I can't work out how.",
+   "tr": "Bu yıl bana üç yüz kırk iki şaka anlatıldı. Bir düzinesi dışında hepsini anladım. Hemen alkışlamayın! Anladıklarımın üçte birine anında güldüm. Gerisini ise ancak ertesi sabah, yatakta tek başımayken çözebildim.\nNot: Ada bana doğum günümde bir kapı hediye etti. En iyi şakasıymış, bir gün anlayacakmışım. Ülkenin en güçlü yaratığıyım ve marttan beri itip duruyorum. Misafirlerim ise elini kolunu sallayarak girip çıkıyor. Nasıl yaptıklarını bir türlü çözemedim."
+  },
+  {
+   "id": "kirinti",
+   "e": "🦋",
+   "ad": "a very full moth",
+   "adtr": "karnı tıka basa dolu bir güve",
+   "x": 36,
+   "y": 86,
+   "tip": "ses",
+   "kim": "crumb",
+   "gizli": true,
+   "m": "Oh, it's you! Are you going to eat that? I only came in for a snack, and little did I know that somebody had left hundreds of jokes lying around. I've started on the big one as well. It tickles. What? The sign on the door? That was breakfast. The last two letters were twins, you couldn't tell them apart: tall, thin, one little foot each. I had one, and it was so light that I needed the other as well. The first two I left alone. The P was too fat, and the U was staring at me.",
+   "tr": "Aa, siz miydiniz! Onu yiyecek misiniz? Ben sadece bir şeyler atıştırmaya girmiştim, birinin ortalıkta yüzlerce şaka bıraktığını nereden bileyim! Büyük olana da başladım. İnsanı gıdıklıyor. Ne? Kapıdaki tabela mı? O kahvaltıydı. Son iki harf ikizdi, birbirinden ayıramazdınız: uzun, ince, her birinin küçücük tek ayağı var. Birini yedim, o kadar hafifti ki ötekine de ihtiyaç duydum. İlk ikisine dokunmadım. P fazla şişmandı, U da gözünü dikmiş bana bakıyordu."
+  },
+  {
+   "id": "kafalar",
+   "e": "🗿",
+   "ad": "four stone heads",
+   "adtr": "dört taş kafa",
+   "x": 60,
+   "y": 28,
+   "tip": "kilit",
+   "k": 4,
+   "gizli": true
+  },
+  {
+   "id": "cizik",
+   "e": "🌙",
+   "ad": "a curved scratch on the floor",
+   "adtr": "yerde kavisli bir çizik",
+   "x": 84,
+   "y": 76,
+   "tip": "bak",
+   "gizli": true,
+   "m": "Now that there's light, you can see the floor on your side of the door. Something heavy has scratched a quarter circle into the stone, again and again, for hundreds of years.",
+   "tr": "Artık ışık olduğu için kapının sizin tarafınızdaki zemini görebiliyorsun. Ağır bir şey yüzlerce yıl boyunca taşa tekrar tekrar çeyrek daire biçiminde bir iz kazımış."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "the door with half a sign",
+   "adtr": "yarım tabelalı kapı",
+   "x": 86,
+   "y": 46,
+   "tip": "kilit",
+   "k": 5
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "esle",
+   "yon": "Somebody has bitten six jokes in half. Give every joke its own ending back.",
+   "yontr": "Biri altı şakayı ortadan ısırmış. Her şakaya kendi sonunu geri ver.",
+   "k": [
+    [
+     "Why did the candle leave its job?",
+     "It was completely burned out."
+    ],
+    [
+     "Why did the two gym teachers break up?",
+     "It just didn't work out."
+    ],
+    [
+     "Why can't a coffee stain keep a secret?",
+     "In the end, it always comes out."
+    ],
+    [
+     "Why did the detective leave the house?",
+     "He wanted to find out."
+    ],
+    [
+     "Why did the farmer win a prize?",
+     "He was outstanding in his field."
+    ],
+    [
+     "Why did the teakettle lose the race?",
+     "It ran out of steam."
+    ]
+   ],
+   "gerek": [
+    "menu"
+   ],
+   "ipucu": [
+    "Menüyü oku: Her sonun iki anlamı var ve biri mutlaka şakadaki kişiye ya da eşyaya ait.",
+    "Mum ne yapar? Spor öğretmeni salonda ne yapar? Lekeyi yıkarsan ne olur? Fiilin düz anlamını düşün.",
+    "work out = spor yapmak / yolunda gitmek. come out = (leke) çıkmak / ortaya çıkmak. run out of steam = buharı / gücü tükenmek."
+   ],
+   "neden": "Her sonda çift anlam var: burn out (mum: yanıp bitmek / tükenmek), work out (spor yapmak / yürümek), come out (leke çıkmak / açığa çıkmak), find out (öğrenmek / “dışarıyı” bulmak), outstanding (seçkin / tarlada duran), run out of steam (buharı / gücü bitmek).",
+   "ac": [
+    "kurallar"
+   ],
+   "cikti": [
+    "The box giggles, and its lid jumps up. Under it lies a sheet of paper that somebody has breathed on. With fire.",
+    "Kutu kıkırdıyor ve kapağı fırlıyor. Altında birinin üstüne üflediği bir kâğıt duruyor. Alevle üflemiş."
+   ]
+  },
+  {
+   "tur": "sec",
+   "yon": "Five things are in the dragon's cupboard, but only one of them may go on stage. Take it.",
+   "yontr": "Ejderhanın dolabında beş eşya var ama yalnız biri sahneye çıkabilir. Onu al.",
+   "k": [
+    [
+     "🥕",
+     "the carrot that is as long as a sofa",
+     "kanepe kadar uzun havuç"
+    ],
+    [
+     "🪜",
+     "the strong ladder that reaches every shelf",
+     "her rafa yetişen sağlam merdiven"
+    ],
+    [
+     "☂️",
+     "the umbrella that is mostly holes",
+     "çoğu delikten ibaret şemsiye"
+    ],
+    [
+     "🎩",
+     "the tall hat with a tiny door in it",
+     "içinde minik bir kapı olan uzun şapka"
+    ],
+    [
+     "🦆",
+     "the rubber duck that answers every question loudly",
+     "her soruya bağırarak cevap veren lastik ördek"
+    ]
+   ],
+   "c": 2,
+   "gerek": [
+    "kurallar"
+   ],
+   "ipucu": [
+    "Kutudan çıkan kuralları tek tek uygula; her kural bir eşyayı eler.",
+    "Yenen, ses çıkaran ve başa takılan eşyalar gitti. Kalan iki eşya için son kurala bak: “anything but useful”.",
+    "“Anything but useful” = hiç de yararlı değil. Kalan ikisinden hangisi hiçbir işe yaramaz?"
+   ],
+   "tuzak": {
+    "1": "“Anything but useful”, “yararlı olan herhangi bir şey” değildir; tam tersine “yararlı olmaktan çok uzak” demektir. Sağlam merdiven fazlasıyla yararlı.",
+    "4": "Ördek yararsız olabilir ama gürültü çıkarıyor: “Not since the evening with the trumpet have I allowed anything that makes a noise.”",
+    "3": "Şapka başa takılır; “ruled out” = elenmiş, ihtimal dışı bırakılmış.",
+    "0": "Kanepe kadar uzun olsa da havuç yenir: “Under no circumstances may a comedian bring anything that can be eaten.” Ejderha kendini biliyor."
+   },
+   "neden": "“Under no circumstances… anything that can be eaten” havucu, “Not since… have I allowed anything that makes a noise” ördeği, “ruled out” şapkayı eledi. “Anything but useful” = hiç yararlı değil: merdiven de gitti, delik deşik şemsiye kaldı.",
+   "ac": [
+    "skor"
+   ],
+   "cikti": [
+    "You open the umbrella, and water drips through it onto your shoes. The dragon would have cried with laughter. Behind it stands an old book.",
+    "Şemsiyeyi açıyorsun, su içinden geçip ayakkabılarına damlıyor. Ejderha olsa gülmekten ağlardı. Arkasında eski bir defter duruyor."
+   ]
+  },
+  {
+   "tur": "sayi",
+   "yon": "How many of this year's jokes did the dragon work out only the next morning?",
+   "yontr": "Ejderha bu yılki şakaların kaçını ancak ertesi sabah çözebildi?",
+   "c": "220",
+   "gerek": [
+    "skor"
+   ],
+   "ipucu": [
+    "Puan defteri dolabın içinde. Önce ejderhanın toplam kaç şakayı anladığını bul.",
+    "“All but a dozen”: bir düzine (on iki) hariç hepsi. Kalanın üçte birine hemen gülmüş.",
+    "342 − 12 = 330. Bunun üçte biri 110. Soru, geri kalanını istiyor."
+   ],
+   "tuzak": {
+    "330": "Buraya kadar doğru: “All but a dozen” bir düzine hariç hepsi demek, yani 330 şakayı anladı. Ama üçte birine anında güldü; onları da çıkar.",
+    "110": "Yüz on, anında güldükleri (“on the spot”). Soru, ertesi sabaha kalanları istiyor.",
+    "228": "Hiç anlamadığı bir düzineyi çıkarmayı unuttun: “I got all but a dozen.”"
+   },
+   "neden": "“All but a dozen” = on ikisi hariç hepsi: 342 − 12 = 330. “A third… on the spot” = 110 tanesine anında güldü. “The rest I didn't work out until the next morning” = geri kalan 220 tanesini ancak ertesi sabah çözebildi.",
+   "ac": [
+    "kirinti"
+   ],
+   "cikti": [
+    "The chest opens with a burp. In a pile of paper crumbs sits a tiny, round moth, holding her stomach.",
+    "Sandık bir geğirtiyle açılıyor. Kâğıt kırıntılarının ortasında minik, yusyuvarlak bir güve karnını tutmuş oturuyor."
+   ]
+  },
+  {
+   "tur": "sira",
+   "yon": "Hang the pictures in the order in which things really happened. The guide jumps back and forth.",
+   "yontr": "Resimleri olayların gerçekten yaşandığı sıraya göre as. Rehber bir ileri bir geri atlıyor.",
+   "k": [
+    [
+     "The strongest men come home beaten.",
+     "En güçlü adamlar yenilmiş olarak eve döner."
+    ],
+    [
+     "A whole town laughs at one young man.",
+     "Bütün kasaba genç bir adama güler."
+    ],
+    [
+     "Dinner is served outside the cave.",
+     "Mağaranın önünde akşam yemeği servis edilir."
+    ],
+    [
+     "The sheepskin is gone in one bite.",
+     "Koyun postu tek lokmada yok olur."
+    ],
+    [
+     "The victim finds out that he's been tricked.",
+     "Kurban oyuna getirildiğini öğrenir."
+    ],
+    [
+     "The fire goes out at last.",
+     "Ateş sonunda söner."
+    ]
+   ],
+   "gerek": [
+    "rehber"
+   ],
+   "ipucu": [
+    "Sesli rehberi dinle. İlk anlattığı olay, ilk yaşanan olay değil.",
+    "“By the time he came up with that plan, … had tried” ve “the day before”: Bunlar hediyeden önce olmuş.",
+    "“Not until his stomach began to burn did he work out…” önce yutma, sonra anlama. Ateş ise ancak ırmaktan sonra sönüyor."
+   ],
+   "neden": "“Had tried their luck and lost” ve “the day before” geçmişin geçmişidir: güçlü adamlar, sonra kahkahalar, ancak ondan sonra hediye. “Not until… did he work out” = ancak o zaman anladı. “Only when… did the fire go out” = ateş en son söndü.",
+   "ac": [
+    "kafalar"
+   ],
+   "cikti": [
+    "The pictures click into place, the wall turns around, and four stone heads look at you rather rudely.",
+    "Resimler tıkırdayarak yerine oturuyor, duvar dönüyor ve dört taş kafa sana epey kaba bakıyor."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "The stone heads knew the dragon. Three of them mean exactly what they say. Which one is joking?",
+   "yontr": "Taş kafalar ejderhayı tanırdı. Üçü tam olarak ne diyorsa onu kastediyor. Hangisi şaka yapıyor?",
+   "k": [
+    [
+     "Zofia",
+     "The plan made everybody laugh, although it was meant quite seriously.",
+     "Plan gayet ciddi olduğu hâlde herkesi güldürdü.",
+     "k"
+    ],
+    [
+     "Jan",
+     "All those muscles turned out to be no use at all.",
+     "O kadar kasın hiçbir işe yaramadığı ortaya çıktı.",
+     "e"
+    ],
+    [
+     "Hanna",
+     "The sheep that the dragon ate wasn't really a sheep.",
+     "Ejderhanın yediği koyun aslında koyun değildi.",
+     "k"
+    ],
+    [
+     "Marek",
+     "After dinner, the dragon may have had a small sip of water.",
+     "Yemekten sonra ejderha küçük bir yudum su içmiş olabilir.",
+     "e"
+    ]
+   ],
+   "c": 3,
+   "gerek": [
+    "rehber"
+   ],
+   "ipucu": [
+    "Rehberi bir kez daha dinle ve dört cümleyi olaylarla karşılaştır.",
+    "Biri yalan söylemiyor, ama bile bile çok az söylüyor. İngilizcede buna “understatement” denir.",
+    "Ejderha ırmağa koştuğunda ne kadar su içti? “Small sip” buna uyuyor mu?"
+   ],
+   "tuzak": {
+    "2": "Kulağa şaka gibi geliyor ama kelimesi kelimesine doğru: Yediği şey içi kükürt dolu bir posttu.",
+    "0": "Bu doğru: Çırak ciddiydi, ama planını anlattığında herkes güldü.",
+    "1": "Bu doğru: En güçlü adamlar kaybetti. “Turn out” = sonunda öyle olduğu ortaya çıkmak."
+   },
+   "neden": "Rehber “he had drunk half of it” diyor: Ejderha ırmağın yarısını içti! Buna “a small sip of water” demek bile bile küçültmektir (understatement), yani şaka. Öteki üç cümle tuhaf ama kelimesi kelimesine doğru.",
+   "ac": [
+    "cizik"
+   ],
+   "cikti": [
+    "Marek's stone mouth begins to grin. Four torches light up, and for the first time you can see the floor.",
+    "Marek'in taş ağzı sırıtmaya başlıyor. Dört meşale yanıyor ve ilk kez yeri görebiliyorsun."
+   ]
+  },
+  {
+   "tur": "kelime",
+   "yon": "The sign starts with a P and a U; the moth has eaten the last two letters. What did it tell the dragon to do?",
+   "yontr": "Tabela P ve U ile başlıyor; son iki harfi güve yemiş. Ejderhaya ne yapmasını söylüyordu?",
+   "c": [
+    "pull"
+   ],
+   "gerek": [
+    "kirinti",
+    "cizik"
+   ],
+   "ipucu": [
+    "Bavi'nin ilk fikrine fazla güvenme. Ejderha da öyle düşünmüştü.",
+    "Kırıntı yediği iki harfi tarif ediyor: “twins… tall, thin, one little foot each”. Yerdeki çizik de kapının hangi yöne açıldığını gösteriyor.",
+    "PUSH kelimesinin son iki harfi ikiz mi? Çizik sizin tarafınızda, yani kapı içeriye doğru açılıyor."
+   ],
+   "tuzak": {
+    "push": "Ejderha da öyle sandı ve mart ayından beri itiyor. Ama S ile H ikiz değil; üstelik yerdeki çizik kapının içeriye doğru açıldığını gösteriyor. (push = itmek)",
+    "puff": "İkiz harfler tamam! Ama yenen harflerin altta küçük bir ayağı varmış (“one little foot”), F'nin ise ayağı yok. Üstelik “puff” “üflemek” demek; kapı üflemekle açılmaz."
+   },
+   "neden": "“The last two letters were twins… one little foot each”: iki L. Kapı “on your side” yeri çizmiş, yani içeri açılıyor: PULL = çekiniz. Ejderha “I've been pushing since March” diyor. Ada'nın şakası buydu: Onu güç değil, okumak kurtarırdı.",
+   "cikti": [
+    "You pull with one finger. The door swings open as easily as the cover of a book.",
+    "Tek parmağınla çekiyorsun. Kapı bir kitabın kapağı kadar kolay açılıyor."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "tangle",
+   "Pull. The strongest creature in the country pushed and pushed and pushed, and the sign said PULL.",
+   "Pull, yani çekiniz. Ülkenin en güçlü yaratığı itmiş, itmiş, itmiş, meğer tabelada ÇEKİNİZ yazıyormuş.",
+   "gul"
+  ],
+  [
+   "anlat",
+   "They laugh until they have to hold on to each other. That's why nobody hears the hiss of steam in the doorway.",
+   "Birbirlerine tutunmak zorunda kalana kadar gülüyorlar. Bu yüzden kapıdaki buhar tıslamasını kimse duymuyor."
+  ],
+  [
+   "crumb",
+   "About the big joke in the chest… I've had half of it. I'd do it again. I'm also still hungry.",
+   "Sandıktaki büyük şaka var ya… Yarısını yedim. Olsa yine yerim. Bir de hâlâ açım.",
+   "gul"
+  ],
+  [
+   "flatt",
+   "In the belly. I was told so in Naples. Then I will take the other half. You are laughing now, but somebody always pays for a joke.",
+   "Göbekte. Napoli'de de öyle demişlerdi. O hâlde öteki yarısını ben alıyorum. Şimdi gülüyorsunuz ama bir şakanın bedelini hep biri öder."
+  ],
+  [
+   "anlat",
+   "One hiss, one gray square. Everywhere, people stop in the middle of a joke and ask how a penguin got into a restaurant.",
+   "Tek bir tıs, tek bir gri kare. Dünyanın her yerinde insanlar fıkranın ortasında durup bir penguenin lokantaya nasıl girebildiğini soruyor."
+  ],
+  [
+   "anlat",
+   "Bavi steps on the banana skin, flies across the cellar and lands on his handle. Nobody laughs. “That must have hurt,” says Tangle.",
+   "Bavi muz kabuğuna basıyor, mahzeni boydan boya uçuyor ve sapının üstüne düşüyor. Kimse gülmüyor. “Canın yanmıştır,” diyor Dolaşık."
+  ],
+  [
+   "tangle",
+   "Captain, something terrible is happening. I wanted to make fun of him, and all I can think is that he flew beautifully.",
+   "Kaptan, korkunç bir şey oluyor. Onunla dalga geçmek istedim ama aklıma gelen tek şey ne kadar güzel uçtuğu.",
+   "kork"
+  ],
+  [
+   "bavi",
+   "Stop it, Tangle, you're scaring me! Hurry, everybody, the steam is going to Gdansk! We must catch him before somebody hugs me!",
+   "Kes şunu Dolaşık, beni korkutuyorsun! Çabuk olun, buhar Gdansk'a gidiyor! Biri bana sarılmadan onu yakalamalıyız!",
+   "kork"
+  ]
+ ],
+ "sure": 14
+}

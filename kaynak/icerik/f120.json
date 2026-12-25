@@ -1,0 +1,44 @@
+{"n":120,
+"kur":{
+"0.12":"“The unemployed” bütün işsizler, yani “they”: “need”, “needs” değil. Bir topluluğun önünde “an” da duramaz.",
+"0.14":"Herhangi bir deveyi anlatıyoruz: “a camel”. “Can” varken fiil yalın kalır, “walks” olmaz; “camel” sesli harfle başlamadığı için “an” da olmaz.",
+"1.12":"İkili donmuştur: “sooner or later”, er geç. Aradaki söz “and” değil “or”, ikinci söz de “late” değil “later”.",
+"1.13":"Ara sıra: “now and then”. Bu ikiliyi hep “and” bağlar. “Or later” ise “ya da daha sonra” gibi bambaşka bir anlama kayar."
+},
+"bosluk":[
+[
+"Defter, turisti bir hayvan türü gibi tanıtıyor; belgesel dili “the tourist” der. “Tourist” sessiz harfle başlar, “an” almaz.",
+"Fiil “are” ve arkada “they” var: çoğul ve takısız “tourists”. Tekil biçimler “are” ile yan yana gelemez.",
+"“Tourist” tekil ve arkada “it” var: herhangi biri, “a tourist”. “All” ve “many” çoğul isim isterdi.",
+"Tarçın sayılmaz: ne “a cinnamon” ne de “cinnamons” olur. Genel konuşurken takısız kalır.",
+"“The young” tek bir genç değil, gençlerin hepsi: “they are” gibi düşün, bu yüzden “is” olmaz.",
+"“The elderly” yaşlıların hepsi, yani “they sit”. Fiil -s almaz; tek başına “sitting” de cümle kurmaz.",
+"Fransızların hepsi: “the French”. Bu söz tek kişiyi anlatmadığı için “a” ya da “every” almaz.",
+"“The British” bütün İngilizler demek ve -s almaz. “Britain” ise halkın değil, ülkenin adı."
+],
+[
+"Ufak tefek şeyler: “bits and pieces”. İki parça da çoğul kalır, “bit” tek başına çoğul “pieces” ile eşleşmez.",
+"Sağ salim: “safe and sound”. Buradaki “sound” sağlam demek; “noise” gürültü olurdu, -s de almaz.",
+"Kafa dinlemek: “peace and quiet”. “Quiet” burada isim; “silent” sıfat, “quietly” ise zarf, ikiliye girmez.",
+"Er geç: “sooner or later”. İki parça da -er taşır; “soon” ya da “earlier” bu donmuş kalıbı bozar.",
+"Genel olarak: “by and large”. Virgüllerin arasında bir ara söz duruyor; önündeki söz hep “by”.",
+"İniş çıkışlar: “ups and downs”. Çıkışın karşısında “lows” değil “downs” durur, ikisi de çoğuldur.",
+"Biraz ver, biraz al: “give and take”. İki fiil de yalın biçimiyle donmuş, “giving” yanına “take” gelmez.",
+"Gidip gelmek: “back and forth”. “Forth” ileri demek; geri ve ileri birlikte tek bir yolculuk resmi çizer."
+]
+],
+"don":{
+"0.0":"“Old people” yerine “the elderly”. “People” düştü ama anlam hâlâ çoğul, bu yüzden fiil “need” olarak kalır.",
+"0.1":"“-ese” ile biten ulus adı -s almaz, önüne “the” ister: “the Japanese”. Yalnız “Japanese” dersen dil de anlaşılabilir.",
+"0.2":"İcat edilen tek bir tekerlek değil, fikrin kendisi: “the wheel”. Kimin icat ettiği belli olmadığı için “was invented”.",
+"0.3":"“The ant” tekildi, bu yüzden “its” dedik. “Ants” çoğul olunca “its” de “their” olur; “an” almaz, “the” de istemez.",
+"0.4":"“Who have no job” tek söze sığar: “unemployed”. Başına “the” gelince bütün işsizler olur ve “people” gerekmez.",
+"0.5":"Tek kişiden topluluğa geçtik: “the deaf” yani “they”. Bu yüzden “doesn't” gider, “don't” gelir.",
+"1.0":"“One day” yani günün birinde, kaçış yok: “sooner or later”. Türkçedeki er geç gibi sırası hiç değişmez.",
+"1.1":"“Advantages and disadvantages” uzun yolu, “pros and cons” kısası. İkisi de -s ile gelir ve “pros” hep önde durur.",
+"1.2":"“Without any harm” yani burnu bile kanamadan: “safe and sound”. “Safely” değil, çünkü nasıl olduklarını anlatıyoruz.",
+"1.3":"“In general” yerine “by and large”. Başa geçince virgülle ayrılır, sonra cümle hiç değişmeden sürer.",
+"1.4":"“Many times” yani defalarca: “time and again”. Buradaki “time” tekil kalır, “times and again” denmez.",
+"1.5":"“Had enough” bıkmışsın demek: “sick and tired of”. Arkasına “of” gelir; hasta ya da yorgun olman gerekmez."
+}
+}

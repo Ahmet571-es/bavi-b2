@@ -1,0 +1,447 @@
+{
+ "n": 111,
+ "ad": "An Hour With a Door",
+ "adtr": "Kapısı Olan Bir Saat",
+ "motif": {
+  "ad": "The Pause",
+  "adtr": "Duraklama",
+  "e": "⏸️",
+  "soz": "Don't fill every silence. Some of them are already full.",
+  "tr": "Her sessizliği doldurma. Bazıları zaten doludur."
+ },
+ "duvar": "bahce",
+ "giris": [
+  [
+   "anlat",
+   "A whitewashed courtyard in Seville. Forty-three degrees, one orange tree, not a single open eye. In the wall there is a door, snoring.",
+   "Sevilla'da badanalı bir avlu. Kırk üç derece, tek bir portakal ağacı ve açık olan tek bir göz bile yok. Duvarda bir kapı var ve horluyor."
+  ],
+  [
+   "bavi",
+   "I pushed it, Captain. It turned over and went on sleeping.",
+   "İttim Kaptan. Öbür yanına dönüp uyumaya devam etti."
+  ],
+  [
+   "linnet",
+   "Do you hear that? Nothing. I used to sell this in gray boxes. I would rather not be locked in with it.",
+   "Duyuyor musunuz? Hiçbir şey. Eskiden bunu gri kutularda satardım. Onunla aynı yere kapatılmasam daha iyi olurdu.",
+   "kork"
+  ],
+  [
+   "linnet",
+   "Ada wrote that this room is an hour, and that whoever hurries walks straight past it.",
+   "Ada bu odanın bir saat olduğunu, acele edenin de önünden geçip gittiğini yazmış."
+  ],
+  [
+   "tangle",
+   "That settles it. Let's be slow. And let's be quick about it!",
+   "Tamam, karar verildi. Yavaş oluyoruz. Hem de çabucak!",
+   "kiz"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "tabela",
+   "e": "🪧",
+   "ad": "a notice for visitors",
+   "adtr": "ziyaretçiler için bir duyuru",
+   "x": 12,
+   "y": 18,
+   "tip": "not",
+   "m": "Dear visitors, please do not knock. In this street the shops close at two. We do not sit down to eat until twenty-five to three, because in this heat even lunch has to be discussed first. Twenty minutes later, hardly anybody is still awake. If you do meet somebody who is, be kind to him. He must be a tourist.",
+   "tr": "Sayın ziyaretçiler, lütfen kapıyı çalmayın. Bu sokakta dükkânlar ikide kapanır. Üçe yirmi beş kalaya kadar sofraya oturmayız, çünkü bu sıcakta öğle yemeğinin bile önce konuşulması gerekir. Bundan yirmi dakika sonra neredeyse uyanık kimse kalmaz. Uyanık birine rastlarsanız ona iyi davranın. Turist olmalı."
+  },
+  {
+   "id": "saat",
+   "e": "🕰️",
+   "ad": "a clock that is lying down",
+   "adtr": "yatıp uzanmış bir saat",
+   "x": 50,
+   "y": 18,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "pano",
+   "e": "🎛️",
+   "ad": "the siesta board",
+   "adtr": "öğle uykusu panosu",
+   "x": 88,
+   "y": 32,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "liste",
+   "e": "📝",
+   "ad": "house rules without commas",
+   "adtr": "virgülsüz ev kuralları",
+   "x": 69,
+   "y": 18,
+   "tip": "not",
+   "m": "House rules of Dolores, written down by her nephew, who is always in a hurry and has no time for commas:\nwhen I sleep I switch off the fan never the fountain always the radio never the lamp always the bell never wake me before four",
+   "tr": "Dolores'in ev kuralları; hep acelesi olan ve virgüle vakti olmayan yeğeni yazmış:\nuyurken kapatırım vantilatörü asla fıskiyeyi her zaman radyoyu asla lambayı her zaman zili asla beni dörtten önce uyandırmak"
+  },
+  {
+   "id": "telefon",
+   "e": "☎️",
+   "ad": "a phone with a recorded call",
+   "adtr": "kayıtlı bir görüşme bulunan telefon",
+   "x": 88,
+   "y": 60,
+   "tip": "ses",
+   "kim": "k",
+   "m": "Pepa? It's Dolores. Did I wake you? …\nGood. Now listen. Yesterday nobody woke me, so I slept right through my own birthday party. Thirty guests stood there at half past three and sang to an empty chair! That must never happen again. …\nI know, I know, you're sorry. One more thing, Pepa. There was an orange cake in the kitchen. A whole one. Did you eat it? …\nPepa? …\nDon't tell me about the weather. …\nYou know, my dear, people who haven't eaten a cake say so at once. …\nYou haven't said a word? Exactly. Thank you. That was an answer.",
+   "tr": "Pepa? Ben Dolores. Uyandırdım mı? …\nİyi. Şimdi dinle. Dün beni kimse uyandırmadı, ben de kendi doğum günü partimi baştan sona uyuyarak kaçırdım. Saat üç buçukta otuz misafir ayakta durup boş bir sandalyeye şarkı söylemiş! Bu bir daha asla olmamalı. …\nBiliyorum, biliyorum, üzgünsün. Bir şey daha, Pepa. Mutfakta portakallı bir kek vardı. Bütün bir kek. Onu sen mi yedin? …\nPepa? …\nBana havadan bahsetme. …\nBiliyor musun canım, keki yememiş insanlar bunu hemen söyler. …\nTek kelime etmedin mi? Aynen öyle. Teşekkür ederim. Bu da bir cevaptı."
+  },
+  {
+   "id": "rapor",
+   "e": "📋",
+   "ad": "the staff report",
+   "adtr": "çalışanlar raporu",
+   "x": 12,
+   "y": 46,
+   "tip": "not",
+   "m": "Staff report, by Dolores.\nManolo works hard. He used to be late, but lately he has been here before the sun.\nRocío hardly works. Lately she has been late every single day.\nCurro, the gardener, hardly ever stops working, and as he never goes home, he is always on time.\nPepa finds work hard and therefore hardly does any, though she has never been late for it.\nBenito, the doorman, has hardly lifted a finger since spring, except to write. He cannot be late. He lives in the doorway.",
+   "tr": "Çalışanlar raporu, yazan Dolores.\nManolo çok çalışır. Eskiden geç kalırdı ama son zamanlarda güneşten önce burada.\nRocío neredeyse hiç çalışmaz. Son zamanlarda her gün geç kaldı.\nBahçıvan Curro çalışmayı neredeyse hiç bırakmaz, eve de hiç gitmediği için hep vaktinde buradadır.\nPepa işi zor bulur, bu yüzden neredeyse hiç iş yapmaz, ama iş yapmamaya da hiç geç kalmamıştır.\nKapıcı Benito bahardan beri yazı yazmak dışında parmağını neredeyse kıpırdatmadı. Geç kalması imkânsız. Zaten kapının ağzında yaşıyor."
+  },
+  {
+   "id": "kasa",
+   "e": "🗄️",
+   "ad": "a drawer with three dials",
+   "adtr": "üç haneli şifresi olan bir çekmece",
+   "x": 31,
+   "y": 76,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "defter",
+   "e": "📓",
+   "ad": "the doorman's notebook",
+   "adtr": "kapıcının defteri",
+   "x": 12,
+   "y": 76,
+   "gizli": true,
+   "tip": "not",
+   "m": "Doorman's notebook.\nTwenty to three: a boy brings lemon ice cream.\nTen to three: an orange falls on Manolo.\nBy three all four of them are lying in the shade, snoring beautifully.\nTen past three: the telephone rings for a long time.\nTwenty past: rain, the first since spring. It lasts exactly one minute. Nobody moves.\nAnd yet I have the feeling that one of the four has been awake the whole time. I sit too far away to see who.\nBenito.",
+   "tr": "Kapıcının defteri.\nÜçe yirmi kala: Bir çocuk limonlu dondurma getiriyor.\nÜçe on kala: Manolo'nun üstüne bir portakal düşüyor.\nSaat üç olduğunda dördü de çoktan gölgede yatmış, güzelce horluyor.\nÜçü on geçe: Telefon uzun uzun çalıyor.\nYirmi geçe: Yağmur, bahardan beri ilk kez. Tam bir dakika sürüyor. Kimse kıpırdamıyor.\nYine de içimde dördünden birinin baştan beri uyanık olduğuna dair bir his var. Kim olduğunu görmek için fazla uzakta oturuyorum.\nBenito."
+  },
+  {
+   "id": "uyuyan",
+   "e": "😴",
+   "ad": "four sleepers in the shade",
+   "adtr": "gölgede uyuyan dört kişi",
+   "x": 50,
+   "y": 62,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kedi",
+   "e": "🐈",
+   "ad": "a cat lying on a keyhole",
+   "adtr": "bir anahtar deliğinin üstünde yatan kedi",
+   "x": 69,
+   "y": 76,
+   "tip": "bak",
+   "m": "A fat ginger cat is asleep on a keyhole. After long and difficult negotiations she lifts one paw. The keyhole is only painted on the tile. She has known that all along.",
+   "tr": "Şişman, turuncu bir kedi bir anahtar deliğinin üstünde uyuyor. Uzun ve zorlu görüşmelerden sonra bir patisini kaldırıyor. Anahtar deliği meğer çininin üstüne boyanmış bir resimmiş. O bunu baştan beri biliyordu."
+  },
+  {
+   "id": "testi",
+   "e": "🏺",
+   "ad": "a clay jar that listens",
+   "adtr": "dinleyen bir toprak testi",
+   "x": 69,
+   "y": 60,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 4
+  },
+  {
+   "id": "ada",
+   "e": "✉️",
+   "ad": "a letter in Ada's handwriting",
+   "adtr": "Ada'nın el yazısıyla bir mektup",
+   "x": 50,
+   "y": 44,
+   "gizli": true,
+   "tip": "not",
+   "m": "Welcome to my ninth room. You have been looking for its walls. It has none. It is an hour, and you have just spent it well. This door has been pushed, kicked and shouted at. It has heard “Hurry up!” and “Not now!” in every language, and it simply goes on sleeping. Tell it the opposite: that it may be as slow as it likes, and that you are in no hurry yourselves. Then do the hardest thing there is. Nothing.",
+   "tr": "Dokuzuncu odama hoş geldiniz. Duvarlarını arıyordunuz. Duvarı yok. O bir saat ve siz onu az önce güzelce geçirdiniz. Bu kapı itildi, tekmelendi, ona bağırıldı. Her dilde “Çabuk ol!” ve “Şimdi olmaz!” sözlerini duydu ve uyumaya devam ediyor. Ona tersini söyleyin: İstediği kadar yavaş olabileceğini, sizin de hiç acelenizin olmadığını. Sonra da dünyanın en zor işini yapın. Hiçbir şey."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "a door that is snoring",
+   "adtr": "horlayan bir kapı",
+   "x": 31,
+   "y": 46,
+   "tip": "kilit",
+   "k": 5
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "saat",
+   "yon": "The clock refuses to be hurried. Set it to the moment when this street falls asleep.",
+   "yontr": "Saat acele ettirilmeyi reddediyor. Onu bu sokağın uykuya daldığı ana ayarla.",
+   "c": "2:55",
+   "gerek": [
+    "tabela"
+   ],
+   "ipucu": [
+    "Sokağın alışkanlıkları bir yerde yazılı.",
+    "Ziyaretçi duyurusunda iki ayrı bilgi var: sofraya ne zaman oturuluyor ve bundan ne kadar sonra kimse uyanık kalmıyor?",
+    "“Twenty-five to three” üçe yirmi beş var demek. Bunun üstüne yirmi dakika ekle."
+   ],
+   "tuzak": {
+    "3:45": "“Twenty-five to three” üçü yirmi beş geçe değil, üçe yirmi beş var demektir: 2:35. Yirmi dakikayı bunun üstüne ekle.",
+    "2:35": "O saatte daha sofraya yeni oturuyorlar. “Hardly anybody is still awake” sözünün hangi an için söylendiğine bak.",
+    "2:20": "İkide yalnızca dükkânlar kapanıyor. Yirmi dakika sofraya oturdukları andan sonra sayılıyor."
+   },
+   "neden": "“Not until twenty-five to three”: üçe yirmi beş kaladan (2:35) önce sofraya oturmuyorlar. “Twenty minutes later” 2:55 eder. “Hardly anybody is awake” ise neredeyse kimse uyanık değil, yani sokak uyudu demektir.",
+   "ac": [
+    "uyuyan"
+   ],
+   "cikti": [
+    "The clock sighs, folds its hands and closes its face. In the shade, four people begin to snore.",
+    "Saat iç geçiriyor, kollarını kavuşturup yüzünü kapatıyor. Gölgede dört kişi horlamaya başlıyor."
+   ]
+  },
+  {
+   "tur": "sayi",
+   "yon": "Three numbers from the staff report: how many work hard, how many hardly work, and how many have been late lately?",
+   "yontr": "Çalışanlar raporundan üç sayı: Kaç kişi çok çalışıyor, kaç kişi neredeyse hiç çalışmıyor, kaç kişi son zamanlarda geç kaldı?",
+   "c": "231",
+   "gerek": [
+    "rapor"
+   ],
+   "ipucu": [
+    "Raporda beş kişi var. Birbirine çok benzeyen iki kelimeye dikkat et.",
+    "“Hard” çok, sıkı demek; “hardly” neredeyse hiç. “Late” geç, “lately” son zamanlarda. Her kişi için bunları tek tek işaretle.",
+    "Curro neredeyse hiç durmuyor, yani çok çalışanlardan. Manolo eskiden geç kalırdı, artık kalmıyor."
+   ],
+   "tuzak": {
+    "321": "“Hardly works” çok çalışır değil, neredeyse hiç çalışmaz demektir. “Finds work hard” da işi zor bulur demek, yani Pepa çok çalışanlardan değil.",
+    "141": "Curro “hardly ever stops working”: çalışmayı neredeyse hiç bırakmıyor. O, çok çalışanlardan biri.",
+    "232": "Manolo “used to be late”: eskiden geç kalırdı. “Lately” ise son zamanları anlatır ve artık güneşten önce geliyor.",
+    "221": "“Has hardly lifted a finger” parmağını neredeyse hiç kıpırdatmadı demektir. Kapıcı Benito da neredeyse hiç çalışmayanlardan."
+   },
+   "neden": "“Works hard” çok çalışır, “hardly works” neredeyse hiç çalışmaz demektir. Çok çalışan iki kişi: Manolo ve durmak bilmeyen Curro. Neredeyse hiç çalışmayan üç kişi: Rocío, Pepa, Benito. Son zamanlarda geç kalan (late lately) yalnızca Rocío: 231.",
+   "ac": [
+    "defter"
+   ],
+   "cikti": [
+    "The drawer slides open, taking its time. Inside lies the notebook of Benito, the doorman.",
+    "Çekmece hiç acele etmeden açılıyor. İçinde kapıcı Benito'nun defteri var."
+   ]
+  },
+  {
+   "tur": "salter",
+   "yon": "Switch on what Dolores leaves on while she sleeps. Switch off what she switches off.",
+   "yontr": "Dolores'in uyurken açık bıraktıklarını aç, kapattıklarını kapat.",
+   "k": [
+    [
+     "the fan above the table",
+     "masanın üstündeki vantilatör",
+     1
+    ],
+    [
+     "the fountain",
+     "fıskiye",
+     0
+    ],
+    [
+     "the radio",
+     "radyo",
+     1
+    ],
+    [
+     "the lamp in the corner",
+     "köşedeki lamba",
+     0
+    ],
+    [
+     "the bell",
+     "zil",
+     1
+    ]
+   ],
+   "gerek": [
+    "liste",
+    "telefon"
+   ],
+   "ipucu": [
+    "Virgülsüz kurallar iki türlü okunabilir. Hangisinin doğru olduğunu başka bir eşya söylüyor.",
+    "Listenin son sözlerine bak: “never wake me” mi, yoksa “… never. Wake me” mi? Dolores telefonda uyandırılmak isteyip istemediğini belli ediyor.",
+    "Dolores dörtten önce uyandırılmak istiyor. O hâlde “never” zile ait. Sondan başa doğru git: Her “never” ve “always” kendinden önceki eşyaya ait."
+   ],
+   "neden": "Dolores partisini kaçırdığı için uyandırılmak istiyor: “… the bell never. Wake me before four!” O hâlde duraklama hep “never/always” sözünden sonra geliyor: vantilatörü, radyoyu ve zili hiç kapatmıyor; fıskiyeyi ve lambayı her zaman kapatıyor.",
+   "ac": [
+    "testi"
+   ],
+   "cikti": [
+    "The fan turns, the radio hums, the fountain falls silent. As the water sinks, a clay jar comes up for air.",
+    "Vantilatör dönüyor, radyo mırıldanıyor, fıskiye susuyor. Su çekilirken bir toprak testi nefes almak için ortaya çıkıyor."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "They are talking in their sleep, but one is pretending. Rule out three: who mentions something that a real sleeper would have missed?",
+   "yontr": "Uykularında konuşuyorlar ama biri numara yapıyor. Üçünü ele: Gerçekten uyuyan birinin kaçıracağı bir şeyden kim söz ediyor?",
+   "k": [
+    [
+     "Manolo",
+     "Careful… here comes another orange… that's my head, not a basket…",
+     "Dikkat… bir portakal daha geliyor… o benim kafam, sepet değil…",
+     "e"
+    ],
+    [
+     "Rocío",
+     "Two scoops, please… lemon… no, don't wait for a tip…",
+     "İki top lütfen… limonlu… hayır, bahşiş bekleme…",
+     "k"
+    ],
+    [
+     "Curro",
+     "One minute… that's not rain, that's an insult… my poor tomatoes…",
+     "Bir dakika… buna yağmur denmez, bu bir hakaret… zavallı domateslerim…",
+     "e"
+    ],
+    [
+     "Pepa",
+     "If that phone rings, I'm not here… I've moved… to Norway…",
+     "O telefon çalarsa ben yokum… taşındım… Norveç'e…",
+     "k"
+    ]
+   ],
+   "c": 2,
+   "gerek": [
+    "defter"
+   ],
+   "ipucu": [
+    "Biri rüya görmüyor, haber veriyor.",
+    "Kapıcının defterinde hangi olaylar üçten önce, hangileri üçten sonra oldu? Üçte hepsi çoktan uyumuş olmalıydı.",
+    "Portakal ve dondurma üçten önceydi. Telefon için yalnızca “if” deniyor. Geriye üçten sonra olan ve gerçekten bilinen tek bir olay kalıyor."
+   ],
+   "tuzak": {
+    "3": "Pepa “if that phone rings” diyor: “çalarsa”. Bu bir olasılık; telefonun gerçekten çaldığını bildiğini göstermiyor.",
+    "0": "Portakal üçe on kala düştü. Manolo o sırada daha uyumamıştı, bunu rüyasında görebilir.",
+    "1": "Limonlu dondurma üçe yirmi kala geldi. Rocío o sırada uyanıktı."
+   },
+   "neden": "“By three” üç olduğunda hepsi çoktan uyumuş demektir. Portakal ve dondurma bundan önceydi, Pepa ise yalnızca “if” diyor. Bir dakikalık yağmur üçü yirmi geçe yağdı. Bunu bilen Curro uyumuyordu.",
+   "cikti": [
+    "Curro opens one eye, puts a finger to his lips and, without a sound, lifts the heavy beam off the door.",
+    "Curro tek gözünü açıyor, parmağını dudağına götürüyor ve hiç ses çıkarmadan kapının ağır sürgüsünü kaldırıyor."
+   ]
+  },
+  {
+   "tur": "kelime",
+   "yon": "“Did you eat the cake?” The jar wants to hear Pepa's answer, the one she never said aloud. One word.",
+   "yontr": "“Keki sen mi yedin?” Testi Pepa'nın cevabını duymak istiyor, hiç yüksek sesle söylemediği cevabı. Tek kelime.",
+   "c": [
+    "yes",
+    "yep",
+    "yeah"
+   ],
+   "gerek": [
+    "telefon"
+   ],
+   "ipucu": [
+    "Telefonda Pepa'yı hiç duymuyoruz. Yine de Dolores bir cevap aldığını söylüyor.",
+    "Dolores'e göre keki yemeyenler ne yapar? Pepa bunu yaptı mı?",
+    "Yemeyen hemen “hayır” derdi. Pepa ise havadan söz etti ve sustu. Demek ki cevabı …"
+   ],
+   "tuzak": {
+    "no": "Hayır diyecek olsaydı hemen söylerdi: “People who haven't eaten a cake say so at once.” Pepa ise sustu.",
+    "nothing": "Pepa hiçbir şey söylemedi, doğru. Ama Dolores “That was an answer” diyor. Bu suskunluk hangi cevaptı?",
+    "silence": "Pepa sustu, doğru. Ama testi bu suskunluğun ne dediğini soruyor: “Did you eat the cake?”",
+    "evet": "Cevap bu! Şimdi onu İngilizce söyle."
+   },
+   "neden": "Dolores “People who haven't eaten a cake say so at once” diyor: Yemeyen bunu hemen söyler. Pepa ise duraklıyor ve havadan söz ediyor. “That was an answer”: Bu duraklamanın anlamı “yes”.",
+   "ac": [
+    "ada"
+   ],
+   "cikti": [
+    "“Thank you,” says the jar. “It wasn't so hard, was it?” It coughs up some orange sugar and a perfectly dry letter.",
+    "“Teşekkür ederim,” diyor testi. “O kadar da zor değilmiş, değil mi?” Öksürüp biraz portakallı şeker ve kupkuru bir mektup çıkarıyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The door has had enough of orders. Tell it the opposite of “Hurry up!” in six words, and mean it.",
+   "yontr": "Kapı emirlerden bıktı. Ona “Çabuk ol!” sözünün tersini altı kelimeyle ve içinden gelerek söyle.",
+   "c": "Take your time, we can wait.",
+   "ek": [
+    "hurry",
+    "cannot",
+    "faster"
+   ],
+   "alt": [
+    "We can wait, take your time."
+   ],
+   "gerek": [
+    "ada"
+   ],
+   "ipucu": [
+    "Ada kapıya ne söyleneceğini iki parça hâlinde anlatıyor.",
+    "Önce “istediğin kadar yavaş ol”, sonra “bizim acelemiz yok”. İngilizcede acele etme demek için “time” kelimesi kullanılır.",
+    "“Take your …” ile başla. İkinci yarıda bekleyebileceğimizi söyle."
+   ],
+   "tuzak": {
+    "Take your time, we cannot wait.": "“We cannot wait” bekleyemeyiz, sabırsızlanıyoruz demektir. Kapı bunu “Çabuk ol!” diye duyar. Oysa sizin hiç aceleniz yok.",
+    "Take your time, we cannot hurry.": "“We cannot hurry” acele edemeyiz demektir, yani istesek de elimizden gelmez. Ada ise beklemeye hazır olduğunuzu söylemeni istiyor.",
+    "Take your time, we can hurry.": "“We can hurry” acele edebiliriz demektir ve cümlenin güzel başlangıcını bozar. Ada'nın mektubunda sizin hiç aceleniz yok.",
+    "Take your time.": "Başlangıç çok güzel! Ama Ada iki şey istiyor: Kapı istediği kadar yavaş olabilir, sizin de aceleniz yok. İkinci yarıyı da söyle."
+   },
+   "neden": "“Take your time” zamanını al değil, acele etme demektir: Ada'nın “as slow as it likes” dediği şey. “We can wait” ise bizim acelemiz yok demek. Kapı bunu ilk kez duyuyor.",
+   "cikti": [
+    "The snoring stops. For a while, absolutely nothing happens. It happens very beautifully.",
+    "Horlama kesiliyor. Bir süre hiçbir şey olmuyor. Ama o hiçbir şey çok güzel oluyor."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "tangle",
+   "Is something supposed to happen now, or…",
+   "Şimdi bir şey mi olması gerekiyor, yoksa…"
+  ],
+  [
+   "linnet",
+   "It is happening. Listen.",
+   "Oluyor zaten. Dinle."
+  ],
+  [
+   "anlat",
+   "Then the door yawns, stretches and opens all by itself. On the step lies the Pause, warm as a stone in the sun.",
+   "Sonra kapı esniyor, geriniyor ve kendi kendine açılıyor. Eşikte Duraklama yatıyor, güneşte kalmış bir taş gibi sıcacık."
+  ],
+  [
+   "linnet",
+   "I sold silence by the box for years. My boxes were empty. This one has somebody in it.",
+   "Yıllarca kutu kutu sessizlik sattım. Benim kutularım boştu. Bunun içinde biri var.",
+   "uz"
+  ],
+  [
+   "bavi",
+   "Then you keep it, Linnet. In your pocket. The rest of us would only talk it to pieces.",
+   "O zaman sende kalsın Linnet. Cebinde. Biz olsak konuşa konuşa parçalardık.",
+   "gul"
+  ],
+  [
+   "anlat",
+   "Linnet doesn't answer. It takes her four long seconds, and it is the nicest thing she has ever said.",
+   "Linnet cevap vermiyor. Bu dört uzun saniye sürüyor ve bugüne kadar söylediği en güzel şey oluyor."
+  ],
+  [
+   "bavi",
+   "Captain, now that it's so quiet: do you hear water? It sounds as if it were telling somebody a secret. In Granada, I think!",
+   "Kaptan, ortalık bu kadar sessizken: Su sesi duyuyor musun? Sanki birine sır veriyor. Galiba Granada'da!"
+  ]
+ ],
+ "sure": 14
+}

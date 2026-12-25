@@ -1,0 +1,39 @@
+{"n":141,
+"kur":{
+"0.12":"“Kimden” sözündeki “-den”, “from” olup sona gider. “Did” geçmişi taşıdığı için “get” yalın kalır, “got” olmaz.",
+"0.13":"Soruyu “do you think” sordu. Kalan parça düz sıra ister: “he hid the key”. Yeni bir “did” gerekmez.",
+"1.12":"“No” ardından isim gelir: “effect”. “Affect” etkilemek demek olan fiildir. Etkilenen şeyi de “to” değil “on” bağlar.",
+"1.13":"Cetvelini kaybeden bir insan: “principal”. “Principle” ilke demek. Kaybetmek de tek o ile yazılır: “loses”."
+},
+"bosluk":[
+["“Does” zaten -s ekini aldı, fiil yalın kalır: “belong”. “Kime ait” derken “to” da sorunun sonunda bekler.",
+"Koyan kişiyi soruyor: “who put it there”. “Was put” olsaydı koyan değil konulan sorulurdu, “putting” ise tek başına fiil olmaz.",
+"“What … for” ne için demek. “Why” eklenirse iki soru üst üste biner, “to” ise burada bir amaç göstermez.",
+"“What is inside”: “what” burada özne, hemen ardından “is” gelir. “Be” çekilmeden kalamaz, “does” ise yarım kalır.",
+"Arkada düz sıra var: “it is always warmer”. Bunu yalnız “how come” taşır; “how on earth” ardından “is it” gelirdi.",
+"“What makes him think that” ona bunu düşündüren şeyi söyler. “What does” olsaydı araya “him” değil “he” girerdi.",
+"“To be” ardından sıfat gelir: “precise”. “Precision” isim, “precisely” zarftır; kalıp ikisini de almaz.",
+"“Do you think” soruyu sordu, gerisi düzelir: “it will be”. “Will it be” dersen iç içe iki soru kurmuş olursun."],
+["Okulun başındaki insan: “principal”, içinde “pal” var. “Principle” ilkedir, bir okulu yönetemez.",
+"“Asla güvenme” bir kural, yani ilke: “principle”. “One” dediği için tekil kalır, “principals” ise müdürlerdir.",
+"“A surprising” ardından isim gelir: “effect”. “Affect” etkilemek demek olan fiil, sıfatın arkasına oturmaz.",
+"Aile bu anı yıllarca anlatacak: “historic”. “Historical” geçmişle ilgili demek, “historical novel” gibi.",
+"Uç oynuyor, yani gevşek: “loose”. “Lose” kaybetmek, “loss” ise kayıp demek; hiçbiri metal ucu anlatmaz.",
+"Madalyayı kaybetti mi diye soruyor: “lose”. “Did” ardından yalın fiil gelir, “loss” isimdir, “loose” ise gevşek.",
+"“Had” ardından 3. hâl gelir ve anlam etkilemek: “affected”. “Effect” isim olduğu için ona “-ed” takılmaz.",
+"Okul az harcıyor, madalyayı çikolatadan yapıyor: “economical”. “Economic” ise ekonomiyle ilgili demek."]
+],
+"don":{
+"0.0":"“Why” ikiye bölünür: “what” başa, “for” sona geçer. İkisini birden, “why … for” diye kullanma.",
+"0.1":"“How come” ardından soru sırası bozulur: “are you” yerine “you are” gelir.",
+"0.2":"“Did” düşer, geçmişi “wanted” taşır. “Do you think what” diye başlarsan soru evet ya da hayır bekler.",
+"0.3":"“Someone” yerine “who” geçer ve başa gider. “For” ise yerinden oynamaz, sorunun sonunda kalır.",
+"0.4":"“Do you think” soruyu sorduğu için “did he go” düzelir: “he went”. Soru kelimesi yine en başta kalır.",
+"0.5":"Kibar girişten sonra sıra düzelir: “is the nearest bank” yerine “the nearest bank is” gelir, “is” sona kayar.",
+"1.0":"“Affect” fiili gider, “has an” ardına “effect” ismi gelir. Etkilenen şeyi bu kez “on” bağlar.",
+"1.1":"Az yakıt kullanan araba tutumludur: “economical”. “Economic” ekonomiyle ilgili demek, bir arabayı anlatmaz.",
+"1.2":"Sıkı olmayan düğme gevşektir: “loose”, iki o ile. “Lose” yazarsan “kaybetmek” demiş olursun.",
+"1.3":"Dört kelimenin işini tek fiil görür: “affected”. “Had” önünde “have” olduğu için 3. hâl kalır, “on” da düşer.",
+"1.4":"Hep hatırlanacak gün tarihe geçer: “historic”. “Historical day” dersen yalnızca geçmişteki bir günü anlatırsın.",
+"1.5":"Güzel söz söylemek iltifattır ve ödenir: “paid her a compliment”. İ ile yaz, “complement” tamamlamak demek."
+}}

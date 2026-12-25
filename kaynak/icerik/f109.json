@@ -1,0 +1,43 @@
+{"n":109,
+"kur":{
+"0.12":"“Advice” sayılmaz, bu yüzden “advices” diye bir kelime yok. İki tane saymak için -s'i “piece” alır: “two pieces of advice”.",
+"0.13":"Kâğıdı saydıran kelime “sheet”: İki yaprak olunca “two sheets of paper” dersin. “Papers” gazeteler ya da makaleler olurdu.",
+"1.12":"“The thing” zaten o alet, bu yüzden “use” ardından “it” gelmez. “Use to” yanına da yalın fiil ister: “to dry”.",
+"1.13":"“For” ardından fiil -ing alır: “for cutting”. “Kind” ise aileyi söylerdi; sen biçimini söylüyorsun: “shaped like”."
+},
+"bosluk":[
+[
+"İşte biriken tecrübe sayılmaz: “no experience”. “Experiences” başından geçen olaylar, “experiment” ise laboratuvar deneyi olurdu.",
+"“Advice” elle tutulmaz, onu “a piece of” taşır. “Sheet” kâğıt ve cam için, “slice” ekmek ve peynir içindir.",
+"Adam iki porsiyon söylüyor, bu yüzden -s gelir: “two coffees”. Fincanı da saysaydı “two cups of coffee” derdi.",
+"Oturup okuduğu şey gazete: “the paper”. “Sheet of paper” boş bir yaprak olurdu, onda okuyacak bir şey yok.",
+"Kalıp hâlindeki sabunun ölçüsü “bar”. “Drop” damla, “sheet” ince yaprak; ikisi de atkıya sarılacak bir kalıbı anlatmaz.",
+"“Enough room” yeterli boş yer demek ve “a” almaz. “A room” bir oda olurdu, “chair” ise “enough” yanında -s isterdi.",
+"Bal fincana damlıyor: “one drop of honey”. “One” tek tane dediği için “drops” olamaz, “bar” da katı şeyleri sayar.",
+"Haftada üç kalıp satılıyor, üç olunca “bars” çoğul olur. “Sheet” hem tekil hem de sabun kalıbı için yanlış ölçü."
+],
+[
+"Ütünün ailesini söylüyor: “a kind of ship”. Baştaki “a” düşmez; “a bit of” ise “biraz, bir parça” demek olurdu.",
+"Ardından “traveling” geliyor. “For” -ing ile gider, “to” olsaydı yalın “travel” gelirdi.",
+"Ardında yalın “make” var, bu yüzden “to” gerekir. “For” seçseydin “for making” demen gerekirdi.",
+"Neyden yapıldığını soruyor, babam da “metal” diyor: “made of”. “Done” ve “used” malzeme anlatmaz.",
+"Biçim anlatan kalıp “is shaped like”. “Shape” burada -d olmadan duramaz, “look” ise “is” ile değil tek başına kullanılır: “it looks like”.",
+"“A bit like” “biraz benziyor” demek. “A kind” ardından “like” değil “of” gelir, “a much like” diye bir kalıp da yok.",
+"Bir şeyin adı “call” ile söylenir: “what you call it”. “Say” söz söylemektir, “name it” yazarsan nesneyi iki kez söylemiş olursun.",
+"Kâğıdın düz ve ince parçası “a sheet of paper”. “Bar” sabun ya da çikolata, “drop” ise sıvı içindir."
+]
+],
+"don":{
+"0.0":"“Some advice” saymadan söyler. Tek bir tavsiye demek için “a piece of” gerekir; “a useful advice” Türkçedeki “bir tavsiye”nin tuzağıdır.",
+"0.1":"“Room” burada oda değil, boş yer. Oda olsaydı “a room” derdin; yer anlamında “a” almaz: “no room”.",
+"0.2":"Kafede fincanı söylemene gerek yok: “two teas”, “a coffee”. Sayı “cup” yerine doğrudan içeceğe geçer, -s de onunla gelir.",
+"0.3":"“News” sonundaki -s'e rağmen tekildir ve “a news” olmaz. “A” kullanabilmek için araya “piece of” girer.",
+"0.4":"“How much” ölçer, “how many” sayar. “Luggage” sayılmadığı için saymayı “pieces of” üstlenir; “how many luggages” olmaz.",
+"0.5":"Başından geçen tek bir olay “an experience” olur. “I had strange experience” dersen “a” eksik kalır ve birikmiş tecrübe gibi duyulur.",
+"1.0":"Ad sorarken “how” değil “what” gelir: “What do you call this?” Türkçedeki “nasıl denir” seni yanıltmasın.",
+"1.1":"“People use” gidince araç başa geçer ve edilgen olur: “is used”. “For” kullandığın için fiil -ing alır: “for opening”.",
+"1.2":"“The shape of a heart” isimdi, şimdi “shaped” sıfat gibi çalışır ve yanına “like” ister. Biçim için “has” yerine “is” gelir.",
+"1.3":"“With it” gider, çünkü “the thing you use” zaten o aleti söylüyor. Sona ya da araya “it” eklersen aleti iki kez söylersin.",
+"1.4":"“Resemble” tek başına yeter ama “look” isimle bağlanmak için “like” ister: “looks like a small umbrella”.",
+"1.5":"İki kalıp aynı işi görür, yalnız fiilin biçimi değişir: “used to protect” ama “used for protecting”. “For protect” olmaz."
+}}

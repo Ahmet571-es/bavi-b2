@@ -1,0 +1,437 @@
+{
+ "n": 123,
+ "ad": "The Room of Careful Guesses",
+ "adtr": "Temkinli Tahminler Odası",
+ "motif": {
+  "ad": "The Maybe",
+  "adtr": "Belki",
+  "e": "🌗",
+  "soz": "Whoever says “maybe” has left a door open.",
+  "tr": "“Belki” diyen, bir kapıyı aralık bırakmıştır."
+ },
+ "duvar": "tas",
+ "giris": [
+  [
+   "anlat",
+   "The narrow gorge lets you through, and you step into a small room cut into red rock. Dust, labels, silence.",
+   "Dar geçit sizi bırakıyor, kızıl kayaya oyulmuş küçük bir odaya giriyorsunuz. Toz, etiketler, sessizlik."
+  ],
+  [
+   "crumb",
+   "Mm. It smells of “probably” in here. And, just a little, of hot metal.",
+   "Mm. Burası “herhâlde” kokuyor. Bir de, azıcık, kızgın metal.",
+   "sas"
+  ],
+  [
+   "bavi",
+   "He can't have gotten here before us, can he? We only stopped once, for a very small breakfast. Half an hour, at the most.",
+   "Buraya bizden önce varmış olamaz, değil mi? Yalnız bir kere durduk, o da küçücük bir kahvaltı için. En fazla yarım saat.",
+   "gul"
+  ],
+  [
+   "anlat",
+   "Behind you the stone door rolls shut, slowly, as though it were still thinking about it.",
+   "Arkanızda taş kapı yuvarlanarak kapanıyor; ağır ağır, sanki hâlâ kararsızmış gibi."
+  ],
+  [
+   "bavi",
+   "Could it be that we're locked in?",
+   "Acaba kilitli kalmış olabilir miyiz?",
+   "kork"
+  ],
+  [
+   "tangle",
+   "We could well be, judging by the handle. It seems to have been on the other side all along.",
+   "Kapının koluna bakılırsa pekâlâ olabiliriz. Kol en başından beri öbür taraftaymış anlaşılan."
+  ]
+ ],
+ "esya": [
+  {
+   "id": "tabela",
+   "e": "🪧",
+   "ad": "a sign by the entrance",
+   "adtr": "girişteki tabela",
+   "x": 13,
+   "y": 66,
+   "tip": "not",
+   "m": "Welcome to my collection of guesses. Clever people have always liked this room, and each of them has left me an opinion. Keep one thing in mind. Those who were perfectly sure had never looked, and they got everything wrong. The careful ones had looked twice, and they were right every single time.\nAda",
+   "tr": "Tahmin koleksiyonuma hoş geldiniz. Akıllı insanlar bu odayı hep sevmiştir, her biri de bana bir görüş bıraktı. Yalnız şunu aklınızda tutun. Kendinden tamamen emin olanlar hiç bakmamıştı ve her şeyi yanlış bildiler. Temkinli olanlar ise iki kere bakmıştı ve her seferinde haklı çıktılar.\nAda"
+  },
+  {
+   "id": "katalog",
+   "e": "📒",
+   "ad": "the catalog of the collection",
+   "adtr": "koleksiyonun kataloğu",
+   "x": 31,
+   "y": 52,
+   "tip": "not",
+   "m": "Steps, nine today.\nProfessor Rook: “Obviously there have always been nine.”\nDr. Amal: “It looks as though there were seven at first. The rest seem to have been added later.”\nLamps, six found.\nRook: “All of them were in use, no question about it.”\nAmal: “Judging by the smoke marks, all but one were in use.”\nDoors, one today.\nRook: “There has never been another.”\nAmal: “There appear to have been two, neither of which was locked in those days.”",
+   "tr": "Basamaklar, bugün dokuz tane.\nProfesör Rook: “Belli ki hep dokuz taneydi.”\nDr. Amal: “Başta yedi taneymiş gibi görünüyor. Kalanı sonradan eklenmişe benziyor.”\nLambalar, altı tane bulundu.\nRook: “Hepsi kullanılıyordu, tartışmasız.”\nAmal: “İs izlerine bakılırsa biri dışında hepsi kullanılıyormuş.”\nKapılar, bugün bir tane.\nRook: “Başka kapı hiç olmadı.”\nAmal: “Görünüşe göre iki kapı varmış, o zamanlar ikisi de kilitli değilmiş.”"
+  },
+  {
+   "id": "kayit",
+   "e": "🎙️",
+   "ad": "the guide's voice recorder",
+   "adtr": "rehberin ses kayıt cihazı",
+   "x": 87,
+   "y": 50,
+   "tip": "ses",
+   "kim": "k",
+   "m": "Nadia here, your guide, talking to a machine, because nobody else is awake. I let one visitor in this morning. A very polite gentleman, and a little warm. I didn't see him leave. What I did see, from down in the gorge, was the lamp in the room. It went out all by itself. By my watch it was five past seven. Mind you, my watch is ten minutes slow. It has been slow since my wedding day, which is why I still say that I was on time.",
+   "tr": "Ben Nadia, rehberiniz; bir makineyle konuşuyorum, çünkü başka uyanık kimse yok. Bu sabah içeri tek bir ziyaretçi aldım. Çok kibar bir beyefendi, biraz da sıcak. Çıktığını görmedim. Ama aşağıdan, geçitten, odadaki lambayı gördüm. Kendi kendine söndü. Benim saatime göre yediyi beş geçiyordu. Yalnız şunu da söyleyeyim, saatim on dakika geri. Düğün günümden beri geri; o gün vaktinde geldiğimi hâlâ bu yüzden söylerim."
+  },
+  {
+   "id": "kavanoz",
+   "e": "🏺",
+   "ad": "a tall clay jar",
+   "adtr": "uzun bir toprak küp",
+   "x": 14,
+   "y": 86,
+   "tip": "bak",
+   "m": "A clay jar, nearly as big as Bavi. It used to have two handles, only one of which is left. The top is open to the dust, and the jar doesn't seem ever to have had a lid.",
+   "tr": "Neredeyse Bavi kadar bir toprak küp. Eskiden iki kulpu varmış, yalnız biri kalmış. Üstü toza açık; görünüşe göre bu küpün hiçbir zaman kapağı olmamış."
+  },
+  {
+   "id": "deve",
+   "e": "🐪",
+   "ad": "a painting on the rock",
+   "adtr": "kayadaki bir resim",
+   "x": 28,
+   "y": 22,
+   "tip": "bak",
+   "m": "An animal, painted in red. Three people have written underneath.\n“Certainly a horse.”\n“Nonsense, a cow, no doubt about it.”\nAnd in small, careful letters: “Judging by its face, it appears to be offended.”",
+   "tr": "Kırmızıyla çizilmiş bir hayvan. Altına üç kişi yazı yazmış.\n“Kesinlikle at.”\n“Saçmalık, inek bu, hiç şüphe yok.”\nBir de küçük, özenli harflerle: “Yüzüne bakılırsa gücenmişe benziyor.”",
+   "f": "hue-rotate(-20deg) saturate(2) brightness(.8)"
+  },
+  {
+   "id": "lamba",
+   "e": "🪔",
+   "ad": "the instructions for the lamp",
+   "adtr": "lambanın kullanma kılavuzu",
+   "x": 50,
+   "y": 44,
+   "gizli": true,
+   "tip": "not",
+   "m": "The lamp in this room lights itself as soon as somebody comes in. When the last person has left, it goes on burning for another twenty minutes, in case they have forgotten their hat. Please do not blow it out. It takes that personally.",
+   "tr": "Bu odadaki lamba, içeri biri girer girmez kendiliğinden yanar. Son kişi çıktıktan sonra, belki şapkasını unutmuştur diye yirmi dakika daha yanmaya devam eder. Lütfen üfleyip söndürmeyin. Üstüne alınıyor."
+  },
+  {
+   "id": "mektup",
+   "e": "✉️",
+   "ad": "a letter from Dr. Amal",
+   "adtr": "Dr. Amal'dan bir mektup",
+   "x": 34,
+   "y": 70,
+   "gizli": true,
+   "tip": "not",
+   "m": "Dear Ada,\nI believe I have understood your big door. For thirty years I guessed about other people: they may have been farmers, they may have been tired. Never once did I use that little phrase about myself and my own mistakes. When I finally did, leaving some room for doubt, the door opened at once. Professor Rook tries it every summer with “must” and “surely.” It doesn't even tremble.\nYours, Amal",
+   "tr": "Sevgili Ada,\nGaliba büyük kapını anladım. Otuz yıl boyunca başkaları hakkında tahmin yürüttüm: Çiftçi olabilirler, yorgun olabilirler, dedim. O küçük kalıbı bir kere olsun kendim ve kendi hatalarım için kullanmadım. Sonunda, şüpheye de biraz yer bırakarak kullanınca kapı hemen açıldı. Profesör Rook her yaz “must” ve “surely” ile deniyor. Kapı titremiyor bile.\nSevgiler, Amal"
+  },
+  {
+   "id": "kart",
+   "e": "📇",
+   "ad": "a perfectly smooth visiting card",
+   "adtr": "kusursuz düzlükte bir kartvizit",
+   "x": 70,
+   "y": 47,
+   "gizli": true,
+   "tip": "not",
+   "m": "Smooth and Sons.\nThe sentence on this little door was wrong until this morning. There is now absolutely nothing in here. I have made sure of that. The big door asked me to admit something about myself, which I could not honestly do. I used the old second door instead, and ironed it shut behind me.\nGood day. F.",
+   "tr": "Pürüzsüz ve Oğulları.\nBu küçük kapıdaki cümle bu sabaha kadar yanlıştı. Artık burada kesinlikle hiçbir şey yok. Bundan bizzat emin oldum. Büyük kapı benden kendim hakkında bir itiraf istedi; dürüst kalarak bunu yapamazdım. Onun yerine eski ikinci kapıyı kullandım ve arkamdan ütüleyip kapattım.\nİyi günler. Ü."
+  },
+  {
+   "id": "sandik",
+   "e": "🧰",
+   "ad": "a chest with three wheels",
+   "adtr": "üç şifre tekerleği olan sandık",
+   "x": 52,
+   "y": 82,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "kutuk",
+   "e": "📖",
+   "ad": "the visitors' book, not part of the collection",
+   "adtr": "ziyaretçi defteri, koleksiyona dâhil değil",
+   "x": 66,
+   "y": 66,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "saat",
+   "e": "🕰️",
+   "ad": "a clock that has stopped",
+   "adtr": "durmuş bir saat",
+   "x": 51,
+   "y": 19,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "kapiciklar",
+   "e": "🧱",
+   "ad": "five little stone doors",
+   "adtr": "beş küçük taş kapı",
+   "x": 74,
+   "y": 27,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "the big stone door",
+   "adtr": "büyük taş kapı",
+   "x": 88,
+   "y": 76,
+   "tip": "kilit",
+   "k": 4
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "sayi",
+   "yon": "Three wheels: steps at first, lamps in use, doors in the old days. The chest accepts only what Ada would believe.",
+   "yontr": "Üç tekerlek: baştaki basamaklar, kullanılan lambalar, eski günlerdeki kapılar. Sandık yalnız Ada'nın inanacağını kabul eder.",
+   "c": "752",
+   "gerek": [
+    "tabela",
+    "katalog"
+   ],
+   "ipucu": [
+    "Katalogda her konuda iki kişi konuşuyor. Tabela, hangisine güveneceğini söylüyor.",
+    "Kesin konuşan Rook hep yanılmış. Dr. Amal'ın “looks as though”, “judging by”, “appear to have been” diye başlayan cümlelerine bak.",
+    "Basamak: başta kaç taneydi? Lamba: “all but one”, yani altıdan biri hariç hepsi. Kapı: “neither of which” kaç şeyden söz ederken kullanılır?"
+   ],
+   "tuzak": {
+    "961": "Bunlar bugünkü sayılar ve Rook'un söyledikleri. O çok emindi, demek ki bakmamıştı.",
+    "712": "“All but one” yalnız bir tane demek değildir; “biri dışında hepsi” demektir. Altı lambadan biri hariç hepsi yanıyormuş.",
+    "762": "“All but one” hepsi demek değil, “biri dışında hepsi” demektir. Lambaları bir daha say.",
+    "750": "“Neither of which was locked” ikisi de kilitli değildi demektir, hiç kapı yoktu demek değil. Kaç kapıdan söz ediliyor?"
+   },
+   "neden": "Temkinli olan Dr. Amal'dı. “There were seven at first” yedi basamak, altı lambada “all but one” biri hariç hepsi, yani beş, “two, neither of which…” de iki kapı eder: 752.",
+   "ac": [
+    "lamba"
+   ],
+   "cikti": [
+    "The chest opens with a yawn. Inside lies a sheet of paper: the instructions for the lamp above your head.",
+    "Sandık esneyerek açılıyor. İçinde bir kâğıt var: başınızın üstündeki lambanın kullanma kılavuzu."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "All four visitors sound careful. But one of them has never been inside this room. Who?",
+   "yontr": "Dört ziyaretçi de temkinli konuşuyor. Ama biri bu odaya hiç girmemiş. Kim?",
+   "k": [
+    [
+     "Mr. Finch",
+     "The jar seems to have lost a handle over the years. I would have lost both.",
+     "Küp yıllar içinde bir kulpunu kaybetmişe benziyor. Ben olsam ikisini de kaybederdim.",
+     "e"
+    ],
+    [
+     "Mrs. Oakley",
+     "It looks as though one of the lamps was never lit. I know exactly how it feels.",
+     "Lambalardan biri hiç yakılmamış gibi görünüyor. Neler hissettiğini çok iyi bilirim.",
+     "k"
+    ],
+    [
+     "Miss Lark",
+     "People don't appear to have locked their doors here. They can't have had neighbors like mine.",
+     "Burada insanlar kapılarını kilitlemezmiş anlaşılan. Benimkiler gibi komşuları yokmuş demek ki.",
+     "k"
+    ],
+    [
+     "Captain Reed",
+     "What strikes me is the little bird on the lid of the jar. It could well be a duck.",
+     "Benim dikkatimi küpün kapağındaki küçük kuş çekti. Pekâlâ ördek olabilir.",
+     "e"
+    ]
+   ],
+   "c": 3,
+   "gerek": [
+    "kavanoz",
+    "katalog"
+   ],
+   "ipucu": [
+    "Temkinli konuşmak, bakmış olmak demek değil. Her cümleyi odadaki eşyayla karşılaştır.",
+    "İkisi küpten söz ediyor, ikisi katalogdaki şeylerden. Küpe yakından bak.",
+    "Küpün hiç sahip olmadığı bir parçasını öven biri var."
+   ],
+   "tuzak": {
+    "0": "Küpün iki kulpu varmış, biri kalmış (“only one of which is left”). Mr. Finch doğru görmüş.",
+    "1": "Katalogda “all but one were in use” yazıyor: Lambalardan biri gerçekten hiç kullanılmamış.",
+    "2": "Katalogda “neither of which was locked” yazıyor: İki kapı da kilitli değilmiş. Miss Lark haklı."
+   },
+   "neden": "Captain Reed küpün kapağındaki (“lid”) kuşu anlatıyor. Oysa küp için “doesn't seem ever to have had a lid” deniyor: Hiç kapağı olmamış. “It could well be” gibi temkinli sözler, bakmış olmanın yerini tutmaz.",
+   "ac": [
+    "mektup"
+   ],
+   "cikti": [
+    "Captain Reed's signature turns red. An old letter slips out from between the pages.",
+    "Captain Reed'in imzası kıpkırmızı oluyor. Sayfaların arasından eski bir mektup kayıp düşüyor."
+   ]
+  },
+  {
+   "tur": "saat",
+   "yon": "The clock has stopped out of politeness. Set it to the time when the last visitor before you left this room.",
+   "yontr": "Saat nezaketinden durmuş. Onu, sizden önceki son ziyaretçinin bu odadan çıktığı ana ayarla.",
+   "c": "6:55",
+   "gerek": [
+    "kayit",
+    "lamba"
+   ],
+   "ipucu": [
+    "Nadia ziyaretçinin çıktığını görmemiş, yalnız lambanın söndüğünü görmüş. İkisi aynı an değil.",
+    "Önce Nadia'nın saatini düzelt: “ten minutes slow” geri kalmış demek. Sonra lambanın kılavuzunu oku.",
+    "Lamba aslında yediyi çeyrek geçe sönmüş. Ziyaretçi bundan yirmi dakika önce çıkmış."
+   ],
+   "tuzak": {
+    "7:15": "Bu, lambanın gerçekten söndüğü an. Lamba, son kişi çıktıktan sonra yirmi dakika daha yanıyor.",
+    "6:45": "Nadia'nın saati “ten minutes slow”, yani on dakika geri. Bunu hesaba katmamışsın.",
+    "6:35": "“Slow” saat ileri değil, geri kalmış saattir. Gerçek vakit, Nadia'nın okuduğundan on dakika sonradır.",
+    "7:05": "Nadia'nın saatinin gösterdiği bu. Ama saati geri, üstelik lamba da ziyaretçiden sonra bir süre daha yanıyor."
+   },
+   "neden": "Nadia'nın saati yediyi beş geçeyi gösteriyordu ama “ten minutes slow”, yani on dakika geriydi: gerçekte yediyi çeyrek geçiyordu. Lamba “for another twenty minutes” yandığına göre ziyaretçi yediye beş kala çıkmış.",
+   "ac": [
+    "kapiciklar"
+   ],
+   "cikti": [
+    "The clock strikes, a little embarrassed. Part of the wall slides aside: five little stone doors.",
+    "Saat biraz mahcup bir sesle çalıyor. Duvarın bir parçası yana kayıyor: beş küçük taş kapı."
+   ]
+  },
+  {
+   "tur": "sec",
+   "yon": "Five little doors, each with an opinion from Ada's collection. Which one did Ada choose for the Maybe in the end?",
+   "yontr": "Beş küçük kapı, her birinin üstünde Ada'nın koleksiyonundan bir görüş. Ada sonunda Belki için hangisini seçti?",
+   "k": [
+    [
+     "☀️",
+     "the sun: “Here it is, without the slightest doubt.”",
+     "güneş: “İşte burada, en ufak bir şüphe yok.”"
+    ],
+    [
+     "🌙",
+     "the moon: “There doesn't appear to be anything in here.”",
+     "ay: “Burada bir şey varmış gibi görünmüyor.”"
+    ],
+    [
+     "🐟",
+     "the fish: “There is absolutely nothing in here.”",
+     "balık: “Burada kesinlikle hiçbir şey yok.”"
+    ],
+    [
+     "🐦",
+     "the bird: “It may have been here once, but it seems to have been moved.”",
+     "kuş: “Bir zamanlar burada olabilir ama yeri değiştirilmişe benziyor.”"
+    ],
+    [
+     "🌸",
+     "the flower: “Of course it's in here. Any child can see that.”",
+     "çiçek: “Tabii ki burada. Bunu çocuk bile görür.”"
+    ]
+   ],
+   "c": 2,
+   "gerek": [
+    "tabela"
+   ],
+   "ipucu": [
+    "Tabeladaki kural burada da geçerli: Kendinden emin olanlar her şeyi yanlış bilmişti.",
+    "Önce emin olanları ayır: güneş, balık, çiçek. Söylediklerinin tam tersi doğru.",
+    "Çok emin olan biri “burada hiçbir şey yok” diyorsa ve yanılıyorsa, orada ne vardır?"
+   ],
+   "tuzak": {
+    "0": "“Without the slightest doubt” diyen çok emin, demek ki yanılıyor: Motif orada değil.",
+    "1": "“Doesn't appear to be” temkinli bir söz. Temkinliler hep haklıydı: Orada gerçekten bir şey yok.",
+    "3": "“May have been” ve “seems to have been” temkinli sözler, yani doğru: Motifin yeri değişmiş.",
+    "4": "“Of course” diyen çok emin, demek ki yanılıyor: Motif orada değil."
+   },
+   "neden": "Ada'nın kuralına göre kesin konuşanlar hep yanılmıştı. Balığın kapısında “absolutely nothing” yazıyor; bu kadar kesin bir söz yanlışsa içeride bir şey vardı. “Appear” ve “seem” diyenler ise doğru söylüyordu: Onların kapısı boş.",
+   "ac": [
+    "kart"
+   ],
+   "cikti": [
+    "The door with the fish opens. The space behind it is empty, still warm, and it smells of ironed shirts.",
+    "Balıklı kapı açılıyor. Arkasındaki boşluk bomboş, hâlâ ılık ve ütülü gömlek kokuyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The big door is waiting for a sentence about yourself. Say it the careful way.",
+   "yontr": "Büyük kapı senden kendin hakkında bir cümle bekliyor. Temkinli bir dille söyle.",
+   "c": "I may have been wrong.",
+   "ek": [
+    "must",
+    "surely",
+    "they"
+   ],
+   "gerek": [
+    "mektup",
+    "kart"
+   ],
+   "ipucu": [
+    "Ütü Bey bu cümleyi söyleyememiş. Dr. Amal ise otuz yıl sonra söylemiş.",
+    "Dr. Amal'ın başkaları için kullandığı kalıbı bul: “they may have been…” Şimdi onu kendin için kur.",
+    "Özne “I”. Şüpheye yer bırakan “may have been”. Son kelime, bir hatayı kabul etmek için gereken kelime."
+   ],
+   "tuzak": {
+    "I must have been wrong.": "“Must have been” kesine yakın bir çıkarımdır: “Yanılmış olmalıyım.” Profesör Rook da her yaz “must” ile deniyor ve kapı titremiyor bile.",
+    "They may have been wrong.": "Kalıp doğru, kişi yanlış. Dr. Amal da otuz yıl boyunca yalnız başkaları için böyle konuştu. Kapı senden kendin hakkında bir cümle bekliyor.",
+    "I may been wrong.": "Bir kelime eksik. Geçmişle ilgili bir tahminde “may” ile fiilin üçüncü hâli arasına “have” girer.",
+    "I have been wrong.": "Bu bir itiraf, ama kesin bir itiraf: “Yanıldım.” Kapı temkinli dili seviyor. Şüpheye yer bırakan küçük kelimeyi de ekle."
+   },
+   "neden": "Mektuptaki kalıp “may have been”: geçmişle ilgili, şüpheye yer bırakan tahmin. Kendi hatan için kurunca “I may have been wrong” olur. “Must” ve “surely” kesinlik bildirir, kapı onlara açılmaz."
+  }
+ ],
+ "cikis": [
+  [
+   "anlat",
+   "The big door rolls open. Morning light falls on the empty space behind the fish.",
+   "Büyük kapı yuvarlanarak açılıyor. Sabah ışığı, balığın arkasındaki boşluğa düşüyor."
+  ],
+  [
+   "bavi",
+   "He left at five to seven. And where were we at five to seven?",
+   "Yediye beş kala çıkmış. Peki yediye beş kala biz neredeydik?",
+   "uz"
+  ],
+  [
+   "tangle",
+   "In the gorge, waiting for your second egg. It may well have been the most expensive egg in history.",
+   "Geçitte, senin ikinci yumurtanı bekliyorduk. Tarihin en pahalı yumurtası olabilir."
+  ],
+  [
+   "anlat",
+   "Somewhere beyond the rocks there is a long, soft hiss. All over the world one small word goes out like a candle.",
+   "Kayaların ötesinde bir yerden uzun, yumuşak bir tıslama geliyor. Bütün dünyada küçük bir kelime mum gibi sönüyor."
+  ],
+  [
+   "crumb",
+   "Oh! It's gone. The soft one, the one that melts on your tongue. I can't even remember its name.",
+   "Ah! Gitti. Hani o yumuşacık, insanın dilinde eriyen. Adını bile hatırlayamıyorum.",
+   "uz"
+  ],
+  [
+   "bavi",
+   "Don't worry, we will definitely catch him today! I am one hundred percent sure! How strange. I have never been sure of anything before.",
+   "Üzülmeyin, onu bugün kesinlikle yakalayacağız! Yüzde yüz eminim! Ne tuhaf. Ben daha önce hiçbir şeyden emin olmamıştım.",
+   "sas"
+  ],
+  [
+   "tangle",
+   "I am always right, and it will never rain again. So why does that frighten me, Captain?",
+   "Ben her zaman haklıyım ve bir daha asla yağmur yağmayacak. Peki bu beni neden korkutuyor Kaptan?",
+   "kork"
+  ],
+  [
+   "anlat",
+   "The phone rings. In Kathmandu a mountain guide has just promised perfect weather. She has never promised anybody anything before.",
+   "Telefon çalıyor. Katmandu'da bir dağ rehberi az önce kusursuz bir hava sözü vermiş. Bugüne kadar kimseye hiçbir konuda söz vermemişti."
+  ]
+ ],
+ "sure": 14
+}

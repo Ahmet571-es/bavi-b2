@@ -1,0 +1,479 @@
+{
+ "n": 108,
+ "ad": "The Machine That Started Itself",
+ "adtr": "Kendi Kendine Çalışan Makine",
+ "motif": {
+  "ad": "Surprise",
+  "adtr": "Şaşkınlık",
+  "e": "🎊",
+  "soz": "If you know exactly what's in the box, it isn't a present. It's a delivery.",
+  "tr": "Kutunun içinde ne olduğunu tam olarak biliyorsan o hediye değildir. Kargodur."
+ },
+ "duvar": "tas",
+ "giris": [
+  [
+   "anlat",
+   "The door closes as softly as a polite cough. Under a stone roof stands a machine as big as a bus.",
+   "Kapı nazik bir öksürük kadar yumuşak kapandı. Taş bir tavanın altında otobüs büyüklüğünde bir makine duruyor."
+  ],
+  [
+   "anlat",
+   "It has wheels, ropes, a shelf full of eggs and, on top, a cat, who looks at you as if you were late.",
+   "Tekerlekleri, ipleri, yumurta dolu bir rafı var; tepesinde de sana geç kalmışsın gibi bakan bir kedi."
+  ],
+  [
+   "bavi",
+   "What does it do?",
+   "Ne işe yarıyor?"
+  ],
+  [
+   "tangle",
+   "Judging by the dust, nothing. But it does it very impressively.",
+   "Tozuna bakılırsa hiçbir işe. Ama bunu çok etkileyici bir şekilde yapıyor."
+  ],
+  [
+   "bavi",
+   "There's no switch! How do you start a thing that has no switch?",
+   "Açma düğmesi yok! Açma düğmesi olmayan bir şey nasıl çalıştırılır?",
+   "sas"
+  ],
+  [
+   "tangle",
+   "You don't. Some things start by themselves, usually at three in the morning. I've shared a room with you, remember?",
+   "Çalıştırılmaz. Bazı şeyler kendi kendine çalışmaya başlar, genellikle de sabahın üçünde. Seninle aynı odada kaldım, unuttun mu?"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "gunluk",
+   "e": "🎙️",
+   "ad": "audio diary of Madame Vidal, inventor",
+   "adtr": "mucit Madam Vidal'in sesli günlüğü",
+   "x": 15,
+   "y": 46,
+   "tip": "ses",
+   "kim": "k",
+   "m": "Monday. A setback. The mice have eaten my plans, and they didn't even like them.\nTuesday. Another breakdown. The wheel turned twice, sighed and stopped.\nWednesday. A wonderful turnout: forty guests and a goose. The outcome was less wonderful. Nothing moved, except the goose.\nThursday. I've given up.\nFriday. Something woke me in the dark. My machine was running, and nobody had touched it! Then I remembered. At a quarter past one I had laid a big block of ice on the tray, to cool my tired hands, and gone to bed without another thought. After eleven years, a breakthrough, and I was in my pajamas.",
+   "tr": "Pazartesi. Bir aksilik. Fareler planlarımı yemiş, üstelik beğenmemişler bile.\nSalı. Yine bir arıza. Tekerlek iki kez döndü, iç geçirdi ve durdu.\nÇarşamba. Harika bir katılım: kırk konuk ve bir kaz. Sonuç o kadar harika değildi. Hiçbir şey kıpırdamadı, kaz hariç.\nPerşembe. Pes ettim.\nCuma. Karanlıkta bir şey beni uyandırdı. Makinem çalışıyordu ve ona kimse dokunmamıştı! Sonra hatırladım. Biri çeyrek geçe, yorgun ellerimi serinletmek için tepsiye koca bir buz kalıbı koymuş, bir daha da aklıma getirmeden yatmaya gitmiştim. On bir yıl sonra büyük bir ilerleme, bense pijamalıydım."
+  },
+  {
+   "id": "tepsi",
+   "e": "🧊",
+   "ad": "a wet tray on a spring",
+   "adtr": "yaylı, ıslak bir tepsi",
+   "x": 38,
+   "y": 64,
+   "tip": "bak",
+   "m": "The tray sinks when something heavy lies on it. Next to it hangs a card: “A block of ice takes two and a half hours to melt. The moment the last piece has gone, the tray rises, and the machine starts.”",
+   "tr": "Üstünde ağır bir şey durunca tepsi aşağı iniyor. Yanında bir kart asılı: “Bir buz kalıbının erimesi iki buçuk saat sürer. Son parça da yok olduğu anda tepsi yükselir ve makine çalışır.”"
+  },
+  {
+   "id": "dugme",
+   "e": "🔴",
+   "ad": "a big red button",
+   "adtr": "kocaman kırmızı bir düğme",
+   "x": 84,
+   "y": 78,
+   "tip": "bak",
+   "m": "“Do not press,” says the sign. You press it, of course. Nothing happens. Then a tiny flag goes up. On it you read: “I knew it.”",
+   "tr": "Tabelada “Basmayın” yazıyor. Tabii ki basıyorsun. Hiçbir şey olmuyor. Sonra minicik bir bayrak kalkıyor. Üstünde “Biliyordum” yazıyor."
+  },
+  {
+   "id": "saat",
+   "e": "🕰️",
+   "ad": "a clock that has stopped",
+   "adtr": "durmuş bir saat",
+   "x": 15,
+   "y": 22,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "makine",
+   "e": "⚙️",
+   "ad": "the machine",
+   "adtr": "makine",
+   "x": 40,
+   "y": 40,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "cekmece",
+   "e": "🗄️",
+   "ad": "a cabinet with six drawers",
+   "adtr": "altı çekmeceli bir dolap",
+   "x": 15,
+   "y": 70,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "onluk",
+   "e": "🧑‍🔧",
+   "ad": "a photo of four apprentices",
+   "adtr": "dört çırağın fotoğrafı",
+   "x": 40,
+   "y": 18,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "plan",
+   "e": "📐",
+   "ad": "a plan with mouse bites",
+   "adtr": "farelerin kemirdiği bir plan",
+   "x": 15,
+   "y": 87,
+   "tip": "not",
+   "gizli": true,
+   "m": "HOW IT WORKS, for people who keep asking.\nThe window opens because the cat has got up. She lies on its handle all day, and she doesn't move for anything less than a breaking egg. Now, an egg can't break until it has rolled off the shelf, and the shelf never shakes unless the wheel is turning. And the wheel? It begins to turn as soon as the tray has risen. After that, nobody needs me any more.",
+   "tr": "NASIL ÇALIŞIR, sorup duranlar için.\nPencere açılır, çünkü kedi kalkmıştır. Kedi bütün gün pencerenin kolunun üstünde yatar ve kırılan bir yumurtadan daha önemsiz hiçbir şey için kıpırdamaz. Yumurta da raftan yuvarlanmadan kırılamaz; tekerlek dönmüyorsa raf asla sallanmaz. Peki ya tekerlek? Tepsi yükselir yükselmez dönmeye başlar. Ondan sonra kimsenin bana ihtiyacı kalmaz."
+  },
+  {
+   "id": "kilavuz",
+   "e": "📘",
+   "ad": "the operating instructions",
+   "adtr": "kullanma kılavuzu",
+   "x": 40,
+   "y": 85,
+   "tip": "not",
+   "gizli": true,
+   "m": "OPERATING INSTRUCTIONS. Please don't help the machine. It's proud.\nThe curtain rises at sunrise, all on its own.\nThe oven door closes after a minute, whether you're finished or not.\nThe cat lies down wherever she likes, usually on your lunch.\nThe big basket is the only exception. It has never risen by itself and it never will: somebody has to raise it by hand, and then everybody has to wash the oil off that person.",
+   "tr": "KULLANMA KILAVUZU. Lütfen makineye yardım etmeyin. Gururludur.\nPerde gün doğarken yükselir, tamamen kendi kendine.\nFırının kapağı, işiniz bitse de bitmese de bir dakika sonra kapanır.\nKedi canı nereye isterse oraya uzanır, genellikle öğle yemeğinizin üstüne.\nTek istisna büyük sepettir. Bugüne kadar kendiliğinden yükselmedi, yükselmeyecek de: Birinin onu elle kaldırması gerekir, sonra da herkesin o kişinin üstündeki yağı temizlemesi."
+  },
+  {
+   "id": "gazete",
+   "e": "📰",
+   "ad": "a wet newspaper",
+   "adtr": "ıslak bir gazete",
+   "x": 63,
+   "y": 64,
+   "tip": "not",
+   "gizli": true,
+   "m": "STRANGE WEATHER IN THE SILK DISTRICT.\nBefore sunrise, thousands of tiny round pieces of colored paper floated down from Madame Vidal's window. They're what is left over when holes are punched into the cards for her looms. For years she had them swept up and thrown away. Last night people threw them at each other, and laughed, and couldn't stop.\n“I was trying to invent something useful,” says Madame Vidal.\nA couple getting married on Saturday has already ordered two sacks.",
+   "tr": "İPEK MAHALLESİNDE TUHAF HAVA.\nGüneş doğmadan önce Madam Vidal'in penceresinden binlerce minicik, yuvarlak, renkli kâğıt parçası süzüldü. Bunlar, dokuma tezgâhlarının kartlarına delik açılınca geriye kalan parçalar. Madam yıllarca onları süpürtüp attırmıştı. Dün gece ise insanlar onları birbirine attı, güldü ve duramadı.\n“Ben işe yarar bir şey icat etmeye çalışıyordum,” diyor Madam Vidal.\nCumartesi günü evlenecek bir çift şimdiden iki çuval sipariş etti."
+  },
+  {
+   "id": "cuval",
+   "e": "🎒",
+   "ad": "a sack without a label",
+   "adtr": "etiketsiz bir çuval",
+   "x": 63,
+   "y": 84,
+   "tip": "kilit",
+   "k": 4,
+   "gizli": true
+  },
+  {
+   "id": "mektup",
+   "e": "✉️",
+   "ad": "a letter in Ada's hand",
+   "adtr": "Ada'nın el yazısıyla bir mektup",
+   "x": 64,
+   "y": 24,
+   "tip": "not",
+   "gizli": true,
+   "m": "You've worked everything out, so here is something that you can't work out. My last door has no handle, no key and no secret. It doesn't open when you open it. It opens when you tell the story as you'll tell it tonight, with big eyes.\nFirst say what the door did, all on its own.\nThen say who was standing behind it: not a soul.\nAda.\nP.S. I may be wrong about the second part.",
+   "tr": "Her şeyi çözdünüz, o yüzden size çözemeyeceğiniz bir şey bırakıyorum. Son kapımın kolu, anahtarı, sırrı yok. Siz açınca açılmaz. Hikâyeyi bu akşam gözleriniz kocaman açılmış hâlde anlatacağınız gibi anlatınca açılır.\nÖnce kapının tamamen kendi başına ne yaptığını söyleyin.\nSonra arkasında kimin durduğunu: kimsecikler yok.\nAda.\nNot: İkinci kısımda yanılıyor olabilirim."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "a door without a handle",
+   "adtr": "kolu olmayan bir kapı",
+   "x": 86,
+   "y": 44,
+   "tip": "kilit",
+   "k": 5
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "saat",
+   "yon": "This clock stopped at the moment when the machine started all by itself. When was that?",
+   "yontr": "Bu saat, makine kendi kendine çalışmaya başladığı anda durmuş. Saat kaçtı?",
+   "c": "3:45",
+   "gerek": [
+    "gunluk",
+    "tepsi"
+   ],
+   "ipucu": [
+    "Mucit yatmadan önce bir şey yaptı ve unuttu. Sesli günlüğün cuma bölümünü dinle.",
+    "Buz tepside ne kadar dayanıyor? Kartı oku ve bu süreyi buzun konduğu saate ekle.",
+    "“A quarter past one” = 1:15. Üstüne iki buçuk saat ekle."
+   ],
+   "tuzak": {
+    "3:15": "“A quarter past one” biri çeyrek geçedir (1:15). “A quarter to one” olsaydı bire çeyrek kala olurdu.",
+    "1:15": "Bu, buzun tepsiye konduğu saat. Makine ancak buz tamamen eriyince çalıştı.",
+    "10:45": "Geriye değil ileriye saymalısın: Önce buz kondu, sonra eridi, sonra makine çalıştı.",
+    "3:30": "“Two and a half hours” iki saat otuz dakikadır; başlangıç ise “a quarter past one”, yani 1:15."
+   },
+   "neden": "Günlükte “At a quarter past one I had laid a big block of ice” diyor: 1:15. Kartta “takes two and a half hours to melt” yazıyor. Buz bitince “the tray rises”: Tepsi kendiliğinden yükselir ve makine çalışır. 1:15 + 2:30 = 3:45.",
+   "ac": [
+    "plan"
+   ],
+   "cikti": [
+    "The clock says “finally” and starts ticking. A mouse comes out of it, sees you, and hands over a sheet of paper.",
+    "Saat “nihayet” diyor ve tıkırdamaya başlıyor. İçinden bir fare çıkıyor, seni görüyor ve bir kâğıt uzatıyor."
+   ]
+  },
+  {
+   "tur": "sira",
+   "yon": "Show the machine what happened that night, from first to last. Then it will do it again, all by itself.",
+   "yontr": "Makineye o gece olanları baştan sona göster. Sonra hepsini kendi kendine yeniden yapacak.",
+   "k": [
+    [
+     "The tray rises.",
+     "Tepsi yükselir."
+    ],
+    [
+     "The wheel turns.",
+     "Tekerlek döner."
+    ],
+    [
+     "An egg rolls.",
+     "Bir yumurta yuvarlanır."
+    ],
+    [
+     "The egg breaks.",
+     "Yumurta kırılır."
+    ],
+    [
+     "The cat gets up.",
+     "Kedi kalkar."
+    ],
+    [
+     "The window opens.",
+     "Pencere açılır."
+    ]
+   ],
+   "gerek": [
+    "plan"
+   ],
+   "ipucu": [
+    "Plan hikâyeyi sondan başa doğru anlatıyor.",
+    "“Can't break until it has rolled”: önce yuvarlanma, sonra kırılma. “Never shakes unless the wheel is turning”: önce tekerlek.",
+    "“It begins to turn as soon as the tray has risen”: Her şey tepsiyle başlıyor, pencereyle bitiyor."
+   ],
+   "neden": "Plan sondan başa gidiyor: “because the cat has got up”, “can't break until it has rolled”, “unless the wheel is turning”, “as soon as the tray has risen”. Bu fiiller (rise, turn, roll, break, open) nesnesiz: Hepsi kendiliğinden oluyor.",
+   "ac": [
+    "gazete"
+   ],
+   "cikti": [
+    "The tray rises, the wheel turns, an egg breaks, the cat gets up, deeply offended, and the window opens. The wind blows in a newspaper.",
+    "Tepsi yükseliyor, tekerlek dönüyor, yumurta kırılıyor, kedi son derece alınmış hâlde kalkıyor ve pencere açılıyor. Rüzgâr içeri bir gazete savuruyor."
+   ]
+  },
+  {
+   "tur": "esle",
+   "yon": "Madame Vidal sorted her life into six drawers. Put each event into the right one.",
+   "yontr": "Madam Vidal hayatını altı çekmeceye ayırmış. Her olayı doğru çekmeceye koy.",
+   "k": [
+    [
+     "Mice eat the plans, and she has to draw them again.",
+     "a setback"
+    ],
+    [
+     "The wheel stops in the middle of the show.",
+     "a breakdown"
+    ],
+    [
+     "Forty people come, although it's pouring.",
+     "a big turnout"
+    ],
+    [
+     "After eleven years, it suddenly works!",
+     "a breakthrough"
+    ],
+    [
+     "It's a fine machine, except that it needs forty eggs a day.",
+     "a drawback"
+    ],
+    [
+     "“Less noise next time, more goose,” the guests write.",
+     "feedback"
+    ]
+   ],
+   "gerek": [
+    "gunluk"
+   ],
+   "ipucu": [
+    "Bu isimlerin bir kısmını mucit günlüğünde kullanıyor. Hangi olaydan söz ederken?",
+    "setback = aksilik, işi geriye atan şey; breakdown = arıza; turnout = katılım.",
+    "drawback = bir şeyin eksi yanı; feedback = geri bildirim; breakthrough = uzun uğraştan sonra gelen büyük ilerleme."
+   ],
+   "neden": "Hepsi iki parçalı fiilden doğmuş isimler: set back (geriye atmak), break down (bozulmak), turn out (gelmek, katılmak), break through (yarıp geçmek). Drawback bir şeyin kötü yanı, feedback ise sana geri dönen görüştür.",
+   "ac": [
+    "kilavuz"
+   ],
+   "cikti": [
+    "All six drawers slide open at the same time and hit you gently on both knees. In the last one lies a booklet.",
+    "Altı çekmece aynı anda açılıyor ve iki dizine birden hafifçe vuruyor. Sonuncusunda ince bir kitapçık var."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "The next morning, four apprentices swore that they hadn't touched anything. One of them wasn't telling the truth. Who?",
+   "yontr": "Ertesi sabah dört çırak hiçbir şeye dokunmadığına yemin etti. Biri doğruyu söylemiyordu. Kim?",
+   "k": [
+    [
+     "Margot",
+     "The curtain rose while I was still brushing my teeth.",
+     "Ben hâlâ dişimi fırçalarken perde yükseldi.",
+     "k"
+    ],
+    [
+     "Luc",
+     "I only looked for the salt, and the oven door closed in my face.",
+     "Yalnızca tuzu aradım, fırının kapağı yüzüme kapandı.",
+     "e"
+    ],
+    [
+     "Theo",
+     "I was sitting there quietly when the big basket rose to the ceiling. Oil? What oil?",
+     "Orada sessizce oturuyordum, o sırada büyük sepet tavana yükseldi. Yağ mı? Ne yağı?",
+     "e"
+    ],
+    [
+     "Elise",
+     "The cat lay down on my sandwich. I had to eat an apple.",
+     "Kedi sandviçimin üstüne uzandı. Elma yemek zorunda kaldım.",
+     "k"
+    ]
+   ],
+   "c": 2,
+   "gerek": [
+    "kilavuz"
+   ],
+   "ipucu": [
+    "Dördü de “kendi kendine oldu” diyor. Kılavuz bunların hangisine izin veriyor?",
+    "rise – rose = kendiliğinden yükselmek; raise – raised = birinin kaldırması. Kılavuzdaki istisnayı bul.",
+    "“It has never risen by itself”: Hangi eşya için yazıyor ve kim tam da onun yükseldiğini söylüyor?"
+   ],
+   "tuzak": {
+    "3": "“Lay” burada “lie”ın geçmişi: Kedi kendi uzandı. Kılavuz da “The cat lies down wherever she likes” diyor.",
+    "0": "“Rose”, “rise”ın geçmişi. Perde gerçekten kendi yükselir: “The curtain rises at sunrise, all on its own.”",
+    "1": "Bu olabilir: “The oven door closes after a minute.” Luc tuzu ararken bir dakika geçmiş."
+   },
+   "neden": "Theo “the big basket rose” diyor, yani “kendi yükseldi”. Kılavuz ise “somebody has to raise it by hand” diyor: Birinin kaldırması gerekir. rise ile raise farkı onu ele verdi. Üstündeki yağ da cabası.",
+   "ac": [
+    "cuval"
+   ],
+   "cikti": [
+    "Theo's photograph turns red. Behind it, the big basket sinks to the floor. Going down, it turns out, needs no help at all. There's a sack in it.",
+    "Theo'nun fotoğrafı kızarıyor. Arkasındaki büyük sepet yere iniyor. Meğer aşağı inmek için yardıma ihtiyacı yokmuş. İçinde bir çuval var."
+   ]
+  },
+  {
+   "tur": "kelime",
+   "yon": "She'd had it swept up for years, and now no party is complete without it. What should the label say?",
+   "yontr": "Yıllarca süpürtüp attırmıştı, şimdi onsuz parti olmuyor. Etikette ne yazmalı?",
+   "c": [
+    "confetti"
+   ],
+   "gerek": [
+    "gazete"
+   ],
+   "ipucu": [
+    "Rüzgârın getirdiği gazeteyi oku. Pencereden ne yağmış?",
+    "Minicik, yuvarlak, renkli kâğıtlar: Düğünlerde ve doğum günlerinde birbirinize ne atarsınız?",
+    "Türkçesi neredeyse aynı: “konfeti”. İngilizcesinde c ile başlar, iki t vardır."
+   ],
+   "tuzak": {
+    "paper": "Doğru yoldasın, kâğıttan yapılmış. Ama partilerde havaya atılan o minik yuvarlakların kendi adı var.",
+    "snow": "Gökten yağmış, evet; ama “tiny round pieces of colored paper” kar değildir.",
+    "rice": "Düğünde o da atılır, ama bu çuvaldakiler kâğıttan: “what is left over when holes are punched into the cards”.",
+    "holes": "Çok yakın! Delikler kartlarda kaldı; çuvalda deliklerden çıkan minik kâğıtlar var.",
+    "confeti": "Kelimeyi buldun! İngilizcesi iki t ile yazılır.",
+    "konfeti": "Kelimeyi buldun, ama bu Türkçesi. İngilizcesi c ile başlar ve iki t ile yazılır."
+   },
+   "neden": "“Tiny round pieces of colored paper… left over when holes are punched”: Kart delinince kalan yuvarlaklar. İnsanlar birbirine atıyor, düğün için sipariş ediyor: confetti. Madam işe yarar bir şey ararken kazara sevinci bulmuş.",
+   "ac": [
+    "mektup"
+   ],
+   "cikti": [
+    "The sack opens with a bang, and suddenly it's everybody's birthday. When the last piece has landed, a letter lands, too.",
+    "Çuval gümbürtüyle açılıyor ve birden herkesin doğum günü oluyor. Son parça da yere inince ardından bir mektup iniyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "Tell tonight's story now, in nine words: first what the door did, then who was there. The door would love to hear it.",
+   "yontr": "Bu akşamki hikâyeyi şimdi dokuz kelimeyle anlat: önce kapının ne yaptığını, sonra orada kimin olduğunu. Kapı dinlemeye can atıyor.",
+   "c": "The door opened by itself and nobody was there.",
+   "ek": [
+    "himself",
+    "anybody",
+    "raised"
+   ],
+   "alt": [
+    "The door opened by itself and there was nobody.",
+    "By itself the door opened and nobody was there."
+   ],
+   "gerek": [
+    "mektup"
+   ],
+   "ipucu": [
+    "Ada'nın mektubu iki parçalı bir cümle istiyor: önce kapı, sonra arkasındaki kişi.",
+    "“All on its own” yerine başka hangi söz var? Kapı bir eşya: himself mi, itself mi?",
+    "“The door opened by …” Sonra “and”. “Not a soul” = hiç kimse, tek kelimeyle."
+   ],
+   "tuzak": {
+    "The door opened by itself and anybody was there.": "“Anybody” olumlu cümlede “herhangi biri” demektir. “Was” olumlu kaldığı için “not a soul” sözünün karşılığı “no” ile başlamalı.",
+    "The door opened by himself and nobody was there.": "“Himself” bir erkek için kullanılır. Kapı bir eşya, yani “it”; kelimenin başı da buna göre değişir.",
+    "The door opened itself and nobody was there.": "Küçük bir kelime eksik. Kimse dokunmadan, kendi kendine olan şeyler için kalıp “by” ile kurulur: “by itself”.",
+    "Nobody was there and the door opened by itself.": "Cümle doğru ama hikâye sondan başlıyor. Ada “First say what the door did” diyor: önce kapı, sonra arkasındaki."
+   },
+   "neden": "“Open” nesnesiz kullanılınca iş kendiliğinden olur: The door opened. Kapı bir eşya olduğu için “by itself”. “Not a soul” = nobody; “was” zaten olumlu kaldığı için “anybody” olmaz. Ama Ada uyarmıştı: “I may be wrong about the second part.”",
+   "cikti": [
+    "The last word is still in the air when the door opens. By itself. Very slowly.",
+    "Son kelime daha havadayken kapı açılıyor. Kendi kendine. Çok yavaş."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "flatt",
+   "I beg your pardon, but that sentence was not correct. Somebody was there. I was.",
+   "Affedersiniz ama o cümle doğru değildi. Orada biri vardı. Ben vardım."
+  ],
+  [
+   "bavi",
+   "AAAH! Where did HE come from? My lid is shaking!",
+   "AAAA! O da NEREDEN çıktı? Kapağım titriyor!",
+   "sas"
+  ],
+  [
+   "flatt",
+   "There. You are trembling. People drop their cups when they are surprised. They fall off chairs. I am doing this for the cups.",
+   "İşte. Titriyorsunuz. İnsanlar şaşırınca fincanlarını düşürür. Sandalyelerden düşer. Bunu fincanlar için yapıyorum."
+  ],
+  [
+   "anlat",
+   "On the table the motif is trembling, too: a small box with a ribbon. One hiss. The ribbon falls. What's left is gray.",
+   "Masadaki motif de titriyor: kurdeleli küçük bir kutu. Tek bir tıs. Kurdele yere düşüyor. Geriye gri bir kare kalıyor."
+  ],
+  [
+   "anlat",
+   "Behind you, the machine starts again. Ten thousand pieces of colored paper rain from the ceiling, and a goose flies through the room.",
+   "Arkanızda makine yeniden çalışıyor. Tavandan on bin parça renkli kâğıt yağıyor ve odanın içinden bir kaz uçup geçiyor."
+  ],
+  [
+   "bavi",
+   "Captain, look. A goose.",
+   "Kaptan, bak. Bir kaz."
+  ],
+  [
+   "tangle",
+   "I see. Is it Thursday?",
+   "Anladım. Bugün perşembe mi?"
+  ],
+  [
+   "bavi",
+   "It's carrying a letter from Marseille with our names on it. Fine. Shall we have lunch there?",
+   "Marsilya'dan, üstünde adlarımız yazan bir mektup getirmiş. İyi. Öğle yemeğini orada mı yesek?"
+  ]
+ ],
+ "sure": 15
+}

@@ -8,11 +8,11 @@ concurrency: { group: ses, cancel-in-progress: true }
 jobs:
   uret:
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 170
     strategy:
       fail-fast: false
       matrix:
-        p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]
+        p: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26,27,28,29,30,31,32,33,34,35,36,37,38,39]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -25,7 +25,7 @@ jobs:
           curl -sSLO --retry 5 $B/kokoro-v1.0.onnx; curl -sSLO --retry 5 $B/voices-v1.0.bin
           curl -sSL --retry 5 $S/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8.tar.bz2 | tar xj
           curl -sSL --retry 5 $S/sherpa-onnx-whisper-small.en.tar.bz2 | tar xj
-      - run: python uret.py ${{ matrix.p }} 20
+      - run: python uret.py ${{ matrix.p }} 40
       - uses: actions/upload-artifact@v4
         with: { name: 'ses-${{ matrix.p }}', path: cikti, retention-days: 1, compression-level: 0 }
   topla:

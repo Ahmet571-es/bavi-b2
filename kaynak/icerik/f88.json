@@ -1,0 +1,43 @@
+{"n":88,
+"kur":{
+"0.12":"“Uyarıldık”: biz uyarılan taraftayız, “were warned”. “Söylemememiz için” derken olumsuzluğu “to”nun önündeki “not” taşır, “don't” değil.",
+"0.13":"Kart kapıyı açıyor: “enables”. Önce kişi, sonra “to” ve yalın fiil gelir: “students to enter”. Ne “that” gerekir ne “entering”.",
+"1.12":"“About” bir edat olduğu için ardından “calling” gelir, “call” değil. Soruyu zaten “have” kuruyor, “did” burada fazla.",
+"1.13":"Koşul yarısında “were”, sonuç yarısında “would” oturur. “Will” gerçek bir söz verir, oysa sen onun yerinde değilsin."
+},
+"bosluk":[
+[
+"“Wanted” ardından önce kişi, sonra “to” ve yalın fiil gelir: “me to learn”. “That I learn” Türkçedeki “öğrenmemi” sözünün tuzağı.",
+"“Me to talk” kalıbını burada yalnız “encouraged” taşır. “Suggested” ve “said” ardından “me to” gelmez.",
+"Dedesi “sakın açma” diyor. “Warned me” ardından olumsuz “not to turn” olur; “don't” yalnız doğrudan emirde kullanılır.",
+"“Enabled” kişiden sonra “to” ister: “enabled me to pass”. Tek başına “pass” ancak “let” ya da “make” ile olurdu.",
+"Söz ona söylendi: “I was told to park”. “Was telling” dersen söyleyen kendisi olur, “was” yanına “tell” ise hiç gelmez.",
+"“Yapıp yapmadığımı” derken “if” gerekir. “That” kesin bir bilgi getirir, oysa o cevabı bilmiyor ve soruyor.",
+"“Wait for” ardından kişi ve “to” gelir: “waiting for me to grow up”. Türkçesi “büyümemi beklemek”.",
+"“Take it from me” kalıplaşmış bir söz: “bana güven, başımdan geçti”. İçindeki edat hep “from” olur."
+],
+[
+"“You might want to” yumuşak bir öğüt açar ve hiçbir parçası düşmez. “Might want cut” içinde “to” eksik kalıyor.",
+"“Thought about” ardından fiil “-ing” alır: “moving”. “Taşımayı” sözü seni “to move” demeye itmesin.",
+"“Senin yerinde olsam” bir hayal: “if I were”. “Would” cümlenin öbür yarısında duruyor zaten: “I would also give”.",
+"“Yanlış anlama” sözünün kalıbı “don't take this the wrong way”. Buradaki “way” yol değil, anlama biçimi demek.",
+"“Had better” ardından fiil yalın gelir: “warn him”. “To” da “-ing” de bu kalıba girmez.",
+"“Before” burada edat gibi çalışıyor, ardından “sending” gelir. Çıplak “send” için “before you send” demen gerekirdi.",
+"“Better off resting”: dinlenirsen senin için daha iyi olur. Bu kalıbı yalnızca “off” tamamlar.",
+"“Someone” bir insan, bu yüzden “who has written”. “Which” eşyalar ve hayvanlar için kullanılır."
+]
+],
+"don":{
+"0.0":"“Don't” emri aktarılırken “not to” olur. Uyaran teyzen, uyarılan sensin: “warned me”, sonra “not to trust”.",
+"0.1":"“That I will win” yerine iki parça gelir: önce “me”, sonra “to win”. “Will” ve “that” ikisi de gider.",
+"0.2":"Harita köyü bulmanı mümkün kılıyor: “enables”. Ardından kişi, sonra “to find” gelir; “can” artık gereksiz.",
+"0.3":"“Kalmanı istiyorum” tek parça gibi durur ama ikiye bölünür: “you” ve “to stay”. “That you stay” deme.",
+"0.4":"“People” söylenmeye değmez, bu yüzden misafirler başa geçer: “are expected”. Ardındaki “to bring” olduğu gibi kalır.",
+"0.5":"“Said to her” içindeki “to”yu yanında taşıma: “advised her”. Öğüdün kendisi “to rest” ile gelir, “should” gider.",
+"1.0":"Emri tüy gibi hafifletiyorsun: “might want to” ve yalın fiil “take”. Anlam aynı, parmak sallama yok.",
+"1.1":"“Ask” fiili “about” ardına geçince “asking” olur. Sonuna soru işareti gelir ama içindeki niyet yine öğüttür.",
+"1.2":"“Olsam” için “were”, “dilerdim” için “would apologize” gerekir. İki yarıya da “would” koymak sık yapılan bir hatadır.",
+"1.3":"“Before” ardından fiil “driving” olur. “Don't” da gider, çünkü “I would think twice” zaten “yapma” demek.",
+"1.4":"“Better off” ardından “to take” değil “taking” gelir. “For you” da gerekmez, cümle artık “you” ile başlıyor.",
+"1.5":"Patrona ya da hocaya itiraz ederken önce “with all due respect” gelir, ardından itiraz tam cümleyle söylenir."
+}}

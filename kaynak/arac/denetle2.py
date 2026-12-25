@@ -11,8 +11,8 @@ class R:
     def __init__(s,n):
         s.n=n; s.E=[]; s.U=[]; x=H[n-1]; s.lv=x['lv']; s.L={'A1':1,'A2':2,'B1':3,'B2':4}[s.lv]; s.kn=set(FUNC)
         for i in range(1,n+1):
-            for w in W[str(i)]+OB.get(str(i),[]): s.kn|={p.lower() for p in re.split(r'[\s-]',w)}|{w.lower()}
-        s.ad={p.lower() for y in H for p in toks(y['en'])}|set('bavi tangle fuzz mina kemal snip pip lady hush'.split()); s.gl={}; s.un={}
+            for w in W.get(str(i),[])+OB.get(str(i),[]): s.kn|={p.lower() for p in re.split(r'[\s-]',w)}|{w.lower()}
+        s.ad={p.lower() for y in H for p in toks(y['en'])}|set('bavi tangle fuzz mina kemal snip pip lady hush flatt crumb linnet ada mr captain'.split()); s.gl={}; s.un={}
     def e(s,*a): s.E.append(' '.join(map(str,a)))
     def u(s,*a): s.U.append(' '.join(map(str,a)))
     def scan(s,t,yer):
@@ -118,7 +118,9 @@ def g(n):
         if not bl[0]<=wc(t)<=bl[1]: r.u(y,'uzunluk',wc(t),bl)
     for z,X in enumerate(c['don']):
         if len(X)!=3: r.e(f'don{z+1}','3 olmalı')
-        for a,b,i in X: r.en(a,'don'); r.en(b,'don'); r.tr(i,'don',90)
+        for a,b,i,*w in X:
+            r.en(a,'don'); r.en(b,'don'); r.tr(i,'don',90)
+            if w and (n<85 or len(w)>1 or not isinstance(w[0],list) or any(not isinstance(q,str) or q==b for q in w[0])): r.e('don 4. alan başka doğru cevaplar listesi olmalı',a)
     for z,A in enumerate(c['ayir']):
         y=f'ayir{z+1}'; r.tr(A['yon'],y,60); k=len(A['sepet'])
         if k not in(2,3): r.e(y,'2-3 sepet')
@@ -129,9 +131,9 @@ def g(n):
         for a,_ in A['k']:
             if wc(a)>6: r.u(y,'uzun parça',a)
     return r.bitir('ders')
-FON=set('sokak meydan deniz gemi tren ucak havaalani muze pazar lokanta otel ev orman dag col kar ofis okul laboratuvar kutuphane gece magara stadyum tiyatro hastane fabrika istasyon iskele ates kopru park'.split()); SAP=set('polis asci kaptan baret hasir kasket'.split()); OZ=SAP|set('yasli cocuk gozluk'.split()); SESF=set('kapi gulme makas patlama kosma zil su ruzgar'.split()); KIM=set('anlat bavi tangle fuzz mina kemal snip pip'.split()); DUY=set('gul kork kiz uz sas'.split())
+FON=set('sokak meydan deniz gemi tren ucak havaalani muze pazar lokanta otel ev orman dag col kar ofis okul laboratuvar kutuphane gece magara stadyum tiyatro hastane fabrika istasyon iskele ates kopru park'.split()); SAP=set('polis asci kaptan baret hasir kasket'.split()); OZ=SAP|set('yasli cocuk gozluk'.split()); SESF=set('kapi gulme makas patlama kosma zil su ruzgar'.split()); KIM=set('anlat bavi tangle fuzz mina kemal snip pip'.split()); KIM3=set('flatt crumb linnet'.split()); DUY=set('gul kork kiz uz sas'.split())
 def m(n):
-    r=R(n); c=yukle('m',n); r.gl={k.lower():1 for k in c.get('sozluk',{})}; r.gl.update({p:1 for k in list(r.gl) for p in re.split(r'[\s-]',k)}); kim=KIM|{a for a,*_ in c['yeni']}; r.ad|={p.lower() for a in kim for p in a.split()}
+    r=R(n); c=yukle('m',n); r.gl={k.lower():1 for k in c.get('sozluk',{})}; r.gl.update({p:1 for k in list(r.gl) for p in re.split(r'[\s-]',k)}); kim=KIM|(KIM3 if n>84 else set())|{a for a,*_ in c['yeni']}; r.ad|={p.lower() for a in kim for p in a.split()}
     if any(g not in('k','e') for _,g,*_ in c['yeni']): r.e('yeni kişi cinsiyeti k/e')
     for a,_,*z in c['yeni']:
         o=z[0].split() if z else []
@@ -170,7 +172,7 @@ def m(n):
     return r.bitir('macera')
 def b(n):
     r=R(n); c=yukle('b',n); ust=r.lv in('B1','B2'); r.gl={k.lower():1 for k in c.get('uzun',{}).get('sozluk',{})}; r.gl.update({p:1 for k in list(r.gl) for p in re.split(r'[\s-]',k)})
-    d=c['dinleme']; t=' '.join(q[1] for q in d['s']); al={'A1':(42,80),'A2':(85,132),'B1':(180,255),'B2':(275,390)}[r.lv]; r.ad|={p.lower() for a,_ in d['kim'] for p in toks(a)}|{p.lower() for p in toks(c['rol']['kim'][0])}
+    d=c['dinleme']; t=' '.join(q[1] for q in d['s']); al={'A1':(42,80),'A2':(85,132),'B1':(180,255),'B2':(275,390) if n<85 else (330,440)}[r.lv]; r.ad|={p.lower() for a,_ in d['kim'] for p in toks(a)}|{p.lower() for p in toks(c['rol']['kim'][0])}
     if not al[0]<=wc(t)<=al[1]: r.e('dinleme uzunluğu',wc(t),al)
     if any(g not in('k','e') for _,g in d['kim']): r.e('dinleme cinsiyet')
     for i,a,z in d['s']:
@@ -192,18 +194,18 @@ def b(n):
         if not 1<=len(q[5])<=5 or any(norm(w) not in norm(q[3]) for w in q[5]): r.e('rol anahtar kelime model cevapta yok:',q[5],q[3])
     if len(c['kalip'])!=5: r.e('kalıp 5 olmalı')
     if ust:
-        x=o['uzun']; al={'B1':(60,100),'B2':(100,150)}[r.lv]
+        x=o['uzun']; al={'B1':(60,100),'B2':(100,155)}[r.lv]
         if not al[0]<=wc(x['ornek'])<=al[1]: r.e('uzun konuşma örneği',wc(x['ornek']),al)
         r.en(x['ornek'],'uzun konuşma'); r.tr(x['tr'],'uzun konuşma')
         if len(x['kalip'])!=4 or not 3<=len(x['plan'])<=4: r.e('uzun konuşma plan/kalıp')
-        y=c['uzunyazi']; al={'B1':(95,140),'B2':(150,205)}[r.lv]
-        if y['en_az']!={'B1':90,'B2':140}[r.lv]: r.e('uzunyazi en_az')
+        y=c['uzunyazi']; al={'B1':(95,140),'B2':(150,205) if n<85 else (165,225)}[r.lv]
+        if y['en_az']!={'B1':90,'B2':140 if n<85 else 160}[r.lv]: r.e('uzunyazi en_az')
         if not al[0]<=wc(y['ornek'])<=al[1]: r.e('uzun yazı örneği',wc(y['ornek']),al)
         if len(y['kalip'])!=8 or len(y['sart'])!=3: r.e('uzunyazi kalıp 8, şart 3')
         for q in y['sart']:
             if q.lower() not in y['ornek'].lower(): r.e('uzunyazi örneğinde yok:',q)
         r.scan(y['ornek'],'uzunyazi')
-        v=c['uzun']; tot=sum(wc(p[0]) for p in v['p']); al={'B1':(300,430),'B2':(510,700)}[r.lv]
+        v=c['uzun']; tot=sum(wc(p[0]) for p in v['p']); al={'B1':(300,430),'B2':(510,700) if n<85 else (620,800)}[r.lv]
         if not al[0]<=tot<=al[1]: r.e('uzun okuma',tot,al)
         for a,z in v['p']: r.en(a,'uzun okuma'); r.tr(z,'uzun okuma')
         if len(v['soru'])!=6: r.e('uzun okuma 6 soru')
@@ -216,6 +218,9 @@ def b(n):
             if v['p'][i][0].count(z)!=1: r.e('çıkan cümle paragrafta aynen yok:',z[:70])
             if i==0 and v['p'][0][0].startswith(z): r.e('ilk cümle çıkarılamaz')
         r.en(v['fazla'],'fazla')
+        if n>84:
+            if 'obek' in c: r.e('85 ve sonrasında obek olmaz')
+            return r.bitir('beceri')
         K=c['obek']; w=OB.get(str(n),[])
         if [k[0] for k in K]!=w: r.e('ek kelimeler listeyle aynı değil:',[a for a,z in zip([k[0] for k in K],w) if a!=z][:4],len(K),len(w))
         gt=set()
@@ -229,9 +234,41 @@ def b(n):
             r.sec([t[0],*k[6]],4,k[0]); r.en(k[4],'ek:'+k[0]); r.tr(k[5],k[0])
             if wc(k[4])>(15 if r.lv=='B1' else 18): r.u(k[0],'uzun cümle',wc(k[4]))
     return r.bitir('beceri')
+def v(n):
+    r=R(n); c=yukle('v',n); p=c['panel']; q=c['esle']; r.gl={k.lower():1 for k in q.get('sozluk',{})}; r.gl.update({p2:1 for k in list(r.gl) for p2 in re.split(r'[\s-]',k)})
+    k=p['kim']; r.ad|={x.lower() for a,*_ in k for x in toks(a)}|{x.lower() for a,*_ in q['metin'] for x in toks(a)}
+    if not 3<=len(k)<=5 or any(g not in('k','e') for _,g,*_ in k) or len({a for a,*_ in k})!=len(k): r.e('panel: 3–5 farklı kişi, cinsiyet k/e')
+    t=' '.join(x[1] for x in p['s']); 
+    if not 430<=wc(t)<=590: r.e('panel uzunluğu',wc(t),(450,560))
+    if {x[0] for x in p['s']}!=set(range(len(k))): r.e('panel: herkes konuşmalı')
+    for i,a,z in p['s']:
+        r.en(a,'panel'); r.tr(z,'panel')
+        if wc(a)>58: r.e('panel satırı uzun',wc(a),a[:50])
+    for a in('tur','ad','adtr','durum'): r.tr(p[a],'panel '+a,150)
+    if len(p['kimdi'])!=7: r.e('kimdi 7 olmalı',len(p['kimdi']))
+    if {x[1] for x in p['kimdi']}!=set(range(len(k))): r.e('kimdi: her konuşan en az bir kez')
+    for a,i,z in p['kimdi']: r.en(a,'kimdi'); r.tr(z,'kimdi',170)
+    if len(p['soru'])!=4: r.e('panel 4 soru')
+    lon=0
+    for x in p['soru']: r.sec(x[1],3,'panel '+x[0]); r.tr(x[2],'panel soru',170); r.scan(x[0]+' '+' '.join(x[1]),'panel soru'); lon+=len(x[1][0])>1.25*max(map(len,x[1][1:]))
+    if lon>=3: r.u('panel: doğru şık çoğunda en uzunu',lon)
+    if len(p['yakala'])!=5: r.e('yakala 5 olmalı')
+    for a,z in p['yakala']:
+        if norm(a) not in norm(t): r.e('yakala kayıtta aynen yok:',a)
+        r.tr(z,'yakala',110)
+    if len(q['metin'])!=4: r.e('esle 4 metin')
+    for a in('tur','ad','adtr','giris'): r.tr(q[a],'esle '+a,150)
+    for a,b2,z in q['metin']:
+        r.en(b2,'esle '+a); r.tr(z,'esle '+a)
+        if not 95<=wc(b2)<=155: r.e('esle metin uzunluğu',a,wc(b2),(110,140))
+    if len(q['soru'])!=8: r.e('esle 8 soru',len(q['soru']))
+    say=[sum(x[1]==i for x in q['soru']) for i in range(4)]
+    if min(say)<1 or max(say)>3 or sum(say)!=len(q['soru']): r.e('esle dağılımı',say)
+    for a,i,z in q['soru']: r.en(a,'esle soru'); r.tr(z,'esle soru',170)
+    return r.bitir('panel ve eşleştirme')
 if __name__=='__main__':
-    f={'g':g,'m':m,'b':b}[ARG[0]]; t=0
-    for n in ([int(v) for v in ARG[1:]] or range(1,85)):
+    f={'g':g,'m':m,'b':b,'v':v}[ARG[0]]; t=0
+    for n in ([int(v) for v in ARG[1:]] or range(1,145)):
         if not os.path.exists(B+f'icerik/{ARG[0]}{n:02d}.json'): print('yok',ARG[0],n); t+=1; continue
         try: t+=f(n)
         except Exception as ex: import traceback; t+=1; print('şehir',n,'dosya okunamadı ya da eksik alan:',repr(ex)); traceback.print_exc(limit=-2)

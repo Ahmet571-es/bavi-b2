@@ -1,0 +1,43 @@
+{"n":100,
+"kur":{
+"0.12":"Teklifi alan kişi başa geçer, bu yüzden “I was offered” ile başlarsın. “Bana” sözü seni “me” yazmaya itmesin; o cümlenin başında duramaz.",
+"0.13":"“Kim önerdi” derken “who” özne olduğu için “did” gerekmez. “Suggest” önerilen fikri hemen alır, müdür ise “for” ile değil “to” ile gelir.",
+"1.12":"Tarih takvime “set” ile dikilir, “put” ile konmaz. “Still” de “haven't” sözünden önce durur: “We still haven't set a date”.",
+"1.13":"“Suggestion” ismi “make” ister. Öneri söylenir gibi gelse de “say” ve “tell” bu ismin yanına oturmaz."
+},
+"bosluk":[
+[
+"Bareti ve çekici alan benim, veren değil: “I was given”. “I gave” dersen bunları başkasına sen dağıtmış olursun.",
+"“Explain” kişiyi yanına almaz. Önce açıklanan şey “it”, sonra “to me” gelir: “explained it to me”.",
+"Hemen başlama emrini alan benim: “I was told”. “Say” kişiyi başa geçiremez, “I was said” bu yüzden olmaz.",
+"“Work around the clock” gece gündüz çalışmak demek. Kalıp donmuştur; “watch” kol saatidir, buraya girmez.",
+"“Showed” kişiyi hemen yanına alır: “showed the foreman my boat”. “Explained” araya “to” isterdi, “was shown” dersen de gösteren değil, bakan ben olurdum.",
+"Gerçek açıklanan şeydir, dinleyen “to” ile gelir: “was explained to me”. “To” düşerse “me” boşta kalır.",
+"Yeni iş bana teklif edildi: “I was offered a better one”. Arkada kişi değil iş var, bu yüzden “to” konmaz.",
+"Acemi çayı veren değil, alan kişi: “is given a cup of tea”. “Gives” olsaydı çayı kime verdiği de söylenirdi."
+],
+[
+"Toplantıyı “hold” yaptırır, geçmişi “held”. “Keep” söz ve sır saklar; toplantı ise saklanmaz, insanları bir arada tutar.",
+"Hedef önüne dikilir: “set a goal”. Türkçede “hedef koymak” dediğimiz için “put” cazip gelir ama bu isimle gezmez.",
+"Sorumluluk sırta alınır: “took responsibility”. “Make” ile bir şey üretirsin, oysa sorumluluk zaten ortada duruyor.",
+"“An agreement” hemen arkada, araya kelime girmemiş; bunu “reach” yapar. “Come” olsaydı “come to an agreement” derdik.",
+"Sözden dönmek “break a promise” demek. “Dönmek” kelimesine bakıp “turned” deme; o sayfayı ya da arabayı çevirir.",
+"Son tarihe yetişemeyince onu “miss” edersin. “Lost” bir eşyayı kaybettiğini söyler, tarih için kullanılmaz.",
+"“Ahead of schedule” programın önünde olmak demek. Arkada “of” duruyor; “before” ve “early” yanına “of” almaz.",
+"Kalıbın tamamı “put the finishing touches on”. Son dokunuş işin üstüne yapılır, içine değil: “on their masterpiece”."
+]
+],
+"don":{
+"0.0":"Teklif Zofia'ya geldi, bu yüzden araya “was” girer. “Zofia offered a job” dersen işi teklif eden kişi Zofia olur.",
+"0.1":"“Me” cümlenin başına geçince “I” olur ve “was given” gelir. “I gave” dersen yanlış anahtarı veren sen olursun.",
+"0.2":"“Tell” kişiyi hemen yanına alır, “explain” almaz. Bu yüzden önce “the problem”, sonra “to me” gelir.",
+"0.3":"Pusulayı alacak olan kazanan. O başa geçince “will be sent” gelir; “will send” dersen gönderen o olur.",
+"0.4":"“Told us his idea” doğruydu çünkü “tell” kişiye sarılır. “Explain” ile önce fikir gelir, sonra “to us”.",
+"0.5":"Ev kedi için yapıldı, kediye doğru gitmedi: “for the cat”. “Built” önüne de “was” ister, çünkü ev kendini yapmadı.",
+"1.0":"“On time” yerine son tarih gelir ve onu “meet” karşılar: “met the deadline”. “Catch” yalnız kaçan şeyler içindir, otobüs gibi.",
+"1.1":"Sözünü yaptı, yani tuttu: “kept his promise”. Buradaki “tutmak” “hold” değildir, sözü bozmadan saklamaktır.",
+"1.2":"“Agreed” fiili isme döner: “an agreement”. Yanına “reach” gelir ve Türkçedeki “-e varmak” yüzünden araya “to” koymazsın.",
+"1.3":"“To decide” yerine “to reach a decision” gelir. “Give a decision” Türkçe düşünmektir, “reach to” da fazladan bir “to” taşır.",
+"1.4":"Toplantıyı insanlar yapar, bu yüzden cümle edilgen olur: “will be held”. “Hold” fiilinin 3. hâli “held”, önünde de “be” kalır.",
+"1.5":"Söz verdi ama yapmadı, yani sözü kırdı: “broke her promise”. Geçmişte olduğu için “break” “broke” olur."
+}}

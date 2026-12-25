@@ -1,0 +1,44 @@
+{"n":119,
+"kur":{
+"0.13":"“Succeeded” yanına “in” alır, “in” de fiile -ing giydirir: “in reaching”. “To” ve “reach” kullanmak istersen fiil “managed” olmalı.",
+"0.14":"“Afford” arkasına “to” ve yalın fiil ister: “afford to miss”. “Missing” ve “for” Türkçedeki “kaçırmak için” düşüncesinden gelir.",
+"1.12":"Şans dileyen, ellerini değil parmaklarını çapraz tutar: “keep my fingers crossed”. Fiil de donmuştur: “keep”, “hold” değil.",
+"1.13":"İşletmek “pull someone's leg”: Bacağını çeker, itmez. “Foot” ve “pushing” resmi bozar, deyim ortadan kalkar."
+},
+"bosluk":[
+[
+"O gün kapının önünde zar zor nefes alıyordun, geçmiş: “could hardly breathe”. “Can” bugünü anlatır, “managed” ise “to” isterdi.",
+"Karının çocukluğundaki yeteneği: “could run”. “Was able” ve “managed” burada “to” olmadan “run” ile yan yana gelemez.",
+"Söylemeye utanmış, cesaret edememiş: “didn't dare to tell”. “Afford” para ya da bedel anlatır, “succeed” ise “to” almaz.",
+"Otele para yetmiyor: “can't afford to go”. “Afford” sonrasında fiil “to” ile gelir; “going” ya da çıplak “go” olmaz.",
+"Haftalarca ter döküp onuncu kata çıktın: “managed to reach”. “Could” yanında “to” durmaz, “succeeded” ise “in reaching” isterdi.",
+"“Succeeded” ile “beating” arasındaki köprü “in”: “succeeded in beating”. Türkçedeki -meyi eki seni “to” demeye itmesin.",
+"Ses kendiliğinden kulağına geldi; “hear” tek seferde de “could” alır. “Managed” ve “able” için “to” gerekirdi.",
+"“Nobody can afford to” kimsenin buna lüksü yok demek. “Afford” yalın durduğu için önüne “can” gelir, “manages” değil."
+],
+[
+"Üç satırı ezberledi: “learn by heart”. Türkçede ezber kafadadır ama bu deyimde söz kalbe yazılır.",
+"Sahne heyecanı midede uçuşur: “butterflies in her stomach”. Uçan hayvan donmuştur, kuş ya da arı konmaz.",
+"Son anda korkup banyoya kilitlendi: “got cold feet”. Donan hep ayaktır; “cold hands” yalnızca üşüyen el olur.",
+"Anlaşamadılar: “couldn't see eye to eye”. Arkadaki “to eye” ipucu, aynı hizadan bakan iki göz.",
+"Morallerini bozmasınlar diye çenelerini kaldırdı: “keep their chins up”. Burun ya da boyun bu anlamı vermez.",
+"“Give her a hand” ona bir el atmak demek. “Help” olsaydı “a hand” gerekmezdi: “help her with the coat”.",
+"Kral koltuktan ancak biraz uzun, seyirci bunu şaka sandı: “pulling their leg”. Çekilen hep bacaktır, kol değil.",
+"Sahneye çıkana bol şans “Break a leg” diye dilenir. “Lose a leg” gerçekten kötü bir dilek olurdu!"
+]
+],
+"don":{
+"0.0":"“Manage to break” ile “succeed in breaking” aynı başarıyı anlatır ama “succeed” sonrasında “in” ve -ing gelir.",
+"0.1":"Fırtınaya rağmen bir kez, zorlanarak bulduk: “managed to find”. “Could find” durağı bulduğumuzu kesin söylemezdi.",
+"0.2":"“Too afraid to look” yani bakmaya cesareti yok: “doesn't dare to look”. “Dare” burada fiildir, olumsuzu “isn't” ile kurulmaz, korku sözcüğü de gider.",
+"0.3":"“Were able to” gider, “succeeded in” gelir. “In” edat olduğu için “repair” artık “repairing” olur.",
+"0.4":"“Must not” yasak gibi durur; “can't afford to” bedelini söyler: Zaman kaybını göze alamayız. Arkasında “to” unutulmaz.",
+"0.5":"Korkudan gözünü açamadı: “didn't dare to open”. Geçmişi “did” taşır, o yüzden “dared” değil yalın “dare” kalır.",
+"1.0":"“Help me” yerine “give me a hand”. Kalıptaki “a” düşmez; “give me your hand” dersen elini uzatmasını istersin.",
+"1.1":"“Joking with me” şakayla kandırmak: “pulling my leg”. Çekilen kişinin bacağıdır, bu yüzden “my” gelir.",
+"1.2":"“Agree” gider, iki göz aynı hizaya gelemez: “don't see eye to eye”. Konu yine “about” ya da “on” ile eklenir.",
+"1.3":"“From memory” yani ezbere: “by heart”. Türkçedeki -den eki yüzünden “from heart” deme, kalbin önünde hep “by” durur.",
+"1.4":"Son anda korkup vazgeçti: “got cold feet”. Başında “a” yok ve ayaklar hep çoğul.",
+"1.5":"Sinir bozan kişi boyun ağrısına benzetilir: “a pain in the neck”. “Really” isim önünde “real” olur."
+}
+}

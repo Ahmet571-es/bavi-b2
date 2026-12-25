@@ -1,0 +1,449 @@
+{
+ "n": 117,
+ "ad": "Eight Cups on the Wall",
+ "adtr": "Duvarda Sekiz Bardak",
+ "motif": {
+  "ad": "The Nickname",
+  "adtr": "Takma Ad",
+  "e": "🏷️",
+  "soz": "The law gives you a name. Your friends give you another one.",
+  "tr": "Kanun sana bir ad verir. Arkadaşların bir ad daha verir."
+ },
+ "duvar": "cadir",
+ "giris": [
+  [
+   "anlat",
+   "The door falls shut. You are in a dressmaker's workshop in Accra, with cloth from floor to ceiling, and the cloth is whispering.",
+   "Kapı kapanıyor. Akra'da bir terzi atölyesindesiniz; yerden tavana kadar kumaş var ve kumaşlar fısıldaşıyor."
+  ],
+  [
+   "bavi",
+   "The yellow one has just made a remark about my handle, Captain.",
+   "Sarı olan az önce sapım hakkında bir laf etti Kaptan."
+  ],
+  [
+   "tangle",
+   "Talking cloth. I see. What's for dinner?",
+   "Konuşan kumaş. Anladım. Akşama ne yiyoruz?"
+  ],
+  [
+   "anlat",
+   "A drawer takes off, circles the lamp and lands again. Nobody looks up. Nobody has been surprised by anything since Lyon.",
+   "Bir çekmece havalanıyor, lambanın çevresinde dönüp yeniden yere iniyor. Kimse başını kaldırmıyor. Lyon'dan beri kimse hiçbir şeye şaşırmadı."
+  ],
+  [
+   "crumb",
+   "Names everywhere! On the boxes, on the cloth, on the pictures. I haven't had breakfast. I'm only mentioning it.",
+   "Her yerde isimler! Kutularda, kumaşlarda, resimlerde. Ben kahvaltı etmedim. Yalnızca söylüyorum."
+  ],
+  [
+   "tangle",
+   "Names are overrated. Take “Tangle.” I've been complaining about that one since Istanbul.",
+   "İsimler fazla abartılıyor. “Dolaşık” mesela. İstanbul'dan beri bundan şikâyet ediyorum.",
+   "kiz"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "ama",
+   "e": "🗒️",
+   "ad": "a note from Ama",
+   "adtr": "Ama adlı bir kızdan not",
+   "x": 12,
+   "y": 18,
+   "tip": "not",
+   "m": "To whoever is looking for Ada's card: it is in one of these five boxes.\nThe box that invites you to take something is full of candy.\nThe box that warns you is full of needles, and it means it.\nThe box that has given up arguing with you is empty.\nThe box that sounds like my mother belongs to my mother.\nThat leaves one, and it has asked me not to tell anybody.\nAma",
+   "tr": "Ada'nın kartını arayan her kimse: Kart bu beş kutudan birinde.\nSeni bir şey almaya davet eden kutu şekerle dolu.\nSeni uyaran kutu iğnelerle dolu ve çok ciddi.\nSeninle tartışmaktan vazgeçmiş olan kutu boş.\nAnnem gibi konuşan kutu annemin.\nGeriye bir tane kalıyor, o da benden kimseye söylemememi istedi.\nİmza: Ama"
+  },
+  {
+   "id": "kutular",
+   "e": "📦",
+   "ad": "five boxes with opinions",
+   "adtr": "fikri olan beş kutu",
+   "x": 12,
+   "y": 70,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "siparis",
+   "e": "📒",
+   "ad": "the order book",
+   "adtr": "sipariş defteri",
+   "x": 69,
+   "y": 76,
+   "tip": "not",
+   "m": "Order book.\nIn this shop nobody says it out loud. They wear it. Customers tell me what is on their minds, I find the cloth whose name says it for them, and by evening the whole street has understood.\nSix customers are waiting. No more mistakes, please! Last week the bank manager went to a meeting dressed in “Money Has Wings.”\nPatience Mensah",
+   "tr": "Sipariş defteri.\nBu dükkânda kimse derdini yüksek sesle söylemez. Üstüne giyer. Müşteriler bana akıllarından geçeni anlatır, ben adı bunu onların yerine söyleyen kumaşı bulurum, akşama bütün sokak anlamış olur.\nAltı müşteri bekliyor. Bir daha hata yok lütfen! Geçen hafta banka müdürü toplantıya “Paranın Kanatları Var” kumaşıyla gitti.\nPatience Mensah"
+  },
+  {
+   "id": "kumas",
+   "e": "🧵",
+   "ad": "six cloths without a customer",
+   "adtr": "müşterisi olmayan altı kumaş",
+   "x": 88,
+   "y": 58,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "kural",
+   "e": "📜",
+   "ad": "Ada's card about names",
+   "adtr": "Ada'nın isimler üstüne kartı",
+   "x": 31,
+   "y": 58,
+   "gizli": true,
+   "tip": "not",
+   "m": "There are three ways to come by a name.\nThe law gives you one and writes it down.\nIn this part of the world, the calendar gives you one too, depending on the day you were born.\nThe third kind is what I have locked in here. It comes from other people, who have watched you long enough to be funny about it.\nYou cannot order it, buy it or think it up by yourself. Whoever does that has no nickname. He has an advertisement.\nAda",
+   "tr": "Bir ada kavuşmanın üç yolu vardır.\nBirini kanun verir ve yazıya geçirir.\nDünyanın bu köşesinde takvim de bir ad verir, hangi gün doğduğuna göre.\nÜçüncü tür, benim buraya kilitlediğim. Seni hakkında şaka yapabilecek kadar uzun süre izlemiş başka insanlardan gelir.\nOnu ısmarlayamazsın, satın alamazsın, kendi kendine uyduramazsın. Bunu yapanın takma adı yoktur. Reklamı vardır.\nAda"
+  },
+  {
+   "id": "resim",
+   "e": "🖼️",
+   "ad": "four portraits with nicknames",
+   "adtr": "takma adlı dört portre",
+   "x": 50,
+   "y": 20,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "fincan",
+   "e": "☕",
+   "ad": "cups on a hidden shelf",
+   "adtr": "gizli bir raftaki bardaklar",
+   "x": 31,
+   "y": 32,
+   "gizli": true,
+   "tip": "bak",
+   "m": "Eight cups hang side by side, each with a name on it:\nPatience, Mrs. Mensah, Auntie Thunder, Wisdom, Kofi, the Professor, Ama, Little Needle.\nUnderneath, somebody has written: “Kindly wash your own!”",
+   "tr": "Yan yana sekiz bardak asılı, her birinin üstünde bir ad:\nPatience, Bayan Mensah, Gök Gürültüsü Teyze, Wisdom, Kofi, Profesör, Ama, Küçük İğne.\nAltına biri şöyle yazmış: “Lütfen herkes kendininkini yıkasın!”"
+  },
+  {
+   "id": "radyo",
+   "e": "📻",
+   "ad": "a radio with a chatty neighbor",
+   "adtr": "geveze bir komşunun konuştuğu radyo",
+   "x": 88,
+   "y": 30,
+   "gizli": true,
+   "tip": "ses",
+   "kim": "e",
+   "m": "Who drinks tea in that shop? I live next door, so ask me.\nThe dressmaker is Patience, or Mrs. Mensah on her invoices. When she sews, the whole street trembles, so to the children she's Auntie Thunder.\nOn paper her brother is Wisdom, but he was born on a Friday, so at home he's Kofi. He left school at twelve and has been explaining the world to us ever since. You can imagine what we call him!\nAnd her daughter Ama is so tall that she bows to every lamp. We named her after the smallest thing in the workshop.\nNobody else ever gets a cup in there. I've tried.",
+   "tr": "O dükkânda kim mi çay içiyor? Yan evde oturuyorum, bana sorun.\nTerzinin adı Patience, faturalarında ise Bayan Mensah. O dikiş dikince bütün sokak titrer, o yüzden çocuklar için Gök Gürültüsü Teyze'dir.\nErkek kardeşi kâğıt üstünde Wisdom, ama cuma günü doğmuş, onun için evde Kofi. Okulu on iki yaşında bıraktı, o gün bugündür bize dünyayı anlatıyor. Ona ne dediğimizi tahmin edersiniz!\nAma adındaki kızı ise öyle uzun ki her lambaya eğilerek selam verir. Biz de ona atölyedeki en küçük şeyin adını taktık.\nOrada başka hiç kimseye bardak vermezler. Denedim."
+  },
+  {
+   "id": "dugme",
+   "e": "🔐",
+   "ad": "a button box with two dials",
+   "adtr": "iki haneli şifresi olan bir düğme kutusu",
+   "x": 50,
+   "y": 72,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "ayna",
+   "e": "🪞",
+   "ad": "a very friendly mirror",
+   "adtr": "çok sıcakkanlı bir ayna",
+   "x": 69,
+   "y": 42,
+   "tip": "bak",
+   "m": "The mirror calls everybody “gorgeous.” It has said so to Bavi, to Tangle and to the broom. It opens nothing and it knows nothing, but people keep coming back.",
+   "tr": "Ayna herkese “muhteşem” diyor. Bavi'ye, Dolaşık'a ve süpürgeye de öyle dedi. Hiçbir şey açmıyor, hiçbir şey bilmiyor ama insanlar yine geliyor."
+  },
+  {
+   "id": "sir",
+   "e": "📄",
+   "ad": "a sheet that fell out of Tangle",
+   "adtr": "Dolaşık'ın içinden düşen bir kâğıt",
+   "x": 31,
+   "y": 84,
+   "gizli": true,
+   "tip": "not",
+   "m": "Private! Things I would never say out loud.\nOn Kemal's list I am “wool, mixed, one ball.” That is my official name.\nOn Monday, after I had complained again, the others called me “Mr. Thread” the whole day. It was the longest Monday of my life. Nobody shouted for me on the stairs. I sat there by myself and belonged to nobody.\nOn Tuesday Bavi yelled “Tangle!” across the entire market. I ordered him never to do that again.\nDear paper, I do hope he wasn't listening.",
+   "tr": "Özel! Asla yüksek sesle söylemeyeceğim şeyler.\nKemal'in listesinde ben “yün, karışık, bir yumak”ım. Resmî adım bu.\nPazartesi günü, ben yine şikâyet edince, ötekiler bana bütün gün “İplik Bey” dedi. Hayatımın en uzun pazartesisiydi. Merdivende kimse bana seslenmedi. Orada tek başıma oturdum ve kimsenin değildim.\nSalı günü Bavi koca pazarın öbür ucundan “Dolaşık!” diye bağırdı. Bir daha asla yapmamasını emrettim.\nSevgili kâğıt, umarım beni dinlememiştir."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "a door that knows everybody",
+   "adtr": "herkesi tanıyan bir kapı",
+   "x": 12,
+   "y": 44,
+   "tip": "kilit",
+   "k": 4
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "sec",
+   "yon": "Every box has something to say to you. In which one is Ada's card?",
+   "yontr": "Her kutunun sana bir sözü var. Ada'nın kartı hangisinde?",
+   "k": [
+    [
+     "🟡",
+     "Help Yourself",
+     "Buyur, al"
+    ],
+    [
+     "🔴",
+     "Watch Yourself",
+     "Kendine dikkat et"
+    ],
+    [
+     "⚪",
+     "Suit Yourself",
+     "Nasıl istersen"
+    ],
+    [
+     "🟣",
+     "Behave Yourself",
+     "Uslu dur"
+    ],
+    [
+     "🟢",
+     "Keep It to Yourself",
+     "Kendine sakla"
+    ]
+   ],
+   "c": 4,
+   "gerek": [
+    "ama"
+   ],
+   "ipucu": [
+    "Kutuların üstündeki sözler birbirine benziyor ama hiçbiri ötekiyle aynı şeyi söylemiyor.",
+    "Notu yazan kız dört kutuyu eliyor: davet eden, uyaran, tartışmaktan vazgeçen ve anne gibi konuşan. Her birinin sözünü bul.",
+    "Kalan kutu, sırrını kimseye söylemeni istemiyor."
+   ],
+   "tuzak": {
+    "0": "“Help yourself” kendine yardım et değil, buyur al demektir. Seni almaya davet eden kutu bu, içinde yalnızca şeker var.",
+    "2": "“Suit yourself” nasıl istersen, bana göre hava hoş demektir. Seninle tartışmaktan vazgeçen kutu bu ve içi boş.",
+    "1": "“Watch yourself” kendini seyret değil, dikkat et demektir. Uyaran kutu bu: içi iğne dolu.",
+    "3": "“Behave yourself” uslu dur demektir. “The box that sounds like my mother” bu: Kutu Ama'nın annesine ait."
+   },
+   "neden": "“Help yourself” buyur al (davet), “Watch yourself” dikkat et (uyarı), “Suit yourself” nasıl istersen (pes etmiş), “Behave yourself” uslu dur (anne). Kimseye söyleme diyen tek kutu kalıyor: “Keep it to yourself”.",
+   "ac": [
+    "kural"
+   ],
+   "cikti": [
+    "The ceiling opens, and four hundred buttons come down like rain. Under the buttons lies Ada's card. Nobody looks up.",
+    "Tavan açılıyor ve dört yüz düğme yağmur gibi yağıyor. Düğmelerin altında Ada'nın kartı var. Kimse başını kaldırmıyor."
+   ]
+  },
+  {
+   "tur": "esle",
+   "yon": "Six people have something on their minds. Which cloth says it for them?",
+   "yontr": "Altı kişinin aklında bir şey var. Hangi kumaş bunu onların yerine söylüyor?",
+   "k": [
+    [
+     "My neighbor has parked in my yard for two years. So far I've said nothing.",
+     "Patience Has an End"
+    ],
+    [
+     "I've just left a boss who used to count my coffee breaks.",
+     "Freedom at Last"
+    ],
+    [
+     "My first two cakes burned. Tomorrow I'm opening a bakery.",
+     "Failure Is a Good Teacher"
+    ],
+    [
+     "I'm eighty, and I still climb the mango tree.",
+     "Childhood Never Moved Out"
+    ],
+    [
+     "Kojo owes me money, but I'd share my last sandwich with him.",
+     "Friendship Cannot Count"
+    ],
+    [
+     "Whatever I whisper to my cousin, the whole market knows by noon.",
+     "Secrecy Is a Lost Art"
+    ]
+   ],
+   "gerek": [
+    "siparis"
+   ],
+   "ipucu": [
+    "Müşteriler kumaşın adını söylemiyor, yalnızca yaşadıklarını anlatıyor.",
+    "Her öyküyü tek bir kavrama indir: sabır, özgürlük, başarısızlık, çocukluk, dostluk, gizlilik. -hood, -dom, -ship, -ure ve -cy ekleri bu kavramları kuruyor.",
+    "İki yıldır susan komşunun sabrı taşıyor. Alacağını saymayan kişi dostluğu anlatıyor. Kuzen ise sır tutamıyor."
+   ],
+   "neden": "Her öykünün arkasında bir soyut isim var: “freedom” özgürlük, “failure” başarısızlık, “childhood” çocukluk, “friendship” dostluk, “secrecy” gizlilik, “patience” sabır. Kumaşın adı, müşterinin açıkça söylemediğini söylüyor.",
+   "ac": [
+    "radyo"
+   ],
+   "cikti": [
+    "The six cloths fold themselves into a large bird, fly twice around the lamp and leave a radio behind. “Nice,” says Bavi.",
+    "Altı kumaş katlanıp kocaman bir kuş oluyor, lambanın çevresinde iki tur atıp arkalarında bir radyo bırakıyor. “Hoş,” diyor Bavi."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "Three of these nicknames are real. According to Ada, one of them is no nickname at all. Whose?",
+   "yontr": "Bu takma adların üçü gerçek. Ada'ya göre biri takma ad bile sayılmaz. Kiminki?",
+   "k": [
+    [
+     "Tomorrow",
+     "I'm a plumber. Ask any of my customers when I'm coming, and you'll hear how I got my name.",
+     "Ben tesisatçıyım. Müşterilerimden herhangi birine ne zaman geleceğimi sorun, adımı nasıl aldığımı duyarsınız.",
+     "e"
+    ],
+    [
+     "Radio",
+     "I can keep a secret! I went and told the entire market so myself. They've called me Radio ever since.",
+     "Ben sır tutarım! Gidip bunu bütün pazara kendim anlattım. O gün bugündür bana Radyo diyorlar.",
+     "k"
+    ],
+    [
+     "The Lion",
+     "People call me the Lion, or at least they will as soon as they've read the sign on my door. The paint is still wet.",
+     "Bana Aslan derler, daha doğrusu kapımdaki tabelayı okur okumaz diyecekler. Boyası daha kurumadı.",
+     "e"
+    ],
+    [
+     "Baby",
+     "I'm seventy-nine. My big sister, who is eighty-three, sees no reason to stop.",
+     "Yetmiş dokuz yaşındayım. Seksen üç yaşındaki ablam bundan vazgeçmek için bir neden görmüyor.",
+     "k",
+     "yasli"
+    ]
+   ],
+   "c": 2,
+   "gerek": [
+    "kural"
+   ],
+   "ipucu": [
+    "Ada'nın kartında, gerçek bir takma adın nereden geldiği yazıyor.",
+    "Dört kişinin her biri için sor: Bu adı ona kim vermiş? Müşteriler mi, pazar mı, abla mı, yoksa …?",
+    "Birinin adını henüz hiç kimse kullanmıyor. Yalnızca kapısındaki tabela kullanıyor."
+   ],
+   "tuzak": {
+    "1": "“Myself” burada “gidip kendim anlattım” demek. Adı ise kendisi uydurmamış: “They've called me Radio”, yani pazar vermiş.",
+    "0": "Adı müşterileri takmış: Ne zaman geleceği sorulunca hep “tomorrow” dediği için.",
+    "3": "Bebek demeyi ablası bırakmıyor. Ad başkasından geliyor, demek ki gerçek."
+   },
+   "neden": "Ada'ya göre takma adı başkaları verir; “think it up by yourself”, yani kendin uydurmak olmaz. Aslan'a henüz kimse öyle demiyor (“they will as soon as they've read the sign”): Adını kendisi seçip kapısına yazmış.",
+   "ac": [
+    "fincan"
+   ],
+   "cikti": [
+    "The Lion turns red, climbs out of his frame and leaves through the wall. Behind his picture there is a shelf. “Cups,” says Tangle.",
+    "Aslan kıpkırmızı oluyor, çerçevesinden inip duvarın içinden çıkıp gidiyor. Resminin arkasında bir raf var. “Bardak,” diyor Dolaşık."
+   ]
+  },
+  {
+   "tur": "sayi",
+   "yon": "Two numbers: how many names are hanging on the shelf, and how many people drink from the cups?",
+   "yontr": "İki sayı: Rafta kaç ad asılı ve bu bardakları kaç kişi kullanıyor?",
+   "c": "83",
+   "gerek": [
+    "fincan",
+    "radyo"
+   ],
+   "ipucu": [
+    "Bir insanın birden çok adı olabilir. Hatta birden çok bardağı.",
+    "Radyodaki komşu kimlerden söz ediyor? Terzi, kardeşi, kızı. Her bardağı bunlardan birine ver.",
+    "Komşu iki takma adı açıkça söylemiyor: herkese dünyayı anlatan adam ve atölyedeki en küçük şey. İkisinin de bardağı var."
+   ],
+   "tuzak": {
+    "88": "Her ad ayrı bir kişi değil. Komşu aynı kişiden “on paper”, “at home” ve “to the children” diye farklı adlarla söz ediyor.",
+    "85": "Professor ile Little Needle ayrı kişiler değil. “You can imagine what we call him” ve “the smallest thing in the workshop” sözlerine bak.",
+    "84": "Az kaldı. “The smallest thing in the workshop” iğnedir, “explaining the world” ise bir profesörün işi. İkisi de zaten saydığın kişiler.",
+    "38": "Sayılar doğru, sıraları ters. Önce rafta kaç ad olduğu, sonra kaç kişinin içtiği soruluyor."
+   },
+   "neden": "Sekiz ad, üç kişi: Patience (Mrs. Mensah, Auntie Thunder), kardeşi Wisdom (Kofi, the Professor) ve kızı Ama (Little Needle). “Nobody else ever gets a cup” başka kimsenin olmadığını söylüyor. Şaka şu: En uzun kıza en küçük şeyin adı verilmiş.",
+   "ac": [
+    "sir"
+   ],
+   "cikti": [
+    "The wall takes three polite steps back, and the sewing machine sings a song. A sheet of paper falls out of Tangle. “Private,” he says.",
+    "Duvar kibarca üç adım geri çekiliyor, dikiş makinesi bir şarkı söylüyor. Dolaşık'ın içinden bir kâğıt düşüyor. “Özel,” diyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The door wants the truth from somebody who always complains about his name. What would Tangle say if he were honest? Nine words will do.",
+   "yontr": "Kapı, adından hep şikâyet eden birinden gerçeği duymak istiyor. Dolaşık dürüst olsaydı ne derdi? Dokuz kelime yeter.",
+   "c": "I like it when my friends call me Tangle.",
+   "ek": [
+    "hate",
+    "complain",
+    "him"
+   ],
+   "alt": [
+    "When my friends call me Tangle, I like it."
+   ],
+   "gerek": [
+    "sir"
+   ],
+   "ipucu": [
+    "Dolaşık'ın söyledikleri ile yazdıkları aynı değil.",
+    "Kimsenin ona adıyla seslenmediği gün nasıldı? “I do hope he wasn't listening” derken neyi umuyor?",
+    "İngilizcede “… dendiğinde hoşuma gidiyor” demek için “I like it when …” kalıbı kullanılır; “it” unutulmaz."
+   ],
+   "tuzak": {
+    "I like when my friends call me Tangle.": "Dokuz kelime olması gerekiyordu, biri eksik. Türkçede “hoşuma gidiyor” deyip geçeriz; İngilizcede “like” ile “when” arasına “it” girer.",
+    "I like my friends call me Tangle.": "Bu, Türkçe cümlenin kelime kelime çevirisi. “Like” sözünden sonra doğrudan yeni bir cümle başlayamaz, araya “it when” girer.",
+    "When my friends call me Tangle, I like.": "“Like” nesnesiz kalamaz. Türkçede “hoşuma gidiyor” yeter, İngilizcede ise sona küçük bir “it” gerekir.",
+    "I hate it when my friends call me Tangle.": "Kalıp doğru, ama bu Dolaşık'ın yüksek sesle söylediği şikâyet. Kapı kâğıda yazdığı gerçeği istiyor: Kimsenin ona seslenmediği pazartesi nasıl geçmişti?"
+   },
+   "neden": "Adını kimsenin söylemediği gün hayatının en uzun pazartesisiymiş. Bavi'nin onu dinlememiş olmasını umuyor, yani böyle seslenilmesi hoşuna gidiyor. Kalıp: “I like it when …”. Türkler buradaki “it” kelimesini sık sık unutur.",
+   "cikti": [
+    "The door opens so gently that it can only be called a hug.",
+    "Kapı öyle yumuşak açılıyor ki buna ancak kucaklaşma denebilir."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "tangle",
+   "There. I've said it. If anybody mentions this again, I shall be wool, mixed, one ball, and I'll roll away.",
+   "İşte. Söyledim. Bunun lafını bir daha eden olursa yün, karışık, bir yumak olur, yuvarlanıp giderim.",
+   "uz"
+  ],
+  [
+   "anlat",
+   "Behind the door lies the Nickname: a little crooked, very colorful, and obviously made by somebody else.",
+   "Kapının arkasında Takma Ad yatıyor: biraz eğri, çok renkli ve belli ki başka birinin elinden çıkmış."
+  ],
+  [
+   "crumb",
+   "It must be nice to have one. Mr. Flatt only ever called me “you there.”",
+   "İnsanın böyle bir adının olması ne güzeldir. Ütü Bey bana hep yalnızca “sen, oradaki” derdi.",
+   "uz"
+  ],
+  [
+   "bavi",
+   "But you've got one! We've been using it behind your back for days. You're Captain's Crumb.",
+   "Ama senin var ki! Günlerdir arkandan kullanıyoruz. Sen Kaptan'ın Kırıntısı'sın.",
+   "gul"
+  ],
+  [
+   "crumb",
+   "Me? Somebody's? Oh. OH!",
+   "Ben mi? Birinin mi? Aa. AAA!",
+   "sas"
+  ],
+  [
+   "anlat",
+   "And with that tiny “oh,” Surprise comes back: to Crumb, to Accra, to the whole world, weeks late and all at once.",
+   "Ve o minicik “aaa” ile Şaşkınlık geri dönüyor: Kırıntı'ya, Akra'ya, bütün dünyaya, haftalarca gecikmiş ve hepsi bir anda."
+  ],
+  [
+   "bavi",
+   "The ceiling is OPEN! The cloth was a BIRD! Captain, the wall WALKED!",
+   "Tavan AÇIK! Kumaş bir KUŞTU! Kaptan, duvar YÜRÜDÜ!",
+   "sas"
+  ],
+  [
+   "tangle",
+   "And nobody filmed it! We need a camera. Isn't Lagos the place where they make a whole film in a week?",
+   "Üstelik kimse filme almadı! Bize bir kamera lazım. Bir haftada koca bir film çekilen yer Lagos değil miydi?",
+   "sas"
+  ]
+ ],
+ "sure": 14
+}

@@ -1,0 +1,43 @@
+{"n":131,
+"kur":{
+"0.11":"“Deal with” pasife dönünce “be dealt with” olur, yalın “deal” kalmaz. Yapan söylenmediği için “by” da gerekmez.",
+"0.12":"“Used to” burada “alışkın” demek ve “being” ister. Gülme sana yöneldiği için “at” sonda kalır, yalın “laugh” kalıba girmez.",
+"1.12":"“Neredeyse hiç” demek için “little” yalnız durur. Araya “a” koyarsan “biraz şüphe var” demiş olursun.",
+"1.13":"Olumsuzluk “unlikely” içinde, fiile dokunmana gerek yok. Ardından “to” ve yalın “arrive” gelir, “arrives” değil."
+},
+"bosluk":[
+[
+"Gürültüyü iki kişi inceledi: “looked into”. Yalnız “looked” deseydin incelemek anlamı kaybolurdu, gürültü de bakılan bir şey değil.",
+"Yatağın içinde uyunur, bu yüzden “slept in”. “In” düşerse yatağın kendisi uyumuş gibi olur.",
+"“Take care of” üç parçadır ve pasifte üçü de kalır: “was taken care of”. “Took” ise “was” yanına gelemez.",
+"Isıtıcı durmuş ve hava donma noktasının altında: “below freezing”. “Down” bir yön söyler, “beneath” ise “of” almaz.",
+"“Send for” çağırtmak demek; çağrılan mühendis: “was sent for”. “To” olsaydı nereye gönderildiği yazmalıydı.",
+"Isıtıcı sorunu çözmedi, sorun olan oydu ve halledildi: “was dealt with”. Sondaki “with” kopmaz.",
+"“Consist of” pasife dönmez, “oluştu” demek için düz “consisted of” yeter. Türkçedeki “-dan” eki seni “from” yazmaya itmesin.",
+"Birinden bir adla söz etmek: “be referred to as”. “To” ve “as” yan yana durur, ikisi de gereklidir."
+],
+[
+"Yerde kırıntılar var, yani şüphe yok denecek kadar az: “little doubt”. “A little” “biraz var” derdi, “few” ise sayılan şeylere gider.",
+"“Suggests” bir fiil, onu güçlendiren kelime “-ly” alır: “strongly suggests”. “Strong” bir ismin önüne gelirdi.",
+"“May account for” “nedeni bu olabilir” demek. “Explain” anlamca yakın ama arkasına “for” almaz.",
+"“Unlikely” bir sıfat, önüne onu güçlendiren “highly” gelir. “High” bir ismin önünde dururdu.",
+"Tek başına mıydı, değil miydi? İki ihtimal varsa “whether” gelir. “That” kesin bir bilgi verirdi.",
+"Kalıp hiç değişmez: “to the best of our knowledge”. “Better” iki şeyi karşılaştırır, burada bilginin sınırı var.",
+"“He is … to deny” kalıbına “likely” girer. “Probably” ardından “to” gelmez, “possible” ise insan için böyle kullanılmaz.",
+"“We recommend that” bir öneri getirir, fiil de yalın kalır: “be opened”. “Is” zaten olan bir şeyi anlatırdı."
+]
+],
+"don":{
+"0.0":"Bakılan penguenler öne geçti, “after” ise fiilin yanından ayrılmadı: “looked after by volunteers”.",
+"0.1":"Çadır uyumaz, içinde uyunur: “slept in”. “Nobody” gidince olumsuzluk “hasn't” içine taşınır.",
+"0.2":"“Must” ardından “be dealt with” gelir. “This problem” öne geçince “with” sonda yalnız kalır, onu düşürme.",
+"0.3":"“Take care of” üç kelimedir, pasifte de öyle kalır. “Tickets” çoğul olduğu için “has” değil “have been” dersin.",
+"0.4":"Gülen insanlar gider, gülünen sen kalırsın: “being laughed at”. “At” düşerse gülmenin sana yöneldiği belli olmaz.",
+"0.5":"“Her” öne geçince “she” olur. “Refer to” içindeki “to” yerinde kalır ve “as” ile yan yana gelir.",
+"1.0":"“Probably” bir zarf, “likely” ise kalıbını kurar: “is likely to be late”. “Will” gider, “to” gelir.",
+"1.1":"“Almost sure” yani şüphe yok denecek kadar az: “little doubt”. “A little” yazarsan anlam tersine döner.",
+"1.2":"“Bilmiyoruz” yerine “it remains unclear” dersen rapor dili olur. “If” yerine geçen “whether” iki ihtimali birden taşır.",
+"1.3":"“Will probably not” tek kelimede toplanır: “unlikely”. Olumsuzluk onun içinde, bu yüzden bir “not” daha eklenmez.",
+"1.4":"“Be the reason for” yerine “account for” geçer. Sebep yine başta, sonuç yine “for” ardında durur.",
+"1.5":"İzler konuşmaz ama güçlü bir işaret verir: “strongly suggest”. “Tracks” çoğul olduğu için “suggest” sonuna “-s” gelmez."
+}}

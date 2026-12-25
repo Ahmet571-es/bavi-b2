@@ -1,0 +1,43 @@
+{"n":111,
+"kur":{
+"0.11":"“Hardly” zaten “neredeyse hiç” demek, bu yüzden “not” fazla gelir. “Slept hard” deseydin tam tersini, çok derin uyuduğunu söylerdin.",
+"0.12":"Çok çalışmak “work hard” ile söylenir. “Hardly” onu neredeyse hiç çalışmıyor yapardı, “late” ise geç saati gösterir, son zamanları değil.",
+"1.12":"“Make sense” bir kalıp, “do” ile kurulmaz: “it makes more sense”. Ardından da “to” ve yalın fiil gelir: “to walk”.",
+"1.13":"Listeden çıkarmak “rule out”. “It” iki parçanın arasına girer: “rule it out”; “off” ve “down” bu anlamı vermez."
+},
+"bosluk":[
+[
+"Çok çalışıyor ama geceleri: “works hard”. “Works hardly” diye bir sıra yok; “hardly works” ise neredeyse hiç çalışmıyor derdi.",
+"Sıcakta neredeyse hiç düşünemiyor: “can hardly think”. “Hardly” olumsuzluğu taşıdığı için başına “not” gelmez.",
+"Öğleden sonra dörtte kalkmak geç kalkmaktır: “gets up late”. “Lately” son zamanlarda demek, saat söylemez.",
+"Yakın zamanda başlayan bir şey, ardından da “has moved” geliyor: “Lately”. “Later” bir olaydan sonrası için geçmiş zaman isterdi.",
+"Kapı ardına kadar açık: “wide open”. “Widely” yaygın olarak demek, “widely known” gibi sözlerde kullanılır.",
+"Birinden övgüyle söz etmek “speak highly of” ile söylenir. “High” metreyle ölçülen yüksekliktir, övgü ölçülmez.",
+"Etkilenmenin derecesi: “deeply impressed”. “Deep” kaç metre derinde olduğunu, “depth” ise derinlik ismini söyler.",
+"Her geceden biraz az: “nearly every night”. “Near” bir yere yakınlığı anlatır, burada sıklık var."
+],
+[
+"Bahçe, boya, şemsiye üç seçenek: “options”. “Opinions” fikirler demek, kimse daha görüş bildirmedi.",
+"Hikâye geçmişte geçiyor: “ruled … out”. “Umbrella” araya girmiş ama fiil yine de zamana uyar.",
+"Her akşam sulama derdi kötü yan: “downside”. “Upside” iyi yan olurdu, ama herkes yere bakıyor.",
+"Vega Bey boyayı seçiyor: “go for the paint”. “Go to” bir yere gitmek demek, seçmek değil.",
+"Blum Hanım'ın gönlü bahçeden yana: “leaning toward”. “Learning” öğrenmek, “lending” ödünç vermek; harfler benziyor, anlam benzemiyor.",
+"Artı ve eksiler tartılınca “on balance” denir. “Scale” ve “weight” de tartıyı anlatır ama bu kalıba girmez.",
+"Karara varmak “come to a decision”. Türkçedeki “karara” sözündeki -a eki burada “to” olur.",
+"Nina'nın teklifi tartışmayı bitirdi: “That settled it”. Hikâye geçmişte olduğu için -ed gelir; “set” başka bir fiil, koymak demek."
+]
+],
+"don":{
+"0.0":"“Almost never” ile “hardly ever” aynı şeyi söyler. “Hardly” olumsuz olduğu için yanına “never” değil “ever” gelir.",
+"0.1":"“Almost” burada az kalsın demek, eşi “nearly”. “Near” yalnız yakınlık anlatır: “near the bus stop”.",
+"0.2":"Para ödemeden girmek “free” ya da “for free” ile söylenir. “Freely” serbestçe demek, bilet parasından söz etmez.",
+"0.3":"Son haftaları “lately” anlatır, “has been” ile de iyi anlaşır. “Late” deseydin havanın geç kaldığını söylerdin.",
+"0.4":"“Almost no” iki kelimeyle “hardly any” olur. “Hardly” olumsuzluğu üstlendi, bu yüzden “no” yerini “any” sözüne bırakır.",
+"0.5":"“Hard worker” içinde “hard” sıfattı, şimdi fiili anlatıyor ama biçimi değişmez: “works hard”. “Works hardly” çalışkanlığı silerdi.",
+"1.0":"“The bad side” Türkçeden çeviri kokar, İngilizcede kötü yanın adı “downside”. Karşıtı da “upside”.",
+"1.1":"“Be logical” yerine “make sense” gelir. “Sense” isim olduğu için “more” onun önüne geçer: “make more sense to walk”.",
+"1.2":"Bir seçeneği elemek “rule out”. İsim uzunsa sonda rahat durur, “it” olsaydı araya girerdi: “rule it out”.",
+"1.3":"“Choose” nesnesini doğrudan alır, “go” ise “for” ister. “Would” ardından fiil yalın kalır: “would go for”.",
+"1.4":"“In both cases” iki durumu sayar, “either way” ise hangisi olursa olsun der. “Way” tekil kalır, başına “in” gelmez.",
+"1.5":"“Decide” fiili “decision” ismine döner, isim de yanına fiil ister: “come to a decision”. “Give a decision” Türkçenin tuzağı."
+}}

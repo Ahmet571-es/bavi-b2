@@ -1,0 +1,44 @@
+{"n":118,
+"kur":{
+"0.10":"“Difficulty” sonrasında iş sürüyor, o yüzden “attracting”. “To attract” ancak sıfatla olur: “It is difficult to attract customers.”",
+"0.13":"Karar ileriye bakar: “decision to help”. “Of helping” Türkçedeki “yardım etme kararı” gibi dursa da “decision” onu almaz.",
+"1.12":"Parayı kenara koyuyoruz: “put aside”. “Across” fikirler için kullanılır, karşı tarafa geçirir; “bring” ise buraya getirmek demek.",
+"1.13":"Sel bizi takvimde geri attı: “set us back”. “Us” kısa kelime, ortada durur. “Set out” ise tam tersine yola çıkmaktır."
+},
+"bosluk":[
+[
+"“Risk” kutusunun etiketi “of”; ardından fiil -ing alır: “the risk of being robbed”, yani soyulma riski. “To be” “chance” ile olurdu.",
+"“Have difficulty” -ing ister: “keeping an eye on”, göz kulak olmakta. Araya “to” ya da “of” giremez, olsa olsa “in” girer.",
+"Burada aklına gelen fikrin içeriği yazıyor: “the idea of leaving”. “That” gelseydi arkasında kişi ve fiil olan bir cümle gerekirdi.",
+"Karar henüz yapılacak bir işe bakar: “his decision to show”. “Of showing” Türkçe düşününce akla gelir ama “decision” onu almaz.",
+"Her soru bir kapı açtı: “a chance to sell”, satma fırsatı. “To” sonrasında yalın fiil gelir, “selling” olmaz.",
+"Boşluktan sonra “somebody wanted it” diye tam bir cümle başlıyor; onu “the fact” kelimesine ancak “that” bağlar.",
+"Adam bir amaçla gün doğmadan yola koyulmuş: “set out”. “Put out” söndürmek, “bring out” ortaya çıkarmak olurdu.",
+"Neden yola çıktı? Öbür teki almak için: “to buy”. Amaç anlatırken yalın fiilin önüne “for” gelmez."
+],
+[
+"Teyzen bir amaçla yola koyuldu: “set out to make a film”. Arkadaki “to make” ipucu; “put out” ve “brought out” bunu almaz.",
+"Parayı kenara koymuştu: “put aside some money”. “Put across” fikri anlatmak, “put off” ise ertelemek demek.",
+"Tek tek müşterilerden bir ekip oluşturdu, yani parçaları birleştirdi: “put together a crew”.",
+"Yağmur işi geciktirdi: “set us back by five hours”. “Take us back” ise bizi eski bir yere ya da zamana götürmek olurdu.",
+"Amcan çözümü herkesin önüne koydu: “put forward a solution”. “Set” ve “take” bu anlamda “forward” ile kullanılmaz.",
+"Saklı olan en iyi yan ortaya çıktı: “bring out the best in”. “Bring down” ise düşürmek, tam ters yön.",
+"“By” bir edat ve nasıl yaptığımızı söylüyor: “by filming”, çekerek. Yanındaki “eating” de aynı kalıpta.",
+"Para içeri, cebe gelir: “bring in money”. “Bring up” bir konuyu açmak, “bring down” ise düşürmek olurdu."
+]
+],
+"don":{
+"0.0":"“Easy” gidince zorluk isim olur: “had difficulty finding”. “To find” burada kalamaz, çünkü “difficulty” fiili -ing ile ister.",
+"0.1":"“Might lose” içindeki ihtimal “risk” olur ve etiketi “of” gelir: “the risk of losing”. “Risk to lose” Türkçeden gelen hatadır.",
+"0.2":"“Although” doğrudan cümle alır, “despite” almaz; araya “the fact that” koyarsan arkasına “the shop is tiny” rahatça sığar.",
+"0.3":"“Could finally” açılan bir fırsatı anlatıyor: “had a chance to meet”. “Chance of meeting” deseydin fırsat değil ihtimal olurdu.",
+"0.4":"“Useless” yani boşuna: “There is no point in printing”. “To print” gider, çünkü “in” edatından sonra fiil -ing alır.",
+"0.5":"“Maybe” bir isme dönüştü: “a possibility”. İçinde “the shop will close” diye tam cümle olduğu için “that” ile açılır.",
+"1.0":"“Suggest” öneriyi ortaya koymaktır: “put forward”. “Put across” deseydin planı anlaşılır biçimde anlatmış olurdun.",
+"1.1":"“Delay” yerine projeyi takvimde geriye at: “set back”. Fiilin üç hâli de aynı olduğu için geçmişte de “set” kalır.",
+"1.2":"“Reduce” masrafı aşağı indirmektir: “bring down”. “Our costs” isim olduğu için “down” onun önünde de ardında da durabilir.",
+"1.3":"Daha erken tarihe almak takvimde öne çekmektir: “bring forward”. Tersi olan ertelemek için “put off” derdik.",
+"1.4":"Fikir dinleyenlerin kafasına geçemedi: “couldn't put across”. “Put forward” dersen fikri hiç söyleyememiş gibi olur.",
+"1.5":"Telefon cüzdanını geri attı: “set me back”. “Me” kısa kelime, “set” ile “back” arasına girer; “to me” denmez."
+}
+}

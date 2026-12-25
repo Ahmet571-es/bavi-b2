@@ -1,0 +1,43 @@
+{"n":103,
+"kur":{
+"0.11":"“Too” sıfatı kapıp “a”nın önüne geçirir: “too beautiful a chair”. Sonda “it” gerekmez, çünkü atılacak şey zaten baştaki sandalye.",
+"0.13":"“Small” arkasında isim yok, bu yüzden “so small that” olur. “Such” bir isim beklerdi: “such a small room”.",
+"1.12":"“App” tekil: “enables”. Arkasından önce kişi, sonra “to” gelir. “Able” sıfattır, tek başına kimseye bir şey sağlatamaz.",
+"1.13":"“Decided to” ardından fiil gerekir: “widen”. “Wide” yalnızca “geniş” demek, yolu kendi başına genişletmez."
+},
+"bosluk":[
+[
+"“Small” yalnız duruyor, arkasında isim yok: “so small that”. “Such” isim isterdi, “too” ise “that” ile değil “to” ile biterdi.",
+"Banyo iki kişi “için” yetmiyor: “big enough for”. “To” deseydik arkasından bir fiil gelmeliydi.",
+"“To ignore” sonuna bak: göz ardı edilemeyecek kadar iyi. Bu engeli “too” kurar. “Such” ise “such a good location” diye sıralanırdı.",
+"“Furniture” sayılmaz, “a” alamaz. Bu yüzden “so beautiful furniture” olmaz, “such beautiful furniture” olur.",
+"Bir bavula yetecek kadar yer: “enough storage space”. “Enough” isme doğrudan bağlanır, araya “of” girmez.",
+"Kalıp “so much so that”, yani “öyle ki”. İçindeki “much” hiç değişmez, komşuların sayısını da anlatmaz.",
+"“How” sıfatı “a”nın önüne çeker: “how high a rent”. Fazladan bir “a” koyma, sıfata “er” de takma.",
+"“Too wide” engeli “to” ile söyler: kapıdan geçemeyecek kadar geniş. Piyano hiç geçemedi, o yüzden “that gets” olmaz."
+],
+[
+"“Want to” ardından fiil gerekir: “simplify”. “Simple” sıfat, “simplificate” ise “simplification” sözünden uydurulmuş bir kelime.",
+"Uzun mesajların fikirlere yaptığı işi söylüyoruz, yani fiil lazım: “weaken”. “Weak” yalnızca “zayıf” demek.",
+"Kural bir emir, emir de fiille kurulur: “shorten”. “Short” kısa ve sonu sert, fiil olurken arkadan “en” alır.",
+"“En önemli noktayı belirleyin” diyor: “identify”. “Identity” kimlik, “identification” ise belirleme işinin adı.",
+"“Strong” yumuşak “ng” ile bittiği için “strongen” olmaz. Önce “strength”, sonra “strengthen”.",
+"“Clear” fiil olurken kökü değişir: “clarify”. “Clarity” ise netlik demek, “ask them to” ardından isim gelmez.",
+"Arkada “everyone to go” var, bunu “enable” kurar. “Make” olsaydı “to” olmazdı: “make everyone go”.",
+"“Please” ardından fiil gelir: ezberleyin, “memorize”. “Memory” hafıza, “memorable” ise unutulmaz demek."
+]
+],
+"don":{
+"0.0":"“Such” “a”yı sıfattan önce, “so” ise sıfattan sonra ister. Türkçedeki sırayla düşün: o kadar iyi bir kitap, “so good a book”.",
+"0.1":"“So good that we couldn't” ile “too good to” aynı kapıya çıkar. “To” ardından yalın fiil gelir, teklifi bir daha “it” diye anma.",
+"0.2":"“Too small” ile “not big enough” aynı şeyi söyler. Sıfat tersine döner, cümle olumsuz olur, “enough” da “big” sözünün arkasına geçer.",
+"0.3":"“A table” işin içine girince “so” sıfatı onun önüne çeker: “so cheap a table”. “So a cheap table” sırası İngilizcede yok.",
+"0.4":"“Weather” başa geçince sıfat yalnız kalır, arkasında isim olmaz. O zaman “such” yerini “so” sözüne bırakır.",
+"0.5":"Virgülden önce cümle biter: saatleri sever. “So much so that” sonra gelir ve o sevginin derecesini söyler.",
+"1.0":"“Wide” sert bir sesle biter, “widen” olur. Anlatılan iş geçmişte: “widened”. Yanına “made” yazarsan aynı işi iki kez söylersin.",
+"1.1":"“Makes it possible for” tek kelimeye iner: “enables”. Kişi hemen arkasına gelir, sonra “to find”.",
+"1.2":"“Need to” ardından yalın fiil gelir: “simplify”. “Simple” sonundaki “le” gider, yerine “ify” gelir.",
+"1.3":"“Strong” doğrudan fiil olamaz, önce “strength” olur: “strengthens”. “Swimming” tek bir iş, bu yüzden sonda “s” var.",
+"1.4":"“Short” fiil olunca “shorten”, geçmişte “shortened”. Konuşmayı “it” anlatmaya devam ediyor, onu unutma.",
+"1.5":"Artık özne bilet: sana imkân veriyor. “Enable” önce kişiyi, sonra “to visit” ister; “can” da bu yüzden düşer."
+}}

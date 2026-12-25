@@ -1,0 +1,43 @@
+{"n":105,
+"kur":{
+"0.12":"Söyleme niyeti vardı ama olmadı: “was going to tell”. “Would” olsaydı söz sonradan söylenmiş ya da bir koşula bağlı olurdu.",
+"0.13":"Son saniye kalıbı “were about to”, “just” da tam ortasına girer. “To” ardından yalın “leave” gelir, “left” değil.",
+"1.11":"Kurallar çoğul, bu yüzden “it” değil “them”. Kısa söz olduğu için “take” ile “in” arasına oturur.",
+"1.12":"Zor yılın içinden geçip öbür uca vardık: “got through it”. Bu kalıp bölünmez, “it” sonda kalır."
+},
+"bosluk":[
+[
+"Kutu hâlâ duruyor ama oyunu bırakmamış, yani niyet suya düşmüş: “was going to”. “Was about” ise “to” olmadan fiile bağlanamaz.",
+"Bekleneni anlatan kalıp “be supposed to”. Sondaki “d” duyulmaz ama yazılır, “to” da düşmez.",
+"“Just about” ardından “to” ve yalın fiil gelir: “to close the box”. Zil tam o anda çalıyor.",
+"Takım henüz kaybetmedi ama bir adım kaldı: “was about to lose”. “About” yanındaki “to” düşmez.",
+"“Two minutes” bir süre ve iş o süre dolmadan bitti: “within”. “Until” bir an ister, “during” ise bir olay.",
+"O günden ileriye bakıyor ve gerçekten de öyle oldu: “would become”. “Will” bugünden bakardı.",
+"Anlatıcı geleceği biliyor: “was to win”, yani ileride kazanacaktı. “Is to” olsaydı ödül hâlâ önümüzde olurdu.",
+"Geçen hafta gerçekten kar yağdı, düz geçmiş yeter: “started”. “Would start” burada bir koşul beklerdi."
+],
+[
+"Hobisi olmayan baba yeni bir şeye başlıyor: “took up gaming”. “Took over” bir işi başkasından devralmak olurdu.",
+"Her tuşa basarak ancak idare ediyordu: “get by”. “Get over” ve “get into” arkasına bir nesne isterdi.",
+"Forum okuyup not alıyor, yani oyuna merak sarmış: “got into it”. “Got by” ise idare etmek demek.",
+"Koltuk salonun yarısını kaplıyor: “took up”. “Took in” salonu kavramak gibi tuhaf bir şey olurdu.",
+"Bahane buluyorsa işten kaçmak istiyordur: “get out of the gardening”. “Get into” tam tersini, merak sarmayı anlatır.",
+"Yalan elinde, neredeyse cezasız kurtuluyordu: “got away with it”. “From” olsaydı bir yerden uzaklaşırdı.",
+"Annesi kalenin başına geçiyor: “took over his castle”. “Took to” yalnızca kaleyi sevdiğini söylerdi.",
+"Yenilginin üzüntüsünü aşamamış: “gotten over it”. “Gotten ahead of” öne geçmek demek, burada yarış bitmiş."
+]
+],
+"don":{
+"0.0":"“Planned to” bir niyet ve uyuyunca suya düşmüş: “was going to”. Türkçedeki “arayacaktım” seni “would” demeye itmesin.",
+"0.1":"“On the point of” ardından “leaving”, “about to” ardından yalın “leave” gelir. İkisi de son saniyeyi gösterir.",
+"0.2":"Bekleyenler gider, beklenen şey özne olur: “the game was supposed to be ready”. “Supposed” sonundaki “d” düşmez.",
+"0.3":"“Later” ile söylenen geleceği “was to” kendi içinde taşır. Arkasından “became” değil yalın “become” gelir.",
+"0.4":"“Think” geçmişe gidince “thought” olur, “will” de onunla geriye gelip “would” olur.",
+"0.5":"“My job” bir görev anlatır, görev de yapılmamış: “I was supposed to bring”. Kalıptaki “was” düşmez.",
+"1.0":"“Just like her grandmother” benzerliği söylüyor: “takes after”. Kişi en sona gelir, araya girmez.",
+"1.1":"“Take up” zaten hobiye başlamak demek. Bu yüzden “playing” gerekmez, enstrümanın adı yeter: “took up the piano”.",
+"1.2":"Ceza almadan kurtulmak: “got away with that”. Suçu “with” bağlar, “from” ise yalnızca uzaklaşmayı anlatır.",
+"1.3":"Uzun listenin öbür ucuna vardınız: “got through”. “Get” geçmişte “got” olur, “the whole list” sonda kalır.",
+"1.4":"“Recover from” ile “get over” aynı şey: atlatmak. “Over” yanına ayrıca “from” gelmez.",
+"1.5":"“Be in charge” başta olmayı, “take over” başa geçmeyi anlatır. “Of” düşer, takım doğrudan gelir."
+}}

@@ -1,0 +1,43 @@
+{"n":110,
+"kur":{
+"0.12":"Virgülden sonra iki cümleyi “which” bağlar; “them” bunu yapamaz. Plan insan olmadığı için “whom” da gelmez.",
+"0.13":"Gece yarısına “which” ile bağlanıyorsun: “by which time”. “That” yeni bir cümle başlatırdı, “until” ise işin o ana kadar sürdüğünü söyler.",
+"1.12":"Cevap karşına çıktı: “come across”. “With” ancak “come up with” içinde gelir. Neye rastladığını söylediğin için “it” fazla kalır.",
+"1.13":"“Go over” ayrılmaz, nesnesi hemen ardından gelir: “go over the plan”. “Off” seçersen planı incelemez, bir yere yola çıkarsın."
+},
+"bosluk":[
+[
+"“Relatives” akrabalar, yani insan: “most of whom”. “Them” ile kursaydın virgülden sonra bir de “and” gerekirdi.",
+"Sandviçler eşya sayılır: “none of which”. “Them” iki cümleyi bağlamaz, “whom” ise sandviçi insan yapar.",
+"“O vakte kadar” öğlene bağlanıyor: “by which time”. “Until” süren işler içindir, “on” ise saatle değil günle gider.",
+"İki harita var ve ikisi de yanlış nehri gösteriyor: “both of which”. “All” üç ve fazlası içindir, “every” ardından “of” gelmez.",
+"Haritaları çizen teyze, işi yapan o: “who had drawn”. “Whom” işi yapanın yerine geçemez, “which” ise insan için olmaz.",
+"“Öyle olursa” kalıbı “in which case”. Rüzgâr güçlenebilir, öyle olursa şarkı var. “Case” yanında “by” ya da “on” duramaz.",
+"Rüzgâr güçlendi, onlar da plana uydu; ikisi aynı yönde: “and we did”. “But” ters bir şey beklettirir, “or” ise seçenek sunar.",
+"Ada yolda karşılarına çıktı: “come across”. “Come up with” akıl etmek, “come down with” ise hastalığa yakalanmak demek."
+],
+[
+"Şişe sahilde karşısına çıktı: “came across”. “Came up with” kafadan bulmaktır, “came down to” ise sonunda bir şeye dayanmak.",
+"İç ses izin veriyor: “go ahead”, haydi yap. “Stay ahead” önde kalmak, “get ahead” ise ilerlemek demek.",
+"Zor hafta hâlâ sürüyor: “I am going through”. Önde “am” olduğu için fiil -ing alır; “am go” olmaz, “am gone” da nesne almaz.",
+"Kahvesi yok ve idare ediyor: “go without coffee”. “Go ahead” başlamak demek, “go across” ise bir yerden karşıya geçmek.",
+"“Akıl edip bulmak” üç parçadır: “come up with”. Planlar ancak “with” ile bağlanır, “up to” ya da “up across” bunu demez.",
+"Planlar eşya sayılır ve cümle bağlanıyor: “none of which”. “Them” için önünde “and” ya da “but” olmalıydı.",
+"Ayrıntılar gidince dibe tek şey kalıyor: “come down to”. “Up” ve “over” bu dayanma anlamını vermez.",
+"Kadın öğlene kadar dönmüş olacak: “by which time”. “Until” o ana kadar süren bir iş isterdi, “on” ise saatle kullanılmaz."
+]
+],
+"don":{
+"0.0":"“Them” yerine “whom” gelince nokta da kalkar: “both of whom are sailors”. Kardeşler insan olduğu için “which” olmaz.",
+"0.1":"Fotoğraflar eşya sayılır: “none of which”. Noktayı virgüle çevirip “them” sözünü bırakırsan cümleler bağsız kalır.",
+"0.2":"“By then” bağlamaz, “by which time” bağlar. “Had closed” yerinde kalır, çünkü kapanma dokuzdan önceydi.",
+"0.3":"“In that case” yeni cümle ister, “in which case” iki cümleyi birleştirir. “That” sözünün yerini “which” alır, nokta virgül olur.",
+"0.4":"“Them” yerine “which” gelince ikinci cümle birinciye bağlanır: “most of which are fake”. Haritalar insan olmadığı için “whom” değil.",
+"0.5":"“Which” hem “onlar” demek hem bağdı. Onu “them” yapınca bağı ayrıca koyman gerekir: “and all of them are”.",
+"1.0":"“By chance” sözüne artık gerek yok, çünkü “come across” tesadüfü zaten söyler. Geçmişi “came” olur: “I came across”.",
+"1.1":"Ad düşünüp bulmak “come up with” ile söylenir. “With” düşerse “who came up this name” olur, isim fiile bağlanamaz.",
+"1.2":"“Go without” içinde olumsuzluk zaten var, bu yüzden “no” gider: “went without coffee”. İkisi birden gelirse anlam tersine döner.",
+"1.3":"Planın üstünden geçmek Türkçedeki gibi: “go over the plan”. “Check” nesnesini tek başına alırdı, burada “over” ona yol açar.",
+"1.4":"Çalmaya başlamak “go off”, geçmişi “went off”. “Off” sözüne bakıp alarmın kapandığını sanma.",
+"1.5":"“Depend” yanına “on”, “come down” yanına “to” ister. “Everything” tekil sayılır, bu yüzden “comes” -s alır."
+}}

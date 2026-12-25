@@ -1,0 +1,1229 @@
+{
+ "n": 5,
+ "ad": "Practice Exam Five",
+ "konu": "Fırtına adları, eski fotoğraflar, çatı bahçeleri, ilk işler, mektuplar ve oyunlar",
+ "secme": {
+  "ad": "Why Storms Have First Names",
+  "adtr": "Fırtınaların Neden Adı Var?",
+  "t": "When a big storm is on its way, people on television talk about it like a badly behaved guest: “Olga is {1} to arrive on Thursday night.” There is a serious reason for this. Storms used to be described by their position on the map, but long rows of numbers are easily {2} up, especially when two storms are moving at the same time. A short name {3} in the memory, and nobody has to ask which storm is meant.\n\nThe names are not chosen on the spot. {4}, lists are drawn up long before the season starts, and each name simply has to wait its {5}. If a storm does terrible {6}, its name may be taken off the list for good, out of respect for the people who suffered.\n\nThose who {7} their name with a storm do not always find it funny. “It only took down one fence,” a woman called Olga complained to a newspaper, “but it was my neighbor's fence, and he still {8} me responsible.”",
+  "b": [
+   [
+    "due",
+    "about",
+    "owing",
+    "close"
+   ],
+   [
+    "mixed",
+    "made",
+    "turned",
+    "held"
+   ],
+   [
+    "sticks",
+    "keeps",
+    "holds",
+    "catches"
+   ],
+   [
+    "Instead",
+    "Otherwise",
+    "Besides",
+    "Nevertheless"
+   ],
+   [
+    "turn",
+    "order",
+    "row",
+    "place"
+   ],
+   [
+    "damage",
+    "destruction",
+    "ruin",
+    "loss"
+   ],
+   [
+    "share",
+    "divide",
+    "join",
+    "agree"
+   ],
+   [
+    "holds",
+    "blames",
+    "takes",
+    "keeps"
+   ]
+  ],
+  "n": [
+   "be due to: planlanan saatte beklenmek. about to “hemen şimdi” demektir, perşembe gecesiyle olmaz; close to'dan sonra -ing gelir.",
+   "mix up: karıştırmak. İki fırtına aynı anda ilerlerken sayılar karışır. make up uydurmak, turn up ortaya çıkmak demektir.",
+   "stick in the memory: akılda kalmak. keep ve hold burada nesne ister (keep something in mind).",
+   "“O anda seçilmez; bunun yerine listeler önceden hazırlanır.” Instead, olmayanın yerine olanı söyler.",
+   "wait your turn: sıranı beklemek. Türkçedeki “sıra” burada order ya da row değil, turn'dür.",
+   "do damage: zarar vermek. destruction ve loss, do ile değil cause ile kullanılır.",
+   "share something with somebody: ortak bir şeye sahip olmak. divide parçalara bölmektir; bir ad bölünmez.",
+   "hold somebody responsible: birini sorumlu tutmak. blame'den sonra sıfat gelmez: blame me for it."
+  ],
+  "tr": "Büyük bir fırtına yoldayken televizyondakiler ondan terbiyesiz bir misafirmiş gibi söz eder: “Olga'nın perşembe gecesi gelmesi bekleniyor.” Bunun ciddi bir nedeni var. Eskiden fırtınalar haritadaki konumlarıyla anlatılırdı, ama uzun sayı dizileri kolayca karışır, hele iki fırtına aynı anda ilerliyorsa. Kısa bir ad ise akılda kalır ve kimse hangi fırtınadan söz edildiğini sormak zorunda kalmaz.\n\nAdlar o anda seçilmez. Bunun yerine, mevsim başlamadan çok önce listeler hazırlanır ve her ad yalnızca sırasını bekler. Bir fırtına korkunç zarar verirse, acı çekenlere saygıdan ötürü adı listeden temelli çıkarılabilir.\n\nAdını bir fırtınayla paylaşanlar bunu her zaman komik bulmaz. Olga adlı bir kadın bir gazeteye şöyle yakınmış: “Topu topu bir çiti devirdi, ama o çit komşumundu ve adam hâlâ beni sorumlu tutuyor.”"
+ },
+ "acik": {
+  "ad": "Please Don't Smile",
+  "adtr": "Lütfen Gülümsemeyin",
+  "t": "Open any album of old family photographs and you will meet the same people: stiff, serious and apparently furious {1} the photographer. Were our great-great-grandparents really so unhappy?\n\nThe usual explanation is technical. In the early days it could take minutes to make a picture, and anyone {2} moved turned into a gray cloud. Try holding a smile for that long, and you will soon understand why most people decided {3} to. But this can't be the whole story, because faces stayed serious long {4} cameras had become fast.\n\nIn fact, having your portrait taken {5} to be a rare event. Many people did it only once, and they wanted to look their best, {6} meant calm and dignified. A wide grin was for children and fools. It is said that one studio even asked its customers to say “prunes” {7} that their mouths would look small.\n\nThere is no need to feel sorry for them. They probably laughed {8} often as we do. They just didn't do it in front of a camera.",
+  "b": [
+   [
+    "with",
+    "at"
+   ],
+   [
+    "who",
+    "that"
+   ],
+   [
+    "not"
+   ],
+   [
+    "after"
+   ],
+   [
+    "used"
+   ],
+   [
+    "which"
+   ],
+   [
+    "so"
+   ],
+   [
+    "as"
+   ]
+  ],
+  "n": [
+   "furious with/at + kişi: birine çok kızgın. about ise kişiyle değil, olayla kullanılır.",
+   "anyone'ı niteleyen ilgi zamiri: kıpırdayan herkes. İnsan için who ya da that.",
+   "decide not to: yapmamaya karar vermek. Devamı söylenmemiş: not to (hold a smile).",
+   "long after: -den çok sonra. “Makineler hızlandıktan sonra bile” diyor; önceki açıklama bu yüzden yetmiyor.",
+   "used to be: eskiden öyleydi, artık değil. Bugün herkesin binlerce fotoğrafı var.",
+   "Virgülden sonraki which bütün “en iyi hâliyle görünmek” fikrini açıklar; that virgülden sonra gelmez.",
+   "so that + would: amaç bildirir; ağızları küçük görünsün diye.",
+   "as often as: … kadar sık. İkinci as metinde duruyor, eşi eksik."
+  ],
+  "tr": "Eski aile fotoğraflarıyla dolu herhangi bir albümü açın, hep aynı insanlarla karşılaşırsınız: kaskatı, ciddi ve görünüşe bakılırsa fotoğrafçıya öfkeli. Büyük büyük dedelerimiz gerçekten bu kadar mutsuz muydu?\n\nAlışılmış açıklama tekniktir. İlk zamanlarda bir resim çekmek dakikalar sürebiliyordu ve kıpırdayan herkes gri bir buluta dönüşüyordu. Bir gülümsemeyi o kadar uzun tutmayı deneyin; çoğu insanın neden gülümsememeye karar verdiğini çabucak anlarsınız. Ama hikâyenin tamamı bu olamaz, çünkü makineler hızlandıktan çok sonra bile yüzler ciddi kaldı.\n\nİşin aslı, portre çektirmek eskiden nadir bir olaydı. Birçok kişi bunu yalnızca bir kez yapıyor ve en iyi hâliyle görünmek istiyordu; bu da sakin ve ağırbaşlı demekti. Ağzı kulaklarında gülmek çocuklara ve budalalara göreydi. Bir stüdyonun, ağızları küçük görünsün diye müşterilerinden “prunes” (kuru erik) demelerini bile istediği anlatılır.\n\nOnlara acımaya gerek yok. Herhâlde bizim kadar sık gülüyorlardı. Yalnızca bunu makinenin önünde yapmıyorlardı."
+ },
+ "turet": {
+  "ad": "A Meadow above the Traffic",
+  "adtr": "Trafiğin Üstünde Bir Çayır",
+  "t": "From the street, the old shoe factory on Marsh Lane looks as gray as ever. Climb the stairs to the top, however, and you step out into a meadow.\n\nBefore the roof was planted, the apartments below it were {1} in July: some people slept in the bathtub because it was the only cool place. Now the plants protect them from the {2} of the sun. Another {3} is the silence, as a layer of earth keeps out the noise of the planes.\n\nIt wasn't easy. At first the city {4} of the plan, because wet soil is extremely heavy. Engineers had to test the {5} of every wall before a single flower was allowed. The soil is still {6} thin, no deeper than a hand is long, yet forty kinds of plants grow in it, half of them {7}: nobody but the wind sowed them.\n\nOnly one question still keeps the {8} of the building awake. The meadow needs cutting twice a year, and nobody knows how to get a sheep into the elevator.",
+  "b": [
+   [
+    "BEAR",
+    "unbearable"
+   ],
+   [
+    "HOT",
+    "heat"
+   ],
+   [
+    "IMPROVE",
+    "improvement"
+   ],
+   [
+    "APPROVE",
+    "disapproved"
+   ],
+   [
+    "STRONG",
+    "strength"
+   ],
+   [
+    "SURPRISE",
+    "surprisingly"
+   ],
+   [
+    "INVITE",
+    "uninvited"
+   ],
+   [
+    "RESIDE",
+    "residents"
+   ]
+  ],
+  "n": [
+   "İnsanlar küvette uyuduğuna göre sıcak dayanılmazmış: bear (dayanmak) → un- + bear + -able.",
+   "the … of the sun arasında isim gerekir: hot (sıcak) → heat (ısı). Kelimenin içi değişir.",
+   "Another + tekil isim. Sessizlik bir iyileşme: improve + -ment.",
+   "because nedeni veriyor: toprak ağır, demek ki şehir planı onaylamamış. dis- ve geçmiş zaman eki gerekir.",
+   "test the … of: isim. strong → strength (sağlamlık); o, e'ye döner, sona -th gelir.",
+   "thin sıfatını zarf niteler; yet ile gelen karşıtlık şaşırtıcı olduğunu gösteriyor: surprising + -ly.",
+   "“Rüzgârdan başka eken olmadı” diye açıklanıyor: davetsiz gelmişler. invite → un- + invited.",
+   "Uykusu kaçan, binada oturanlar: reside (oturmak) → resident; çoğul eki -s unutulmamalı."
+  ],
+  "tr": "Marsh Lane'deki eski ayakkabı fabrikası sokaktan her zamanki kadar gri görünür. Ama merdivenleri en tepeye kadar çıkarsanız kendinizi bir çayırda bulursunuz.\n\nÇatı bitkilendirilmeden önce altındaki daireler temmuzda dayanılmazdı: Bazıları, tek serin yer orası olduğu için küvette uyuyordu. Şimdi bitkiler onları güneşin sıcağından koruyor. Bir başka iyileşme de sessizlik; çünkü bir kat toprak, uçakların gürültüsünü dışarıda tutuyor.\n\nKolay olmadı. Islak toprak son derece ağır olduğu için şehir başta planı onaylamadı. Tek bir çiçeğe izin çıkmadan önce mühendisler her duvarın sağlamlığını sınamak zorunda kaldı. Toprak hâlâ şaşırtıcı derecede ince, bir el boyundan derin değil; yine de içinde kırk çeşit bitki büyüyor ve yarısı davetsiz: Onları rüzgârdan başka eken olmadı.\n\nBinada oturanların uykusunu kaçıran tek bir soru kaldı. Çayırın yılda iki kez biçilmesi gerekiyor ve asansöre bir koyunun nasıl sokulacağını kimse bilmiyor."
+ },
+ "es": [
+  {
+   "a": "I'm sorry that I didn't take more pictures that summer.",
+   "k": "WISH",
+   "b": "I ____ more pictures that summer.",
+   "c": [
+    "wish I had taken",
+    "wish I'd taken",
+    "wish that I had taken",
+    "wish that I'd taken"
+   ],
+   "n": "Geçmişe duyulan pişmanlık: wish + had + üçüncü hâl. “Keşke çekseydim.”"
+  },
+  {
+   "a": "They had to cancel the picnic because of the storm.",
+   "k": "OFF",
+   "b": "The picnic had ____ because of the storm.",
+   "c": [
+    "to be called off"
+   ],
+   "n": "cancel = call off. Özne artık piknik olduğu için edilgen: had to be called off."
+  },
+  {
+   "a": "“Don't lean on that fence,” the gardener said to us.",
+   "k": "WARNED",
+   "b": "The gardener ____ lean on the fence.",
+   "c": [
+    "warned us not to",
+    "warned us we shouldn't",
+    "warned us we should not",
+    "warned us we mustn't",
+    "warned us we must not"
+   ],
+   "n": "Olumsuz emir aktarılırken: warn + kişi + not to + yalın fiil."
+  },
+  {
+   "a": "I only understood how hard the job was when my first day was over.",
+   "k": "UNDERSTAND",
+   "b": "Not until my first day was over ____ how hard the job was.",
+   "c": [
+    "did I understand"
+   ],
+   "n": "Cümle Not until ile başlayınca ana cümlede devrik düzen: did + özne + yalın fiil."
+  },
+  {
+   "a": "I'm sure Nora didn't write this letter, because it isn't her handwriting.",
+   "k": "HAVE",
+   "b": "Nora ____ this letter, because it isn't her handwriting.",
+   "c": [
+    "can't have written",
+    "cannot have written",
+    "couldn't have written",
+    "could not have written",
+    "must not have written",
+    "can't possibly have written",
+    "couldn't possibly have written"
+   ],
+   "n": "Geçmiş için kesin olumsuz tahmin: can't / couldn't have + üçüncü hâl. “Yazmış olamaz.”"
+  },
+  {
+   "a": "The rules were so complicated that we gave up after ten minutes.",
+   "k": "SUCH",
+   "b": "The game had ____ that we gave up after ten minutes.",
+   "c": [
+    "such complicated rules",
+    "rules of such complexity"
+   ],
+   "n": "so + sıfat, such + sıfat + isim olur. rules çoğul olduğu için a gelmez."
+  }
+ ],
+ "uzun": {
+  "ad": "Cloudy, Changing Later",
+  "adtr": "Bulutlu, Sonra Değişebilir",
+  "tur": "novel extract",
+  "p": [
+   "The summer I turned eighteen, I became the weather. That, at least, was how my aunt put it when she introduced me to people. In fact I had been hired as a junior reporter by the Carrow Valley Herald, a newspaper with four employees, two of whom were married to each other and not speaking. I had bought a notebook with a leather cover. I had practiced asking merciless questions in front of the bathroom mirror.",
+   "“Weather,” said Mr. Dunmore on my first morning, pointing to a desk the size of a tray. “Forty words a day, by noon. It's the first thing people read, so don't be clever.” When I asked where the information came from, he studied me for some time, as if I had asked him where he kept his money. Then he nodded toward the window.",
+   "I laughed. He didn't. The national weather service, he explained, made its forecast for the whole region, and the mountains around our valley did as they pleased. My predecessor, a Mr. Tilling, had done the job for thirty-one years with the help of that window and a retired farmer who could be reached by telephone before breakfast. Nobody had ever complained. When I read his old columns that evening, I discovered why. “Some sun, though not everywhere.” “Rain cannot be ruled out.” In thirty-one years the man had not written one sentence that could be proved wrong.",
+   "I, of course, was going to do better. I studied clouds in a library book and bought a thermometer with my own money. For two weeks I was precise, and for two weeks, by pure luck, I was right. “Rain from three o'clock,” I wrote, and at five past three the gutters were singing. In the bakery a stranger shook my hand. I began, I am sorry to say, to walk differently.",
+   "Then came the last Friday in June. “Saturday: dry and bright all day,” I wrote. “Leave your umbrellas at home.” On Saturday afternoon I was reading on my aunt's porch when the sky over the valley turned the color of an old saucepan. By four o'clock Main Street was a river. I thought of the elementary school's summer party, of the long tables on the grass and the paper lanterns the children had been making for weeks. I went on sitting there long after it was too dark to read.",
+   "On Monday I went to work early, hoping to be fired before the others arrived. Mrs. Abara, the school principal, was already sitting on my chair with her handbag on her knees, and I delivered the apology I had been polishing for two nights. She listened politely. “We did read your forecast,” she said. “Then we telephoned Mr. Tilling. He told us he was retired and that it was none of his business. And then he asked whether the gym was free on Saturday.” By noon they had carried everything inside. She had only come, it turned out, to place an advertisement for a secondhand piano.",
+   "When she had gone, Mr. Dunmore put a cup of coffee in front of me, which he had never done before. I waited for the lecture. “It wasn't the rain,” he said at last. “Nobody blames you for rain. It was the umbrellas.” And he went back into his office and shut the door.",
+   "It took me the rest of the morning to work out what he meant. Then I dialed the number that was written on the wall in Mr. Tilling's neat hand and asked an old farmer I had never met what he thought of Tuesday. “Possibly a shower,” I wrote at five to twelve, “unless it changes its mind.” It was, I still believe, the first honest sentence I ever published."
+  ],
+  "soru": [
+   [
+    "What do the notebook and the bathroom mirror tell us about the narrator?",
+    [
+     "The narrator had a rather grand idea of the job.",
+     "The narrator was afraid of talking to strangers.",
+     "The narrator had already done similar work before.",
+     "The narrator thought the newspaper was too small."
+    ],
+    "Deri kaplı defter ve aynada “acımasız sorular” provası: Büyük bir gazetecilik hayal ediyor, oysa ona hava durumu veriliyor."
+   ],
+   [
+    "What does Mr. Dunmore mean when he nods toward the window?",
+    [
+     "The forecast is made by looking outside.",
+     "The narrator has asked enough and should go.",
+     "The weather service is just across the street.",
+     "It is too nice a day to sit at a desk."
+    ],
+    "Bilginin nereden geldiği sorulmuştu; cevabı bu baş işareti. Sonra Tilling'in işi “o pencerenin yardımıyla” yaptığını okuyoruz."
+   ],
+   [
+    "Why had nobody ever complained about Mr. Tilling's work?",
+    [
+     "His sentences left room for any kind of weather.",
+     "The farmer always gave him the right information.",
+     "People were too fond of him to say anything.",
+     "Few readers paid attention to the weather column."
+    ],
+    "“Yanlışlığı kanıtlanabilecek tek cümle yazmamış.” Örnekler de öyle: “Biraz güneş, ama her yerde değil.”"
+   ],
+   [
+    "What does the narrator admit in the last sentence of the fourth paragraph?",
+    [
+     "Success had made the narrator a little vain.",
+     "Two weeks of hard work had been exhausting.",
+     "Being recognized in public was embarrassing.",
+     "The good results had been a matter of luck."
+    ],
+    "“Söylemeye utanıyorum ama başka türlü yürümeye başladım”: Fırıncıdaki tebrikten sonra kasılarak yürüyor. Şans sözü daha önce geçti."
+   ],
+   [
+    "What does the narrator find out from Mrs. Abara?",
+    [
+     "The school had asked for a second opinion.",
+     "Mr. Tilling had offered to run the party.",
+     "The children's lanterns had been destroyed.",
+     "The party had been put off because of the rain."
+    ],
+    "“Tahmininizi okuduk, sonra Bay Tilling'e telefon ettik.” Her şey öğlene kadar içeri taşınmış; ne iptal ne zarar var."
+   ],
+   [
+    "What was the narrator's real mistake, according to Mr. Dunmore?",
+    [
+     "Sounding certain about something uncertain",
+     "Trying to entertain readers with a joke",
+     "Not noticing how the sky was changing",
+     "Forgetting to call the national weather service"
+    ],
+    "“Yağmur için kimse seni suçlamaz. Sorun şemsiyelerdi”: “Şemsiyeyi evde bırakın” diye söz vermişti. Yeni tahmini ise açık kapı bırakıyor."
+   ]
+  ]
+ },
+ "bosluk": {
+  "ad": "What Grandma Wrote",
+  "adtr": "Babaannemin Yazdıkları",
+  "p": [
+   "When my grandmother moved to a smaller apartment, the family divided up her things. My brother got the clock, and my cousin took the good plates. I was given a shoebox containing eleven notebooks, all of them full from the first page to the last. {1} There were only loops, dots and tiny hooks, as if a very small bird had walked across the paper.",
+   "An older colleague at work recognized it immediately. It was shorthand, the system of quick signs that secretaries used to learn so that they could write as fast as their boss could speak. My grandmother had worked in the office of a shipping company before she had children. {2} It had simply never occurred to anybody that she had gone on using that skill at home for forty years.",
+   "The easiest solution, naturally, was to ask her to read the notebooks to me. She smiled, said that her eyes weren't what they used to be and changed the subject to cake. {3} So I bought a secondhand textbook and began, at the age of thirty-four, to learn to write like a secretary.",
+   "It was much harder than I had expected. In shorthand you write what you hear, not what you spell, and you leave out many of the vowels. The same sign can therefore mean “boat,” “bait” or “beat,” depending on the rest of the sentence. {4} After three months of evenings at the kitchen table, I could read one page an hour on a good day. There were not many good days.",
+   "And what did I find? The first notebook turned out to be full of shopping lists and the price of potatoes. The second was the same, except that butter had become more expensive. {5} Then, in the middle of a list, between the eggs and the soap, I read: “M. has learned to whistle. He is unbearable. I hope he never stops.” M. is my father.",
+   "After that I read differently. Between the groceries there was a whole family: a quarrel about a blue coat, a neighbor's terrible trumpet, my uncle's first steps. There was even an angry half page about a soup that I had always been told was the family favorite. My grandmother had often told us that a mother of four has no time to keep a diary. {6} Who, after all, looks twice at a list of vegetables?",
+   "Last month I went to see her and, instead of saying hello, wrote a line on a piece of paper and pushed it across the table. My signs were rather clumsy. She put on her glasses, which seemed to work perfectly well after all, and laughed until she had to hold on to her chair. Then she took my pencil and corrected two mistakes."
+  ],
+  "c": [
+   "The trouble was that I couldn't find a single word in them.",
+   "We had all heard about those years many times.",
+   "My aunt told me to leave it at that, but I have never been good at taking a hint.",
+   "To make matters worse, my grandmother had invented dozens of signs of her own.",
+   "I was beginning to wonder whether those three months had been wasted.",
+   "In fact she had kept one for decades, in the last place anyone would search."
+  ],
+  "fazla": "Unlike the first two, it was written in ordinary letters.",
+  "n": [
+   "in them defterlere bağlanıyor; ardından “yalnızca halkalar, noktalar, çengeller vardı” diye sözcük yerine ne bulduğunu anlatıyor.",
+   "those years, nakliye şirketinde çalıştığı yıllar. Herkes biliyordu; akla gelmeyen, bu beceriyi evde sürdürmesiydi.",
+   "leave it at that ve hint, babaannenin konuyu pastaya çevirmesine bağlanıyor; So da pes etmemesinin sonucunu veriyor.",
+   "To make matters worse, bir zorluğun üstüne yenisini ekler: aynı işaretin üç anlamı var, üstelik kendi uydurdukları da.",
+   "those three months, önceki paragraftaki üç aya gönderme. İki defterden de yalnız alışveriş listesi çıkınca umudu kırılıyor, ardından Then ile sürpriz geliyor.",
+   "one = a diary. In fact, “günlük tutmaya vakit yok” sözünü tersine çeviriyor; sebze listesi de kimsenin bakmayacağı yer."
+  ]
+ },
+ "esle": {
+  "ad": "It's Only a Game?",
+  "adtr": "Altı Üstü Bir Oyun mu?",
+  "giris": "You are going to read about five people who take games and puzzles seriously. For each question, choose the right person.",
+  "metin": [
+   [
+    "Ingrid",
+    "My husband and I do jigsaw puzzles the way other couples play tennis. We go to competitions: a hall full of tables, five hundred pieces and a clock. At our first one we came in second to last, just behind two girls of about twelve, who kindly wished us good luck with the corners. For years I had only done puzzles by myself, on winter evenings. When a colleague mentioned a club in our town, I went along expecting three old ladies and a cat. There were sixty people. What I love is that for an hour my head is empty of everything except blue: light blue, dark blue, slightly dirty blue. As soon as the picture is finished, we take it apart. Friends find that heartless."
+   ],
+   [
+    "Tomasz",
+    "My longest game of chess lasted three years, and I lost it because of a cold. We play by mail: one move on a postcard, a few friendly lines, a stamp. My opponent, Joaquín, lives on the other side of the ocean, and we have never been in the same room. Still, I know what his daughter wore to her wedding. Of course we could play online and be finished by lunchtime. People point this out regularly, as if I had somehow missed the invention of the computer. But when you have two weeks for a move, you can take the problem for a walk. My advice to beginners is to write down every position. My aunt once tidied my desk, and eleven months of careful thinking went back into the box."
+   ],
+   [
+    "Priya",
+    "People pay to be locked into rooms that I design. Before that I taught math, and the two jobs are surprisingly similar: you watch clever people overlook the obvious, and you mustn't shout out the answer. Making a puzzle difficult is easy. Making it fair is the hard part. When a team fails, they should slap their foreheads, not complain to the manager. I try out every room on my parents. If my father gets stuck, that's normal; if he gets bored, I start again. My favorite guests were five colleagues who had not spoken to each other for weeks because of a parking space. They got out with nine seconds left. I never book a room for my own birthday, though. I can't switch off. Where others see a haunted castle, I see screws and glue."
+   ],
+   [
+    "Caleb",
+    "It took me six years to invent a board game about beavers. I believed that rules were the heart of a game, so mine had thirty pages of them. My friends played it out of kindness. Then came an evening when nobody could make it: one had a headache, one had to work late, and one had a sick hamster. That told me more than any review. I threw out half the rules that night and half of the rest a month later. Now children regularly beat their grandparents at it. I printed five hundred copies, and most have found a home. Last week, on a train, a stranger was teaching the game to her friend and got the most important rule completely wrong. I looked out of the window and said nothing."
+   ],
+   [
+    "Marisol",
+    "I write the crossword for a weekend newspaper, which means that a lot of people shout at me over breakfast. It began when I broke my leg at nineteen. The woman in the next bed lent me her puzzle book, with half the answers already filled in, mostly wrong. I corrected them, and then I started writing my own. Most of my time goes into making short clues honest. Some readers write to me. One man has reported my mistakes every month for eleven years. When I didn't hear from him for a whole summer, I got so nervous that I asked the newspaper to find out whether he was all right. He was on a cruise. My daughter says I'm the only person who gets paid for being hard to understand."
+   ]
+  ],
+  "soru": [
+   [
+    "Which person learned something important from other people's excuses?",
+    3,
+    "Baş ağrısı, geç vardiya, hasta hamster: “Bu bana her eleştiriden fazlasını anlattı.” Kurallarını o gece yarıya indirdi."
+   ],
+   [
+    "Which person was surprised by how many others shared the same interest?",
+    0,
+    "“Üç yaşlı hanım ve bir kedi” bekliyordu, oysa kulüpte tam altmış kişi vardı."
+   ],
+   [
+    "Which person began because of an accident?",
+    4,
+    "On dokuz yaşında bacağını kırdı; hastanede yandaki kadının bulmaca kitabıyla başladı. Tomasz'ın soğuk algınlığı kaza değil."
+   ],
+   [
+    "Which person sees a similarity between two different jobs?",
+    2,
+    "Eskiden matematik öğretmeniydi; iki işin “şaşırtıcı ölçüde benzediğini” söylüyor."
+   ],
+   [
+    "Which person lost a great deal of work because of a relative?",
+    1,
+    "Teyzesi masasını toplamış ve on bir aylık düşünme kutuya geri dönmüş. Ingrid ise yapbozunu kendisi bozuyor."
+   ],
+   [
+    "Which person kept quiet when someone explained something incorrectly?",
+    3,
+    "Trende bir yabancı en önemli kuralı yanlış anlattı; pencereden dışarı bakıp bir şey demedi. Priya'nınki işinin gereği."
+   ],
+   [
+    "Which person knows about a family event in the life of someone they have never met?",
+    1,
+    "Joaquín'le hiç aynı odada bulunmamış, ama kızının düğünde ne giydiğini biliyor. Marisol okurunun ailesini bilmiyor."
+   ],
+   [
+    "Which person was once worried by somebody's silence?",
+    4,
+    "On bir yıldır yazan okurdan bütün yaz haber çıkmayınca gazeteye sordurmuş; adam gemi yolculuğundaymış."
+   ],
+   [
+    "Which person cannot enjoy the activity as a customer?",
+    2,
+    "Kendi doğum günü için hiç oda ayırtmıyor: Başkalarının şato gördüğü yerde vida ve yapıştırıcı görüyor."
+   ],
+   [
+    "Which person did worse than some much younger people?",
+    0,
+    "İlk yarışmada on iki yaşlarındaki iki kızın hemen arkasında kaldılar. Caleb'de yenilen, büyükanne ve dedeler."
+   ]
+  ]
+ },
+ "d1": [
+  {
+   "durum": "You hear a woman leaving a message for her brother.",
+   "s": [
+    [
+     "k",
+     "Hi, Leo, it's me. Don't worry, nothing's wrong. Listen, I was cleaning out Mom's closet and I found your old camera, you know, the one you were looking for all last summer. And no, I'm not trying to sell it back to you."
+    ],
+    [
+     "k",
+     "The thing is, there's still a roll of film inside. I could drop it off at the photo store tomorrow, but, well, they're your pictures, and who knows what's on there. So just say yes or no. I'll be up till eleven."
+    ]
+   ],
+   "soru": [
+    "Why is the woman calling?",
+    [
+     "to ask for her brother's permission",
+     "to offer her brother a used camera",
+     "to arrange when to meet her brother"
+    ],
+    "“Senin resimlerin; evet ya da hayır de yeter” diyor: Filmi bastırmak için izin istiyor. Satmadığını kendisi söylüyor."
+   ]
+  },
+  {
+   "durum": "You hear two friends talking about a photography exhibition.",
+   "s": [
+    [
+     "k",
+     "So, what did you think?"
+    ],
+    [
+     "e",
+     "Well, the pictures were amazing. The fishermen in the fog? I could've looked at that one for an hour."
+    ],
+    [
+     "k",
+     "But?"
+    ],
+    [
+     "e",
+     "But I couldn't! You get about four seconds before there's a phone in front of your nose. Everybody was taking pictures of pictures."
+    ],
+    [
+     "k",
+     "Yeah, that drives me crazy, too."
+    ],
+    [
+     "e",
+     "And you know how I hate those long signs that tell you what to feel? These were short, and actually kind of funny. No, honestly, I'd go again. On a Tuesday morning, in the rain."
+    ]
+   ],
+   "soru": [
+    "What didn't the man like about the exhibition?",
+    [
+     "the way other visitors behaved",
+     "the information next to the pictures",
+     "the choice of photographs"
+    ],
+    "Herkes telefonuyla resimlerin resmini çekiyormuş. Fotoğraflar “harika”, bilgi yazıları ise kısa ve komikmiş."
+   ]
+  },
+  {
+   "durum": "You hear a man on the radio talking about the place where he lives.",
+   "s": [
+    [
+     "e",
+     "People always ask me how I survive the winters up here. Four months of snow, and in January you eat your lunch by lamplight. But honestly? That's when you see everybody. You knock on a door, somebody puts the soup on, and you're there till midnight."
+    ],
+    [
+     "e",
+     "No, what gets me down is the spring. The rest of the world is writing poems about it, and we've got eight weeks of mud. And the summer, well, that's lovely, but if you take a nap, you've missed it."
+    ]
+   ],
+   "soru": [
+    "What does the man say about winter where he lives?",
+    [
+     "It brings people together.",
+     "It is the hardest time of the year.",
+     "It is over before you know it."
+    ],
+    "Kışın herkes birbirinin kapısını çalıyor, çorba konuyor. Onu asıl bunaltan ilkbahar, göz açıp kapayana dek biten ise yaz."
+   ]
+  },
+  {
+   "durum": "You hear two neighbors talking about the garden on the roof of their building.",
+   "s": [
+    [
+     "k",
+     "Have you seen the tomatoes up there? They're huge!"
+    ],
+    [
+     "e",
+     "Huge, and all on the Petersons' side. Nobody ever decided who gets what."
+    ],
+    [
+     "k",
+     "Oh, there's plenty for everyone. What bothers me is the watering. It's always the same three people."
+    ],
+    [
+     "e",
+     "Tell me about it. Four times last week! And now somebody wants to put a hot tub up there."
+    ],
+    [
+     "k",
+     "Well, I'd be the first one in."
+    ],
+    [
+     "e",
+     "You're kidding. No, we need a list by the elevator, with names and days."
+    ],
+    [
+     "k",
+     "Now that would help."
+    ]
+   ],
+   "soru": [
+    "What do the neighbors agree about?",
+    [
+     "The work should be shared more fairly.",
+     "The vegetables should be divided equally.",
+     "The roof should be used in other ways, too."
+    ],
+    "Sulamayı hep aynı üç kişi yapıyor; ikisi de isim ve gün listesi istiyor. Domates yalnız erkeğin derdi, jakuziyi ise yalnız kadın istiyor."
+   ]
+  },
+  {
+   "durum": "You hear a man speaking to a group of people.",
+   "s": [
+    [
+     "e",
+     "Okay, a few things before we start. Nothing is hidden up high, so please, no climbing on the chairs. Last week somebody took a lamp apart. If you're stuck, wave at the camera, and I'll send you a hint. The clock starts when the door shuts."
+    ],
+    [
+     "e",
+     "It isn't really locked, by the way, so if anybody feels uncomfortable, just walk out. Phones go in this box, please. Any questions? No? Then good luck, and, um, take a good look at the clock. Not just for the time."
+    ]
+   ],
+   "soru": [
+    "Who is the man talking to?",
+    [
+     "people who are going to play a game",
+     "people who are about to take a test",
+     "people who have come to move furniture"
+    ],
+    "Saklı şeyler, ipucu, kapanan kapı ve saate “yalnız saat için bakmayın” sözü: Bu bir kaçış odası, sınav değil."
+   ]
+  },
+  {
+   "durum": "You hear a woman talking about her first evening at work.",
+   "s": [
+    [
+     "k",
+     "I was sixteen, and I'd been hired to wash dishes in this tiny restaurant by the lake. That first night I broke a plate about every twenty minutes. I kept thinking, any second now she's going to send me home. But the owner, Mrs. Kwan, never said a word."
+    ],
+    [
+     "k",
+     "She just handed me the broom. And at midnight she gave me my money, which wasn't much, and said, “Tomorrow at seven. We'll use the metal ones.” I walked home along the water, and I swear I was two inches taller."
+    ]
+   ],
+   "soru": [
+    "How did the woman feel at the end of the evening?",
+    [
+     "proud that she was still wanted",
+     "disappointed with what she had earned",
+     "angry with herself for being clumsy"
+    ],
+    "Kovulmayı beklerken “yarın yedide” sözünü duyuyor ve eve “beş santim uzamış” gibi yürüyor. Paranın azlığını dert etmiyor."
+   ]
+  },
+  {
+   "durum": "You hear a couple in a toy store.",
+   "s": [
+    [
+     "e",
+     "What about this one? “Two hours of fun for the whole family.”"
+    ],
+    [
+     "k",
+     "Two hours! Nina can't sit through dinner. Couldn't we get her a puzzle?"
+    ],
+    [
+     "e",
+     "She has five, and most of the pieces live under the couch."
+    ],
+    [
+     "k",
+     "True. What was that thing we played at your sister's? With the frogs? She laughed till she cried."
+    ],
+    [
+     "e",
+     "I saw it downstairs, but it was the last one, and the box was damaged."
+    ],
+    [
+     "k",
+     "So? She's not going to play with the box."
+    ],
+    [
+     "e",
+     "Okay, but I'm asking for a discount."
+    ],
+    [
+     "k",
+     "Fine. I'll go and find some wrapping paper."
+    ]
+   ],
+   "soru": [
+    "What have they decided to buy?",
+    [
+     "a game they have tried before",
+     "a game that lasts a long time",
+     "something Nina can do on her own"
+    ],
+    "Kız kardeşinde oynadıkları kurbağalı oyunda anlaşıyorlar; kutunun ezik olması önemli değil. Yapboz ve iki saatlik oyun eleniyor."
+   ]
+  },
+  {
+   "durum": "You hear a man talking about a letter.",
+   "s": [
+    [
+     "e",
+     "So I buy this old cookbook at a flea market, and a letter falls out. Never opened. From a Walter to a Miss Dolores Finch, mailed more than fifty years ago. My wife said, “Open it, what's the harm?” And a friend at the post office told me to just hand it in there."
+    ],
+    [
+     "e",
+     "But I looked at that envelope and thought, somebody licked that stamp. So I've been calling every Finch in the phone book. I'm up to number twenty-three. Nice people. No Dolores yet."
+    ]
+   ],
+   "soru": [
+    "What is the man trying to do?",
+    [
+     "find the person the letter was meant for",
+     "find out what is written in the letter",
+     "find the right office to hand the letter to"
+    ],
+    "Rehberdeki bütün Finch'leri arıyor, çünkü Dolores'i bulmak istiyor. Açmak eşinin, postaneye vermek arkadaşının fikriydi."
+   ]
+  }
+ ],
+ "d2": {
+  "durum": "You will hear a woman called Linnea Frost telling a photography club how she takes pictures from the air.",
+  "kim": "k",
+  "s": [
+   "Good evening, everybody. I'm Linnea, and I take pictures from the sky without ever leaving the ground. No airplane, and no drone either, although that's what everyone thinks when they see the photos. My camera hangs from a kite.",
+   "How did I get into this? I used to teach geography, and I wanted my students to see, not their own street, they can find that online, but the shape of our river. Then, on vacation, I met a man who was photographing a lighthouse with a kite, and that was that.",
+   "Now, my first kite was plastic. It was cheap, it was red, and it lasted eleven minutes. The one I fly now is made of nylon, the same stuff they use for tents. It's as wide as a double bed, but it fits in my backpack.",
+   "People ask me about the perfect wind. You'd think, the stronger, the better. No! In a strong wind the camera shakes like a washing machine. So look at the trees. If the branches are moving, stay home and bake something. If it's only the leaves, grab your things and go.",
+   "The camera itself is nothing special, but it needs a little frame to hang in. I built my first one from a shoebox, and I'm sure somebody's dog enjoyed it. The one I use today used to be a coat hanger. And it's survived everything, including a lake.",
+   "And how do I press the button from down there? Well, my first idea was a long piece of string, which ended up in a tree. A friend suggested a remote control, but I'm terrible with electronics. So there's just a timer on it, and it goes click, click, click until it comes down.",
+   "What surprises people most in my pictures isn't the roofs or the fields. It's the shadows. A cow can have a shadow like a giraffe. That's why I never go out at noon, when everything looks flat. My favorite time is an hour after sunrise, and yes, I drink a lot of coffee.",
+   "Sometimes the pictures are even useful. One dry summer you could see pale lines in the grass behind the football field. The whole town was hoping for a castle, and, um, the man from the museum was very kind about it. It was an old mill. Still, nobody had known!",
+   "A word about safety. Never fly near an airport, obviously, or near power lines. Some people wear a helmet. I don't, but you won't see me without gloves. I forgot them once, and the line went through my fingers like a knife. My students did all the writing on the board for two weeks.",
+   "And if you'd like to try it yourselves, please don't send your camera up first. Send up a potato. I'm serious! It weighs about the same, and if it falls, you can make soup. When it has come home safely five times in a row, give the camera a chance. Thank you."
+  ],
+  "not": [
+   [
+    "Linnea first wanted to show her students the shape of a ____ .",
+    [
+     "river"
+    ]
+   ],
+   [
+    "The kite she uses now is made of ____ .",
+    [
+     "nylon"
+    ]
+   ],
+   [
+    "The wind is right when only the ____ of the trees are moving.",
+    [
+     "leaves"
+    ]
+   ],
+   [
+    "Her camera now hangs in a frame made out of a ____ .",
+    [
+     "coat hanger",
+     "hanger"
+    ]
+   ],
+   [
+    "There is a ____ on the camera that makes it take pictures.",
+    [
+     "timer"
+    ]
+   ],
+   [
+    "What people find most surprising in her pictures are the ____ .",
+    [
+     "shadows"
+    ]
+   ],
+   [
+    "She likes to take her pictures an hour after ____ .",
+    [
+     "sunrise"
+    ]
+   ],
+   [
+    "One dry summer, her pictures showed where there had once been a ____ .",
+    [
+     "mill",
+     "old mill"
+    ]
+   ],
+   [
+    "For her own safety, she always wears ____ .",
+    [
+     "gloves"
+    ]
+   ],
+   [
+    "She tells beginners to practice with a ____ first.",
+    [
+     "potato"
+    ]
+   ]
+  ],
+  "n": [
+   "“the shape of our river” diyor. “their own street” tuzak: Onu zaten internette bulabiliyorlar.",
+   "“The one I fly now is made of nylon” diyor. “plastic” ilk uçurtmasıydı, yalnızca on bir dakika dayanmış.",
+   "“If it's only the leaves, grab your things and go” diyor. “branches” da oynuyorsa rüzgâr fazla sert, evde kal.",
+   "“used to be a coat hanger” diyor. “shoebox” ise ilk çerçevesiydi, o artık yok.",
+   "“there's just a timer on it” diyor. “string” ağaca takılmış, “remote control” de elektronikle arası kötü diye olmamış.",
+   "“It's the shadows” diyor; ineğin gölgesi zürafaya benzeyebiliyor. “roofs” ve “fields” ise kimseyi o kadar şaşırtmıyor.",
+   "“an hour after sunrise” diyor. “noon” tuzak: O saatte her şey dümdüz göründüğü için hiç çekime çıkmıyor.",
+   "“It was an old mill” diyor. “castle” bütün kasabanın umuduydu ama çizgiler ondan kalma değilmiş.",
+   "“you won't see me without gloves” diyor. “helmet” takanlar var ama o takmıyor.",
+   "“Send up a potato” diyor, çünkü ağırlığı kamerayla aşağı yukarı aynı. “camera” ancak beş sorunsuz uçuştan sonra."
+  ]
+ },
+ "d3": {
+  "durum": "You will hear five people talking about their first job. For each speaker, choose the sentence that is true.",
+  "s": [
+   [
+    "e",
+    [
+     "So my first job was at a little hotel by the station. I was supposed to carry suitcases and, you know, smile. They gave me this purple jacket, three sizes too big, but hey, it was warm.",
+     "On my second day, the manager got a call. Her daughter was having a baby. And she put the keys in my hand and said, “You'll be fine.” I was seventeen!",
+     "For three days I was the hotel. I checked people in, I ordered the bread, I told a man twice my age that his parrot couldn't have its own room. Nobody had mentioned any of that at the interview."
+    ]
+   ],
+   [
+    "k",
+    [
+     "I spent a summer in a flower store, mostly sweeping the floor. The pay was, well, I could've made more by looking under couches for coins. And the boss wasn't a great talker. I don't think we ever had a real conversation.",
+     "But he did show me how to wrap things. One sheet of paper, no tape, about ten seconds. I'm in a bank now, so, no flowers in my life at all. But any time there's a birthday at work, guess who's got a line of people at her desk, all holding presents and looking helpless?"
+    ]
+   ],
+   [
+    "e",
+    [
+     "I'd wanted to be a vet since I was, like, five. So when the animal clinic in town was looking for help on Saturdays, I begged them. I'd have done it for nothing.",
+     "And the people were great, even the ones who complained about the bill.",
+     "But then came the first operation, and I fainted. At the second one I fainted before it had started. The doctor was really nice about it. She said, “The world also needs people who love animals from a distance.” So, yeah, I study history now. And I have two cats."
+    ]
+   ],
+   [
+    "k",
+    [
+     "I was at the baggage desk at the airport. Now, nobody comes to that desk because they're having a nice day. The first week, I cried in the restroom every single morning, and the only reason I stayed was that I needed the money for college.",
+     "Then an older colleague said, “They're not shouting at you. They're shouting at a suitcase.” And that was it. You let them finish, you say their name, you write something down. By August I had a man come back and bring me chocolates. The same man who'd called me, um, something else in July."
+    ]
+   ],
+   [
+    "e",
+    [
+     "I delivered newspapers before school. The cold, the dogs, five in the morning! I hated it. But in the last house on my route there was this old man, Mr. Abel, always awake, always at the gate. First he just took his paper. Then there was hot chocolate. Then there was a chessboard.",
+     "I was fourteen, he was eighty-one, and the only thing we had in common was that we were both up. I gave up the newspapers that spring, thank goodness. But I went on knocking at that door every Saturday for six years."
+    ]
+   ]
+  ],
+  "cumle": [
+   "I was trusted with more than I had expected.",
+   "I was ashamed of the clothes I had to wear.",
+   "I found out that this kind of work wasn't for me.",
+   "I learned how to deal with angry people.",
+   "The job led to an unusual friendship.",
+   "I still use something that I was taught there.",
+   "I was better paid than I had expected.",
+   "I was sad when the job came to an end."
+  ],
+  "c": [
+   0,
+   5,
+   2,
+   3,
+   4
+  ],
+  "n": [
+   "İkinci gün anahtarlar eline veriliyor, üç gün oteli tek başına yönetiyor: “Bunu görüşmede söylememişlerdi.” Bol ceketi ise dert etmiyor.",
+   "Patronun öğrettiği paketleme işini bugün bankada hâlâ yapıyor; iş yerinde herkes hediyesiyle sıraya giriyor. Ücret ise komikmiş.",
+   "Ameliyatlarda bayılınca veterinerlikten vazgeçiyor, tarih okuyor. Şikâyet eden müşterilerden söz ediyor ama sorun onlar değil.",
+   "Bağıran yolcularla konuşmanın yolunu öğreniyor: sözünü bitirmesini bekle, adını söyle, not al. Para yalnızca kalma nedeniydi.",
+   "On dört yaşında, seksen bir yaşındaki Bay Abel'la satranç arkadaşı oluyor. İşi bıraktığına ise seviniyor: thank goodness."
+  ]
+ },
+ "d4": {
+  "durum": "You will hear an interview with Renata Fuchs, who runs a vegetable garden on top of a parking garage.",
+  "kim": [
+   [
+    "Martin",
+    "e"
+   ],
+   [
+    "Renata Fuchs",
+    "k"
+   ]
+  ],
+  "s": [
+   [
+    0,
+    "My guest today grows lettuce six floors above the traffic. Renata Fuchs, welcome. Other people look for land when they want a garden. Why did you look up?"
+   ],
+   [
+    1,
+    "People always want me to say that I had a wonderful garden as a child. I didn't. We had a cactus. No, I worked for the city, and my job was to count empty parking spaces. Really! And on the top floor of the Union Street garage I got the same number every day."
+   ],
+   [
+    1,
+    "Not one car. Nobody likes driving all the way up. So I wasn't dreaming about carrots. I just can't stand waste."
+   ],
+   [
+    0,
+    "And the city simply said yes?"
+   ],
+   [
+    1,
+    "The city said, “How interesting,” which means no. They were worried about the weight, but an engineer cleared that up in one afternoon. The place was built to carry cars! No, what took forever was the insurance. There was no box on the form for “farm, sixth floor.” Eleven months, that took."
+   ],
+   [
+    0,
+    "What went wrong in the first year?"
+   ],
+   [
+    1,
+    "Everything we were proud of. We'd planted tall things, corn, sunflowers, because they'd look great from the street. And then we met the wind. Down here you have a wind. Up there you have the wind. One night in June it harvested the whole roof for us."
+   ],
+   [
+    1,
+    "I cried, and then I went and looked at what was still standing. Onions, herbs, strawberries. All the small, boring stuff. So now we let the roof decide. I mean, you can fight a place, or you can listen to it."
+   ],
+   [
+    0,
+    "You have about sixty volunteers now. What brings them up there? The fresh vegetables?"
+   ],
+   [
+    1,
+    "That's what they write on the form! But do the math. For three hours of work you get one bag of salad. That's a very expensive salad. Some say it saves them the gym, and, well, maybe."
+   ],
+   [
+    1,
+    "But I'll tell you what I see. Half of them have lived on the same street for years and never said a word to each other. And when you're both on your knees looking for the same snail, you talk."
+   ],
+   [
+    0,
+    "Not everybody is a fan. One newspaper wrote that roofs like yours are a nice toy, but they'll never feed a city."
+   ],
+   [
+    1,
+    "And that journalist is right! I cut the article out. It's on the door of our tool shed. Feed the city? We can't even feed the volunteers. But nobody asks a park how many potatoes it produces. The only thing I minded was the photo. They took it in February."
+   ],
+   [
+    0,
+    "I hear you also have school classes up there every week."
+   ],
+   [
+    1,
+    "Tuesdays and Thursdays. And I was against it, to be honest. Thirty kids, six floors up! We've got a fence twice as high as the rules ask for, and I still count them every five minutes."
+   ],
+   [
+    1,
+    "But then there was this boy who pulled up a carrot, looked at it, and asked me who had put it in there. He wasn't trying to be funny. He was nine, and carrots came out of a bag. So I thought, okay, Renata, stay nervous, but keep the door open."
+   ],
+   [
+    0,
+    "So what's next? More roofs?"
+   ],
+   [
+    1,
+    "I get an e-mail about that every week. A school, a hotel, a supermarket that wants its name written in flowers. And everybody tells me how big their roof is. I don't care how big it is! I ask them one question: who's going to water it in August?"
+   ],
+   [
+    1,
+    "Usually it goes very quiet. But if somebody has an answer, I'm there the next morning with a shovel. I'd rather have three roofs that are alive than thirty in a brochure."
+   ],
+   [
+    0,
+    "Renata Fuchs, thank you very much. And thanks for the strawberries."
+   ],
+   [
+    1,
+    "Eat them today. They've had a long trip down."
+   ]
+  ],
+  "soru": [
+   [
+    "What gave Renata the idea for the garden?",
+    [
+     "seeing that a place was never used",
+     "remembering the garden of her childhood",
+     "wanting to grow her own vegetables"
+    ],
+    "Boş park yerlerini sayarken en üst katta hiç araç görmüyor: “İsrafa dayanamam.” Çocukluğunda bahçe değil, kaktüs varmış."
+   ],
+   [
+    "What caused the longest delay?",
+    [
+     "official papers that didn't fit the project",
+     "doubts about the strength of the building",
+     "the search for an engineer who could help"
+    ],
+    "Sigorta formunda “çiftlik, altıncı kat” kutusu olmadığından on bir ay geçmiş. Ağırlık sorununu mühendis bir öğleden sonrada çözmüş."
+   ],
+   [
+    "What did Renata learn from the first summer?",
+    [
+     "to grow what suits the conditions",
+     "to protect tall plants from the wind",
+     "to think about the view from the street"
+    ],
+    "Uzun bitkiler uçunca ayakta kalan soğan, ot ve çileğe dönmüşler: “Artık çatı karar veriyor.”"
+   ],
+   [
+    "Why does Renata think most volunteers come?",
+    [
+     "They enjoy the contact with others.",
+     "They want to take fresh food home.",
+     "They are looking for some exercise."
+    ],
+    "Yıllardır konuşmayan komşular salyangoz ararken konuşuyor. Sebze ve spor, formda yazılan ya da söylenen nedenler."
+   ],
+   [
+    "How does Renata feel about the newspaper article?",
+    [
+     "She agrees with its main point.",
+     "She thinks it was unfair to the volunteers.",
+     "She is sorry that she talked to the paper."
+    ],
+    "“O gazeteci haklı!” diyor; yazıyı kesip alet kulübesine asmış. Yalnızca şubatta çekilen fotoğrafa kızmış."
+   ],
+   [
+    "Why does Renata tell the story about the boy?",
+    [
+     "to explain why she still invites classes",
+     "to show how dangerous a visit can be",
+     "to give an example of children's humor"
+    ],
+    "Havucu toprağa kimin koyduğunu soran çocuk şaka yapmıyordu; Renata bu yüzden tedirgin olsa da kapıyı açık tutuyor."
+   ],
+   [
+    "What must Renata be sure of before she helps with a new roof?",
+    [
+     "that somebody will take care of it",
+     "that there is enough space for it",
+     "that it will attract attention"
+    ],
+    "Tek sorusu var: “Ağustosta kim sulayacak?” Büyüklüğü umursamıyor; adını çiçekle yazdırmak isteyen de süpermarket."
+   ]
+  ]
+ },
+ "yazma": {
+  "deneme": {
+   "soru": "In your English class you have been talking about young people and work. Now your teacher has asked you to write an essay. “Every teenager should have a part-time job.” Do you agree? Use all the notes and give reasons for your opinion.",
+   "not": [
+    "learning to handle money",
+    "time for school and friends",
+    "(your own idea)"
+   ],
+   "ornek": "Many teenagers earn their own money by helping in stores, cafés or other people's gardens. Some adults believe that all of them should. In my opinion, a small job can be very useful, but it should not be a duty.\n\nThe strongest argument in favor of a job is money. People who have spent a whole Saturday carrying boxes think twice before they buy another pair of sneakers. They learn what things really cost, and no school subject teaches this as clearly.\n\nOn the other hand, time is limited. Students who work several evenings a week are often too tired to study, and they hardly see their friends. If their grades suffer, the job costs more than it brings in.\n\nThere is another point that is easily forgotten: at work, teenagers have to deal with people of all ages. They learn to be polite to a difficult customer and reliable even on a bad day, which is excellent practice for adult life.\n\nTo sum up, a few hours of work a week can teach young people a lot. However, it should be their own decision, and school must come first.",
+   "tr": "Deneme: Her gencin yarı zamanlı bir işi olmalı mı? İki notu (para idaresi; okul ve arkadaşlara kalan zaman) ve kendi bulduğun üçüncü bir düşünceyi işle, görüşünü gerekçelendir. 140–190 kelime."
+  },
+  "secmeli": [
+   {
+    "tur": "E-mail",
+    "soru": "You have received this e-mail from your friend Nadia: “I'm taking part in a photography competition at school. The topic is 'Ordinary Miracles', and I have only one week! What could I photograph? What time of day is best for pictures? And could you help me choose the final one?” Write your e-mail to Nadia.",
+    "tr": "Arkadaşın Nadia fotoğraf yarışmasına katılıyor. Ona konu öner, günün hangi saatinin uygun olduğunu söyle ve son resmi seçmesine yardım edip edemeyeceğini yaz. 140–190 kelime.",
+    "ornek": "Hi Nadia,\n\nIt was great to hear from you, and thanks for thinking of me. A competition with a topic like that sounds like fun!\n\nIf I were you, I wouldn't look for anything spectacular. The best ordinary miracles are right under our noses. What about steam rising from a cup, or your grandfather's hands while he is repairing something? My own favorite would be a street after the rain, because every puddle has a whole building in it.\n\nAs for the time of day, try to avoid noon, when the light is hard. Early morning is much better. I know you hate getting up, but luckily the hour before sunset is almost as good.\n\nOf course I'll help you choose! Why don't you come over on Saturday with your ten best pictures? Ten, not two hundred, please. I'll make some popcorn, and we can argue about them all afternoon.\n\nOne last tip: take your camera everywhere this week, even to the bakery. Miracles never make an appointment.\n\nGood luck, and see you on Saturday!\n\nLove,\nDeniz"
+   },
+   {
+    "tur": "Article",
+    "soru": "You see this announcement in an English-language magazine: “Articles wanted! The Weather I Secretly Love. Is there a kind of weather that most people complain about but you enjoy? What do you do on such days? Why should others give it a chance? We will print the best articles.” Write your article.",
+    "tr": "Dergi yazısı: Çoğu insanın yakındığı ama senin gizliden gizliye sevdiğin hava. O günlerde ne yaptığını ve başkalarının neden bir şans vermesi gerektiğini anlat. 140–190 kelime.",
+    "ornek": "In Praise of Fog\n\nSay the word “fog” and people think of late buses and lost gloves. I think of the best mornings of my life.\n\nWhere I live, the fog comes up from the river in November and stays for breakfast. Suddenly the ugly parking lot across the street is gone, and even the traffic sounds softer, as if somebody had packed the whole town in cotton.\n\nOn days like these I leave home twenty minutes earlier than usual and walk to school along the water. You can't see farther than the next tree, so you start noticing small things: a spider's web covered in tiny drops, the smell of bread, the steps of somebody you can't see yet. And when that person finally appears, you say hello, because there seem to be only two of you left in the world.\n\nSo the next time fog spoils your plans, don't just complain. Put on a warm jacket, leave your phone in your pocket and go for a walk. The sun shows us everything at once. Fog lets us discover the world one tree at a time."
+   },
+   {
+    "tur": "Review",
+    "soru": "You see this announcement on a website: “Reviews wanted: Games for All Ages. Have you played a board game or a computer game that people of different ages can enjoy together? Tell us what it is about, what you liked and didn't like, and who you would recommend it to.” Write your review.",
+    "tr": "Eleştiri: Farklı yaşlardan insanların birlikte oynayabileceği bir oyun. Konusunu, sevdiğin ve sevmediğin yanlarını ve kime önerdiğini yaz. 140–190 kelime.",
+    "ornek": "Night Ferry\n\nNight Ferry is a board game for two to six players in which nobody can win alone. Together, the players have to bring a ferry through a storm before the lights of the harbor go out.\n\nWhat I liked most is that everyone is needed. Each player knows only one part of the map and may describe it, but not show it. My eight-year-old cousin turned out to be the best captain in the family, while my father, who usually wins everything, sent us straight onto the rocks.\n\nThe game has its weak points, though. The rules are explained so badly that we had to watch a video to understand them. Besides, the little wooden boats are easily lost, and one of ours has already disappeared under the refrigerator.\n\nA round takes about forty minutes, which is long enough to get excited and short enough to play again at once. I would recommend Night Ferry to families who are tired of arguing about the winner. If you prefer quiet games, however, look for something else: you should expect a lot of shouting."
+   }
+  ]
+ },
+ "konusma": {
+  "b1": [
+   "What is the weather usually like where you live at this time of year?",
+   "Do you take a lot of photos? What do you like to take pictures of?",
+   "When did you last write something by hand to another person?",
+   "What games did you enjoy most when you were a child?",
+   "What would be a good first job for you? Why?",
+   "Which season do you find the most difficult, and what do you do about it?"
+  ],
+  "b2": [
+   {
+    "durum": "İki resmi karşılaştırıyorsun: parkta satranç oynayan iki kişi ve yağmurlu bir günde mutfak masasında oyun oynayan bir aile. Tek tek anlatma; benzerliği, farkı ve soruyu işle.",
+    "a": "Two elderly men are playing chess on a bench in a park.",
+    "b": "A family with children is playing a board game at the kitchen table while it is raining outside.",
+    "soru": "Compare the two situations and say what the people might enjoy about playing in this way.",
+    "ornek": "In both situations people are playing a game together, but the mood seems quite different. The two men in the park are concentrating hard. They may have been meeting on that bench for years. The family, on the other hand, looks much louder. Somebody is probably laughing, and somebody else is complaining about the rules. I think what the men enjoy is the silence. They can spend an hour together without having to talk, and they are out in the fresh air. For the family, the game itself might not matter so much. It's raining, nobody can go out, and for once everybody is sitting at the same table without a phone. The children surely love having a real chance of beating their parents. Personally, I'd rather join the family, because I'm terrible at chess."
+   }
+  ],
+  "b3": {
+   "soru": "Your school has a large, flat roof that nobody uses. Here are some ideas for it. Talk to each other about how useful each of them would be for the students.",
+   "madde": [
+    "a vegetable garden",
+    "a quiet place for reading",
+    "a small weather station",
+    "an open-air stage",
+    "a corner for chess and other games"
+   ],
+   "karar": "Now decide which two ideas the school should try first.",
+   "ornek": [
+    [
+     "A",
+     "Shall we start with the vegetable garden? I think it would be great for biology classes."
+    ],
+    [
+     "B",
+     "I agree, and the cafeteria could use the tomatoes. But who would water them during summer vacation?"
+    ],
+    [
+     "A",
+     "Good point. Maybe families could take turns. What about a quiet place for reading?"
+    ],
+    [
+     "B",
+     "I'm not so sure. It's lovely in May, but what do you do when it's windy or raining?"
+    ],
+    [
+     "A",
+     "True. Then the weather station makes more sense, because it needs bad weather!"
+    ],
+    [
+     "B",
+     "Exactly. And it doesn't cost much. The students could put the results on the school's website every day."
+    ],
+    [
+     "A",
+     "How do you feel about the stage? I'd love to see a play up there."
+    ],
+    [
+     "B",
+     "So would I, but the neighbors might not. Besides, a lot of people on a roof could be dangerous."
+    ],
+    [
+     "A",
+     "You're right. And chess can be played anywhere, so we don't really need the roof for that."
+    ],
+    [
+     "B",
+     "So, are we saying the garden and the weather station?"
+    ],
+    [
+     "A",
+     "Yes. They go well together, don't they? If it hasn't rained, you know you have to water the plants."
+    ],
+    [
+     "B",
+     "That's a nice way to put it. Let's go for those two."
+    ]
+   ]
+  },
+  "b4": [
+   [
+    "Do schools teach enough practical skills? Why, or why not?",
+    "I don't think they do. I can calculate the area of a circle, but nobody ever showed me how to sew on a button or fill in a form. Of course, parents can teach some of these things, but not all of them have the time. One practical lesson a week, such as cooking or repairing things, would already make a big difference."
+   ],
+   [
+    "Some people say that young people spend too much time indoors. What do you think?",
+    "It's probably true, but I wouldn't blame only young people. In many cities there is hardly any place where teenagers can meet without spending money or annoying somebody. If there were more parks and sports fields that stay open in the evening, I'm sure a lot of us would leave our rooms. Still, I have to admit that my phone doesn't make it any easier."
+   ],
+   [
+    "What can towns do to become greener?",
+    "The simplest thing is to plant more trees, because they give shade and make a street cooler. Towns could also use places that nobody cares about, like flat roofs or old parking lots. What matters most, though, is that people are asked first. If the neighbors have helped to plan a garden, they are more likely to look after it when the summer gets hot."
+   ],
+   [
+    "Is it better for students to work on projects alone or in groups?",
+    "It depends on the project. When I have to write something, I prefer to be alone, since I can't think while others are talking. For bigger projects, however, a group is better, because everybody is good at something different. The only problem is that there is usually one person who does all the work. That's why each member should have a clear job from the beginning."
+   ]
+  ]
+ },
+ "sozluk": {
+  "meadow": "çayır",
+  "dignified": "ağırbaşlı",
+  "merciless": "acımasız",
+  "predecessor": "selef, işi daha önce yapan kişi",
+  "saucepan": "sos tenceresi, küçük tencere",
+  "shorthand": "steno, hızlı yazı",
+  "hint": "ipucu; üstü kapalı söz",
+  "clumsy": "acemi, beceriksiz",
+  "heartless": "kalpsiz",
+  "haunted": "perili",
+  "cruise": "gemi yolculuğu",
+  "kite": "uçurtma",
+  "fishermen": "balıkçılar",
+  "hot tub": "jakuzi",
+  "mill": "değirmen",
+  "nylon": "naylon",
+  "coat hanger": "elbise askısı",
+  "insurance": "sigorta",
+  "shovel": "kürek",
+  "snail": "salyangoz",
+  "puddle": "su birikintisi",
+  "ruled": "(rule out) ihtimal dışı bırakmak; “cannot be ruled out”: olabilir de",
+  "prunes": "kuru erikler",
+  "gutters": "yağmur olukları",
+  "lanterns": "fenerler",
+  "polishing": "iyice düzeltip parlatma",
+  "loops": "halkalar, ilmekler",
+  "beavers": "kunduzlar",
+  "fainted": "bayıldı",
+  "ashamed": "utanmış",
+  "baggage": "bagaj",
+  "bait": "olta yemi",
+  "bathtub": "küvet",
+  "broom": "süpürge",
+  "cactus": "kaktüs",
+  "carrot": "havuç",
+  "carrots": "havuçlar",
+  "chessboard": "satranç tahtası",
+  "closet": "dolap",
+  "cookbook": "yemek kitabı",
+  "couch": "kanepe",
+  "crossword": "kare bulmaca",
+  "drone": "insansız küçük hava aracı, dron",
+  "flea": "pire (flea market: bitpazarı)",
+  "fools": "budalalar",
+  "furious": "çok öfkeli",
+  "glue": "yapıştırıcı",
+  "groceries": "market alışverişi",
+  "hamster": "hamster",
+  "herbs": "kokulu otlar, taze baharat",
+  "jigsaw": "yapboz",
+  "lamplight": "lamba ışığı",
+  "licked": "yaladı",
+  "lighthouse": "deniz feneri",
+  "marsh": "bataklık",
+  "neat": "düzgün, tertipli",
+  "nodded": "başıyla işaret etti",
+  "pale": "soluk",
+  "restroom": "tuvalet",
+  "screws": "vidalar",
+  "secondhand": "ikinci el",
+  "shoebox": "ayakkabı kutusu",
+  "slap": "(eliyle) vurmak",
+  "sneakers": "spor ayakkabı",
+  "sowed": "tohumunu ekti",
+  "strawberries": "çilekler",
+  "timer": "zaman ayarlayıcı",
+  "trumpet": "trompet",
+  "unbearable": "dayanılmaz",
+  "uninvited": "davetsiz",
+  "vain": "kendini beğenmiş",
+  "vowels": "ünlü harfler",
+  "lettuce": "marul",
+  "indoors": "içeride, kapalı yerde",
+  "uncertain": "belirsiz",
+  "helpless": "çaresiz"
+ },
+ "dugum": {
+  "secme": [
+   "59.0",
+   "",
+   "",
+   "",
+   "",
+   "",
+   "",
+   ""
+  ],
+  "acik": [
+   "33.1",
+   "45.0",
+   "98.0",
+   "32.1",
+   "48.0",
+   "65.1",
+   "49.1",
+   "25.1"
+  ],
+  "turet": [
+   "51.0",
+   "82.0",
+   "50.1",
+   "121.1",
+   "82.0",
+   "80.0",
+   "121.1",
+   "82.0"
+  ],
+  "es": [
+   "56.0",
+   "101.1",
+   "69.1",
+   "99.0",
+   "57.0",
+   "38.1"
+  ]
+ }
+}

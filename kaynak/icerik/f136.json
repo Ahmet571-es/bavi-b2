@@ -1,0 +1,43 @@
+{"n":136,
+"kur":{
+"0.12":"Açık bırakma işi önce olup bitmiş: “having left”. “Denied” zaten “ben yapmadım” demek, “not” eklersen bekçi suçunu kabul etmiş olur.",
+"0.13":"“Assured” kişiyi hemen yanında ister: “assured us”. Türkçedeki “bize” yüzünden araya “to” ya da “for” koyma.",
+"1.11":"“Whatever you do” soru değil, bu yüzden düz sıra: “you do”. “However” ise “nasıl” demek, buraya uymaz.",
+"1.12":"“The first thing to do” yanına “to count” yakışır. Türkçedeki “saymak” seni “counting” demeye itmesin."
+},
+"bosluk":[
+[
+"Adamın kafasında bir “acaba” var: “wondered whether”. “Denied” ve “reminded” yanına “whether” almaz.",
+"Arkada doğrudan “him” duruyor: “assured him that”. “Said” ve “explained” kişiyi böyle alamaz, “to him” isterdi.",
+"“Admit to” içindeki “to” bir edat, fiil bu yüzden “having” olur: “to having tied”. “To have” burada yanlış kalır.",
+"“Atlama” diye uyarıyor: “warned him not to jump”. “Don't” ancak doğrudan emirde, cümlenin başında durur.",
+"İçi rahatlayan kişi “assured” sözünün hemen yanında durur: “assured me”. Araya ne “to” ne “for” girer.",
+"Köpeği bırakmış ama kabul etmiyor: “denied having left”. “Not leaving” deseydi köpeği bıraktığını söylemiş olurdu.",
+"Adama yapacağı bir iş hatırlatılıyor: “reminded the man to tie”. “Remind” ardından kişi, sonra “to” ve yalın fiil gelir.",
+"“As if to tell me” kalıbı “söylemek ister gibi” demek. “As if it” olsaydı fiil de “were telling” gibi çekilirdi."
+],
+[
+"“Panic” burada fiil, olumsuz emri “don't” kurar. “Don't be panic” dersen fiili sıfat gibi kullanmış olursun.",
+"“The first thing to do is” ardından “to close” gelir. “Closed” yazarsan kapıları kapatmak yerine bitmiş bir hâli anlatırsın.",
+"“Emin ol” kalıbı “make sure” diye donmuştur. “Do sure” ya da “have sure” diye bir şey yok.",
+"“Speak” bir iş, nasıl yapıldığını “calmly” anlatır. “Calm” ancak “stay” ya da “be” yanında dururdu.",
+"“Keep” sürdür demek ve işi “talking” biçiminde ister. “Keep to talk” Türkçedeki “konuşmaya” sözünün çevirisidir.",
+"“Until” zaten geleceğe bakar, “will” almaz: “until the animal leaves”. “Left” ise olup bitmiş bir gidişi anlatırdı.",
+"“Ne yaparsan yap” demek: “whatever you do”. “However” nasıl, “whoever” kim sorusuna bakar.",
+"Telefon hattı “line” demek: “stay on the line”. “Wire” elektrik teli, “row” ise yan yana dizilmiş sıradır."
+]
+],
+"don":{
+"0.0":"“Don't worry” sözünü “assured” tek başına taşır, ayrıca yazmazsın. “Is” geçmişe inince “was” olur.",
+"0.1":"“Don't forget” sözü “reminded” içinde eridi, geriye yapılacak iş kaldı: “to take”. “Remembered” olsaydı hatırlayan o olurdu.",
+"0.2":"“Didn't” olumsuzluğu “denied” içine taşındı, ikinci bir “not” gerekmez. “Having” ardından 3. hâl gelir: “broken”.",
+"0.3":"Soru cümlenin içine girince düz sıraya döner: “help was”. Sonda soru işareti değil nokta durur.",
+"0.4":"“Yes” sözünün yerini “admitted to” aldı. Buradaki “to” edat olduğu için “use” değil “using” gelir.",
+"0.5":"“Don't swim” aktarılınca “not to swim” olur. Kişi “warned” sözünün hemen yanında durur: “warned us”.",
+"1.0":"Rica dili acil durumda zaman kaybettirir. “Whatever you do” dikkati toplar, ardından düz emir gelir: “don't hang up”.",
+"1.1":"“Before you do anything else” ilk iş demek: “the first thing to do is”. Ardından “to call” gelir, “calling” değil.",
+"1.2":"“Make sure that” ardına bütün cümleyi alır, sıra bozulmaz: “all the doors are locked”.",
+"1.3":"“Mustn't move” kıpırdama demek, bunun net karşılığı “stay where you are”. Sıra “where are you” değil, çünkü soru yok.",
+"1.4":"“Continue to talk” ile “keep talking” aynı işi görür. “Keep” ardından “to talk” değil “talking” gelir.",
+"1.5":"“-memeye çalış” derken “not”, “to” sözünün önüne gelir: “try not to look”. “Try to don't” diye bir şey yok."
+}}

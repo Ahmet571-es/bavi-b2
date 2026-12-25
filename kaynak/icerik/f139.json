@@ -1,0 +1,39 @@
+{"n":139,
+"kur":{
+"0.12":"Dünkü ekmek elde var, onunla idare ettiler: “made do with”. “Did without” dersen o ekmek de yokmuş gibi olur.",
+"0.13":"“Take” isim ister, bu yüzden “pride in” gelir; “proud” ise “is” ile gezerdi. Dikkat de ödenir, “does” ile olmaz: “pays attention to”.",
+"1.12":"Otobüs çocuklar sevinsin diye saklandı: “for the sake of”. “At the expense of” dersen çocuklar zarar görmüş olur.",
+"1.13":"“Adına” kelimesini “name” ile çevirme. Bütün sokağın sesi olduğunu “on behalf of” söyler, kalıp “in” ile de başlamaz."
+},
+"bosluk":[
+["Dedem vantilatörü onarmayı deniyor: “give it a try”. Vantilatör eşya olduğu için “him” olmaz, “to” ise bu ortada duramaz.",
+"“Make sure” emin olmak demek ve sıfatla kurulur. “Surely” ile “certainly” zarf, “made” ardına oturmazlar.",
+"Dikkat İngilizcede ödenir: “pay attention to”. Türkçedeki “etmek” seni “do” ya da “make” demeye itmesin.",
+"Elde tencere kapağı var, kalıp onu “with” ile bağlar: “made do with the lid”. “For” ve “by” bu kalıba girmez.",
+"Kapak eski püskü ama iş görüyor: “did the trick”. Bu kalıpta “trick” yalnız “do” ile gelir.",
+"Büyükannem o ses olmadan da yaşar: “do without”. “Make without” ve “have without” diye kalıp yok.",
+"“Takes great” ardından isim gelir: “pride”. “Proud” sıfattır, “is proud of” derdin; “proudly” ise zarf.",
+"Öğle yemeğinde ne olduğunu soruyorlar: “what is for lunch”. “That” soru taşımaz, “how” ise nasıl diye sorar."],
+["Çocukların sesi olarak yazıyor: “on behalf of”. “Adına” dediğimiz için “name” çekici gelir ama kalıpta yeri yok.",
+"Mektubun konusu otobüs: “with regard to”. “Terms” kelimesi “in terms of” içinde yaşar, burada “with … to” var.",
+"“In favor of” hep “of” ile kapanır, ardından “sending” gelir. Türkçedeki “-den yana” seni “to” ya da “for” demeye itmesin.",
+"Hangi açıdan haklılar? Görünüş açısından: “in terms of looks”. “In favor of looks” görünüşten yana olmak olurdu.",
+"Kuş evsiz kalmasın diye: “for the sake of”. “Expense” deseydin “at the” ile başlardı ve kuş zarar görürdü.",
+"Kütüphane gitti, yerine otobüs geldi: “in place of”. “In terms of the library” kütüphane açısından demek olurdu.",
+"İstekler geldi, o da karşılık verdi: “in response to”. “Spite” ve “favor” ardından “to” değil “of” gelirdi.",
+"Park yeri açılırsa bedelini otobüs öder: “at the expense of”. “Sake” ise “for the” ile başlar ve iyilik anlatır."]
+],
+"don":{
+"0.0":"“Without” aynen kalır, yalnız fiil değişir: “do without” onsuz yapmak demek. “Make without” diye bir kalıp yok.",
+"0.1":"“Managed” gider, “made do” gelir; “with it” yerinde kalır. Geçmişte yalnız “make” değişir, “do” aynı kalır.",
+"0.2":"“Proud” sıfattı, “take” ise isim ister: “pride”. Edat da değişir: “of” gider, “in” gelir.",
+"0.3":"“It” ortaya oturur, deneme sona kalır: “give it a try”. “Give a try it” dersen “it” açıkta kalır.",
+"0.4":"“Listen” zaten “to” ile geliyordu, “attention” da “to” ister. Dikkat ödenir, bu yüzden fiil “pay” olur.",
+"0.5":"“Check” yerine iki kelime gelir: “make sure”. Ardındaki “that” ile başlayan cümle hiç değişmez.",
+"1.0":"“For” tek kelimeydi, yerine üç kelimelik kalıp geçer: “on behalf of”. “On name of” Türkçeden kelime kelime çeviri olur.",
+"1.1":"“Support” fiildi; yerine isimli bir kalıp geçince “are” gerekir: “are in favor of”. Sonu da “to” değil, “of”.",
+"1.2":"Kazanç zenginlik, bedel sağlık: “at the expense of his health”. “But” ile “lost” gidince iki cümle tek cümle olur.",
+"1.3":"“Me” araya “my” olarak girer ve “of” düşer: “on my behalf”. “On behalf my” dersen sıra bozulur.",
+"1.4":"“About” tek kelimeydi, resmî eşi üç kelime: “with regard to”. Son parça “to”, “of” değil.",
+"1.5":"“In spite of” ardından cümle değil isim gelir. “It was old” bu yüzden “its age” olur, “but” da eklenmez."
+}}

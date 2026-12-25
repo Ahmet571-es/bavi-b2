@@ -1,0 +1,43 @@
+{"n":96,
+"kur":{
+"0.12":"“Dönmemizi” içindeki “biz” İngilizcede “us” olur, ardından duvar gibi “from” gelir. Edattan sonra “go” yalın kalmaz: “going”.",
+"0.13":"“Forgive” nedeni “for” ile alır, “of” ile değil. “Geç kaldığım için” burada cümle değil: “for being late”, o yüzden “was” boşta kalır.",
+"1.12":"“Bir şey var” derken İngilizce “has” değil “there's” kullanır. “It has” bir eşyanın parçasını anlatırdı.",
+"1.13":"“I'm afraid” ardından bütün bir cümle geliyor, bu yüzden “of” yok. “Scared” gerçek korkudur, kibar bir “ne yazık ki” olamaz."
+},
+"bosluk":[
+[
+"Özür dilenen kişi “to” ile gelir: “apologize to all of you”. Türkçedeki “sizden” seni “from” yazmaya itmesin.",
+"Fırıncıyı suçlamanın nedeni kayıp ekmek. “Blame” nedeni hep “for” ile söyler, “of” ise “accuse” ile gezer.",
+"Arkada “me from tasting” var. Bu kalıbı “prevent” kurar; “avoid” ve “refuse” araya kişi alıp “from” ile devam etmez.",
+"Şapka köpeğin aklına tavşan getirmiş: “reminded me of”. “Remember” kendin hatırlamaktır, “of” düşünce de cümle kopar.",
+"Kişi yalın gelir, verilen şey “with” ile: “provide you with”. “You” önünde “to” olursa iki edat üst üste biner.",
+"Teşekkürün nedeni yapılmayan bir iş: “for not telling”. “For” ardından “didn't” gibi çekilmiş bir fiil gelemez.",
+"“Accuse” suçun adını “of” ile söyler. “For” seni “blame” kalıbına götürür, burada fiil o değil.",
+"“Bury the hatchet” kavgaya son vermek demek. Espri de burada: Köpek çukur kazmayı sever, baltayı gerçekten gömecek."
+],
+[
+"“Something” tek bir şey: “there's”. “Var” derken “it has” demeyiz, o bir eşyanın neyi olduğunu anlatır.",
+"Kötü haber geliyor ve bütün bir cümleyle geliyor: “I'm afraid”. “Scared of” yanına cümle değil isim isterdi, bununla gurur da duyulmaz.",
+"“My” ardından isim gerekir: “my fault”. “Guilty” sıfat, “I'm guilty” diye kullanılır; “my blame” ise söylenmez.",
+"Geçen hafta söylememiş, şimdi pişman: “should have told”. “Must have told” ise “söylemiş olmalıyım” diye tahmin ederdi.",
+"“Mean” niyet anlatınca “to” ve yalın fiil ister: “never meant to hurt”. “Never” zaten olumsuzluğu taşıyor.",
+"“Make it up to” gönül almak demek ve “it” tam ortada durur. “Make up it” sırası bozuk, “do” ise bu kalıba girmez.",
+"Babaanne kızmamış, pastayı bile istiyor: “no hard feelings”. “Mind your own business” deseydi torununu terslemiş olurdu.",
+"“Owe” ardından borç bir isimle söylenir: “an apology”. “Forgiveness” af demek, “sorry” ise isim değil, önüne “a” almaz."
+]
+],
+"don":{
+"0.0":"“My fault” derken suçlanan bendim, şimdi “me” kişi yerine geçer. “Blame” önce kişiyi, sonra “for” ile nedeni alır.",
+"0.1":"“Couldn't” gider, engel olma işini “prevented” üstlenir. Kişi “us” olur, fiil de “from crossing” diye “-ing” alır.",
+"0.2":"“Think of” sende geçen bir şeydi, “remind” ile özne karşındaki olur. “Me” ve “my uncle” arasına “of” koymayı unutma.",
+"0.3":"“Because of the music” özneye dönüşür, “couldn't hear” yerine “prevented me from hearing” gelir. Olumsuzluk artık “prevent” içinde.",
+"0.4":"“Give” iki ismi yan yana alıyordu. “Provide” ise verilen şeyin önüne “with” ister: “with a map”.",
+"0.5":"“You didn't wake” cümlesi “for” ardında kısalır: “not waking”. “Didn't” gider, olumsuzluğu yalnız “not” taşır.",
+"1.0":"“I'm afraid” burada “unfortunately” ile aynı işi görür: “ne yazık ki”. Cümlenin geri kalanı hiç değişmez, araya “of” da girmez.",
+"1.1":"Özür bir borç gibi düşünülür: “owe” önce kişiyi, sonra borcu alır. “To” kalkar, çünkü “you” fiilin hemen yanında.",
+"1.2":"“I was late” cümlesi “for” arkasına sığmak için “being late” olur. “For was late” ya da “for I was late” denmez.",
+"1.3":"“Because I didn't call” cümlesi “for not calling” diye kısalır. Edattan sonra “didn't” duramaz, “not” öne geçer.",
+"1.4":"“I did it” diyerek suçu üstleniyordun, bunu isimle söyle: “my fault”. “I” yerine “it” gelir, “fault” önüne “my” geçer.",
+"1.5":"Günlük çoktan okundu, pişmanlık geçmişe ait: “shouldn't have” ve 3. hâl. “Read” yazılışta değişmez ama “red” gibi okunur."
+}}

@@ -1,0 +1,43 @@
+{"n":137,
+"kur":{
+"0.12":"“Şimdi” sonucu bugüne, “ediyor olurduk” süren bir işe bağlar: “would be dancing”. “Danced” yalnızca biten bir işi anlatırdı.",
+"0.13":"“Olabilirdi” kim bilir tonudur ve geçmişte kalmış bir ihtimaldir: “might have been”. “May” gerçek bir tahmin olurdu.",
+"1.12":"Soruda bile bando dağılmaz: “come up against” sonda bir arada kalır. “Did” geçmişi üstlendi, “were” sözüne iş düşmez.",
+"1.13":"“Make up for” sonundaki “for” bir edat, bu yüzden “be” değil “being” gelir. “With” bu üçlünün üyesi değil."
+},
+"bosluk":[
+[
+"Adamın o günkü adresi düz bir geçmiş bilgisi: “lived”. “Was live” iki fiili üst üste koyar, “living” tek başına çekilmemiş kalır.",
+"Koşul geçmişteki o güne ait: “had been wearing”. “If” ile başlayan yarıya “would” girmez, “has” da bugüne kayar.",
+"“Still” sonucun saatini bugüne kurar: “would still be”. “Will” gerçek bir gelecek olurdu, oysa bu bir hayal.",
+"“Told me” ardından yapılacak iş “to” ile gelir: “told me to keep it”. “To” düşerse cümle ortadan kopar.",
+"“At that moment” dün geceyi gösteriyor, televizyon hayali de orada sürüyor: “would have been watching”. “Would be” bugüne bakar.",
+"Landry kesin konuşmuyor, “belki” diyor: “might have been”. “Had have” ve “did have been” diye bir dizilim yok.",
+"Kedi artık onlarda değil, yani hayalî bir bugün var: “could still be”. “Can” gerçek ihtimal anlatırdı.",
+"Yeni bir konu açıyor: “by the way” yani bu arada. “On the way” yolda, “in the way” ise ayak altında demek."
+],
+[
+"Sesi kısılan şarkıcının yerine biri çıkacak: “stand in for her”. “Drop in” yalnızca uğramak olurdu.",
+"Verdiği sözden geri dönmüyor: “go back on a promise”. “Along” olsaydı bir plana uymayı anlatırdı.",
+"Şarkı umutların hizasına çıkamadı: “live up to”. “Up” yukarıdaki o çıtayı gösterir, düşerse resim kaybolur.",
+"Tiz nota karşısına duvar gibi dikildi: “came up against”. Bu üçlünün ortasında “up” durur, “off” ya da “in” değil.",
+"Seyirciler yağmura katlandı: “put up with rain”. Türkçedeki “yağmura” seni “to” demeye itmesin.",
+"Düşerken alışveriş listesine tutundu: “fell back on”. Yaslandığın şey hep “on” ile gelir.",
+"Geri kalan akşamın açığını kapattı: “made up for”. “Made up with” ise biriyle barışmak demek.",
+"“Get around to” sonundaki “to” bir edat, ardından “telling” gelir. “Want to tell” içindeki “to” ile karıştırma."
+]
+],
+"don":{
+"0.0":"Kayıp geçmişte, birlikte oturmak bugünde: “hadn't lost” ve “wouldn't be living”. Hayalde olumlu olan her şey tersine döner.",
+"0.1":"“Perhaps” sözünün yerini “might” alır. Yıldız olmak bugüne ait, bu yüzden “might have been” değil “might be”.",
+"0.2":"Sen geldiğinde uyku sürüyordu, sonuç bu yüzden “wouldn't have been sleeping”. “Wouldn't be sleeping” şu anı anlatırdı.",
+"0.3":"“Isn't open anymore” bugünkü durum, tersi de “could still be open”. “Could” kulübe bir şans bırakır, kesin konuşmaz.",
+"0.4":"“That's why” gider, neden ile sonuç “if” ile bağlanır. Yardım geçmişte: “hadn't helped”; burada olmak bugünde: “wouldn't be”.",
+"0.5":"Utangaçlığı bugün de sürüyor: “weren't”. Düğün ise geçmişte kaldı: “would have sung”, çünkü “sing” 3. hâlde “sung” olur.",
+"1.0":"“Tolerate” ciddi kelime, günlük eşi “put up with”. Üç parça bir arada durur, gürültü en sona gelir.",
+"1.1":"“Broke” geçmişti, “go” da geçmişe gider: “went back on”. Söz “on” ardından gelir, “from” değil.",
+"1.2":"“Found time to call” içindeki yalın fiil değişir: “gotten around to calling”. Buradaki “to” bir edattır.",
+"1.3":"Umut edilen çıta “our hopes” oldu, konser de o hizaya çıktı: “lived up to”. “As good as” artık gerekmez.",
+"1.4":"“Replace” tek başına nesne alır, “stand in” ise “for” ister. “Stand up for” deseydin trompetçiyi savunurdun.",
+"1.5":"“Defend” yanında edat yoktu, “stand up” ise “for” ile tamamlanır. “Stand up to” karşı çıkmak olurdu, tam tersi!"
+}}

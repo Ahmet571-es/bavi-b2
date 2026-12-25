@@ -1,0 +1,43 @@
+{"n":92,
+"kur":{
+"0.12":"“Botları elinde” için His boots were in his hand cümlesini al, were'ü sil, with koy. had da gerekmez, sahipliği his anlatıyor.",
+"0.13":"Sis kendisi yükseliyor: rising. raised “birinin kaldırdığı” demek olurdu. with geldiği için was da cümleye giremez.",
+"1.12":"Batmamak için baş suyun üstünde kalır: above. under olsa boğulurdunuz. Deyimde eller değil, head geçer.",
+"1.13":"Deyim donmuştur: comes olmaz, güneş için sun değil shine denir. İster sonda dursun ister başta."
+},
+"bosluk":[
+[
+"Yağmur kendisi yağıyor, o yüzden with the rain'den sonra -ing gelir. poured ve pours tam cümle kurmak ister.",
+"Notları o tutuyor, notlar tutuluyor: 3. hâl, held. holding olsa notlar bir şeyi tutardı.",
+"Gözlerini kameraya dikmiş, öyle duruyor: his eyes fixed. with varken were yazılmaz.",
+"Its mouth was open cümlesinden was silindi, geriye sıfat kaldı: open. is geri gelemez.",
+"Yolları kar ya da fırtına kapatmış: blocked. blocking olsa yollar başka bir şeyi kapatırdı.",
+"“Okuyacak bir şey kalmayınca”: with + nothing. nothing zaten olumsuz, Without ikinci olumsuz olurdu.",
+"without'tan sonra fiil -ing alır: without laughing, “gülmeden”. to laugh ve laughed buraya giremez.",
+"Arkadan gelen hanging tek başına cümle kurmaz. Onu sahneye with bağlar; while ve because tam cümle isterdi."
+],
+[
+"“Yağmur çamur demeden” kalıbı donmuştur: come rain or shine. storm ve snow havaya uyar ama deyimde yeri yok.",
+"“Yan yana” side by side'dır. İki side'ın arasına hep by girer.",
+"“Bir bardak suda fırtına”: a storm in a teacup. rain burada olmaz, a rain zaten denmez.",
+"“Zar zor ayakta kalmak” için suyun üstünde tutulan şey baştır: keep its head above water.",
+"İngilizcede buz erimez, kesilmez, temizlenmez; kırılır: break the ice.",
+"make + kişi + yalın fiil: made the two men sit. Türkçedeki “oturttu” budur; araya to girmez.",
+"“Biraz keyifsiz” deyimi hep under ile kurulur: under the weather. below kelime olarak yakın ama deyim değil.",
+"Dümdüz denizde yelken açmak gibi, sorunsuz: plain sailing. Yüzmek ya da deniz değil, yelken."
+]
+],
+"don":{
+"0.0":"with cümleye girince were silindi: with her eyes closed. were kalsaydı iki tam cümle birbirine çarpardı.",
+"0.1":"Motor kendisi çalışıyor: the engine running. was düştü, çünkü with tam cümle almaz.",
+"0.2":"when tam cümle ister: the light is on. with ise is'i siler: the light on. “Açık” burada open değil on.",
+"0.3":"His hands were in his pockets cümlesinden yalnız were gitti; in his pockets yerinde durur, his da kaybolmaz.",
+"0.4":"with başta neden anlattı: “köprü kapalı olduğu için”. was silindi, closed kaldı; because'a artık gerek yok.",
+"0.5":"Nobody noticed “kimse fark etmedi” demek. without zaten olumsuz olduğu için nobody yerine anybody + -ing gelir.",
+"1.0":"feel'den sonra deyim olduğu gibi gelir: under the weather. Hafif hastalığın gündelik ve kibar adıdır.",
+"1.1":"“Aynı dertteyiz” resmi küçük bir teknedir: in the same boat. Türkçedeki gemi seni ship'e götürmesin.",
+"1.2":"“Önemsiz kavga” çay fincanındaki fırtınadır: a storm in a teacup. Bizdeki su bardağı burada glass olmaz.",
+"1.3":"very easy yerine resim koyduk: plain sailing. Önüne a gelmez, çünkü tek bir yolculuk değil, işin rahat gidişidir.",
+"1.4":"“Hava nasıl olursa olsun” donmuş bir kalıpla söylenir: come rain or shine. He olsa bile comes yazılmaz.",
+"1.5":"“Çok fazla iş” kar gibi üstümüze yağdı: snowed under. İşin ne olduğunu with söyler: with work."
+}}

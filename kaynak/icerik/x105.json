@@ -1,0 +1,517 @@
+{
+ "n": 105,
+ "ad": "This Is the Sea Now",
+ "adtr": "Burası Artık Deniz",
+ "motif": {
+  "ad": "Pretending",
+  "adtr": "Mış Gibi",
+  "e": "👑",
+  "soz": "It isn't true, and everybody knows it. That's exactly why it works.",
+  "tr": "Doğru değil ve bunu herkes biliyor. Zaten tam da bu yüzden işe yarıyor."
+ },
+ "duvar": "sahne",
+ "giris": [
+  [
+   "anlat",
+   "The little door has fallen shut, and now it's just another cardboard wall. It weighs almost nothing, and it won't move an inch.",
+   "Küçük kapı arkanızdan kapandı ve düpedüz bir karton duvara dönüştü. Neredeyse hiç ağırlığı yok ama yerinden bir santim bile oynamıyor."
+  ],
+  [
+   "bavi",
+   "Captain, there's a sign: “This is the sea now.” I'm standing in the middle of it! Why am I dry?",
+   "Kaptan, bir tabela var: “Burası artık deniz.” Tam ortasında duruyorum! Neden kuruyum?",
+   "sas"
+  ],
+  [
+   "tangle",
+   "You're a wonderful swimmer, Bavi. I wanted to say something nasty. It came out like that.",
+   "Sen harika bir yüzücüsün, Bavi. Kötü bir şey söylemek istemiştim. Ağzımdan bu çıktı.",
+   "uz"
+  ],
+  [
+   "anlat",
+   "Somewhere behind the wall, two children are whispering. “They have to play properly,” says one of them, “or it doesn't count.”",
+   "Duvarın arkasında bir yerlerde iki çocuk fısıldaşıyor. “Doğru düzgün oynamak zorundalar,” diyor biri, “yoksa sayılmaz.”"
+  ],
+  [
+   "tangle",
+   "There's a gray briefcase here, and it's still warm. Mr. Flatt has searched this room and found nothing.",
+   "Burada gri bir evrak çantası var, hâlâ da ılık. Ütü Bey bu odayı aramış ve hiçbir şey bulamamış."
+  ],
+  [
+   "bavi",
+   "Then we'd better not search. We'd better play!",
+   "O zaman biz aramayalım. Biz oynayalım!",
+   "gul"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "kural",
+   "e": "📜",
+   "ad": "rules in purple crayon",
+   "adtr": "mor boya kalemiyle yazılmış kurallar",
+   "x": 16,
+   "y": 22,
+   "tip": "not",
+   "m": "RULES, by Lotte, nearly nine.\nThe carpet is the sea now.\nA chair is an island, unless one of its legs is missing. Then it's a shipwreck.\nThe teapot is a volcano, because it steams.\nThe plant is a giant who's standing on the bottom of the sea, so you just see his hair.\nAn open umbrella is a whale. A closed one is nothing, please don't be silly.\nIf you say what things are really made of, you're out.",
+   "tr": "KURALLAR, yazan: Lotte, neredeyse dokuz yaşında.\nHalı artık deniz.\nSandalye bir adadır, bacaklarından biri eksik değilse tabii. Eksikse gemi enkazıdır.\nÇaydanlık yanardağdır, çünkü buhar çıkarır.\nSaksı bitkisi denizin dibinde duran bir devdir, o yüzden yalnız saçını görürsün.\nAçık şemsiye balinadır. Kapalı şemsiye hiçbir şey değildir, lütfen saçmalama.\nEşyaların aslında neyden yapıldığını söylersen oyundan çıkarsın."
+  },
+  {
+   "id": "denetim",
+   "e": "📋",
+   "ad": "Mr. Flatt's report",
+   "adtr": "Ütü Bey'in raporu",
+   "x": 40,
+   "y": 22,
+   "tip": "not",
+   "m": "INSPECTION REPORT.\nI was told that there was a whole world in this room. It is only a carpet. It is blue and dry. On it there are nine chairs, and they are only chairs. One has lost a leg, and another two are no better. There are six umbrellas, two of which are closed. The teapot is only a teapot. I was going to press the motif before lunch. I have looked at every object twice. It is only cardboard.\nF.",
+   "tr": "DENETİM RAPORU.\nBana bu odada koca bir dünya olduğu söylendi. Bu sadece bir halı. Mavi ve kuru. Üstünde dokuz sandalye var ve bunlar sadece sandalye. Birinin bacağı kopmuş, ikisi de ondan iyi durumda değil. Altı şemsiye var, bunların ikisi kapalı. Çaydanlık sadece bir çaydanlık. Motifi öğle yemeğinden önce ütüleyecektim. Her eşyaya ikişer kez baktım. Bu sadece karton.\nÜ."
+  },
+  {
+   "id": "konsol",
+   "e": "🎮",
+   "ad": "a very expensive game console",
+   "adtr": "çok pahalı bir oyun konsolu",
+   "x": 86,
+   "y": 84,
+   "tip": "bak",
+   "m": "The most powerful console at the whole fair. On the screen it says: “Update in progress. Please don't switch off.” Under that, somebody has written in pencil: “Since Tuesday.”",
+   "tr": "Bütün fuarın en güçlü konsolu. Ekranda “Güncelleniyor. Lütfen kapatmayın.” yazıyor. Altına biri kurşun kalemle eklemiş: “Salıdan beri.”"
+  },
+  {
+   "id": "canta",
+   "e": "💼",
+   "f": "grayscale(1) brightness(1.5)",
+   "ad": "a gray briefcase",
+   "adtr": "gri bir evrak çantası",
+   "x": 62,
+   "y": 80,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "sandik",
+   "e": "📦",
+   "ad": "a treasure chest, formerly a shoebox",
+   "adtr": "eskiden ayakkabı kutusu olan bir hazine sandığı",
+   "x": 16,
+   "y": 66,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "hali",
+   "e": "🌊",
+   "ad": "the sea",
+   "adtr": "deniz",
+   "x": 39,
+   "y": 66,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "makine",
+   "e": "🤖",
+   "ad": "a cardboard truth machine",
+   "adtr": "kartondan bir gerçek makinesi",
+   "x": 64,
+   "y": 44,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "telefon",
+   "e": "🥫",
+   "ad": "a telephone made of two cans",
+   "adtr": "iki konserve kutusundan yapılmış telefon",
+   "x": 16,
+   "y": 84,
+   "tip": "ses",
+   "kim": "k",
+   "gizli": true,
+   "m": "Hello, this is the sea. No, it's Lotte. Listen carefully. You start at the bottom of the map, looking north. Sail straight ahead until the giant is right in front of you. Don't touch his hair! Turn right there. Now keep going until you nearly bump into the volcano. It's hot, so stop one square before it. Turn left and sail two squares. Now look to your left. Can you see the island? The treasure was supposed to be on it, but then the crabs moved in. So it's in the water, in the one square between you and the island.",
+   "tr": "Alo, ben deniz. Yok, ben Lotte. İyi dinleyin. Haritanın en altından başlıyorsunuz, kuzeye bakarak. Dev tam önünüze gelene kadar dümdüz ilerleyin. Saçına dokunmayın! Orada sağa dönün. Şimdi neredeyse yanardağa çarpana kadar devam edin. Sıcaktır, o yüzden bir kare önce durun. Sola dönün ve iki kare gidin. Şimdi solunuza bakın. Adayı görüyor musunuz? Hazine onun üstünde olacaktı ama sonra yengeçler taşındı. O yüzden suda, sizinle ada arasındaki tek karede."
+  },
+  {
+   "id": "gunluk",
+   "e": "📔",
+   "ad": "the ship's log",
+   "adtr": "geminin seyir defteri",
+   "x": 40,
+   "y": 45,
+   "tip": "not",
+   "gizli": true,
+   "m": "SHIP'S LOG, by Emil, Lotte's brother.\nMonday: we were going to sail to the moon, but it was time for lunch.\nTuesday: our captain, a broom, was about to marry the volcano when the wind knocked her over.\nWednesday: the whale was to sing at noon, and she did, for two hours.\nThursday: the bear was supposed to watch the gold. He watched the cookies.\nFriday: we found an old shoe on the beach. Nobody guessed that by Sunday it would be our admiral.",
+   "tr": "SEYİR DEFTERİ, yazan: Lotte'nin kardeşi Emil.\nPazartesi: Aya gidecektik ama öğle yemeği vakti geldi.\nSalı: Kaptanımız, yani bir süpürge, tam yanardağla evlenmek üzereydi ki rüzgâr onu devirdi.\nÇarşamba: Balinanın öğlen şarkı söylemesi gerekiyordu, söyledi de, iki saat boyunca.\nPerşembe: Ayının altına göz kulak olması gerekiyordu. O kurabiyelere göz kulak oldu.\nCuma: Sahilde eski bir ayakkabı bulduk. Pazar günü amiralimiz olacağı kimsenin aklına gelmezdi."
+  },
+  {
+   "id": "ilan",
+   "e": "📣",
+   "ad": "a job advertisement",
+   "adtr": "bir iş ilanı",
+   "x": 40,
+   "y": 85,
+   "tip": "not",
+   "gizli": true,
+   "m": "WANTED: a new captain, because ours has been needed in the kitchen since Tuesday. Whoever takes over must get by on one cookie a day. We're looking for somebody who gets along with the whale and hasn't taken up a musical instrument lately, because the whale sings, and that's enough. Anybody who still hasn't got over the big storm should take it easy and stay on land.",
+   "tr": "ARANIYOR: yeni kaptan, çünkü bizimki salıdan beri mutfakta lazım. Görevi devralacak kişi günde bir kurabiyeyle idare edebilmeli. Balinayla iyi geçinen ve son zamanlarda bir müzik aletine başlamamış birini arıyoruz, çünkü balina zaten şarkı söylüyor, o da yeter. Büyük fırtınayı hâlâ atlatamamış olanlar kendini yormasın, karada kalsın."
+  },
+  {
+   "id": "koltuk",
+   "e": "🪑",
+   "ad": "the captain's empty chair",
+   "adtr": "kaptanın boş sandalyesi",
+   "x": 84,
+   "y": 63,
+   "tip": "kilit",
+   "k": 4,
+   "gizli": true
+  },
+  {
+   "id": "veda",
+   "e": "✏️",
+   "ad": "Lotte's last note",
+   "adtr": "Lotte'nin son notu",
+   "x": 64,
+   "y": 18,
+   "tip": "not",
+   "gizli": true,
+   "m": "HOW TO LEAVE.\nThe door has no key, because Emil drew it on the wall. You can't push it, and you can't break it. It works like the sea. Somebody said it, the others joined in, and then we all got wet. So please don't give the door an order. Invite everybody, and tell them what we're all going to believe about it.\nP.S. The moth wants to play, too. Be nice.",
+   "tr": "NASIL ÇIKILIR?\nKapının anahtarı yok, çünkü onu duvara Emil çizdi. İtemezsiniz, kıramazsınız. Deniz nasıl çalışıyorsa o da öyle çalışıyor. Biri söyledi, ötekiler katıldı, sonra hepimiz ıslandık. O yüzden lütfen kapıya emir vermeyin. Herkesi davet edin ve onun hakkında hep birlikte neye inanacağımızı söyleyin.\nNot: Güve de oynamak istiyor. İyi davranın."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "a door drawn on the wall",
+   "adtr": "duvara çizilmiş bir kapı",
+   "x": 86,
+   "y": 36,
+   "tip": "kilit",
+   "k": 5
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "kelime",
+   "yon": "Mr. Flatt's briefcase opens with his favorite word. It's short, and he uses it to make everything smaller.",
+   "yontr": "Ütü Bey'in çantası en sevdiği kelimeyle açılıyor. Kısa bir kelime ve onunla her şeyi küçültüyor.",
+   "c": [
+    "only"
+   ],
+   "gerek": [
+    "denetim"
+   ],
+   "ipucu": [
+    "Raporu yavaşça oku. Hangi küçük kelime durmadan tekrarlanıyor?",
+    "Halı, sandalyeler, çaydanlık, karton: Hepsinin önünde aynı kelime var.",
+    "“It is … a carpet.” Boşluğa gelen dört harfli kelime: “sadece”."
+   ],
+   "tuzak": {
+    "cardboard": "O, odadaki eşyaların malzemesi. Aranan kelime daha kısa ve hepsinin önünde duruyor.",
+    "just": "Anlamı tam isabet! Ama Ütü Bey raporunda aynı anlama gelen başka bir kelime kullanıyor.",
+    "press": "Ütülemek onun işi, evet; ama aranan kelime eşyaları gözde küçültüyor.",
+    "flat": "“Flat” “düz” demek ve Ütü Bey'e çok yakışır. Ama çanta, raporda durmadan tekrarladığı kelimeyi istiyor."
+   },
+   "neden": "Raporda dört kez geçiyor: “only a carpet”, “only chairs”, “only a teapot”, “only cardboard”. “Only” (sadece) önüne geldiği şeyi küçültür. Ütü Bey bu yüzden denizi göremiyor.",
+   "ac": [
+    "gunluk"
+   ],
+   "cikti": [
+    "The briefcase opens with a sigh. Between two perfectly folded handkerchiefs lies a notebook that he took for waste paper.",
+    "Çanta iç çekerek açılıyor. Kusursuz katlanmış iki mendilin arasında, atık kâğıt sandığı bir defter duruyor."
+   ]
+  },
+  {
+   "tur": "sayi",
+   "yon": "The treasure chest asks: how many islands, how many shipwrecks, how many whales? Three digits, in this order.",
+   "yontr": "Hazine sandığı soruyor: Kaç ada, kaç gemi enkazı, kaç balina var? Bu sırayla üç rakam.",
+   "c": "634",
+   "gerek": [
+    "denetim",
+    "kural"
+   ],
+   "ipucu": [
+    "Ütü Bey yalnız eşyaları saymış, Lotte ise onların ne olduğunu yazmış. İki kâğıdı yan yana koy.",
+    "“Unless one of its legs is missing”: Bacağı eksik sandalye ada değil, enkaz. “Another two are no better” de önemli.",
+    "Dokuz sandalyenin 1 + 2 = 3 tanesi kırık. Altı şemsiyeden ikisi kapalı; balina sayılan, açık olanlar."
+   ],
+   "tuzak": {
+    "934": "Dokuz sandalyenin hepsi ada değil: “unless one of its legs is missing”. Kırık olanları adalardan düşmelisin.",
+    "632": "“Two of which are closed”: İkisi KAPALI. Balina olan, açık şemsiyeler.",
+    "814": "“Another two are no better” = iki tanesi daha aynı durumda. Yani enkaz sayısı bir değil, üç.",
+    "724": "“One has lost a leg, and another two are no better”: bir tane ve ayrıca iki tane daha, toplam üç.",
+    "636": "Altı şemsiyenin hepsi balina değil: “two of which are closed”. Kapalı şemsiye, Lotte'ye göre hiçbir şey değildir."
+   },
+   "neden": "“A chair is an island, unless one of its legs is missing”: 9 sandalyenin biri ve “another two” kırık, yani 3 enkaz, 6 ada. “Six umbrellas, two of which are closed”: 4'ü açık, yani 4 balina. Ütü Bey'in gerçekleri + Lotte'nin kuralları = 634.",
+   "ac": [
+    "telefon"
+   ],
+   "cikti": [
+    "The chest opens. Inside there are two cans and a long string, and one of the cans is ringing.",
+    "Sandık açılıyor. İçinde iki konserve kutusu ve uzun bir ip var; kutulardan biri çalıyor."
+   ]
+  },
+  {
+   "tur": "yol",
+   "yon": "The treasure is somewhere in the sea. Follow the voice from the can and tap the right square.",
+   "yontr": "Hazine denizde bir yerde. Konserve kutusundan gelen sesi izle ve doğru kareye dokun.",
+   "g": [
+    6,
+    6
+   ],
+   "nesne": [
+    [
+     "🪴",
+     1,
+     2
+    ],
+    [
+     "🫖",
+     5,
+     3
+    ],
+    [
+     "🪑",
+     2,
+     1
+    ],
+    [
+     "☂️",
+     3,
+     4
+    ],
+    [
+     "🧸",
+     0,
+     0
+    ],
+    [
+     "🧦",
+     5,
+     0
+    ],
+    [
+     "🧹",
+     0,
+     4
+    ]
+   ],
+   "bas": [
+    1,
+    5
+   ],
+   "yuz": "n",
+   "c": [
+    3,
+    1
+   ],
+   "zemin": "su",
+   "tuzak": {
+    "2,1": "Burası adanın kendisi. “The treasure was supposed to be on it”: Plan öyleydi ama yengeçler taşınınca olmadı. Hazine şimdi suda.",
+    "5,1": "Ters yana baktın. “Look to your left”: Kuzeye bakarken sol, adanın olduğu taraftır.",
+    "4,1": "Burası senin durduğun kare. Hazine bir kare ötede: “between you and the island”."
+   },
+   "gerek": [
+    "telefon",
+    "kural"
+   ],
+   "ipucu": [
+    "Haritada eşyaların kendisi var. Dev, yanardağ ve ada hangi eşyalar? Mor kurallara bak.",
+    "Dev saksı bitkisi, yanardağ çaydanlık, ada sandalye. “Turn right there”: devin hemen önünde sağa dön.",
+    "Çaydanlıktan bir kare önce dur, sola dön, iki kare git. Hazine sandalyenin üstünde değil, seninle onun arasındaki karede."
+   ],
+   "neden": "Kurallara göre dev = bitki, yanardağ = çaydanlık, ada = sandalye. Bitkinin önünde sağa, çaydanlıktan bir kare önce sola, iki kare ileri. “Was supposed to be on it” = adada olacaktı ama olmadı; hazine aradaki karede.",
+   "ac": [
+    "ilan"
+   ],
+   "cikti": [
+    "You reach into the carpet, and your hand really gets wet. You pull out a bottle with a rolled-up poster in it.",
+    "Elini halıya sokuyorsun ve elin gerçekten ıslanıyor. İçinde rulo yapılmış bir afiş olan bir şişe çıkarıyorsun."
+   ]
+  },
+  {
+   "tur": "salter",
+   "yon": "The truth machine has no interest in plans. Switch on only the things that really happened in the game.",
+   "yontr": "Gerçek makinesi planlarla ilgilenmiyor. Yalnız oyunda gerçekten olan şeyleri aç.",
+   "k": [
+    [
+     "the trip to the moon",
+     "aya yolculuk",
+     0
+    ],
+    [
+     "the captain's wedding",
+     "kaptanın düğünü",
+     0
+    ],
+    [
+     "the captain's fall",
+     "kaptanın devrilmesi",
+     1
+    ],
+    [
+     "the whale's concert",
+     "balinanın konseri",
+     1
+    ],
+    [
+     "the bear's night with the gold",
+     "ayının altın başında geçirdiği gece",
+     0
+    ],
+    [
+     "the shoe's promotion",
+     "ayakkabının terfisi",
+     1
+    ]
+   ],
+   "gerek": [
+    "gunluk"
+   ],
+   "ipucu": [
+    "Seyir defteri Ütü Bey'in çantasındaydı. Plan ile gerçeği birbirinden ayır.",
+    "“Were going to”, “was about to”, “was supposed to” genellikle gerçekleşmeyen planı anlatır. Ama cümlenin devamına da bak.",
+    "“Was to sing at noon, and she did”: oldu. “Nobody guessed that… it would be our admiral”: geçmişten bakınca gelecek, o da oldu."
+   ],
+   "neden": "“Were going to… but”, “was about to… when” ve “was supposed to” burada olmayan planlar: yolculuk, düğün, altın nöbeti. Rüzgâr kaptanı devirdi, balina söyledi (“and she did”). “By Sunday it would be our admiral” da gerçekleşmiş geleceği anlatır.",
+   "ac": [
+    "koltuk"
+   ],
+   "cikti": [
+    "The machine says “beep,” in a voice that sounds a lot like Emil's. A chair rolls out from behind it.",
+    "Makine “bip” diyor, sesi Emil'inkine epey benziyor. Arkasından tekerlenerek bir sandalye çıkıyor."
+   ]
+  },
+  {
+   "tur": "sec",
+   "yon": "The ship can't leave without a captain. Only one of these candidates fits the advertisement. Put him or her in the chair.",
+   "yontr": "Gemi kaptansız gidemez. Bu adaylardan yalnız biri ilana uyuyor. Onu sandalyeye oturt.",
+   "k": [
+    [
+     "🐻",
+     "the bear, who needs a whole cake before he can even say good morning",
+     "günaydın diyebilmek için bile koca bir pastaya ihtiyaç duyan ayı"
+    ],
+    [
+     "🦆",
+     "the duck, who has just had her first trumpet lesson",
+     "ilk trompet dersini yeni almış olan ördek"
+    ],
+    [
+     "🧦",
+     "the sock, who hasn't spoken to the whale since their argument",
+     "tartıştıklarından beri balinayla konuşmayan çorap"
+    ],
+    [
+     "🥄",
+     "the spoon, who eats next to nothing and gave up the violin years ago",
+     "neredeyse hiçbir şey yemeyen ve kemanı yıllar önce bırakan kaşık"
+    ],
+    [
+     "👒",
+     "the hat, who still hides under the bed whenever the wind blows",
+     "rüzgâr her estiğinde hâlâ yatağın altına saklanan şapka"
+    ]
+   ],
+   "c": 3,
+   "gerek": [
+    "ilan"
+   ],
+   "ipucu": [
+    "İlandaki dört şartı bul; her şart bir adayı eler.",
+    "get by on = …ile idare etmek, get along with = iyi geçinmek, take up = bir uğraşa başlamak, get over = atlatmak.",
+    "“Take up” başlamak, “give up” bırakmaktır. Kim artık çalmıyor ve çok az yiyor?"
+   ],
+   "tuzak": {
+    "0": "“Get by on one cookie a day” = günde bir kurabiyeyle idare etmek. Koca pasta isteyen ayı bunu yapamaz.",
+    "1": "“Take up an instrument” = bir müzik aletine başlamak. Ördek tam da bunu yapmış.",
+    "2": "“Get along with the whale” = balinayla iyi geçinmek. Küs olan çorap geçinemiyor.",
+    "4": "“Hasn't got over the storm” = fırtınayı atlatamamış. Şapka hâlâ korkuyor."
+   },
+   "neden": "Ayı “get by on one cookie” şartına, çorap “gets along with the whale” şartına, ördek “hasn't taken up an instrument” şartına takıldı. Şapka fırtınayı atlatamamış (get over). Kaşık kemanı bırakmış: “give up”, “take up”ın tersidir.",
+   "ac": [
+    "veda"
+   ],
+   "cikti": [
+    "The spoon sits down and looks extremely serious. High up on the wall, a note unfolds itself like a sail.",
+    "Kaşık oturuyor ve son derece ciddi görünüyor. Duvarın yukarısında bir not yelken gibi kendi kendine açılıyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The door is a drawing. Say the sentence with which every good game begins.",
+   "yontr": "Kapı bir çizim. Her iyi oyunun başladığı o cümleyi söyle.",
+   "c": "Let's pretend this door is open.",
+   "ek": [
+    "you",
+    "must",
+    "never"
+   ],
+   "tuzak": {
+    "You must pretend this door is open.": "Bu bir emir! Lotte'nin notunda “don't give the door an order” yazıyor. Herkesi, kendini de içine alan bir davetle başla.",
+    "Pretend this door is open.": "Fiil doğru ama tek başına emir oluyor. Notta “Invite everybody” yazıyor: Kendini de oyuna katan sözle başla.",
+    "Let's pretend this door open.": "Türkçede “kapı açık” yeter ama İngilizcede “açık” derken araya “is” girer: “this door is open”.",
+    "Let's open this door.": "Duvardaki bir çizim böyle açılmaz: “You can't push it, and you can't break it.” Onu açmayı değil, onun hakkında neye inanacağınızı söyle."
+   },
+   "gerek": [
+    "veda"
+   ],
+   "ipucu": [
+    "Lotte kapıya emir verilmesini istemiyor. Herkesi davet eden bir söz ara.",
+    "“Let's …” ile başla; “-miş gibi yapmak” anlamındaki fiil hemen arkasından gelsin.",
+    "“Let's pretend …” Şimdi kapı hakkında neye inanacağımızı söyle: açık olduğuna."
+   ],
+   "neden": "“Don't give the door an order. Invite everybody”: Emir değil davet, yani “you must” değil “Let's”. “Tell them what we're all going to believe about it” = “pretend this door is…”. “Pretend” = -miş gibi yapmak; herkes bildiği için yalan sayılmaz.",
+   "cikti": [
+    "For a second nothing happens. Then the drawn handle turns, and it throws a real shadow.",
+    "Bir an hiçbir şey olmuyor. Sonra çizilmiş kapı kolu dönüyor ve duvara gerçek bir gölge düşürüyor."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "flatt",
+   "I have been watching this wall for three hours. There is no door in it. I would very much like to know how you got out.",
+   "Üç saattir bu duvarı izliyorum. Üstünde kapı yok. Nasıl çıktığınızı çok bilmek isterdim.",
+   "sas"
+  ],
+  [
+   "anlat",
+   "Bavi is wearing the motif on his head: a paper crown, glowing like a small sun. Mr. Flatt looks straight at it.",
+   "Bavi motifi başında taşıyor: küçük bir güneş gibi parlayan kâğıttan bir taç. Ütü Bey doğrudan ona bakıyor."
+  ],
+  [
+   "flatt",
+   "That is only cardboard. Good day.",
+   "Bu sadece karton. İyi günler."
+  ],
+  [
+   "crumb",
+   "Psst. Can I play, too? I can pay. I've still got the crumbs of that joke from Krakow. I was saving them.",
+   "Pişt. Ben de oynayabilir miyim? Karşılığını öderim. Krakow'daki o şakanın kırıntıları hâlâ bende. Saklıyordum."
+  ],
+  [
+   "anlat",
+   "Lotte nods: “You're the first officer now.” Crumb puts down the crumbs, one by one. Across the city, somebody starts to giggle.",
+   "Lotte başını sallıyor: “Artık ikinci kaptansın.” Kırıntı kırıntıları tek tek yere koyuyor. Şehrin öbür ucunda biri kıkırdamaya başlıyor."
+  ],
+  [
+   "tangle",
+   "Oh, wonderful. Our captain is a spoon, and our king is a suitcase. I've never felt so safe in my life.",
+   "Aman ne güzel. Kaptanımız bir kaşık, kralımız bir bavul. Hayatımda kendimi hiç bu kadar güvende hissetmemiştim."
+  ],
+  [
+   "bavi",
+   "That was sarcastic! He was mean to me! Captain, did you hear that? He's back! I'm not crying, this is the sea!",
+   "Alay etti! Bana kötü davrandı! Kaptan, duydun mu? Geri döndü! Ağlamıyorum, bu deniz suyu!",
+   "gul"
+  ],
+  [
+   "tangle",
+   "Do stop, you'll shrink. We're off to Brussels, for even more meetings about meetings. I can hardly wait.",
+   "Kes artık, ıslanırsan çekersin. Brüksel'e gidiyoruz; toplantı hakkında toplantıya doyamamıştık. Sabırsızlıktan ölüyorum."
+  ]
+ ],
+ "sure": 15
+}

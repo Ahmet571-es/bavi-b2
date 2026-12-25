@@ -1,0 +1,488 @@
+{
+ "n": 102,
+ "ad": "The House of the Growing Fish",
+ "adtr": "Büyüyen Balığın Evi",
+ "motif": {
+  "ad": "The Exaggeration",
+  "adtr": "Abartı",
+  "e": "🎣",
+  "soz": "An exaggeration is the truth, standing on its toes.",
+  "tr": "Abartı, parmak uçlarında yükselmiş gerçektir."
+ },
+ "duvar": "ahsap",
+ "giris": [
+  [
+   "anlat",
+   "The wooden door closes. In Bergen it rains on more than two hundred days a year, and today it's making an extra effort.",
+   "Ahşap kapı kapandı. Bergen'de yılda iki yüzden fazla gün yağmur yağar; bugün ise ayrıca gayret gösteriyor."
+  ],
+  [
+   "bavi",
+   "I'm so hungry that I could eat a horse!",
+   "O kadar açım ki bir atı yiyebilirim!"
+  ],
+  [
+   "tangle",
+   "Please don't. The poor horse! I'll find you some bread, because I care about you. Oh no, I can't stop it!",
+   "Lütfen yeme. Zavallı at! Sana ekmek bulurum, çünkü seni önemsiyorum. Olamaz, bunu durduramıyorum!",
+   "kork"
+  ],
+  [
+   "anlat",
+   "It's an old clubhouse for fishermen. Next to a wooden fish it says: “This door knows every story. It opens only for the truth.”",
+   "Burası eski bir balıkçı kulübü. Tahta bir balığın yanında şöyle yazıyor: “Bu kapı bütün hikâyeleri bilir. Yalnız gerçeğe açılır.”"
+  ],
+  [
+   "bavi",
+   "Then we're as good as free! Fishermen always tell the truth. One of them told me about a fish as long as a bus.",
+   "O zaman kurtulduk sayılır! Balıkçılar hep doğruyu söyler. Biri bana otobüs uzunluğunda bir balık anlatmıştı.",
+   "gul"
+  ],
+  [
+   "tangle",
+   "Somebody in here is exaggerating, Bavi. We need to find out who, and by how much.",
+   "Burada biri abartıyor, Bavi. Kim olduğunu ve ne kadar abarttığını bulmamız gerek."
+  ]
+ ],
+ "esya": [
+  {
+   "id": "kaset",
+   "e": "📼",
+   "ad": "a cassette marked “Solveig”",
+   "adtr": "üstünde “Solveig” yazan bir kaset",
+   "x": 34,
+   "y": 62,
+   "tip": "ses",
+   "kim": "k",
+   "m": "This is Solveig, eighty-one years old and the only person in this club who can count. So please believe me about the clock. The harbor bell had just rung half past three when something pulled on my line. I was six. Olav still tells everybody that I fought with that fish for a full fifty minutes. You know Olav. Then it lay on the deck, and my father opened his arms to show how big it was. Every year he opened them a little wider, never less. People say that he lied. It took me half my life to work out what he was really measuring.",
+   "tr": "Ben Solveig. Seksen bir yaşındayım ve bu kulüpte sayı saymayı bilen tek kişiyim. O yüzden saat konusunda lütfen bana inanın. Oltama bir şey asıldığında liman çanı tam üç buçuğu çalmıştı. Altı yaşındaydım. Olav hâlâ herkese o balıkla tam elli dakika boğuştuğumu anlatır. Olav'ı bilirsiniz. Sonra balık güvertede yatıyordu, babam da ne kadar büyük olduğunu göstermek için kollarını açtı. Her yıl biraz daha geniş açtı, hiç daralmadı. Yalan söylediğini söylerler. Aslında neyi ölçtüğünü anlamam ömrümün yarısını aldı."
+  },
+  {
+   "id": "tahta",
+   "e": "🪧",
+   "ad": "a board for new members",
+   "adtr": "yeni üyeler için bir levha",
+   "x": 17,
+   "y": 46,
+   "tip": "not",
+   "m": "HOW TO LISTEN TO OUR MEMBERS.\nOlav doubles every number, and every portion at dinner, too.\nBerit adds ten to everything, just to be on the safe side.\nNils is so modest that he admits to exactly half.\nSolveig counts correctly, which makes her rather unpopular.\nHer father never told a lie in his life, and that's strange, because he told the story of the fish.\nNobody here exaggerates about the rain. There's no need to.",
+   "tr": "ÜYELERİMİZ NASIL DİNLENİR?\nOlav her sayıyı ikiye katlar, akşam yemeğinde her porsiyonu da.\nBerit işini sağlama almak için her şeye on ekler.\nNils o kadar alçak gönüllüdür ki her şeyin ancak yarısını itiraf eder.\nSolveig doğru sayar, bu yüzden pek sevilmez.\nBabası ömründe tek bir yalan söylemedi; bu tuhaf, çünkü o balık hikâyesini anlatan da oydu.\nBurada kimse yağmuru abartmaz. Gerek yok."
+  },
+  {
+   "id": "ringa",
+   "e": "🐠",
+   "f": "grayscale(1) brightness(.6) sepia(1) hue-rotate(-50deg) saturate(8)",
+   "ad": "a bright red fish on a plate",
+   "adtr": "tabakta kıpkırmızı bir balık",
+   "x": 14,
+   "y": 68,
+   "tip": "bak",
+   "m": "A herring, painted bright red from head to tail. The label says: “This has nothing to do with anything.” So there's at least one honest sentence in this house, even if it still smells of fresh paint.",
+   "tr": "Baştan kuyruğa parlak kırmızıya boyanmış bir ringa. Etikette “Bunun hiçbir şeyle ilgisi yok” yazıyor. Demek bu evde en az bir dürüst cümle varmış, hâlâ taze boya koksa da. (“Red herring”, İngilizcede insanı yanlış yola çeken sahte ipucu demektir.)"
+  },
+  {
+   "id": "balik",
+   "e": "🐟",
+   "ad": "a wooden fish with six notes",
+   "adtr": "altı notlu tahta bir balık",
+   "x": 50,
+   "y": 18,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "saat",
+   "e": "🕰️",
+   "ad": "the club clock",
+   "adtr": "kulübün saati",
+   "x": 17,
+   "y": 22,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "pano",
+   "e": "🎛️",
+   "ad": "the machine that hates boasting",
+   "adtr": "övünmeden nefret eden makine",
+   "x": 50,
+   "y": 42,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "portre",
+   "e": "🖼️",
+   "ad": "four portraits of old members",
+   "adtr": "eski üyelerin dört portresi",
+   "x": 82,
+   "y": 20,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "tanik",
+   "e": "🧾",
+   "ad": "a note from the fish's mouth",
+   "adtr": "balığın ağzından çıkan not",
+   "x": 56,
+   "y": 63,
+   "tip": "not",
+   "gizli": true,
+   "m": "THREE WITNESSES, on the evening of the catch.\nOlav: “Forty-eight centimeters! Two hundred and forty grams! A monster!”\nBerit: “Thirty-four centimeters and a hundred and thirty grams. I'd swear to it.”\nNils: “Oh, twelve centimeters, sixty grams. Hardly worth mentioning, really.”",
+   "tr": "ÜÇ TANIK, balığın tutulduğu akşam.\nOlav: “Kırk sekiz santim! İki yüz kırk gram! Bir canavar!”\nBerit: “Otuz dört santim ve yüz otuz gram. Yemin ederim.”\nNils: “Aman canım, on iki santim, altmış gram. Aslında sözünü etmeye bile değmez.”"
+  },
+  {
+   "id": "rapor",
+   "e": "📘",
+   "ad": "the season report",
+   "adtr": "sezon raporu",
+   "x": 32,
+   "y": 83,
+   "tip": "not",
+   "gizli": true,
+   "m": "SEASON REPORT, by somebody who can count.\nOf our sixty boats, as many as fifty went out; the others are waiting for better weather, as they have been since spring.\nOne boat in five came home with empty nets.\nThe number of old members is falling, but a number of young people have joined.\nThe majority of the catch was herring.\nOur longest fish was just under a meter.\nIt rained on no fewer than two hundred days, and on all the others it was about to.",
+   "tr": "SEZON RAPORU, sayı saymayı bilen biri tarafından.\nAltmış teknemizin tam ellisi denize çıktı; ötekiler ilkbahardan beri havanın düzelmesini bekliyor.\nHer beş tekneden biri eve boş ağlarla döndü.\nEski üyelerin sayısı azalıyor ama birkaç genç aramıza katıldı.\nTutulan balığın çoğu ringaydı.\nEn uzun balığımız bir metrenin hemen altındaydı.\nEn az iki yüz gün yağmur yağdı, geri kalan günlerde de yağmak üzereydi."
+  },
+  {
+   "id": "kapak",
+   "e": "🕳️",
+   "ad": "an open hatch in the floor",
+   "adtr": "yerde açılan bir kapak",
+   "x": 58,
+   "y": 84,
+   "tip": "bak",
+   "gizli": true,
+   "m": "There's no ground under this house, just wooden poles and dark water that almost reaches the boards. Right below your feet, a fish is looking up at you. It seems to know when breakfast is.",
+   "tr": "Bu evin altında toprak yok; yalnız ahşap direkler ve neredeyse tahtalara değen koyu renk su var. Ayaklarının tam altında bir balık yukarı, sana bakıyor. Kahvaltının saat kaçta olduğunu biliyor gibi."
+  },
+  {
+   "id": "sandik",
+   "e": "🧰",
+   "ad": "a small iron box",
+   "adtr": "küçük demir bir kutu",
+   "x": 80,
+   "y": 70,
+   "tip": "kilit",
+   "k": 4,
+   "gizli": true
+  },
+  {
+   "id": "foto",
+   "e": "📷",
+   "ad": "an old photograph",
+   "adtr": "eski bir fotoğraf",
+   "x": 84,
+   "y": 87,
+   "tip": "bak",
+   "gizli": true,
+   "m": "A little girl is holding up a fish that's hardly longer than her father's hand. He has opened his arms, much too wide for such a fish, and his whole face is shining. But he isn't looking at the fish. He's looking at her.",
+   "tr": "Küçük bir kız, babasının elinden ancak azıcık uzun bir balığı havaya kaldırıyor. Babası kollarını böyle bir balık için fazlasıyla geniş açmış, bütün yüzü parlıyor. Ama balığa bakmıyor. Kızına bakıyor."
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "the door that wants the truth",
+   "adtr": "gerçeği isteyen kapı",
+   "x": 86,
+   "y": 46,
+   "tip": "kilit",
+   "k": 5
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "sira",
+   "yon": "Every year, the secretary noted how wide Solveig's father opened his arms. Sort the six notes, first year first.",
+   "yontr": "Sekreter her yıl Solveig'in babasının kollarını ne kadar açtığını not etmiş. Altı notu ilk yıldan başlayarak sırala.",
+   "k": [
+    [
+     "Just under a meter. We politely move our chairs back.",
+     "Bir metrenin hemen altında. Kibarca sandalyelerimizi geri çekiyoruz."
+    ],
+    [
+     "A little over a meter. We lose the first lamp.",
+     "Bir metrenin biraz üstünde. İlk lambayı kaybediyoruz."
+    ],
+    [
+     "Well over a meter, though still nowhere near two.",
+     "Bir metrenin epey üstünde ama ikiye yaklaşmıyor bile."
+    ],
+    [
+     "Not quite two meters. His jacket gives up.",
+     "Tam iki metre değil. Ceketi pes ediyor."
+    ],
+    [
+     "A good two meters. He's standing on his toes.",
+     "İki metre var, belki fazla. Parmak uçlarında duruyor."
+    ],
+    [
+     "In the region of three meters. A neighbor is holding the other end.",
+     "Üç metre civarında. Öteki ucu bir komşu tutuyor."
+    ]
+   ],
+   "gerek": [
+    "kaset"
+   ],
+   "ipucu": [
+    "Kaseti dinle: Babasının kolları yıldan yıla nasıl değişmiş?",
+    "“A little wider, never less”: En küçük ölçü en eski yıl. Şimdi “just under”, “a little over”, “well over” sözlerini karşılaştır.",
+    "just under 1 m < a little over 1 m < well over 1 m < not quite 2 m < a good two meters (en az 2 m) < in the region of three."
+   ],
+   "neden": "Kasette “a little wider, never less” diyor: Sıra küçükten büyüğe. just under = hemen altında, a little over = biraz üstünde, well over = epey üstünde, not quite two = ikiye az kala, a good two = en az iki, in the region of = civarında.",
+   "ac": [
+    "tanik"
+   ],
+   "cikti": [
+    "The wooden fish opens its mouth, coughs politely and spits out a folded note.",
+    "Tahta balık ağzını açıyor, kibarca öksürüyor ve katlanmış bir not tükürüyor."
+   ]
+  },
+  {
+   "tur": "saat",
+   "yon": "Set the clock to the moment when Solveig's fight with the fish was really over.",
+   "yontr": "Saati, Solveig'in balıkla mücadelesinin gerçekten bittiği âna ayarla.",
+   "c": "3:55",
+   "gerek": [
+    "kaset",
+    "tahta"
+   ],
+   "ipucu": [
+    "Başlangıç saatini Solveig söylüyor, süreyi ise Olav. İkisine aynı ölçüde güvenebilir misin?",
+    "Levhaya bak: Olav her sayıyı ikiye katlar. “A full fifty minutes” aslında kaç dakika?",
+    "Üç buçukta başladı (3:30) ve elli dakikanın yarısı kadar sürdü."
+   ],
+   "tuzak": {
+    "4:20": "Elli dakika Olav'ın sayısı! Levhada “Olav doubles every number” yazıyor; gerçeği bunun yarısı.",
+    "5:10": "Ters yöne gittin: Olav zaten ikiye katlamış, sen bir daha katlama. Yarısını al.",
+    "2:55": "“Half past three” üç buçuktur (3:30), iki buçuk değil."
+   },
+   "neden": "Solveig doğru sayar: “half past three” = 3:30. Süre ise Olav'dan geliyor: “a full fifty minutes”. Levhaya göre “Olav doubles every number”, yani gerçekte 25 dakika. 3:30 + 25 dakika = 3:55.",
+   "ac": [
+    "rapor"
+   ],
+   "cikti": [
+    "The clock strikes four, five minutes too early, because it's so pleased. A thick report falls out of it.",
+    "Saat sevinçten beş dakika erken davranıp dördü çalıyor. İçinden kalın bir rapor düşüyor."
+   ]
+  },
+  {
+   "tur": "salter",
+   "yon": "The machine checks every boast. Switch on only the sentences that the season report confirms.",
+   "yontr": "Makine her övünmeyi denetliyor. Yalnız sezon raporunun doğruladığı cümleleri aç.",
+   "k": [
+    [
+     "Some of our boats never left the harbor.",
+     "Teknelerimizden bazıları limandan hiç ayrılmadı.",
+     1
+    ],
+    [
+     "No boat came home without a fish.",
+     "Hiçbir tekne eve balıksız dönmedi.",
+     0
+    ],
+    [
+     "There are several new faces in the club.",
+     "Kulüpte birkaç yeni yüz var.",
+     1
+    ],
+    [
+     "More than half of what we caught was herring.",
+     "Tuttuklarımızın yarısından fazlası ringaydı.",
+     1
+    ],
+    [
+     "Our longest fish was slightly longer than a meter.",
+     "En uzun balığımız bir metreden biraz uzundu.",
+     0
+    ],
+    [
+     "It rained on two hundred days at the very most.",
+     "En fazla iki yüz gün yağmur yağdı.",
+     0
+    ]
+   ],
+   "gerek": [
+    "rapor"
+   ],
+   "ipucu": [
+    "Rapor saatin içinden çıkıyor. Cümleleri tek tek raporla karşılaştır.",
+    "“The number of…” (…nın sayısı) ile “a number of…” (birkaç) aynı şey değil. “One boat in five” de önemli.",
+    "“Just under a meter” bir metreden kısa; “no fewer than two hundred” iki yüzden az değil, yani EN AZ iki yüz."
+   ],
+   "neden": "“As many as fifty” of sixty: on tekne limanda kaldı. “One boat in five” boş döndü. “A number of young people” = birkaç genç. “The majority” = yarıdan çoğu. “Just under” = biraz altında. “No fewer than” en fazla değil, EN AZ demektir.",
+   "ac": [
+    "kapak"
+   ],
+   "cikti": [
+    "You pull the lever. The machine sighs with relief, and a hatch opens in the floor, right beside your shoes.",
+    "Kolu çekiyorsun. Makine rahatlayıp iç geçiriyor ve ayakkabılarının hemen yanında yerde bir kapak açılıyor."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "Four old members, four sentences that nobody would believe. Three are exaggerations. Whose sentence is simply true?",
+   "yontr": "Dört eski üye, kimsenin inanmayacağı dört cümle. Üçü abartı. Kimin cümlesi düpedüz doğru?",
+   "k": [
+    [
+     "Gunnar",
+     "I've explained the way to the fish market a million times.",
+     "Balık pazarının yolunu bir milyon kez tarif ettim.",
+     "e",
+     "yasli gozluk"
+    ],
+    [
+     "Astrid",
+     "When the tide is high, fish swim under my chair while I'm having breakfast.",
+     "Sular yükselince ben kahvaltı ederken sandalyemin altında balıklar yüzer.",
+     "k",
+     "yasli"
+    ],
+    [
+     "Leif",
+     "My coat weighs a ton whenever it rains.",
+     "Ne zaman yağmur yağsa paltom bir ton çeker.",
+     "e",
+     "yasli"
+    ],
+    [
+     "Ragna",
+     "Yesterday I waited an eternity for the bus.",
+     "Dün otobüsü sonsuza kadar bekledim.",
+     "k",
+     "yasli gozluk"
+    ]
+   ],
+   "c": 1,
+   "gerek": [
+    "kapak"
+   ],
+   "ipucu": [
+    "Bir cümle kulağa ne kadar çılgınca gelirse gelsin, bu odada kanıtı olabilir.",
+    "Yerdeki kapaktan aşağı bak. Bu ev neyin üstünde duruyor?",
+    "Milyon, ton, sonsuzluk: Bunlar İngilizcenin gündelik abartı sözleri. Balıklar ise gerçekten orada."
+   ],
+   "tuzak": {
+    "0": "“A million times” gündelik bir abartıdır: “defalarca” demek. Günde yüz kez anlatsa bile yirmi yedi yıl sürerdi.",
+    "2": "“Weighs a ton” abartıdır: sadece “çok ağır” demek. Bir ton, küçük bir araba kadardır.",
+    "3": "“An eternity” abartıdır: “çok uzun süre” demek. Sonsuza kadar bekleseydi bunu anlatamazdı."
+   },
+   "neden": "Kapaktan bakınca evin altında yalnız direkler ve su var (“no ground under this house”), balık da tam ayaklarının altında. Astrid abartmıyor. “A million times”, “weighs a ton” ve “an eternity” ise kelimesi kelimesine alınmayan gündelik abartılardır.",
+   "ac": [
+    "sandik"
+   ],
+   "cikti": [
+    "Astrid's portrait nods, satisfied after all these years, and swings aside. A small iron box slides out of the wall.",
+    "Astrid'in portresi bunca yıldan sonra memnuniyetle başını sallıyor ve yana dönüyor. Duvardan küçük demir bir kutu kayıp çıkıyor."
+   ]
+  },
+  {
+   "tur": "sayi",
+   "yon": "The box wants the real fish: first its true length in centimeters, then its true weight in grams, without a space.",
+   "yontr": "Kutu gerçek balığı istiyor: önce santim olarak gerçek uzunluğu, sonra gram olarak gerçek ağırlığı, arada boşluk olmadan.",
+   "c": "24120",
+   "gerek": [
+    "tanik",
+    "tahta"
+   ],
+   "ipucu": [
+    "Üç tanık üç ayrı sayı veriyor ama üçü de aynı balığı görmüş.",
+    "Levha her tanığın sayıyla ne yaptığını söylüyor: Biri ikiye katlar, biri on ekler, biri yarısını söyler.",
+    "Olav'ın sayılarının yarısını al: 48'in yarısı, sonra 240'ın yarısı. Berit'le sağlamasını yap: 34 − 10."
+   ],
+   "tuzak": {
+    "48240": "Bunlar Olav'ın sayıları ve “Olav doubles every number”. Yarısını al.",
+    "34130": "Bunlar Berit'in sayıları. “Adds ten to everything”: İkisinden de on çıkar.",
+    "12024": "Sayılar doğru, sıra ters! “First its true length… then its true weight”: önce uzunluk, sonra ağırlık."
+   },
+   "neden": "Üç tanık da aynı yere çıkıyor. Olav ikiye katlar: 48 → 24, 240 → 120. Berit on ekler: 34 → 24, 130 → 120. Nils yarısını söyler: 12 → 24, 60 → 120. Gerçek balık: 24 santim, 120 gram.",
+   "ac": [
+    "foto"
+   ],
+   "cikti": [
+    "The lid springs open. There's no treasure inside, just an old photograph, wrapped in a child's sock.",
+    "Kapak yaylanıp açılıyor. İçinde hazine yok, sadece bir çocuk çorabına sarılmış eski bir fotoğraf var."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The door asks: “What was her father really measuring?” Tell the truth in nine words, and use “not … but.”",
+   "yontr": "Kapı soruyor: “Babası aslında neyi ölçüyordu?” Gerçeği dokuz kelimeyle söyle ve “not … but” kullan.",
+   "c": "He was not measuring the fish but his joy.",
+   "alt": [
+    "He was measuring not the fish but his joy."
+   ],
+   "ek": [
+    "were",
+    "longer",
+    "or"
+   ],
+   "tuzak": {
+    "He was not measuring his joy but the fish.": "Ters oldu: “Sevincini değil, balığı ölçüyordu” dedin. Gerçek olan, “but”tan sonra gelir. Fotoğrafta babanın gözleri nerede?",
+    "He was not measuring the fish or his joy.": "“Not … or” ikisini birden siler: ne balığı ne sevincini. Oysa ölçtüğü bir şey vardı. Onu “but” ile söyle.",
+    "He was measuring his joy not the fish.": "Anlam doğru ama kalıp eksik. Kapı dokuz kelime ve “not … but” istiyor: Önce “not” ile yanlışı ele, sonra “but” ile gerçeği söyle.",
+    "He was measuring his joy but not the fish.": "“But not” ile “not … but” aynı şey değil. Burada sonuna “ama balığı değil” diye eklemiş oldun. Önce “not” ile balığı ele, gerçeği “but”tan sonraya sakla."
+   },
+   "gerek": [
+    "foto",
+    "kaset"
+   ],
+   "ipucu": [
+    "Fotoğrafa bak. Babasının gözleri nerede?",
+    "“Not A but B” = A değil B. Hangisi “fish”, hangisi “joy” yerine gelmeli?",
+    "“He was not measuring …” diye başla; “but” sözünden sonra gerçeği söyle: sevinci."
+   ],
+   "neden": "Fotoğrafta baba balığa değil kızına bakıyor, yüzü de parlıyor. Kollarıyla balığı değil sevincini ölçüyordu. “Not A but B” = A değil B. Bu yüzden hiç yalan söylememişti: Abartan sayılar yanlıştı, duygu doğruydu.",
+   "cikti": [
+    "The door is quiet for a moment. Then it opens, much wider than it needs to.",
+    "Kapı bir an susuyor. Sonra açılıyor, hem de gereğinden çok daha geniş."
+   ]
+  }
+ ],
+ "cikis": [
+  [
+   "anlat",
+   "In the open lock sits the motif. It's no bigger than a thumbnail, and it's telling everybody that it's a whale.",
+   "Açılan kilidin içinde motif oturuyor. Bir tırnaktan büyük değil ve herkese balina olduğunu anlatıyor."
+  ],
+  [
+   "bavi",
+   "It's ENORMOUS! It's the biggest thing that I've ever seen in my whole life!",
+   "DEVASA! Hayatım boyunca gördüğüm en büyük şey!",
+   "gul"
+  ],
+  [
+   "tangle",
+   "It's tiny, Bavi. But I know what you're measuring.",
+   "Minicik, Bavi. Ama ben senin neyi ölçtüğünü biliyorum.",
+   "uz"
+  ],
+  [
+   "flatt",
+   "Good evening. Twenty-four centimeters, and seventy-five years of stories. With your permission, I would like to iron that straight.",
+   "İyi akşamlar. Yirmi dört santim ve yetmiş beş yıllık hikâyeler. İzninizle bunu ütüleyip düzeltmek isterim."
+  ],
+  [
+   "anlat",
+   "Bavi simply holds up the photograph. Mr. Flatt looks at the father for a long time. A single drop runs down his polished face.",
+   "Bavi hiçbir şey demeden fotoğrafı kaldırıyor. Ütü Bey babaya uzun uzun bakıyor. Parlak yüzünden tek bir damla süzülüyor."
+  ],
+  [
+   "flatt",
+   "What he said was not correct. And yet nobody laughed at the child. How very odd.",
+   "Söylediği şey doğru değildi. Yine de kimse çocuğa gülmedi. Ne kadar tuhaf."
+  ],
+  [
+   "tangle",
+   "You're getting wet, sir. Would you like to come in? Oh, this is a nightmare, now I'm being nice to HIM.",
+   "Islanıyorsunuz, beyefendi. İçeri buyurmaz mısınız? Bu bir kâbus, şimdi de ONA iyi davranıyorum.",
+   "kork"
+  ],
+  [
+   "anlat",
+   "But Mr. Flatt has gone. In the pouring rain there's one perfectly dry spot, with a card: “Guest house, Gothenburg. White sheets. No stories.”",
+   "Ama Ütü Bey gitmiş. Bardaktan boşanan yağmurun ortasında kupkuru tek bir yer var, üstünde de bir kart: “Göteborg Konukevi. Beyaz çarşaf. Hikâye yok.”"
+  ]
+ ],
+ "sure": 15
+}

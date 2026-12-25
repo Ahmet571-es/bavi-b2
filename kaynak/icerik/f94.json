@@ -1,0 +1,43 @@
+{"n":94,
+"kur":{
+"0.9":"Kenar masanın bir parçası: önce parça, sonra bütün, aralarında “of”. Türkçedeki “-ın” eki seni “from” ya da “to” yazmaya itmesin.",
+"0.13":"“Give” önce kişiyi, sonra şeyi alır: “my boss”, ardından “notice”. İki hafta çoğul, bu yüzden tek “week” olmaz; “weeks'” varken “of” da gerekmez.",
+"1.12":"Kalkan görevini “-proof” yapar, o yüzden boştaki “free” işine yaramaz. Sonda “waterproof” tekrar edilmez, “I'm not” yeter.",
+"1.13":"“Şekersiz” tek kelimede çözüldü: “sugar-free”, ayrıca “without” gerekmez. “Nobody” zaten olumsuz, bu yüzden fiil olumlu kalır: “ate”."
+},
+"bosluk":[
+[
+"Ne tür gösteri? Öndeki isim sıfat gibi yalın kalır: “fashion show”. “Fashions” çoğul, “fashion's” ise sahip olurdu.",
+"“Merdivenin başı” derken önce parça gelir: “the top”. Sonra “of”, en sonda da bütün, yani “the stairs”.",
+"Kedi tasarımcıya ait, bu yüzden kişi “'s” alır ve kediden önce durur. Yalnız “designer cat” olsaydı marka bir kedi sanırdık.",
+"“Show” sözünü anlatan bir sıfat bu, çizgiyle bağlanır ve çoğul olmaz: “two-hour show”. “Two hours” ancak “lasted” gibi bir fiilden sonra gelirdi.",
+"Kedinin atladığı yer kenar, bu yüzden “edge” başta durur. “Table of the edge” dersen kenarın masası olur.",
+"“Scissors” hep çoğuldur, önüne “a” gelmez. Tek makas için “a pair of” dersin, çünkü iki bıçağı var.",
+"Terzi geçmişte konuştu: “We will use” aktarılınca “would use” olur. “Will” ve “would” ardından “to” da gelmez.",
+"Dünün haberi: zaman sözü “'s” alır, önüne “the” istemez. Burada “artık eskidi” demek."
+],
+[
+"Kanıt sonraki cümlede: Yağmur yağmış, kitaplar kuru kalmış. Suyu durduran ek “-proof”; “waterish” sulu demek olurdu.",
+"Site çantayı övüyor, çocuklara uygun diyor: “child-friendly”. “Childish” çocukça diye ayıplar, “child-free” çocuksuz demektir.",
+"Yetişkin bile on dakikada açtıysa bu kilit çocuğu durdurur: “childproof”. “Child-friendly” sitenin yanlış sözüydü, daha iyisini arıyoruz.",
+"Altın beklemiş, bayat çorba rengi gelmiş: tam sarı değil, sarıya çalıyor. “-ish” bu yaklaşık rengi söyler.",
+"Ardından özne ve fiil geliyor: “I didn't expect”. “Despite” ve “because of” yalnız isim alır, cümle taşıyamaz.",
+"Kimin özrü? “The manager” kişidir, “'s” alır: “the manager's apology”. Bu ekten sonra ikinci bir “the” gelmez.",
+"“Free” arkada durursa şekersiz olur. Öne geçseydi “bedava şeker” derdin, kurabiyeler de tatlı mı tatlı olurdu.",
+"Hemen cevap verip hatayı düzelttiler, yani güvene değerler: “trustworthy”. “Trust-free” içinde güven yok demek olurdu."
+]
+],
+"don":{
+"0.0":"Süre fiilden kurtulup sıfat oluyor: “lasted two hours” yerine “a two-hour show”. Çizgi girince “hours” sözünün “-s” eki düşer.",
+"0.1":"“Belongs to” sahibi söyler, aynı işi “'s” yapar: “the designer's idea”. Türkçedeki gibi önce sahip, sonra eşya gelir.",
+"0.2":"“Made of leather” iki kelimelik bir isme sığar: “leather jacket”. Malzeme öne geçer ve hiç ek almaz.",
+"0.3":"“Takes ten minutes” kalkar, süre “drive” önüne sıfat olarak gelir: “a ten-minute drive”. Sıfat olunca “minutes” değil “minute”.",
+"0.4":"“Children” çoğul ama sonunda “-s” yok, bu yüzden “'s” alır: “the children's ideas”. Çocuklar öne geçer, “of” düşer.",
+"0.5":"“One week before” yerine tek bir isim geçer: “a week's notice”. Süre “notice” sözüne “'s” ile bağlanır, “before you leave” yerinde kalır.",
+"1.0":"“There is no sugar” demek “-free” demektir: “sugar-free”. “Free” öne geçerse reçel değil, şeker bedava olur.",
+"1.1":"“Can't get into” bir kalkan anlatıyor, o da “-proof”. Suyu durduran saat “waterproof” olur, bitişik yazılır.",
+"1.2":"“You can trust” yani güvenmeye değer: “trust” ile “-worthy” birleşir. Cümlenin öznesi artık sen değilsin, site.",
+"1.3":"Çevreye zarar vermeyen şey çevrenin dostudur: “eco-friendly”. “Doesn't harm” gider, yerine “is” ve tek bir sıfat gelir.",
+"1.4":"“No sound can get through” sesi durduran duvar demek: “soundproof”. “No” gidince cümle olumlu kurulur: “is soundproof”.",
+"1.5":"“About” yaklaşık diyordu, bu işi artık “-ish” yapıyor. “Fiftyish” derken “years old” da düşer."
+}}

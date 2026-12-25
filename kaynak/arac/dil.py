@@ -20,14 +20,17 @@ def ing(n):
     yield from([k[0],k[4]] for k in c['kelime']); yield from(x[0] for d in c['dugum'] for x in d['madde']); yield from(x[1] for x in c['konusma']['s']); yield from(p[0] for p in c['okuma']['p']); yield c['yazma']['ornek']
     yield from(x[1] for x in b['dinleme']['s']); yield from([x[0],x[3]] for x in b['rol']['s']); yield b['rol'].get('uzun',{}).get('ornek','') if b['rol'].get('uzun') else ''; yield b['uzunyazi']['ornek'] if b.get('uzunyazi') else ''; yield [p[0] for p in b['uzun']['p']] if b.get('uzun') else ''; yield [q[0] for q in b.get('obek',[])]
     yield from(x[0] for L in g['madde'] for x in L); yield [q['t'] for q in g['bosluk']]; yield from(x[1] for x in m['s'] if x[0] not in('fon','ses','?'))
-for n in range(1,85): [gez(x) for x in ing(n)]
+import os
+for n in range(1,145):
+    if all(os.path.exists(B+f'icerik/{t}{n:02d}.json') for t in 'cbgm'): [gez(x) for x in ing(n)]
+    if os.path.exists(B+f'icerik/v{n:02d}.json'): [gez(x[1]) for x in json.load(open(B+f'icerik/v{n:02d}.json'))['panel']['s']]
 bil=lambda w:any(d.lookup(w) for d in D)
 W=[w for w in top_n_list('en',110000,wordlist='large') if re.fullmatch(r"[a-z]+(?:'[a-z]+)?",w) and len(w)>1 and (tum[w]>1 or bil(w))]
 for w in tum:
     if w not in W and len(w)>1: W.append(w)
 W=[w for w in W if not w.endswith("'s") or w in("it's","he's","she's","that's","there's","what's","who's","let's","here's","where's","how's","when's")]
 W=['a','i']+sorted(dict.fromkeys(W),key=lambda w:-zf(w,'en'))
-KEL=[k for n in range(1,85) for k in json.load(open(B+f'icerik/c{n:02d}.json'))['kelime']+json.load(open(B+f'icerik/b{n:02d}.json')).get('obek',[])]
+KEL=[k for n in range(1,145) if __import__('os').path.exists(B+f'icerik/c{n:02d}.json') for k in json.load(open(B+f'icerik/c{n:02d}.json'))['kelime']+json.load(open(B+f'icerik/b{n:02d}.json')).get('obek',[])]
 tip=lambda t:{k[0].lower() for k in KEL if k[2]==t and re.fullmatch('[a-z]+',k[0].lower())}
 EKN=set('father mother brother sister son daughter husband wife uncle aunt boss doctor teacher dog cat city town house car family job school friend person child man woman student problem idea question country reason animal story word day week month year hour minute movie film character actor actress result experiment sample test book phone computer room door window table chair bag box pen letter picture photo street park garden restaurant hotel shop store market bus train plane bike ship boat ticket trip holiday game song party dinner lunch breakfast meal cake apple egg tree flower bird fish sea river mountain island village building office company project plan meeting report class lesson exam course answer mistake name number place world life head hand eye foot hour leader nurse engineer driver waiter waitress manager lawyer farmer singer artist writer player'.split())
 EKA=set('happy sad good bad big small new old young tall short hungry thirsty tired angry hot cold warm cool beautiful ugly nice kind rich poor busy free sick ill healthy strong weak clean dirty easy difficult hard important interesting boring bored exciting excited expensive cheap fast slow long early late ready sure afraid scared funny famous friendly polite quiet loud lazy clever smart intelligent stupid careful careless dangerous safe delicious different similar married single surprised nervous worried proud jealous lonely lucky unhappy crowded empty full heavy light dark bright modern popular comfortable useful useless wonderful terrible great amazing awful perfect necessary possible impossible wrong true false red blue green yellow black white brown pink orange purple gray'.split())

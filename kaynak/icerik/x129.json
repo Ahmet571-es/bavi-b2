@@ -1,0 +1,457 @@
+{
+ "n": 129,
+ "ad": "The Village That Never Said No",
+ "adtr": "Hiç Hayır Demeyen Köy",
+ "motif": {
+  "ad": "The Kind No",
+  "adtr": "Nazik Hayır",
+  "e": "🪷",
+  "soz": "One kind no is worth more than a hundred empty yeses.",
+  "tr": "Bir tane nazik hayır, yüz tane boş evetten değerlidir."
+ },
+ "duvar": "bahce",
+ "giris": [
+  [
+   "anlat",
+   "The gate has clicked shut. You are in the village meeting hall. Outside there are rice terraces, green upon green, and water whispering everywhere.",
+   "Bahçe kapısı tık diye kapandı. Köyün toplantı salonundasınız. Dışarıda kat kat yemyeşil pirinç terasları, her yerde suyun fısıltısı."
+  ],
+  [
+   "bavi",
+   "Wayan will open it any minute! I also asked him for a cake, a boat and a hat, and every single time he said yes!",
+   "Wayan birazdan açar! Ondan bir pasta, bir kayık, bir de şapka istemiştim, her seferinde evet dedi!",
+   "gul"
+  ],
+  [
+   "tangle",
+   "And where are the cake, the boat and the hat?",
+   "Peki pasta, kayık ve şapka nerede?"
+  ],
+  [
+   "bavi",
+   "On their way. One hundred percent.",
+   "Yoldalar. Yüzde yüz."
+  ],
+  [
+   "anlat",
+   "Outside somebody plays three careful notes on a flute. A warm voice calls, “You are all coming to my concert tonight, of course!”",
+   "Dışarıda biri flütle üç temkinli nota çalıyor. Sıcak bir ses, “Bu akşam konserime hepiniz geliyorsunuz tabii!” diye sesleniyor."
+  ],
+  [
+   "crumb",
+   "The sign says that the gate opens for an honest answer. I've tasted the answers in here. They're nine parts sugar.",
+   "Tabelada kapının dürüst bir cevaba açıldığı yazıyor. Buradaki cevapların tadına baktım. Onda dokuzu şeker.",
+   "kork"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "davetiye",
+   "e": "💌",
+   "ad": "an invitation card",
+   "adtr": "bir davetiye",
+   "x": 13,
+   "y": 64,
+   "tip": "not",
+   "m": "INVITATION.\nFlute evening in the meeting hall, tonight at seven, as at every full moon for thirty years. Eight hours of music, not to mention the extra pieces. There will be tea beforehand. Please don't bring flowers. Bring a cushion. I know how much you are all looking forward to it, since you have told me so yourselves.\nWayan, head of the village",
+   "tr": "DAVETİYE.\nOtuz yıldır her dolunayda olduğu gibi, bu akşam saat yedide toplantı salonunda flüt gecesi. Sekiz saat müzik, fazladan parçalar da cabası. Öncesinde çay ikram edilecektir. Lütfen çiçek getirmeyin. Minder getirin. Hepinizin ne kadar heyecanla beklediğini biliyorum, çünkü bunu bana kendiniz söylediniz.\nMuhtar Wayan"
+  },
+  {
+   "id": "ses",
+   "e": "📯",
+   "ad": "a message from Wayan",
+   "adtr": "Wayan'dan sesli bir mesaj",
+   "x": 86,
+   "y": 40,
+   "tip": "ses",
+   "kim": "e",
+   "m": "Wayan here, about tonight. You've all got the card, so you know the hour. In thirty years nobody has ever come on time, let alone early. I don't mind. Exactly half an hour later the last of you walks in, and only then do I pour the tea. Tea takes twenty minutes, not a minute less. After that I stand behind the curtain for a quarter of an hour, looking at the flute. The flute looks at me. Then, rather than run away, I step out and play the first note. And you all smile. You always smile. It's wonderful. Isn't it?",
+   "tr": "Ben Wayan, bu akşam hakkında. Kart hepinizde var, saati biliyorsunuz. Otuz yıldır, bırakın erken gelmeyi, vaktinde gelen bile olmadı. Dert etmiyorum. Tam yarım saat sonra sonuncunuz içeri girer, çayı da ancak o zaman koyarım. Çay yirmi dakika sürer, bir dakika eksik olmaz. Ondan sonra on beş dakika perdenin arkasında durup flüte bakarım. Flüt de bana bakar. Sonra kaçıp gitmek yerine çıkar, ilk notayı çalarım. Siz de gülümsersiniz. Hep gülümsersiniz. Harika bir şey. Değil mi?"
+  },
+  {
+   "id": "yanitlar",
+   "e": "📌",
+   "ad": "six answers on the wall",
+   "adtr": "duvarda altı cevap",
+   "x": 30,
+   "y": 36,
+   "tip": "not",
+   "m": "Made: “What a generous idea! I'll certainly come, one of these years.”\nPutu: “I wouldn't miss it for the world. Nowhere else do I sleep so well.”\nNyoman: “I'd be the first to arrive, if it weren't for my ducks.”\nKadek: “Try and stop me! Your tea alone is worth eight hours of anything.”\nGede: “How lovely for the others! I'm so happy for everybody who is free.”\nKomang: “I'd miss my own wedding rather than miss this.”",
+   "tr": "Made: “Ne cömertçe bir fikir! Mutlaka gelirim, şu önümüzdeki yıllardan birinde.”\nPutu: “Dünyayı verseler kaçırmam. Başka hiçbir yerde bu kadar iyi uyumuyorum.”\nNyoman: “Ördeklerim olmasa ilk gelen ben olurdum.”\nKadek: “Beni tutabilene aşk olsun! Sırf çayın bile sekiz saate değer.”\nGede: “Ötekiler için ne güzel! Vakti olan herkes adına çok sevindim.”\nKomang: “Bunu kaçıracağıma kendi düğünümü kaçırırım.”"
+  },
+  {
+   "id": "suplan",
+   "e": "📜",
+   "ad": "the water agreement",
+   "adtr": "su anlaşması",
+   "x": 33,
+   "y": 84,
+   "tip": "not",
+   "m": "THE WATER AGREEMENT, reached after nine meetings and a great deal of cake.\nWe share the water, and we take turns.\nThe lowest field waits until all the others have finished.\nThe ducks get theirs straight after the hut, as the two of them use the same channel.\nThe highest field let the big stones go first rather than argue.\nBy the time the water reaches the hut, the highest field has already had enough.\nEverybody met everybody halfway, which was a long walk for some of us.",
+   "tr": "SU ANLAŞMASI; dokuz toplantı ve bir hayli pasta sonunda varılmıştır.\nSuyu paylaşırız, sırayla kullanırız.\nEn alttaki tarla, ötekilerin hepsi bitirene kadar bekler.\nÖrdekler sularını kulübeden hemen sonra alır, çünkü ikisi aynı kanalı kullanır.\nEn üstteki tarla, tartışmak yerine önceliği büyük taşlara verdi.\nSu kulübeye varana kadar en üstteki tarla çoktan doymuş olur.\nHerkes herkesle orta yolda buluştu; bazılarımız için epey uzun bir yürüyüştü."
+  },
+  {
+   "id": "davul",
+   "e": "🪘",
+   "ad": "a long wooden drum",
+   "adtr": "uzun bir tahta davul",
+   "x": 50,
+   "y": 18,
+   "tip": "bak",
+   "m": "A long drum, made from a tree trunk. It calls the village together. Somebody has written on it in chalk: “Not during the concert, please, however much you want to.”",
+   "tr": "Ağaç gövdesinden yapılmış uzun bir davul. Köyü toplantıya çağırıyor. Üstüne biri tebeşirle yazmış: “Lütfen konser sırasında çalmayın, canınız ne kadar çekerse çeksin.”"
+  },
+  {
+   "id": "tikac",
+   "e": "👂",
+   "ad": "a box of earplugs",
+   "adtr": "bir kutu kulak tıkacı",
+   "x": 70,
+   "y": 54,
+   "gizli": true,
+   "tip": "bak",
+   "m": "A box of earplugs, well used. The labels say “first row,” “second row” and “third row.” At the very bottom lies the oldest pair of all. Its label says “flute player.”",
+   "tr": "Epey kullanılmış bir kutu kulak tıkacı. Etiketlerde “birinci sıra”, “ikinci sıra”, “üçüncü sıra” yazıyor. En dipte, hepsinin en eskisi olan bir çift duruyor. Etiketinde “flütçü” yazıyor."
+  },
+  {
+   "id": "tarif",
+   "e": "📝",
+   "ad": "a recipe on a paper boat",
+   "adtr": "kâğıt kayığa yazılmış bir tarif",
+   "x": 50,
+   "y": 70,
+   "gizli": true,
+   "tip": "not",
+   "m": "HOW TO MAKE A KIND NO.\nTake one thank-you, still warm.\nAdd a no that nobody could mistake for a yes.\nLeave out the excuse: excuses have to be fed, and they grow.\nFinish with a small open window, an offer or an invitation, so that the other person knows you still like them.\nServe at once. A no that has been waiting for thirty years is very hard to chew.\nAda",
+   "tr": "NAZİK HAYIR NASIL YAPILIR?\nBir teşekkür alın, sıcak olsun.\nKimsenin evet sanamayacağı bir hayır ekleyin.\nBahaneyi koymayın: Bahaneler beslenmek ister, üstelik büyürler.\nSonunda küçük bir pencere açık bırakın; bir teklif ya da bir davet. Böylece karşınızdaki, onu hâlâ sevdiğinizi bilir.\nHemen servis yapın. Otuz yıl beklemiş bir hayır zor çiğnenir.\nAda"
+  },
+  {
+   "id": "gunluk",
+   "e": "📓",
+   "ad": "a diary that nobody was meant to find",
+   "adtr": "kimsenin bulmaması gereken bir günlük",
+   "x": 68,
+   "y": 84,
+   "gizli": true,
+   "tip": "not",
+   "m": "Full moon again. I cannot stand one minute of that flute, let alone eight hours. I would have stopped after the very first evening, but everyone told me how much they were looking forward to the next one. How could I disappoint them? So I play, and every full moon I miss dinner. I can smell it from here. If only one person said no, kindly, and kept a place for me at the table!\nWayan",
+   "tr": "Yine dolunay. O flütün sekiz saatine değil, bir dakikasına bile katlanamıyorum. Daha ilk akşamdan sonra bırakırdım ama herkes bana bir sonrakini ne kadar heyecanla beklediğini söyledi. Onları nasıl hayal kırıklığına uğratırdım? Ben de çalıyorum ve her dolunayda akşam yemeğini kaçırıyorum. Kokusu buraya kadar geliyor. Keşke tek bir kişi nazikçe hayır dese ve bana sofrada bir yer ayırsa!\nWayan"
+  },
+  {
+   "id": "sandalyeler",
+   "e": "🪑",
+   "ad": "six folded chairs and a rope",
+   "adtr": "altı katlanır sandalye ve bir ip",
+   "x": 13,
+   "y": 84,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "teraslar",
+   "e": "🌾",
+   "ad": "a clay model of the rice fields",
+   "adtr": "pirinç tarlalarının kilden maketi",
+   "x": 32,
+   "y": 62,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "saat",
+   "e": "🕰️",
+   "ad": "the clock of the meeting hall",
+   "adtr": "toplantı salonunun saati",
+   "x": 70,
+   "y": 22,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "mektuplar",
+   "e": "🧵",
+   "ad": "five old answers on a string",
+   "adtr": "ipe dizilmiş beş eski cevap",
+   "x": 50,
+   "y": 44,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "the garden gate",
+   "adtr": "bahçe kapısı",
+   "x": 88,
+   "y": 70,
+   "tip": "kilit",
+   "k": 4
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "salter",
+   "yon": "Everybody said yes. Put out chairs only for those who will really come tonight, whatever their reasons, then pull the rope.",
+   "yontr": "Herkes evet demiş. Sebebi ne olursa olsun, yalnız bu akşam gerçekten gelecek olanlara sandalye koy, sonra ipi çek.",
+   "k": [
+    [
+     "a chair for Made",
+     "Made için sandalye",
+     0
+    ],
+    [
+     "a chair for Putu",
+     "Putu için sandalye",
+     1
+    ],
+    [
+     "a chair for Nyoman",
+     "Nyoman için sandalye",
+     0
+    ],
+    [
+     "a chair for Kadek",
+     "Kadek için sandalye",
+     1
+    ],
+    [
+     "a chair for Gede",
+     "Gede için sandalye",
+     0
+    ],
+    [
+     "a chair for Komang",
+     "Komang için sandalye",
+     1
+    ]
+   ],
+   "gerek": [
+    "yanitlar"
+   ],
+   "ipucu": [
+    "Kelimelere değil, niyete bak: Bu kişi o akşam gerçekten kapıda belirir mi?",
+    "Üç cevap kulağa evet gibi geliyor ama gelmemek için bir yol bırakıyor: belirsiz bir tarih, bir bahane, bir de “ötekiler”.",
+    "“I wouldn't miss it”, “Try and stop me!” ve “I'd miss my own wedding rather than miss this” olumsuz ya da ters gibi görünür, oysa en güçlü evetlerdir."
+   ],
+   "neden": "“One of these years”, “if it weren't for my ducks” ve “lovely for the others” kibar hayırlardır. “I wouldn't miss it for the world”, “Try and stop me!” ve “I'd miss my own wedding rather than…” ise hiçbir şeyin engelleyemeyeceği evetler.",
+   "ac": [
+    "mektuplar"
+   ],
+   "cikti": [
+    "The empty chairs fold themselves up again, relieved. A curtain drops, and behind it five old letters hang on a string.",
+    "Boş sandalyeler rahatlayıp kendiliğinden katlanıyor. Bir perde iniyor, arkasında ipe dizilmiş beş eski mektup var."
+   ]
+  },
+  {
+   "tur": "sira",
+   "yon": "Little clay fields, little gates. Let the water into them in the order that the village has agreed on.",
+   "yontr": "Küçük kil tarlalar, küçük su kapıları. Suyu tarlalara köyün anlaştığı sırayla ver.",
+   "k": [
+    [
+     "The field with the big stones",
+     "Büyük taşların olduğu tarla"
+    ],
+    [
+     "The highest field",
+     "En üstteki tarla"
+    ],
+    [
+     "The field with the hut",
+     "Kulübenin olduğu tarla"
+    ],
+    [
+     "The field with the ducks",
+     "Ördeklerin olduğu tarla"
+    ],
+    [
+     "The lowest field",
+     "En alttaki tarla"
+    ]
+   ],
+   "gerek": [
+    "suplan"
+   ],
+   "ipucu": [
+    "Önce en kolayını yerleştir: “waits until all the others have finished” kim için yazılmış?",
+    "“Straight after the hut” kulübeden hemen sonra demek, arada kimse yok. “Let the big stones go first” ise önceliği taşlara vermek.",
+    "“By the time the water reaches the hut, the highest field has already had enough”: en üstteki tarla kulübeden önce. Taşlar ise ondan da önce."
+   ],
+   "neden": "En üstteki tarla “rather than argue” önceliği taşlara vermiş. “By the time the water reaches the hut” o çoktan suyunu almış olur. Ördekler “straight after” kulübenin ardından gelir, en alttaki ise “until all the others have finished” bekler.",
+   "ac": [
+    "tarif"
+   ],
+   "cikti": [
+    "Water runs down the little terraces. With the last wave comes a paper boat, and it is covered in writing.",
+    "Su küçük teraslardan aşağı akıyor. Son dalgayla üstü yazılarla dolu bir kâğıt kayık geliyor."
+   ]
+  },
+  {
+   "tur": "saat",
+   "yon": "The card tells you only half the story. Set the clock to the moment when the first note will really be heard tonight.",
+   "yontr": "Kart işin yalnız yarısını söylüyor. Saati, bu akşam ilk notanın gerçekten duyulacağı ana ayarla.",
+   "c": "8:05",
+   "gerek": [
+    "davetiye",
+    "ses"
+   ],
+   "ipucu": [
+    "Kart başlangıç saatini, Wayan'ın sesi ise o saatten sonra olanları anlatıyor. İkisi birlikte gerekli.",
+    "Üç ayrı bekleyiş var: misafirler, çay ve perde. Her biri ancak öncekinden sonra başlıyor (“only then”, “after that”).",
+    "Yediye önce yarım saat, sonra yirmi dakika, sonra da çeyrek saat ekle."
+   ],
+   "tuzak": {
+    "7:00": "Kartta bu yazıyor ama “nobody has ever come on time”. O saatte salon bomboş.",
+    "7:50": "Çay bu saatte bitiyor. Ama Wayan daha “a quarter of an hour” perdenin arkasında duruyor.",
+    "7:35": "Çay ancak son misafir gelince konuyor (“only then”). Kartta yazan saatten sonraki yarım saati unutmuşsun.",
+    "7:30": "Bu saatte son misafir ancak içeri giriyor, çay daha yeni konuyor. Flüte daha çok var."
+   },
+   "neden": "Kart yediyi söylüyor. Son misafir “half an hour later” geliyor, çay “only then” başlıyor ve yirmi dakika sürüyor, ardından “a quarter of an hour” perde arkasında geçiyor. İlk nota sekizi beş geçe duyuluyor.",
+   "ac": [
+    "tikac"
+   ],
+   "cikti": [
+    "The clock strikes, slightly out of tune. A little cupboard underneath it falls open.",
+    "Saat biraz akortsuz çalıyor. Altındaki küçük dolap kendiliğinden açılıveriyor."
+   ]
+  },
+  {
+   "tur": "sec",
+   "yon": "Five old answers to the same invitation. Only one of them follows Ada's recipe completely. Which one?",
+   "yontr": "Aynı davete verilmiş beş eski cevap. Yalnız biri Ada'nın tarifine tam uyuyor. Hangisi?",
+   "k": [
+    [
+     "🟡",
+     "“Thank you, what a wonderful idea! I'll see what I can do.”",
+     "“Teşekkürler, ne harika bir fikir! Bakalım, elimden geleni yaparım.”"
+    ],
+    [
+     "🔴",
+     "“No. I'd rather count my rice, one grain at a time.”",
+     "“Hayır. Oturup pirincimi tane tane sayarım daha iyi.”"
+    ],
+    [
+     "🔵",
+     "“Thank you for asking. I can't come, as my goat is getting married, but do drop in on Sunday.”",
+     "“Çağırdığın için teşekkürler. Gelemem, çünkü keçim evleniyor, ama pazar günü bana uğra.”"
+    ],
+    [
+     "🟢",
+     "“Thank you for asking. I won't be coming, but do drop in for tea on Sunday.”",
+     "“Çağırdığın için teşekkürler. Gelmeyeceğim ama pazar günü bana çaya uğra.”"
+    ],
+    [
+     "🟣",
+     "“Thank you for asking. I won't be coming, and that is that.”",
+     "“Çağırdığın için teşekkürler. Gelmeyeceğim, o kadar.”"
+    ]
+   ],
+   "c": 3,
+   "gerek": [
+    "tarif"
+   ],
+   "ipucu": [
+    "Tarifi bir liste gibi kullan: teşekkür var mı, açık bir hayır var mı, açık pencere var mı? Bir de içinde olmaması gereken şey var.",
+    "Birinde hayır yok, birinde teşekkür yok, birinde pencere yok. Geriye çok benzeyen iki cevap kalıyor.",
+    "Kalan iki cevaptan birinde bir keçi evleniyor. Tarif, bahaneler için ne diyordu?"
+   ],
+   "tuzak": {
+    "0": "“I'll see what I can do” hayır değil; karşıdaki bunu evet sanır. Tarif, evet sanılamayacak bir hayır istiyor.",
+    "1": "Çok açık bir hayır ama ne teşekkür var ne de açık bırakılmış bir pencere.",
+    "2": "Teşekkür, hayır ve davet var. Ama keçinin düğünü bir bahane ve tarif “leave out the excuse” diyor.",
+    "4": "Teşekkür ve hayır tamam. Ama “that is that” pencereyi de kapıyı da kapatıyor."
+   },
+   "neden": "Tarif dört şey istiyor: teşekkür, açık bir hayır (“I won't be coming”), bahane yok ve açık bir pencere (“do drop in for tea”). Yalnız yeşil mektup hepsine uyuyor. Mavi mektup az kalsın olacaktı ama keçinin düğünü bir bahane.",
+   "ac": [
+    "gunluk"
+   ],
+   "cikti": [
+    "The green letter begins to glow. Behind it, in a gap in the wall, lies a diary.",
+    "Yeşil mektup parlamaya başlıyor. Arkasındaki duvar aralığında bir günlük duruyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "Wayan is standing at the gate with his flute and a hopeful smile. Answer his invitation, honestly and kindly, in nine words.",
+   "yontr": "Wayan elinde flütü, yüzünde umutlu bir gülümsemeyle kapıda duruyor. Davetine dokuz kelimeyle, dürüstçe ve nazikçe cevap ver.",
+   "c": "No thank you, but come and eat with us.",
+   "alt": [
+    "Thank you, but no, come and eat with us.",
+    "Thank you, no, but come and eat with us.",
+    "No, but thank you, come and eat with us.",
+    "No thank you, but come with us and eat.",
+    "Thank you, but no, come with us and eat.",
+    "Thank you, no, but come with us and eat.",
+    "No, but thank you, come with us and eat.",
+    "But no, thank you, come and eat with us."
+   ],
+   "ek": [
+    "yes",
+    "because",
+    "until"
+   ],
+   "gerek": [
+    "tarif",
+    "gunluk"
+   ],
+   "ipucu": [
+    "Günlüğü okudun: Wayan'a yapılacak en büyük iyilik, ona hayır demek.",
+    "Ada'nın tarifini uygula: teşekkür, açık bir hayır, bir de açık pencere. Pencerenin ne olacağını günlüğün son cümlesi söylüyor.",
+    "“No thank you, but…” diye başla. Wayan otuz yıldır her dolunayda neyi kaçırıyor? Onu buna davet et."
+   ],
+   "tuzak": {
+    "Yes thank you, but come and eat with us.": "“Yes” otuz yıldır söylenen yalanın ta kendisi. Wayan hemen sahneye çıkar, sen de sekiz saat flüt dinlersin.",
+    "Thank you, but come and eat with us.": "Teşekkür var, davet var, hayır yok. Tarif, kimsenin evet sanamayacağı açık bir hayır istiyor.",
+    "No, but come and eat with us.": "Hayır da açık, pencere de açık. Ama tarifin ilk malzemesi eksik: sıcak bir teşekkür.",
+    "No thank you, come and eat with us.": "Neredeyse oldu! Ama dokuz kelime gerekiyor. Hayırdan davete geçerken araya “ama” anlamına gelen küçük kelimeyi koy."
+   },
+   "neden": "Tarifte teşekkür, açık bir hayır ve açık bir pencere var. Wayan günlüğünde sofrada kendisine yer ayrılmasını diliyor. “No thank you, but come and eat with us” hepsini tek cümlede yapıyor: konsere hayır, Wayan'a evet."
+  }
+ ],
+ "cikis": [
+  [
+   "anlat",
+   "The gate flies open. “No?” whispers Wayan. “You said no? I have been waiting thirty years for somebody to say that!”",
+   "Bahçe kapısı ardına kadar açılıyor. Wayan, “Hayır mı?” diye fısıldıyor. “Hayır mı dediniz? Birinin bunu söylemesini otuz yıldır bekliyorum!”"
+  ],
+  [
+   "anlat",
+   "The flute sails into the rice, where a duck tries it at once. She is better. High on the gate the Kind No begins to shine.",
+   "Flüt pirinçlerin içine uçuyor, bir ördek onu hemen deniyor. Ördek daha iyi çalıyor. Kapının tepesinde Nazik Hayır parlamaya başlıyor."
+  ],
+  [
+   "anlat",
+   "One long table, the whole village, and a single empty chair. In the lane stands Mr. Flatt, stiff and shiny, looking at the lamps.",
+   "Uzun bir sofra, bütün köy ve tek bir boş sandalye. Yolda Ütü Bey duruyor; dimdik, pırıl pırıl, lambalara bakıyor."
+  ],
+  [
+   "crumb",
+   "That chair is yours, if I get something soft for it. You know exactly which word I mean.",
+   "O sandalye senin olsun, karşılığında yumuşak bir şey alırım. Hangi kelimeyi istediğimi gayet iyi biliyorsun."
+  ],
+  [
+   "flatt",
+   "I have been offered money, and I have been offered silence. Nobody has ever offered me a chair.",
+   "Bana para teklif edildi, sessizlik de teklif edildi. Bugüne kadar kimse bana bir sandalye teklif etmemişti.",
+   "uz"
+  ],
+  [
+   "anlat",
+   "He lays a small gray square beside her plate and sits down, very straight. Nobody asks him anything. Somebody passes him the rice.",
+   "Kırıntı'nın tabağının yanına küçük gri bir kare bırakıyor ve dimdik oturuyor. Kimse ona bir şey sormuyor. Biri ona pilavı uzatıyor."
+  ],
+  [
+   "bavi",
+   "Maybe he isn't as cold as… Oh! Maybe! I said maybe! Captain, maybe everything is going to be all right!",
+   "Belki de sandığımız kadar soğuk bir… Aa! Belki! Belki dedim! Kaptan, belki de her şey yoluna girecek!",
+   "gul"
+  ],
+  [
+   "tangle",
+   "Perhaps. And perhaps not! Oh, how I have missed not knowing. Next stop Perth, the loneliest city in the world. Possibly.",
+   "Olabilir. Olmayabilir de! Ah, bilmemeyi ne çok özlemişim. Sıradaki durak Perth, dünyanın en yalnız şehri. Muhtemelen.",
+   "gul"
+  ]
+ ],
+ "sure": 15
+}

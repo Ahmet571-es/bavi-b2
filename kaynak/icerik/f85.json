@@ -1,0 +1,40 @@
+{"n":85,
+"kur":{
+"0.12":"Oyun, kapı açılmadan saatler önce başlamıştı: “had been playing”. “Were playing” deseydin “for hours” açıkta kalırdı.",
+"0.13":"Gülümsediği an üst katta, saklama ondan önce: “had hidden”. “Has” bugüne bakar, bu geçmiş hikâyeye uymaz.",
+"1.12":"“Meğer” kalıbı “it turned out that”. Şarkı, bu gerçek ortaya çıkmadan çok önce yazılmış; bu yüzden “had written”.",
+"1.13":"“You'll never guess” ardından düz cümle gelir: “who I saw”. “Did” ve “see” yalnız gerçek soruda, “Who did I see?” derken gerekir."
+},
+"bosluk":[[
+"Kırk yıl geçmişte kaldı ve anlatan anneannen: “told”. “Was told” deseydin hikâyeyi ona başkası anlatmış olurdu.",
+"Akrabanın sarayda çalışması, tarifin gelmesinden daha eski: “had worked”. “Has worked” bugüne bağlanırdı.",
+"“Last spring” bitmiş bir zaman ve olaylar sırayla geliyor: önce çağırdı, sonra zarfı verdi. “Has called” bununla durmaz.",
+"“While” sürmekte olan işi ister: zarf açılırken nefesini tuttu. “Had opened” dersen zarf çoktan açılmış olurdu.",
+"Karton, gelinken, yani doğum gününden çok önce kesilmiş: “had cut”. “Has cut” geçmişteki bu hikâyeye uymaz.",
+"Tencereyi karıştırıyor, omuzları da sarsılıyordu: aynı anda süren iki film. Bu yüzden “were shaking”.",
+"“Beklemek” İngilizcede “wait for” ile kurulur: “waiting for that moment”. Türkçedeki -i eki seni “to”ya itmesin.",
+"Kalıp “from generation to generation”: nesilden nesle. “From” ile başlayan yol “to” ile varacağı yere ulaşır."
+],[
+"Nadia güzel bir havadisle söze giriyor: “Guess what!” Arkasından üzücü bir şey gelmediği için “What a shame” uymaz.",
+"“What” burada olanın kendisi, bu yüzden araya yardımcı girmez: “what happened”. “Happen” edilgen de olmaz.",
+"Kalıp “at that very moment”: tam o anda. “Very” burada “çok” demek değil, anın altını çiziyor.",
+"Kerem duyduğuna inanamıyor: “No way!” “No thanks” bir teklifi geri çevirir, burada kimse bir şey ikram etmedi.",
+"Kart ters çevrilir, gerçek görünür: “it turned out that”. “Went out” sönmek, “made out” seçebilmek demek.",
+"Şaka yaptığını tahmin ediyor: “must be joking”. “You must joking” derken “be” eksik, “must” ardından “to” da gelmez.",
+"“The next thing I knew” bir kalıp: bir baktım ki. “Thought” ya da “learned” koyarsan kalıp dağılır.",
+"“Make” ardından nesnenin nasıl olacağı söylenir: hikâyeyi kısa yapmak, “short”. “Shortly” ise “az sonra” demek."
+]],
+"don":{
+"0.0":"Önce saklama, sonra misafirler: geriye dönünce “had hidden” gerekir. “Already” “had” ile “hidden” arasına girer.",
+"0.1":"Öğleden üçe kadar üç saat eder. Tren gelene kadar süren iş olduğu için “had been talking”; “were talking” süreyi taşımaz.",
+"0.2":"Bilet, vapura binememenden önce kayboldu. Sebep geriye dönüş olduğu için “lost” “had lost” olur.",
+"0.3":"Sen varmadan tren gitmişti: “had left”. “When I arrived, the train left” deseydin tren seni bekleyip öyle kalkmış olurdu.",
+"0.4":"O güne kadarki hayatında hiç gitmemişti: “had never been to”. “Has never been” bugünü anlatırdı.",
+"0.5":"İki iş de aynı anda sürüyordu, bu yüzden ikisi de “was” ile “-ing” alır. Gözlük bir kez adıyla, öbür yerde “them” diye geçer.",
+"1.0":"Yanlış sanılan şey düzeliyor: “meğer”. Kalıp “it turned out that”, ardından tam cümle gelir: “the man was …”.",
+"1.1":"Soru düz cümleye dönüyor: “did I see” yerine “I saw”. Tahmin edemezsin diyen cümle artık soru sormuyor.",
+"1.2":"“Eminim şaka yapıyorsun” bir tahmindir: “must be joking”. “Must joke” deseydin “şaka yapmak zorundasın” olurdu.",
+"1.3":"“Did” gider, fiil geçmişe döner: “where I found”. Türkçede de “nerede buldum, tahmin edemezsin” derken soru sormazsın.",
+"1.4":"“In fact” yalnız gerçeği söyler, “it turned out that” ise sonradan öğrendiğini de anlatır: meğer oyuncuymuş.",
+"1.5":"Arada ne olduğunu anlayamadın, bir baktın sudasın. Kendi geçmiş hikâyen olduğu için “know” değil “knew”."
+}}

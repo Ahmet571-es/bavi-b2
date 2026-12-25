@@ -1,0 +1,43 @@
+{"n":91,
+"kur":{
+"0.5":"Türkçedeki “bir” sıfatların arasındadır ama a en öne geçer. Sonra büyüklük, yaş, malzeme gelir: narrow old stone. stone burada sıfat, -s almaz.",
+"0.13":"“Yirmi dakikalık” walk kelimesinin sıfatıdır, bu yüzden minute tekil kalır. Uzaklığı yürüyüş zaten anlatıyor, far gerekmez.",
+"1.12":"Köy oraya sokulmuş gibi durduğu için 3. hâl gelir: tucked away. “Eteğinde” derken de from değil, at the foot of denir.",
+"1.13":"Yer başa geçti, “var” için are yeter; has sahiplik anlatır. Evlerin yaşı kendinden gelir, o yüzden dated değil dating back to."
+},
+"bosluk":[
+[
+"“Güzel” fikirdir, en dışta durur. “Ahşap” malzemedir, door'un hemen önüne gelir. Aradaki yer yaşın: old.",
+"“Gıcır gıcır, yepyeni” için hazır sıfat brand-new'dur. İki parçanın yeri değişmez, sonuna -ly de gelmez.",
+"Kapı devrilmemiş, dik kalmış: upright. upward “yukarı doğru”, uphill “yokuş yukarı” demek; ikisi de hareket anlatır.",
+"entirely “tamamen” demek: Kapının her yeri ceviz. narrowly “kıl payı”, rarely “nadiren” olurdu; malzemeye uymazlar.",
+"Kapıyı yıllar içinde birileri korumuş: 3. hâl, preserved. “İyi” burada fiili anlattığı için good değil well.",
+"Arkadan that geliyor: “eskiden korkutan sesin aynısı”. the … that arasına same girer; similar için a gerekirdi.",
+"walk kelimesinin önünde sıfat oldu: five tekil minute alır. fifth “beşinci” demek, süre anlatmaz.",
+"a en başta, sonra büyüklük, biçim, malzeme: small round metal. Kutunun malzemesi box'a en yakın durur."
+],
+[
+"building'in önünde sıfat oldu, story tekil kalır. fourth “dördüncü” demek; oysa burada dört kat var.",
+"“Tepenin ayağı” gibi düşün: the foot of a hill. Türkçedeki -in eki burada of olur.",
+"Pencere meydana kendisi bakıyor, o yüzden etken: overlooks. Ardından to gelmez, meydan doğrudan söylenir.",
+"Meydanı ağaçlar sarıyor, meydan sarılıyor: surrounded by. surrounding olsa meydan başka bir şeyi sarardı.",
+"Fotoğrafın katları hep in ile söylenir: in the foreground, in the background, in the distance.",
+"side tekil: either side “iki yanın her biri” demek. both ve two ise çoğul ister: both sides, two sides.",
+"“Evvelki yaz” küslüğün başladığı an: since. for bir süre isterdi, ago ise bu kalıpta zamanın arkasına gelirdi.",
+"Manzaradaki “uzakta” hazır bir kalıptır: in the distance. far ve away isim değildir, in the'dan sonra gelemez."
+]
+],
+"don":{
+"0.0":"“On dakika” walk kelimesinin sıfatı oldu, bu yüzden minutes'taki -s düştü ve araya tire girdi.",
+"0.1":"Fikir (lovely) en dışta, yaş (old) ortada, malzeme (wooden) house'un hemen önünde. a da hepsinden önce gelir.",
+"0.2":"“Kalın duvarlı” derken -lı ekinin işini -ed görür: thick + wall + -ed. walls'taki çoğul -s sıfata geçmez.",
+"0.3":"“Altı yaşında” son'un önüne geçince years tekil olur ve üç kelime tireyle bağlanır: six-year-old.",
+"0.4":"“Üç gün sürdü” yerine “üç günlük” dedik. day tekil kalır; İngilizce sıfatın çoğulu olmaz.",
+"0.5":"“Yeşil gözlü” = green + eye + -ed. Kedinin iki gözü var ama sıfatın içinde eye tekil kalır.",
+"1.0":"Oda limana kendisi bakar, o yüzden -ing. overlooks tam cümlenin fiiliydi; overlooking kısa bir parça olup room'a takıldı.",
+"1.1":"Bahçe başa geçince işi yapan duvarlar arkaya, by'ın yanına gider. Bahçe sarılan taraf: is surrounded.",
+"1.2":"was built geçmişte bir kez oldu; dates back to ise bugünkü yaşı söyler. O yüzden geniş zaman, was yok.",
+"1.3":"Dükkân oraya sokulmuş gibi: is + 3. hâl. Yanındaki away “gözden uzak” duygusunu güçlendirir, tucking olmaz.",
+"1.4":"“Çevresinde ağaç var” yerine otel sarılan taraf oldu. Saranlar by ile gelir, all around it artık gerekmez.",
+"1.5":"that was built atıldı, yerine library'ye takılan -ing parçası geldi: dating back to. Kütüphane yaşını kendisi taşır."
+}}

@@ -1,0 +1,43 @@
+{"n":130,
+"kur":{
+"0.9":"“No longer” olumsuzluğu kendi içinde taşır ve “works” önüne geçer. “Not” ya da “anymore” eklersen iki kez “artık değil” demiş olursun.",
+"0.13":"Bilginin sınırını “as far as I know” çizer, arkasından normal bir cümle gelir. “Until” yalnız zamanda bir sınır koyar.",
+"1.12":"Yumru boğazın içinde, bu yüzden “in my throat”. Kalıbın fiili “had”; “I was a lump” dersen yumru sen olursun.",
+"1.13":"“Wouldn't” ardından yalın “feel” gelir, “felt” değil. Dışarıda bırakılan o olduğu için “leaving out” yerine “left out” dersin."
+},
+"bosluk":[
+[
+"“I have spoken” bugüne kadar süren üç haftayı anlatıyor: “so far”. “By far” bir yarışta açık ara önde olmayı söylerdi.",
+"Bert'in yolu bahçe kapısında bitiyor, yani bir yerde: “as far as my gate”. “Until” saat ya da gün isterdi.",
+"“I used to” ile eski hâlini söyledi, şimdi değişmiş: “I no longer do”. “Anymore” öne geçemez ve yanında bir “not” ister.",
+"“The best thing” önünde “açık ara” diyecek söz “by far”. “Very” böyle bir “the best” sözünün önüne gelmez.",
+"“Hot” bir sıfat, önündeki son söz “too” olmalı: “much too hot”. “Too much” ise arkasında bir isim arardı.",
+"Kuyruklu yıldızın göründüğü süre ölçülüyor: “as long as”. “As far as” süreyi değil, yolu ya da bilgiyi ölçerdi.",
+"“Talk” bir fiil, arkasından “too much” gelir: çok konuşuyorsun. “Much too” bir sıfat beklerdi ama cümle burada bitiyor.",
+"“For that” sebebi söylüyor, sevgi de bu yüzden artıyor: “all the more”. İçindeki “the” düşmez, başa da geçmez."
+],
+[
+"Arkadaşı için çok sevinmiş: “over the moon”. “On the moon” deseydi gerçekten Ay'ın üstünde dururdu.",
+"Hem seviniyor hem üzülüyor, duyguları karışmış: “mixed feelings”. “Mixing” deseydi duygular bir şeyi karıştırıyor olurdu.",
+"Perth kısa bir otobüs yolculuğu olmaktan çok uzak: “far from”. “So far” şimdiye kadar demek, buraya uymaz.",
+"Onu dışarıda bırakan başkaları, bu yüzden “felt left out”. “Leaving out” deseydi dışarıda bırakan kendisi olurdu.",
+"Bir yanda gülmek, bir yanda ağlamak onu çekiyor: “torn between”. “Tearing” deseydi yırtan kendisi olurdu.",
+"Ağlamaklı olunca boğazda duran yumru: “a lump in my throat”. Omuz dert dökmek içindir, boğaza sığmaz.",
+"“The best moment” önünde “açık ara” demek için “by far” gerekir. “Very” ve “far more” böyle bir “the best” ile durmaz.",
+"İçini dökmek, göğsündeki yükü indirmektir: “get it off my chest”. Türkçede yük kalptedir ama İngilizce göğsü söyler."
+]
+],
+"don":{
+"0.0":"“Doesn't now” ile “used to” aynı haberi verir: “no longer”. Araya girer, “lives” sonundaki “-s” de yerinde kalır.",
+"0.1":"“Much warmer than all the others” demek açık ara birinci demektir. “By far” arkasına “the warmest” ister, “warmer” değil.",
+"0.2":"“I think” ve “not sure” tek sözde toplanır: “as far as I know”. Bilginin sınırını çizdiğin için “but” gereksiz kalır.",
+"0.3":"“Anymore” sondan kalkar, “no longer” fiilin önüne geçer. “Doesn't” gidince “believe” yeniden “believes” olur.",
+"0.4":"“Heavy” bir sıfat, bu yüzden “too much” değil “much too heavy”. Kaldıramayan kişi “for me to lift” ile eklenir.",
+"0.5":"“No farther” yolun köprüde bittiğini söylüyor: “as far as the bridge”. “Until the bridge” demek Türkçeden gelen bir hatadır.",
+"1.0":"“Extremely happy” yerine Ay'ın üstünden atlıyorsun: “over the moon”. Haberi bağlayan “about” yerinde kalır.",
+"1.1":"“Can't choose between” iki şehrin seni iki yandan çekmesi demek: “torn between”. “Torn” fiil değil, başına “I'm” ister.",
+"1.2":"Kalbi kıran şey boş evi görmek, bu yüzden başta “It” durur. “Break” geçmişte “broke” olur, “to see” aynen kalır.",
+"1.3":"“Whether to laugh or cry” giderken fiiller değişir: “between laughing and crying”. “Or” da “and” olur.",
+"1.4":"Keyifsizlik bir çukurun dibidir: “down in the dumps”. “Has been” değişmez, yalnız duygunun adı değişir.",
+"1.5":"Kimse konuşmayınca kapının dışında kalan o oldu: “felt left out”. “Leaving out” deseydin başkalarını dışlayan o olurdu."
+}}

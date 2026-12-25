@@ -1,0 +1,456 @@
+{
+ "n": 132,
+ "ad": "The House With the Open Door",
+ "adtr": "Kapısı Açık Ev",
+ "motif": {
+  "ad": "The Welcome",
+  "adtr": "Hoş Geldin",
+  "e": "🌺",
+  "soz": "Sit down first. You can explain yourself later.",
+  "tr": "Önce otur. Kendini sonra anlatırsın."
+ },
+ "duvar": "ahsap",
+ "giris": [
+  [
+   "anlat",
+   "Suva. Rain drums on a tin roof. Inside there is warm light and a smell of coconut and fish. The door falls shut behind you.",
+   "Suva. Yağmur teneke çatıda davul çalıyor. İçerisi sıcacık aydınlık, hindistan cevizi ve balık kokuyor. Kapı arkanızdan kapanıyor."
+  ],
+  [
+   "bavi",
+   "Here we go again. Are we locked in?",
+   "Yine başladık. Kilitli mi kaldık?",
+   "kork"
+  ],
+  [
+   "tangle",
+   "Not at all. This door has no lock. Look, I'll simply walk out.",
+   "Hiç de değil. Bu kapının kilidi yok. Bak, yürüyüp çıkıveriyorum."
+  ],
+  [
+   "anlat",
+   "Tangle walks out into the rain. One second later he walks in again, through the same door, dripping wet.",
+   "Dolaşık yağmura çıkıyor. Bir saniye sonra aynı kapıdan, sırılsıklam, yine içeri giriyor."
+  ],
+  [
+   "tangle",
+   "How very odd. I have just left, and here I am.",
+   "Çok tuhaf. Az önce gittim ve işte buradayım.",
+   "sas"
+  ],
+  [
+   "anlat",
+   "From the kitchen an old woman calls, “Oh, good, you're back! Don't just stand there being polite!”",
+   "Mutfaktan yaşlı bir kadın sesleniyor: “Hah, iyi, dönmüşsünüz! Orada öyle kibar kibar dikilmeyin!”"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "paspas",
+   "e": "🩴",
+   "ad": "a doormat with a lot to say",
+   "adtr": "söyleyecek çok şeyi olan bir paspas",
+   "x": 84,
+   "y": 87,
+   "tip": "not",
+   "m": "COME IN. No, really, come in. You don't have to knock, pay or explain, and nobody has ever had to deserve it. Leave your shoes outside, and put your hurry next to them. If you want to thank me, eat something. It's the (small moth hole) you can do.\nGrandma Litia",
+   "tr": "İÇERİ GİR. Yok, gerçekten, gir içeri. Kapıyı çalman, para vermen ya da açıklama yapman gerekmez; bugüne kadar kimsenin bunu hak etmesi gerekmedi. Ayakkabılarını dışarıda bırak, aceleni de yanlarına koy. Bana teşekkür etmek istiyorsan bir şeyler ye. Elinden gelen (küçük güve deliği) şey bu.\nLitia Nine"
+  },
+  {
+   "id": "ses",
+   "e": "🍲",
+   "ad": "a voice from the kitchen",
+   "adtr": "mutfaktan gelen bir ses",
+   "x": 14,
+   "y": 40,
+   "tip": "ses",
+   "kim": "k",
+   "m": "Stay where you are, dear, I can't leave the fish. Everybody asks me the same questions, so I'll answer them all from here. The radio? I'd sooner you left it alone. There's a gecko asleep in it. The teapot? Put that down at once, you're a guest! The broom? I'd prefer it if you hadn't even seen it. The big drawer? Well, if you really must, but I'd rather you didn't. And would I mind if you opened the window? Not at all! Why would anybody mind the rain? It's practically family.",
+   "tr": "Sen yerinde kal canım, balığın başından ayrılamam. Herkes bana aynı şeyleri soruyor, hepsini buradan cevaplayayım. Radyo mu? Ona hiç dokunmasan daha iyi. İçinde bir geko uyuyor. Çaydanlık mı? Hemen bırak onu elinden, sen misafirsin! Süpürge mi? Onu hiç görmemiş olmanı tercih ederdim. Büyük çekmece mi? Eh, illa açacaksan… ama açmasan daha iyi. Pencereyi açsan rahatsız olur muyum? Hiç olur muyum! İnsan yağmurdan niye rahatsız olsun? Aileden sayılır."
+  },
+  {
+   "id": "semsiye",
+   "e": "☂️",
+   "ad": "an umbrella with a label",
+   "adtr": "etiketli bir şemsiye",
+   "x": 68,
+   "y": 70,
+   "tip": "not",
+   "m": "FOR THE NEXT GUEST.\nOne dry pair of socks, one good story, one long hug and, last but not (small moth hole), this umbrella.\nBring it back whenever you like. Or don't. It has always wanted to travel.",
+   "tr": "SIRADAKİ MİSAFİR İÇİN.\nBir çift kuru çorap, güzel bir hikâye, uzun bir kucaklaşma ve sonuncusu ama (küçük güve deliği) değil, bu şemsiye.\nİstediğin zaman geri getir. Ya da getirme. Zaten hep seyahat etmek istemişti."
+  },
+  {
+   "id": "hindistan",
+   "e": "🥥",
+   "ad": "a coconut with a drawing on it",
+   "adtr": "üstünde çizim olan bir hindistan cevizi",
+   "x": 32,
+   "y": 52,
+   "tip": "bak",
+   "m": "A coconut. Somebody has drawn a small door on it in pencil, with a tiny keyhole. Underneath it says: “Nice try. Have some cake.”",
+   "tr": "Bir hindistan cevizi. Biri üstüne kurşun kalemle küçük bir kapı çizmiş, minicik bir anahtar deliği de var. Altında şu yazıyor: “İyi denemeydi. Biraz pasta al.”"
+  },
+  {
+   "id": "kitap",
+   "e": "📘",
+   "ad": "the Little Book for Shy Guests",
+   "adtr": "Utangaç Misafirler İçin Küçük Kitap",
+   "x": 50,
+   "y": 38,
+   "gizli": true,
+   "tip": "not",
+   "m": "“Would you mind?” is a trap: whoever answers “no” is saying yes.\n“You shouldn't have!” is not a complaint. It is a thank-you with wet eyes.\nNever offer money. In this house it hurts people's feelings.\nAnd when Grandma asks, “Are you sure?”, she isn't really asking. She is already cutting the cake.\nSo eat two pieces, or at (small moth hole) look sorry.",
+   "tr": "“Would you mind?” bir tuzaktır: “no” diyen, evet demiş olur.\n“You shouldn't have!” bir şikâyet değildir. Gözleri dolmuş bir teşekkürdür.\nSakın para teklif etme. Bu evde insanın kalbi kırılır.\nNine “Emin misin?” diye sorunca da aslında sormuyordur. Pastayı çoktan kesmeye başlamıştır.\nO yüzden iki dilim ye ya da (küçük güve deliği) üzgün görün."
+  },
+  {
+   "id": "tabak",
+   "e": "📝",
+   "ad": "a note in Grandma's handwriting",
+   "adtr": "Nine'nin el yazısıyla bir not",
+   "x": 14,
+   "y": 60,
+   "gizli": true,
+   "tip": "not",
+   "m": "Four guests have said no to my dinner this evening. Three of them meant it. One didn't. He said it the way people do who have never been asked a second time, and he was looking at the pot while he said it. I have kept his plate warm. It's time somebody asked him again. I would do it myself, but my knees would rather I didn't.",
+   "tr": "Bu akşam dört misafir yemeğime hayır dedi. Üçü gerçekten istemiyordu. Biri istiyordu. Hayatında kendisine ikinci kez sorulmamış insanlar gibi söyledi bunu; söylerken de tencereye bakıyordu. Tabağını sıcak tuttum. Birinin ona bir daha sormasının vakti geldi. Kendim sorardım ama dizlerim sormamamı tercih ediyor."
+  },
+  {
+   "id": "hasir",
+   "e": "🧺",
+   "ad": "a folded mat in the corner",
+   "adtr": "köşede katlanmış bir hasır",
+   "x": 50,
+   "y": 62,
+   "gizli": true,
+   "tip": "bak",
+   "m": "A sleeping mat, folded so precisely that you could cut bread with its corners. Nobody has sat on it, let alone slept on it. On top lies a card: “Most kind. I would prefer to stand.”",
+   "tr": "Bir uyku hasırı; öyle kusursuz katlanmış ki köşeleriyle ekmek kesilir. Üstünde bırak uyumayı, oturan bile olmamış. En üstte bir kart duruyor: “Çok naziksiniz. Ben ayakta durmayı tercih ederim.”"
+  },
+  {
+   "id": "defter",
+   "e": "📒",
+   "ad": "the guest book",
+   "adtr": "misafir defteri",
+   "x": 32,
+   "y": 72,
+   "gizli": true,
+   "tip": "not",
+   "m": "MONDAY. I tried to leave at nine, at ten and at noon. Each time the door brought me straight back to the table.\nTUESDAY. The same again, with rain.\nWEDNESDAY. I gave up. I took off my watch, sat down and told Grandma that I was in no hurry at all, and that some more time in this house would make me very happy. That very minute the door let me go. I left on Sunday.",
+   "tr": "PAZARTESİ. Dokuzda, onda ve öğlen gitmeyi denedim. Kapı beni her seferinde doğruca sofraya geri getirdi.\nSALI. Yine aynısı, bu sefer yağmurlu.\nÇARŞAMBA. Pes ettim. Saatimi çıkardım, oturdum ve Nine'ye hiç acelem olmadığını, bu evde biraz daha vakit geçirmenin beni çok mutlu edeceğini söyledim. Kapı beni tam o anda bıraktı. Pazar günü gittim."
+  },
+  {
+   "id": "kurdele",
+   "e": "🎀",
+   "ad": "five things tied with ribbons",
+   "adtr": "kurdeleyle bağlanmış beş eşya",
+   "x": 32,
+   "y": 24,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "fincan",
+   "e": "☕",
+   "ad": "six cups and six saucers",
+   "adtr": "altı fincan ve altı tabak",
+   "x": 68,
+   "y": 50,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "dikis",
+   "e": "🧵",
+   "ad": "a sewing box that is missing a word",
+   "adtr": "bir kelimesi eksik bir dikiş kutusu",
+   "x": 14,
+   "y": 82,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "tabaklar",
+   "e": "🍽️",
+   "ad": "four covered plates",
+   "adtr": "üstü örtülü dört tabak",
+   "x": 50,
+   "y": 85,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "the door that isn't locked",
+   "adtr": "kilitli olmayan kapı",
+   "x": 87,
+   "y": 58,
+   "tip": "kilit",
+   "k": 4
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "sec",
+   "yon": "Five things, and a hostess who never says a plain no. Listen: which one may you really touch?",
+   "yontr": "Beş eşya ve asla açıkça hayır demeyen bir ev sahibi. Dinle: Gerçekten hangisine dokunabilirsin?",
+   "k": [
+    [
+     "🫖",
+     "the teapot",
+     "çaydanlık"
+    ],
+    [
+     "🪟",
+     "the window",
+     "pencere"
+    ],
+    [
+     "📻",
+     "the radio",
+     "radyo"
+    ],
+    [
+     "🗄️",
+     "the big drawer",
+     "büyük çekmece"
+    ],
+    [
+     "🧹",
+     "the broom",
+     "süpürge"
+    ]
+   ],
+   "c": 1,
+   "gerek": [
+    "ses"
+   ],
+   "ipucu": [
+    "Nine beş şeye beş ayrı cevap veriyor. Dördü kibar bir “yapma”.",
+    "“I'd sooner you left it”, “I'd prefer it if you hadn't” ve “I'd rather you didn't” izin değildir.",
+    "“Would I mind?” sorusuna verilen “Not at all!” ne demek? Rahatsız olmam demek."
+   ],
+   "tuzak": {
+    "0": "“Put that down at once, you're a guest!” Misafire iş yaptırılmaz; elinden bırakmanı istiyor.",
+    "2": "“I'd sooner you left it alone”, dokunmasan daha iyi demektir. İçinde bir geko uyuyor.",
+    "3": "“If you really must” izin gibi başlıyor ama arkasından “I'd rather you didn't” geliyor: Açmasan daha iyi.",
+    "4": "“I'd prefer it if you hadn't even seen it”, o süpürgeyi unut demenin kibar yolu."
+   },
+   "neden": "“Would I mind if you opened the window?” sorusu, rahatsız olur muyum diye sorar. “Not at all!” da hiç olmam, yani aç demektir. “I'd sooner”, “I'd prefer it if” ve “I'd rather you didn't” ise kibar hayırlardır.",
+   "ac": [
+    "kitap"
+   ],
+   "cikti": [
+    "The window opens. A warm wind blows a cushion off the chair, and under it lies a little book.",
+    "Pencere açılıyor. Ilık bir rüzgâr sandalyedeki minderi uçuruyor, altından küçük bir kitap çıkıyor."
+   ]
+  },
+  {
+   "tur": "esle",
+   "yon": "Six cups, six saucers. Put every cup back on the answer that it belongs to.",
+   "yontr": "Altı fincan, altı tabak. Her fincanı ait olduğu cevabın üstüne koy.",
+   "k": [
+    [
+     "Would you mind if I took a photo?",
+     "Not at all, go ahead."
+    ],
+    [
+     "May I try a piece of that cake?",
+     "Be my guest. It's still warm."
+    ],
+    [
+     "You really shouldn't have!",
+     "Oh, it was no trouble."
+    ],
+    [
+     "Please let me pay for dinner.",
+     "I wouldn't dream of it."
+    ],
+    [
+     "Do stay the night!",
+     "I'd love to, but my ship leaves at six."
+    ],
+    [
+     "Shall I leave my wet shoes on?",
+     "I'd rather you took them off."
+    ]
+   ],
+   "gerek": [
+    "kitap"
+   ],
+   "ipucu": [
+    "Küçük kitap, kibar cümlelerin aslında ne demek olduğunu anlatıyor. Önce onun açıkladıklarını eşle.",
+    "“Would you mind…?” sorusuna izin verirken “not at all” denir. “You shouldn't have!” ise bir teşekkürdür.",
+    "Bu evde para teklif edilmez: “I wouldn't dream of it.” “Them” ayakkabıları, “still warm” pastayı gösteriyor. Gemisi kalkacak olan, daveti geri çeviriyor."
+   ],
+   "neden": "“Would you mind…?” sorusunda izin “not at all” ile verilir. “Be my guest” buyur, “I wouldn't dream of it” aklımdan bile geçmez demektir. “I'd love to, but…” kibar bir ret, “I'd rather you took them off” ise kibar bir ricadır.",
+   "ac": [
+    "tabak"
+   ],
+   "cikti": [
+    "Every cup settles on its saucer with a small, happy sound. A note comes sliding out of the kitchen.",
+    "Her fincan küçük, mutlu bir sesle tabağına yerleşiyor. Mutfaktan kayarak bir not geliyor."
+   ]
+  },
+  {
+   "tur": "kelime",
+   "yon": "The same word has been eaten out of three things in this room. The sewing box would like it back.",
+   "yontr": "Bu odadaki üç eşyadan aynı kelime yenmiş. Dikiş kutusu onu geri istiyor.",
+   "c": [
+    "least"
+   ],
+   "gerek": [
+    "paspas",
+    "semsiye",
+    "kitap"
+   ],
+   "ipucu": [
+    "Güve deliği olan üç yazıyı bul: biri yerde, biri şemsiyede, biri de minderin altından çıktı.",
+    "Üç kalıbı yan yana koy: “It's the … you can do”, “last but not …”, “at …”. Hepsine aynı kelime uymalı.",
+    "“Little” kelimesinin en üstünlük hâlini düşün: little, less, …"
+   ],
+   "tuzak": {
+    "best": "“It's the best you can do” olurdu, “at best” de var. Ama “last but not best” diye bir kalıp yok. Üçüne birden uyan kelimeyi ara.",
+    "last": "“At last” sonunda demek, ama “last but not last” olmaz. Kalıbın ikinci yarısını düşün.",
+    "most": "“At most” en fazla demek ama “last but not most” denmez. Tam tersini dene.",
+    "less": "Yaklaştın ama “less” iki şeyi karşılaştırır. “Last but not less” denmez. Bir basamak daha çık: en azı ne?"
+   },
+   "neden": "Üç kalıpta da aynı kelime eksik: “It's the least you can do” en azından bunu yap, “last but not least” son ama önemsiz değil, “at least” ise en azından. “Best” ilk bakışta uyar ama “last but not…” onu eler.",
+   "ac": [
+    "hasir"
+   ],
+   "cikti": [
+    "“It was only one word,” says Crumb. “In three places.” The box opens, and its thread rolls into the corner.",
+    "Kırıntı, “Alt tarafı bir kelimeydi,” diyor. “Üç ayrı yerde.” Kutu açılıyor, ipliği köşeye doğru yuvarlanıyor."
+   ]
+  },
+  {
+   "tur": "yalan",
+   "yon": "Four guests said no to dinner. Only one of them would love to be asked again. Whose plate is still warm?",
+   "yontr": "Dört misafir yemeğe hayır dedi. Yalnız biri, kendisine bir daha sorulmasını çok isterdi. Kimin tabağı hâlâ sıcak?",
+   "k": [
+    [
+     "The fisherman",
+     "I'd love to, Grandma, but I've already had two dinners today, and my boat won't wait.",
+     "Çok isterdim Nine, ama bugün iki kere akşam yemeği yedim, teknem de beni beklemez.",
+     "e"
+    ],
+    [
+     "The teacher",
+     "Not another bite, honestly. It's time I went home and corrected thirty tests.",
+     "Bir lokma daha yiyemem, gerçekten. Eve gidip otuz sınav okuma vaktim geldi.",
+     "e"
+    ],
+    [
+     "The gentleman",
+     "I wouldn't dream of troubling you. I am quite used to standing. Is that coconut in there?",
+     "Size zahmet vermek aklımdan bile geçmez. Ayakta durmaya epey alışkınım. İçindeki hindistan cevizi mi?",
+     "e"
+    ],
+    [
+     "The bus driver",
+     "I'd rather you gave mine to the cat. Fish and I have never been friends.",
+     "Benimkini kediye verseniz daha iyi. Balıkla ben hiç dost olamadık.",
+     "e"
+    ]
+   ],
+   "c": 2,
+   "gerek": [
+    "tabak",
+    "hasir"
+   ],
+   "ipucu": [
+    "Üç kişinin gerçek bir nedeni var: Ya doymuş, ya gitmesi gerekiyor ya da balık sevmiyor.",
+    "Nine'nin notunda bir ayrıntı var: Bu kişi hayır derken tencereye bakıyormuş. Kimin cümlesinden belli oluyor?",
+    "Köşedeki hasıra da oturmamış, ayakta durmayı tercih etmiş. Aynı sözü tabaklarda kim söylüyor?"
+   ],
+   "tuzak": {
+    "0": "“I'd love to, but…” burada gerçek bir ret: İki kere yemiş, teknesi de kalkıyor.",
+    "1": "“Not another bite” diyor, yani zaten yemiş. Üstelik gerçekten gitmesi gerekiyor.",
+    "3": "“Fish and I have never been friends”, balığı sevmediğini şakayla anlatıyor. Gerçekten istemiyor."
+   },
+   "neden": "Beyefendi “I wouldn't dream of troubling you” diyerek reddediyor ama hiçbir neden söylemiyor, üstüne “Is that coconut in there?” diye soruyor: Gözü tencerede. Hasırdaki “prefer to stand” notu da onun sözüyle aynı.",
+   "ac": [
+    "defter"
+   ],
+   "cikti": [
+    "The third cover lifts. Under the warm plate lies the guest book. Behind the curtain somebody breathes out, very slowly.",
+    "Üçüncü örtü kalkıyor. Sıcak tabağın altında misafir defteri duruyor. Perdenin arkasında biri çok yavaşça nefes veriyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The door isn't locked. It only listens. In eight words, tell it something that no prisoner has ever said.",
+   "yontr": "Kapı kilitli değil. Yalnızca dinliyor. Ona sekiz kelimeyle, bugüne kadar hiçbir tutsağın söylemediği bir şey söyle.",
+   "c": "We would love to stay a little longer.",
+   "ek": [
+    "must",
+    "leave",
+    "early"
+   ],
+   "gerek": [
+    "defter",
+    "paspas"
+   ],
+   "ipucu": [
+    "Kapı gitmek isteyeni geri getiriyor. Peki kimi bırakıyor?",
+    "Misafir defterinde çarşamba gününü oku: Yazan kişi Nine'ye ne söyleyince kapı onu bırakmış?",
+    "“We would love to…” diye başla. Gitmek değil, kalmak istiyorsunuz; hem de biraz daha uzun."
+   ],
+   "tuzak": {
+    "We would love to stay longer.": "Cümle doğru, niyet de doğru! Ama kapı sekiz kelime bekliyor, bunda altı var. Kibar misafir “biraz” da der.",
+    "We would love stay a little longer.": "Çok yaklaştın. “Would love” sözünden sonra gelen fiil başına “to” ister. Kapının kulağı keskin.",
+    "We would love to leave a little early.": "Kapı bunu her tutsaktan duydu ve hepsini sofraya geri getirdi. Misafir defterinde çarşamba gününü bir daha oku.",
+    "We must stay a little longer.": "“Must” zorunluluk anlatır, mecburen kalan da tutsaktır. Misafir, kalmayı çok istediğini söyler."
+   },
+   "neden": "Defterdeki misafir “in no hurry” olduğunu ve “some more time in this house” istediğini söyleyince kapı onu bırakmış. Bunun kibar hâli “We would love to stay a little longer.” Paspas da aceleyi dışarıda bırakmanı istiyordu."
+  }
+ ],
+ "cikis": [
+  [
+   "anlat",
+   "The door stands wide open, and nobody wants to leave. Then the kitchen curtain moves. Mr. Flatt was here first, and in his hand lies the Welcome.",
+   "Kapı ardına kadar açık ve kimse gitmek istemiyor. Derken mutfak perdesi kıpırdıyor. Ütü Bey sizden önce gelmiş, avucunda da Hoş Geldin duruyor.",
+   "kork"
+  ],
+  [
+   "flatt",
+   "I never lie. I have come to press this flat.",
+   "Ben asla yalan söylemem. Bunu ütüleyip dümdüz etmeye geldim."
+  ],
+  [
+   "anlat",
+   "Grandma Litia looks up at him and puts the warm plate into his other hand. “You're wet through, my son,” she says. “Sit down.”",
+   "Litia Nine başını kaldırıp ona bakıyor ve sıcak tabağı öbür eline veriyor. “Sırılsıklam olmuşsun oğlum,” diyor. “Otur hele.”"
+  ],
+  [
+   "anlat",
+   "For a long time there is only the rain. Then Mr. Flatt lays the Welcome back on the mat, perfectly straight.",
+   "Uzun süre yalnız yağmurun sesi duyuluyor. Sonra Ütü Bey, Hoş Geldin'i hasırın üstüne geri koyuyor, dümdüz."
+  ],
+  [
+   "anlat",
+   "Without a word he walks out into the rain. An iron, in the rain, with no umbrella.",
+   "Tek kelime etmeden yağmura çıkıyor. Bir ütü, yağmurun altında, şemsiyesiz."
+  ],
+  [
+   "tangle",
+   "He had it in his hand, Captain. He had it, and he put it back.",
+   "Elindeydi Kaptan. Elindeydi ve yerine koydu.",
+   "sas"
+  ],
+  [
+   "bavi",
+   "And he has taken the plate with him! With the fish! I have never liked him so much.",
+   "Üstelik tabağı da yanında götürmüş! Balığıyla birlikte! Onu hiç bu kadar sevmemiştim.",
+   "gul"
+  ],
+  [
+   "anlat",
+   "Next morning the plate is on the doorstep, empty, washed and polished. Under it lies half a ticket: Honolulu, one way.",
+   "Ertesi sabah tabak kapının önünde; boş, yıkanmış, parlatılmış. Altında yarım bir bilet duruyor: Honolulu, yalnız gidiş.",
+   "uz"
+  ]
+ ],
+ "sure": 13
+}

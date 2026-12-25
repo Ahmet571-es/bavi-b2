@@ -1,0 +1,432 @@
+{
+"100": {
+"collaborate": [
+"coordinate"
+],
+"supervise": [
+"coordinate"
+],
+"coordinate": [
+"supervise",
+"reorganize"
+],
+"competence": [
+"craftsmanship"
+],
+"reach an agreement": [
+"sign a contract"
+]
+},
+"101": {
+"mentally": [
+"psychologically"
+],
+"psychologically": [
+"mentally"
+],
+"self-confidence": [
+"morale",
+"composure"
+],
+"encouragement": [
+"morale"
+],
+"morale": [
+"self-confidence"
+],
+"shake off": [
+"fight off",
+"switch off"
+],
+"fight off": [
+"shake off"
+],
+"may well": [
+"might as well"
+],
+"might as well": [
+"may well"
+],
+"handle pressure": [
+"keep your cool"
+],
+"keep your cool": [
+"stay focused"
+],
+"stay focused": [
+"keep your cool",
+"be in the zone"
+],
+"be in the zone": [
+"stay focused"
+],
+"bounce back": [
+"rise to the occasion"
+],
+"rise to the occasion": [
+"bounce back",
+"show off",
+"be in the zone"
+]
+},
+"102": {
+"undersea": [
+"marine"
+],
+"marine": [
+"undersea"
+],
+"abundance": [
+"excess"
+],
+"excess": [
+"remainder"
+],
+"remainder": [
+"excess"
+],
+"considerably": [
+"relatively"
+],
+"relatively": [
+"considerably"
+],
+"the majority of": [
+"a number of",
+"a large amount of"
+],
+"a large amount of": [
+"the majority of"
+],
+"as many as": [
+"no fewer than",
+"well over"
+],
+"no fewer than": [
+"as many as",
+"well over"
+],
+"well over": [
+"no fewer than"
+],
+"in the region of": [
+"just under"
+]
+},
+"103": {
+"unwanted": [
+"needless"
+],
+"wasteful": [
+"needless"
+],
+"needless": [
+"unwanted"
+],
+"simplify": [
+"shorten",
+"declutter"
+],
+"shorten": [
+"simplify"
+],
+"so much so that": [
+"to such an extent that"
+],
+"to such an extent that": [
+"so much so that"
+],
+"less is more": [
+"quality over quantity"
+],
+"quality over quantity": [
+"less is more"
+]
+},
+"104": {
+"cargo": [
+"shipment",
+"inventory"
+],
+"shipment": [
+"cargo"
+]
+},
+"105": {
+"addictive": [
+"obsessive"
+],
+"self-control": [
+"moderation"
+],
+"get into": [
+"take up",
+"take to"
+],
+"take up": [
+"get into",
+"take to"
+],
+"get ahead": [
+"level up"
+],
+"level up": [
+"get ahead"
+],
+"take in": [
+"get through"
+],
+"be hooked on": [
+"get into",
+"take to"
+]
+},
+"106": {
+"translator": [
+"interpreter",
+"linguist"
+],
+"interpreter": [
+"translator"
+],
+"linguist": [
+"translator",
+"interpreter"
+],
+"nuance": [
+"ambiguity"
+]
+},
+"107": {
+"prioritize": [
+"multitask"
+],
+"overwork": [
+"workload"
+],
+"cost an arm and a leg": [
+"break the bank"
+],
+"break the bank": [
+"cost an arm and a leg"
+],
+"one thing at a time": [
+"first things first"
+],
+"first things first": [
+"one thing at a time"
+]
+},
+"108": {
+"inventor": [
+"pioneer"
+],
+"pioneer": [
+"inventor"
+],
+"prototype": [
+"gadget"
+],
+"gadget": [
+"mechanism"
+],
+"mechanism": [
+"gadget"
+],
+"breakup": [
+"breakdown"
+],
+"chance discovery": [
+"a stroke of luck"
+],
+"break easily": [
+"come apart"
+],
+"a stroke of luck": [
+"by pure chance"
+]
+},
+"109": {
+"oily": [
+"sticky"
+],
+"rinse": [
+"scrub"
+],
+"scrub": [
+"rinse"
+],
+"a kind of": [
+"a bit like"
+],
+"a bit like": [
+"a kind of"
+]
+},
+"110": {
+"explorer": [
+"navigator"
+],
+"adventurous": [
+"courageous"
+],
+"courageous": [
+"adventurous"
+],
+"unknown territory": [
+"a leap into the unknown"
+],
+"a leap into the unknown": [
+"unknown territory"
+],
+"come forward": [
+"come along"
+],
+"go ahead": [
+"come along"
+]
+},
+"111": {
+"scorching": [
+"unbearable"
+],
+"unbearable": [
+"scorching"
+],
+"livable": [
+"walkable"
+],
+"walkable": [
+"livable"
+],
+"closely": [
+"directly"
+],
+"on balance": [
+"either way"
+],
+"beat the heat": [
+"cool off"
+],
+"cool off": [
+"beat the heat"
+],
+"public space": [
+"pedestrian zone",
+"green space"
+],
+"green space": [
+"public space"
+],
+"pedestrian zone": [
+"residential area",
+"public space"
+],
+"residential area": [
+"pedestrian zone"
+]
+},
+"112": {
+"intricate": [
+"graceful"
+],
+"water supply": [
+"running water"
+],
+"all you need is": [
+"what matters most is"
+],
+"what matters most is": [
+"all you need is"
+],
+"in this way": [
+"for this reason"
+],
+"for this reason": [
+"in this way"
+],
+"in such cases": [
+"for this reason"
+]
+},
+"113": {
+"curiosity": [
+"fascination"
+],
+"fascination": [
+"curiosity"
+],
+"astonishment": [
+"fascination"
+],
+"evident": [
+"undeniable"
+],
+"undeniable": [
+"evident",
+"proven"
+],
+"inference": [
+"generalization"
+],
+"generalization": [
+"inference"
+],
+"it is claimed that": [
+"there is evidence that"
+],
+"there is evidence that": [
+"it is claimed that"
+],
+"support the view that": [
+"make it clear that"
+],
+"cast doubt on": [
+"call into question"
+],
+"call into question": [
+"cast doubt on"
+]
+},
+"114": {
+"alleyway": [
+"shortcut"
+],
+"gateway": [
+"alleyway"
+],
+"detour": [
+"shortcut"
+],
+"shortcut": [
+"detour"
+],
+"indecisive": [
+"hesitant"
+],
+"hesitant": [
+"indecisive"
+],
+"around the corner": [
+"straight ahead",
+"along the way"
+],
+"to put it simply": [
+"to put it another way"
+],
+"to put it another way": [
+"to put it simply",
+"or rather",
+"what this means is"
+],
+"or rather": [
+"to put it another way"
+],
+"find your way back": [
+"retrace your steps"
+],
+"retrace your steps": [
+"find your way back"
+]
+}
+}

@@ -1,0 +1,461 @@
+{
+ "n": 126,
+ "ad": "The Door That Was for Sale",
+ "adtr": "Satılık Kapı",
+ "motif": {
+  "ad": "The Fair Price",
+  "adtr": "Pazarlık",
+  "e": "⚖️",
+  "soz": "A price is fair when nobody would like to change places.",
+  "tr": "Kimse karşısındakiyle yer değiştirmek istemiyorsa, fiyat adildir."
+ },
+ "duvar": "cadir",
+ "giris": [
+  [
+   "anlat",
+   "The metal shutters are down. Outside lies the night market of Bangkok: lamps, steam, a thousand good smells, and not one real conversation.",
+   "Metal kepenkler indi. Dışarıda Bangkok'un gece pazarı uzanıyor: lambalar, buhar, bin bir güzel koku ve tek bir gerçek sohbet yok."
+  ],
+  [
+   "tangle",
+   "Listen. “Ten.” “No.” “Goodbye.” That was the whole deal. When everybody is always sure, nobody needs a second sentence.",
+   "Dinle. “On.” “Hayır.” “Güle güle.” Bütün alışveriş buydu. Herkes hep emin olunca kimseye ikinci bir cümle gerekmiyor."
+  ],
+  [
+   "bavi",
+   "This is the right stall. I'm completely certain, exactly as I was at the last nine stalls.",
+   "Doğru tezgâh burası. Kesinlikle eminim, tıpkı bundan önceki dokuz tezgâhta olduğum gibi.",
+   "gul"
+  ],
+  [
+   "anlat",
+   "There is only one other door, and it wears a label: “For sale. Slightly used. No money, please.”",
+   "Geriye tek bir kapı kalıyor, üstünde de bir etiket: “Satılık. Az kullanılmış. Para kabul edilmez.”"
+  ],
+  [
+   "bavi",
+   "But we have nothing to swap! It's clear, then. We live here now.",
+   "Ama takas edecek hiçbir şeyimiz yok! Demek ki belli oldu. Artık burada yaşıyoruz.",
+   "kork"
+  ],
+  [
+   "crumb",
+   "Good. In that case I'll have the soup.",
+   "İyi. O zaman ben bir çorba alayım.",
+   "gul"
+  ]
+ ],
+ "esya": [
+  {
+   "id": "defter",
+   "e": "📒",
+   "ad": "the noodle cook's account book",
+   "adtr": "erişte aşçısının hesap defteri",
+   "x": 13,
+   "y": 66,
+   "tip": "not",
+   "m": "Dear account book, in spring I hired a singer to attract more customers. All in all, I was spending sixty coins a night and taking in forty-five. There is no denying it: I was going bankrupt, with music.\nLast week I let the singer go. That has cut my costs by a third, and twice as many people come to eat. Each of them pays the same as before. The singer now works for my biggest competitor. I recommended him warmly.\nChai",
+   "tr": "Sevgili hesap defterim, baharda daha çok müşteri çekmek için bir şarkıcı tuttum. Toplamda gecede altmış para harcıyor, kırk beş para alıyordum. İnkâr edilecek yanı yok: müzik eşliğinde iflas ediyordum.\nGeçen hafta şarkıcıyla yollarımızı ayırdık. Böylece giderlerim üçte bir azaldı, yemeğe gelenler de iki katına çıktı. Her biri eskisi kadar ödüyor. Şarkıcı artık en büyük rakibimde çalışıyor. Onu içtenlikle tavsiye ettim.\nChai"
+  },
+  {
+   "id": "radyo",
+   "e": "📻",
+   "ad": "a radio, humming on a shelf",
+   "adtr": "rafta cızırdayan bir radyo",
+   "x": 86,
+   "y": 46,
+   "tip": "ses",
+   "kim": "k",
+   "m": "Good evening, this is Radio Night Market, and every word of it is true.\nPim the tailor is wearing the finest jacket in town, but whenever she laughs, it opens.\nThere is bound to be rain tonight, so Noi's flowers will be swimming again. Her roof is mostly holes.\nChai's guests are drinking his noodle soup straight from the bowl, with a great deal of noise.\nOld Dao, who makes keys, has just said good evening to a lamp post.\nAnd Lek has been driving for eleven hours. He is having his dinner standing up.\nHas any of them asked for help? Of course not. They never do.",
+   "tr": "İyi akşamlar, burası Gece Pazarı Radyosu, söylediğimiz her kelime doğrudur.\nTerzi Pim'in üstünde şehrin en güzel ceketi var ama ne zaman gülse ceket açılıyor.\nBu gece mutlaka yağmur yağacak, yani Noi'nin çiçekleri yine yüzecek. Çatısı neredeyse delikten ibaret.\nChai'nin müşterileri erişte çorbasını doğrudan kâseden, epey gürültülü bir şekilde içiyor.\nAnahtarcı yaşlı Dao az önce bir sokak lambasına iyi akşamlar dedi.\nLek ise on bir saattir direksiyonda. Akşam yemeğini ayakta yiyor.\nPeki içlerinden yardım isteyen oldu mu? Elbette hayır. Hiç istemezler."
+  },
+  {
+   "id": "pano",
+   "e": "📌",
+   "ad": "the swap board",
+   "adtr": "takas panosu",
+   "x": 31,
+   "y": 44,
+   "tip": "not",
+   "m": "THE SWAP BOARD.\nBring us something we need, and this is yours.\nPim, clothes: an umbrella. I repaired it, and the owner never came back.\nNoi, flowers: forty spoons. There used to be a soup shop here, and it left in a hurry.\nChai, noodles: a pair of glasses. There is bound to be one beside every empty bowl. It's the steam.\nDao, keys: a cushion. My cat has moved in with the fish seller.\nLek, taxi: a door key. It opens nothing that I own.",
+   "tr": "TAKAS PANOSU.\nBize ihtiyacımız olan bir şey getir, şunlar senin olsun.\nPim, giysi: bir şemsiye. Onardım, sahibi bir daha gelmedi.\nNoi, çiçek: kırk kaşık. Eskiden burada bir çorbacı vardı, aceleyle gitti.\nChai, erişte: bir gözlük. Her boş kâsenin yanında mutlaka bir tane kalır. Buhar yüzünden.\nDao, anahtar: bir minder. Kedim balıkçının yanına taşındı.\nLek, taksi: bir kapı anahtarı. Bana ait hiçbir şeyi açmıyor."
+  },
+  {
+   "id": "gazete",
+   "e": "🗞️",
+   "ad": "a page from an old local paper",
+   "adtr": "eski bir mahalle gazetesinden bir sayfa",
+   "x": 67,
+   "y": 68,
+   "tip": "not",
+   "m": "OUR MARKET, THEN AND NOW.\nThere used to be a cinema in the market. On exactly the same spot there is now an ice cream cart, and the lines are just as long.\nThe new cinema, further on, shows the same film every night.\nThe fountain, where three generations fell in love, has made room for a tree. People still fall in love there, only drier.",
+   "tr": "PAZARIMIZ, DÜN VE BUGÜN.\nEskiden pazarda bir sinema vardı. Tam aynı yerde şimdi bir dondurma arabası duruyor, kuyruklar da en az o kadar uzun.\nBiraz ilerideki yeni sinema her gece aynı filmi gösteriyor.\nÜç kuşağın âşık olduğu çeşme, yerini bir ağaca bıraktı. İnsanlar orada hâlâ âşık oluyor, yalnız artık ıslanmadan."
+  },
+  {
+   "id": "kalamar",
+   "e": "🦑",
+   "ad": "a dried squid on a silver plate",
+   "adtr": "gümüş tabakta kurutulmuş bir kalamar",
+   "x": 50,
+   "y": 56,
+   "tip": "bak",
+   "m": "A dried squid on a silver plate. It has been here for some time. The little sign says: “There is no denying it.” Nobody with a nose would try.",
+   "tr": "Gümüş tabakta kurutulmuş bir kalamar. Epeydir burada. Küçük tabelada “İnkâr edilemez” yazıyor. Burnu olan kimse de denemez zaten."
+  },
+  {
+   "id": "dugme",
+   "e": "🔘",
+   "ad": "a single black button",
+   "adtr": "tek bir siyah düğme",
+   "x": 33,
+   "y": 70,
+   "gizli": true,
+   "tip": "not",
+   "m": "One black button, in perfect condition, wrapped in a note: “There is no need to be rich tonight. Start with this. Give people what they are missing, take what they no longer need, and keep going until somebody hands you a key. Ada”",
+   "tr": "Kusursuz durumda, siyah bir düğme; üstüne bir not sarılmış: “Bu gece zengin olmana gerek yok. Bununla başla. İnsanlara eksiğini ver, artık ihtiyaç duymadıklarını al ve biri sana bir anahtar uzatana kadar devam et. Ada”",
+   "f": "brightness(.38) contrast(1.1)"
+  },
+  {
+   "id": "mesaj",
+   "e": "📱",
+   "ad": "a message from Lek",
+   "adtr": "Lek'ten bir mesaj",
+   "x": 70,
+   "y": 30,
+   "gizli": true,
+   "tip": "not",
+   "m": "I have your key, and I am not moving. Nobody in this traffic is. Put your finger on the right square, and my nephew will run over with it.\nFrom your stall go straight on until you reach the corner where the cinema used to be, and turn right there.\nTurn left where there used to be a fountain.\nI am two squares further on, sitting down. Sitting! What a cushion!\nLek",
+   "tr": "Anahtarın bende, ben de yerimden kıpırdamıyorum. Bu trafikte kimse kıpırdamıyor. Parmağını doğru kareye koy, yeğenim anahtarı koşarak getirsin.\nTezgâhından çıkıp eskiden sinemanın olduğu köşeye kadar dümdüz git, orada sağa dön.\nEskiden çeşmenin olduğu yerde sola dön.\nİki kare ilerideyim, oturuyorum. Oturuyorum! Ne minder ama!\nLek"
+  },
+  {
+   "id": "ada",
+   "e": "✉️",
+   "ad": "a letter tied to the key",
+   "adtr": "anahtara bağlı bir mektup",
+   "x": 50,
+   "y": 88,
+   "gizli": true,
+   "tip": "not",
+   "m": "Dear buyer, the key fits, but the door still has its price. Most people think that in every deal somebody has to win and somebody else has to be the loser. Look back at your five swaps. Everybody gave away something useless and got something wonderful.\nSo tell the door, in one short sentence, that losing isn't necessary, not for a single person.\nAda",
+   "tr": "Sevgili alıcı, anahtar uyuyor ama kapının fiyatı hâlâ duruyor. Çoğu insan her alışverişte birinin kazanması, bir başkasının da kaybeden olması gerektiğini sanır. Yaptığın beş takasa dönüp bir bak. Herkes işe yaramaz bir şey verdi, harika bir şey aldı.\nO hâlde kapıya tek bir kısa cümleyle, kaybetmenin gerekli olmadığını söyle; tek bir kişi için bile.\nAda"
+  },
+  {
+   "id": "kasa",
+   "e": "💰",
+   "ad": "a heavy old cash box",
+   "adtr": "ağır, eski bir para kasası",
+   "x": 14,
+   "y": 84,
+   "tip": "kilit",
+   "k": 0
+  },
+  {
+   "id": "sepetler",
+   "e": "🧺",
+   "ad": "five empty baskets with names",
+   "adtr": "üstünde isimler yazan beş boş sepet",
+   "x": 50,
+   "y": 28,
+   "tip": "kilit",
+   "k": 1
+  },
+  {
+   "id": "tezgah",
+   "e": "🛒",
+   "ad": "the swap counter",
+   "adtr": "takas tezgâhı",
+   "x": 69,
+   "y": 84,
+   "gizli": true,
+   "tip": "kilit",
+   "k": 2
+  },
+  {
+   "id": "harita",
+   "e": "🗺️",
+   "ad": "a map of the market today",
+   "adtr": "pazarın bugünkü haritası",
+   "x": 14,
+   "y": 28,
+   "tip": "kilit",
+   "k": 3
+  },
+  {
+   "id": "kapi",
+   "e": "🚪",
+   "ad": "the door that is for sale",
+   "adtr": "satılık kapı",
+   "x": 88,
+   "y": 72,
+   "tip": "kilit",
+   "k": 4
+  }
+ ],
+ "kilit": [
+  {
+   "tur": "sayi",
+   "yon": "The cash box opens for one number: the noodle cook's profit per night, now that the singer is gone.",
+   "yontr": "Kasa tek bir sayıya açılıyor: şarkıcı gittiğine göre, erişte aşçısının bir gecelik kârı.",
+   "c": "50",
+   "gerek": [
+    "defter"
+   ],
+   "ipucu": [
+    "Kâr, alınan paradan harcanan para çıkınca kalandır. İkisi de değişmiş.",
+    "“Cut by a third” ile “cut to a third” aynı şey değil. “Twice as many” ise iki katı demek.",
+    "Gider altmıştı, üçte biri gitti. Gelir kırk beşti, iki katına çıktı. Şimdi çıkar."
+   ],
+   "tuzak": {
+    "70": "“Cut by a third”, üçte biri kadar azaltmak demektir; “cut to a third” olsaydı üçte birine inerdi. Altmıştan üçte biri gidince geriye kırk kalır.",
+    "90": "Bu, bir gecede alınan para. Kâr için giderleri de çıkarman gerekiyor.",
+    "40": "Bu, bir gecelik gider. Kâr, alınan paradan gider çıkınca kalandır.",
+    "15": "Bu, şarkıcı varken her gece kaybedilen paraydı. Şimdi durum değişti.",
+    "30": "Geliri doğru buldun, ama şarkıcı gidince gider de değişti: “That has cut my costs by a third.”"
+   },
+   "neden": "“Cut my costs by a third” giderlerin üçte bir azaldığını anlatır: altmıştan kırka. “Twice as many people” gelirin iki katına çıktığını: kırk beşten doksana. “Make a profit” aradaki farktır: elli.",
+   "ac": [
+    "dugme"
+   ],
+   "cikti": [
+    "The cash box springs open. There are no coins in it, only one black button, wrapped like a jewel.",
+    "Kasa birden açılıyor. İçinde hiç para yok, yalnız mücevher gibi sarılmış siyah bir düğme var."
+   ]
+  },
+  {
+   "tur": "esle",
+   "yon": "Nobody in the market has asked for anything. Listen carefully, and put what each of them really needs in the right basket.",
+   "yontr": "Pazarda kimse bir şey istemedi. Dikkatle dinle ve her birinin gerçekten ihtiyaç duyduğu şeyi doğru sepete koy.",
+   "k": [
+    [
+     "Pim",
+     "a button"
+    ],
+    [
+     "Noi",
+     "an umbrella"
+    ],
+    [
+     "Chai",
+     "forty spoons"
+    ],
+    [
+     "Dao",
+     "a pair of glasses"
+    ],
+    [
+     "Lek",
+     "a soft cushion"
+    ]
+   ],
+   "gerek": [
+    "radyo"
+   ],
+   "ipucu": [
+    "Radyodaki kadın kimin neye ihtiyacı olduğunu söylemiyor, yalnız başlarına gelenleri anlatıyor. Kendine “Neden böyle oluyor?” diye sor.",
+    "Ceket neden açılıyor? Çiçekler neden yüzüyor? Çorba neden kâseden içiliyor? Bir insan neden sokak lambasına selam verir?",
+    "Lek on bir saattir oturuyor ve artık yemeğini ayakta yiyor. Oturduğu yer pek rahat olmasa gerek."
+   ],
+   "neden": "Kimse derdini açıkça söylemiyor, sözden çıkarmak gerekiyor: “Whenever she laughs, it opens” düğme eksik, “mostly holes” çatı akıyor, “straight from the bowl” kaşık yok, lambaya selam veren iyi görmüyor, Lek de artık oturamıyor.",
+   "ac": [
+    "tezgah"
+   ],
+   "cikti": [
+    "The five baskets swing on their ropes, delighted. Below them a counter lights up, ready for business.",
+    "Beş sepet iplerinde sevinçle sallanıyor. Altlarında bir tezgâh ışıklanıyor, alışverişe hazır."
+   ]
+  },
+  {
+   "tur": "sira",
+   "yon": "Five swaps, and you begin with almost nothing. Put the deals in the only order that works.",
+   "yontr": "Beş takas var ve neredeyse hiçbir şeyle başlıyorsun. Alışverişleri mümkün olan tek sıraya koy.",
+   "k": [
+    [
+     "Give the button to Pim, the tailor.",
+     "Düğmeyi terzi Pim'e ver."
+    ],
+    [
+     "Give the umbrella to Noi, the flower seller.",
+     "Şemsiyeyi çiçekçi Noi'ye ver."
+    ],
+    [
+     "Give the spoons to Chai, the noodle cook.",
+     "Kaşıkları erişte aşçısı Chai'ye ver."
+    ],
+    [
+     "Give the glasses to Dao, the key maker.",
+     "Gözlüğü anahtarcı Dao'ya ver."
+    ],
+    [
+     "Give the cushion to Lek, the taxi driver.",
+     "Minderi taksici Lek'e ver."
+    ]
+   ],
+   "gerek": [
+    "dugme",
+    "pano"
+   ],
+   "ipucu": [
+    "Başta elinde tek bir şey var. Onu kim ister?",
+    "Her takastan sonra panoya bak: O kişi karşılığında sana ne veriyor? Sıradaki alışverişi o belirler.",
+    "Pim düğmeye karşılık şemsiye veriyor. Yağmurdan kim şikâyetçiydi? Böyle devam et, sonunda bir anahtar almalısın."
+   ],
+   "neden": "Panoda “bring us something we need, and this is yours” yazıyor. Düğme şemsiyeyi, şemsiye kaşıkları, kaşıklar gözlüğü, gözlük minderi, minder de anahtarı getirir. Bu yüzden tek bir sıra mümkün.",
+   "ac": [
+    "mesaj"
+   ],
+   "cikti": [
+    "Five happy people in one evening! Then the phone hums. Lek has your key, but he is stuck in traffic.",
+    "Bir akşamda beş mutlu insan! Derken telefon titriyor. Anahtarın Lek'te ama kendisi trafikte sıkışmış."
+   ]
+  },
+  {
+   "tur": "yol",
+   "yon": "This map shows the market as it is today. Follow Lek's directions and touch the square where he is sitting.",
+   "yontr": "Bu harita pazarın bugünkü hâlini gösteriyor. Lek'in tarifini izle ve oturduğu kareye dokun.",
+   "g": [
+    5,
+    5
+   ],
+   "nesne": [
+    [
+     "🍦",
+     0,
+     2
+    ],
+    [
+     "🌳",
+     3,
+     2
+    ],
+    [
+     "🎬",
+     0,
+     0
+    ],
+    [
+     "🚌",
+     2,
+     0
+    ],
+    [
+     "🥭",
+     1,
+     3
+    ],
+    [
+     "🐈",
+     4,
+     1
+    ],
+    [
+     "🏥",
+     4,
+     4
+    ]
+   ],
+   "bas": [
+    0,
+    4
+   ],
+   "yuz": "n",
+   "c": [
+    3,
+    0
+   ],
+   "gerek": [
+    "mesaj",
+    "gazete"
+   ],
+   "ipucu": [
+    "Lek artık yerinde olmayan şeylerle yol tarif ediyor. “Used to be” eskiden orada olanı anlatır.",
+    "Eski sinemanın yerinde bugün ne var? Çeşmenin yerinde ne var? Gazete ikisini de yazıyor.",
+    "Dondurma arabasına kadar düz git, sağa dön. Ağaca gelince sola dön ve iki kare daha ilerle."
+   ],
+   "tuzak": {
+    "3,4": "Ağaçta sağa dönmüşsün. “Turn left” diyor ve haritada sağa doğru yürürken solun yukarısıdır.",
+    "3,1": "Bir kare eksik. Ağacın karesi sayılmaz: “two squares further on” saymaya ondan sonraki kareden başlar.",
+    "0,0": "Bu, bugünkü yeni sinema. “Where the cinema used to be” ise eskisinin yeri. Gazeteye bak: Orada şimdi ne var?"
+   },
+   "neden": "“Where the cinema used to be” bugünkü sinema değil, eski sinemanın yeridir; orada şimdi dondurma arabası var. “Where there used to be a fountain” da bugün ağacın olduğu yer. Oradan sola dönüp iki kare gidince Lek'i bulursun.",
+   "ac": [
+    "ada"
+   ],
+   "cikti": [
+    "A horn answers at once. A minute later a key slides in under the shutters, with a letter tied to it.",
+    "Bir korna hemen cevap veriyor. Bir dakika sonra kepenklerin altından, ucuna mektup bağlı bir anahtar kayıp geliyor."
+   ]
+  },
+  {
+   "tur": "cumle",
+   "yon": "The door has heard thousands of deals. Tell it, in one sentence of eight words, what makes a price fair.",
+   "yontr": "Kapı binlerce pazarlık dinledi. Ona sekiz kelimelik tek bir cümleyle, bir fiyatı adil yapan şeyi söyle.",
+   "c": "There is no need for anybody to lose.",
+   "ek": [
+    "must",
+    "winner",
+    "cheap"
+   ],
+   "gerek": [
+    "ada"
+   ],
+   "ipucu": [
+    "Ada'nın mektubunun son cümlesi, kapının duymak istediği cümleyi başka sözlerle anlatıyor.",
+    "“It isn't necessary” demenin bir yolu da “there is no need” ile başlar.",
+    "“There is no need for…” diye başla. Kim için gerekmiyor? Ne yapması gerekmiyor?"
+   ],
+   "tuzak": {
+    "There is no need to lose for anybody.": "“For anybody” sona gidince cümle “kimsenin uğruna kaybetmeye gerek yok” gibi anlaşılıyor. Kişi, “need” sözünün hemen ardından söylenir.",
+    "There is no need anybody to lose.": "“For” eksik. “Birinin bir şey yapmasına gerek yok” derken kişinin önüne “for” gelir.",
+    "There is no need for anybody lose.": "“To” eksik. Kalıpta kişiden sonra gelen fiil “to” ile başlar: “for somebody to do something”.",
+    "There is no need to lose.": "Doğru ve güzel bir cümle, ama kapı sekiz kelime istiyor. Ada'nın “not for a single person” dediği yer eksik: Kimin kaybetmesine gerek yok?"
+   },
+   "neden": "Mektupta “losing isn't necessary, not for a single person” yazıyor. “There is no need for somebody to do something”, bir şeyin gerekmediğini söyler: “There is no need for anybody to lose.”"
+  }
+ ],
+ "cikis": [
+  [
+   "anlat",
+   "The key turns, the shutters roll up, and behind the door something tiny and golden is waiting: a pair of scales, perfectly level.",
+   "Anahtar dönüyor, kepenkler kalkıyor. Kapının ardında minicik, altın renkli bir şey bekliyor: kefeleri tam dengede bir terazi."
+  ],
+  [
+   "bavi",
+   "The Fair Price! We bought a door with one button, and not one person lost anything!",
+   "Pazarlık! Tek bir düğmeyle kapı satın aldık ve tek bir kişi bile bir şey kaybetmedi!",
+   "gul"
+  ],
+  [
+   "anlat",
+   "Outside a woman says, “Ten.” A man says, “Eight. And how is your mother?” All along the lane people stop and listen.",
+   "Dışarıda bir kadın “On,” diyor. Bir adam “Sekiz. Annen nasıl peki?” diyor. Sokak boyunca herkes durup dinliyor."
+  ],
+  [
+   "tangle",
+   "A second sentence! I haven't heard one of those for a week. I am not crying. This is one hundred percent steam.",
+   "İkinci bir cümle! Bir haftadır duymamıştım. Ağlamıyorum. Bu yüzde yüz buhar.",
+   "uz"
+  ],
+  [
+   "crumb",
+   "I'm not going to eat it. There is no need to. The noodle cook has adopted me. Until lunch.",
+   "Onu yemeyeceğim. Gerek yok. Erişte aşçısı beni evlat edindi. Öğle yemeğine kadar."
+  ],
+  [
+   "anlat",
+   "At the end of the lane a polished gentleman pays the full price, at once, and gets everything except a smile.",
+   "Sokağın sonunda pırıl pırıl bir beyefendi tam fiyatı hemen ödüyor ve gülümseme dışında her şeyi alıyor."
+  ],
+  [
+   "tangle",
+   "He has never bargained in his life. And nobody has ever asked him how his mother is.",
+   "Hayatında bir kere bile pazarlık etmemiş. Kimse de ona annesinin nasıl olduğunu sormamış."
+  ],
+  [
+   "bavi",
+   "Captain, look, there are tickets under the door! A theater in Hanoi, and the actors are standing in the water!",
+   "Kaptan, bak, kapının altında biletler var! Hanoi'de bir tiyatro, oyuncular suyun içinde duruyor!",
+   "sas"
+  ]
+ ],
+ "sure": 15
+}

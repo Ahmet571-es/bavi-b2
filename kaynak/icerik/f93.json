@@ -1,0 +1,43 @@
+{"n":93,
+"kur":{
+"0.12":"Komşular çoğul ama özne they değil, hep it. Hayal kurduğun için sonuçta will değil would move gelir.",
+"0.13":"if olmayınca Had öne geçer ve not kısalmaz: Had it not been for. hadn't burada kullanılamaz. Kaybolmadık, o yüzden would have been.",
+"1.12":"Önlem get ile değil take ile alınır. Su kendi kendine yükselir: rises. raises olsa suyun bir şeyi kaldırması gerekirdi.",
+"1.13":"without'tan sonra fiil -ing alır: getting, get değil. “Köküne” derken de from değil to: getting to the root of."
+},
+"bosluk":[
+[
+"Ardında been var ve kahvaltı geçmişte kaldı: If it hadn't been for. weren't yanına been almaz, if'li yarıda would da olmaz.",
+"would'dan sonra have + 3. hâl gelir: would have been, “olurdu”. had ve be bu sıraya giremez.",
+"Ardından yalnız isim geliyor: that dog. Unless cümle ister, But ise for olmadan “ama” demek.",
+"if'siz resmî kalıbın sırası Had + it + not + been'dir. if geri gelirse Had öne geçemez.",
+"now ve would be sitting şimdiyi anlatıyor, o yüzden weren't for her. is gerçeği söylerdi, would ise if'li yarıya girmez.",
+"Ardında that I try var: suggest that + kişi + yalın fiil. want'tan sonra that gelmez, told ise önce kişi ister: told me.",
+"“Yarışıp yarışmayacağımı” bir soruyu aktarıyor: asked whether. that yalnız kesin bilgi aktarır.",
+"anybody'den sonra yalın fiil win duruyor, demek ki başta bir yardımcı fiil lazım: how could anybody win."
+],
+[
+"face doğrudan nesne alır: faced the same problem. “Sorunla” kelimesindeki -la burada with olmaz.",
+"address “ele almak” demek ve edat istemez. talk olsaydı arkasına about gerekirdi: talk about the issue.",
+"“Önlem almak” take measures'tır, geçmişi took. Türkçedeki “aldı” seni got'a götürmesin.",
+"“Fikri bulmak” üç parçalıdır: came up with the idea. with yerine başka edat gelmez.",
+"a quick'ten sonra isim gerekir: a quick fix, “geçici çare”. fixing ve fixed bu kalıpta yer almaz.",
+"“Sorunun köküne inmek”: get to the root of. ground yer, floor döşeme demek; sorunun kökü olmazlar.",
+"Pencere bir yer ve arkadan tam bir cümle geliyor: where. which olsaydı cümlede bir at ya da from kalırdı.",
+"But for that girl “o kız olmasaydı” demek; sonucu hayalî, bugünle ilgili: would still be writing."
+]
+],
+"don":{
+"0.0":"Gerçekte yardım ettin ve geçtim. Kalıp ikisini de ters çevirir: olumsuz hadn't been, sonra olumsuz wouldn't have passed.",
+"0.1":"Dükkân bugün ayakta, sebebi turistler. Onları for'dan sonra yazıp siliyoruz; sonuç da olumsuza dönüyor: wouldn't survive.",
+"0.2":"If düştü, Had it'in önüne geçti, not da yalnız kaldı: Had it not been. Anlam aynı, yalnızca daha resmî.",
+"0.3":"If it weren't for ile Without aynı işi yapar. Without'tan sonra doğrudan isim gelir: my dog. Sonuç hiç değişmez.",
+"0.4":"But for zamanı saklar, sonuç ele verir: would have seen geçmiş. Bu yüzden weren't değil hadn't been for.",
+"0.5":"Gerçek: Burada yaşıyorum. Arkadaşlar silinince sonuç tersine döner: wouldn't live. Bugün olduğu için weren't for.",
+"1.0":"think of ile come up with aynı kapıya çıkar. Geçmiş zaman yalnız come'a işlenir: came; up with olduğu gibi kalır.",
+"1.1":"face tek başına yürür, araya edat almaz. is faced olunca ise with şart: is faced with a problem.",
+"1.2":"talk about edat ister, address istemez: addressed the issue. address zaten “konuyu ele almak” demek, araya kelime sığmaz.",
+"1.3":"“Asıl nedeni bulmak” İngilizcede kazmak gibidir: get to the root of the problem. to ve of ikisi de kalır.",
+"1.4":"“Önlem almak” take measures'tır. Soruda measures öne geçince take yerinde kalır, did de yardımcı olur.",
+"1.5":"run into beklenmedik karşılaşmadır; run'ın geçmişi ran. into yerine to ya da with gelmez."
+}}
